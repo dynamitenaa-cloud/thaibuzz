@@ -76,6 +76,18 @@
   },
   {
    "rank": 7,
+   "team": "Athletic Club",
+   "p": 13,
+   "w": 5,
+   "d": 4,
+   "l": 4,
+   "gf": 19,
+   "ga": 15,
+   "gd": 4,
+   "pts": 19
+  },
+  {
+   "rank": 8,
    "team": "Sevilla",
    "p": 13,
    "w": 5,
@@ -85,18 +97,6 @@
    "ga": 20,
    "gd": -2,
    "pts": 19
-  },
-  {
-   "rank": 8,
-   "team": "Athletic Club",
-   "p": 12,
-   "w": 4,
-   "d": 4,
-   "l": 4,
-   "gf": 15,
-   "ga": 12,
-   "gd": 3,
-   "pts": 16
   },
   {
    "rank": 9,
@@ -233,13 +233,13 @@
   {
    "rank": 20,
    "team": "Málaga",
-   "p": 13,
+   "p": 14,
    "w": 0,
    "d": 5,
-   "l": 8,
-   "gf": 9,
-   "ga": 24,
-   "gd": -15,
+   "l": 9,
+   "gf": 12,
+   "ga": 28,
+   "gd": -16,
    "pts": 5
   }
  ],
@@ -364,29 +364,29 @@
    "hs": "0",
    "as": "1",
    "venue": "Estadio La Cartuja"
+  },
+  {
+   "id": "401882790",
+   "date": "2026-11-28T15:15Z",
+   "status": "post",
+   "detail": "FT",
+   "home": "Málaga",
+   "away": "Athletic Club",
+   "hs": "3",
+   "as": "4",
+   "venue": "La Rosaleda"
   }
  ],
  "fixtures": [
   {
-   "id": "401882790",
-   "date": "2026-11-28T15:15Z",
-   "status": "in",
-   "detail": "HT",
-   "home": "Málaga",
-   "away": "Athletic Club",
-   "hs": "1",
-   "as": "4",
-   "venue": "La Rosaleda"
-  },
-  {
    "id": "401882793",
    "date": "2026-11-28T17:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "64'",
    "home": "Elche",
    "away": "Atlético Madrid",
-   "hs": "0",
-   "as": "0",
+   "hs": "2",
+   "as": "3",
    "venue": "Estadio Martínez Valero"
   },
   {
@@ -533,5 +533,5 @@
    "venue": "Spotify Camp Nou"
   }
  ],
- "updatedAt": "2026-11-28T16:07:38.530Z"
+ "updatedAt": "2026-11-28T18:54:42.411Z"
 }

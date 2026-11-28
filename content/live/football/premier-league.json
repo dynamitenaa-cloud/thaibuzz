@@ -52,6 +52,30 @@
   },
   {
    "rank": 5,
+   "team": "Brentford",
+   "p": 12,
+   "w": 5,
+   "d": 5,
+   "l": 2,
+   "gf": 24,
+   "ga": 11,
+   "gd": 13,
+   "pts": 20
+  },
+  {
+   "rank": 6,
+   "team": "Leeds United",
+   "p": 12,
+   "w": 5,
+   "d": 5,
+   "l": 2,
+   "gf": 17,
+   "ga": 9,
+   "gd": 8,
+   "pts": 20
+  },
+  {
+   "rank": 7,
    "team": "AFC Bournemouth",
    "p": 11,
    "w": 5,
@@ -61,30 +85,6 @@
    "ga": 14,
    "gd": 4,
    "pts": 18
-  },
-  {
-   "rank": 6,
-   "team": "Brentford",
-   "p": 11,
-   "w": 4,
-   "d": 5,
-   "l": 2,
-   "gf": 20,
-   "ga": 11,
-   "gd": 9,
-   "pts": 17
-  },
-  {
-   "rank": 7,
-   "team": "Leeds United",
-   "p": 11,
-   "w": 4,
-   "d": 5,
-   "l": 2,
-   "gf": 14,
-   "ga": 9,
-   "gd": 5,
-   "pts": 17
   },
   {
    "rank": 8,
@@ -173,13 +173,13 @@
   {
    "rank": 15,
    "team": "Coventry City",
-   "p": 11,
+   "p": 12,
    "w": 4,
    "d": 0,
-   "l": 7,
+   "l": 8,
    "gf": 13,
-   "ga": 21,
-   "gd": -8,
+   "ga": 24,
+   "gd": -11,
    "pts": 12
   },
   {
@@ -221,13 +221,13 @@
   {
    "rank": 19,
    "team": "Manchester United",
-   "p": 11,
+   "p": 12,
    "w": 1,
    "d": 5,
-   "l": 5,
+   "l": 6,
    "gf": 14,
-   "ga": 23,
-   "gd": -9,
+   "ga": 27,
+   "gd": -13,
    "pts": 8
   },
   {
@@ -364,40 +364,40 @@
    "hs": "3",
    "as": "2",
    "venue": "The City Ground"
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401879227",
    "date": "2026-11-28T15:00Z",
-   "status": "in",
-   "detail": "50'",
+   "status": "post",
+   "detail": "FT",
    "home": "Leeds United",
    "away": "Coventry City",
-   "hs": "2",
+   "hs": "3",
    "as": "0",
    "venue": "Elland Road"
   },
   {
    "id": "401879226",
    "date": "2026-11-28T15:00Z",
-   "status": "in",
-   "detail": "49'",
+   "status": "post",
+   "detail": "FT",
    "home": "Manchester United",
    "away": "Brentford",
    "hs": "0",
-   "as": "2",
+   "as": "4",
    "venue": "Old Trafford"
-  },
+  }
+ ],
+ "fixtures": [
   {
    "id": "401878752",
    "date": "2026-11-28T17:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "66'",
    "home": "Ipswich Town",
    "away": "Aston Villa",
-   "hs": "0",
-   "as": "0",
+   "hs": "2",
+   "as": "2",
    "venue": "Portman Road"
   },
   {
@@ -654,5 +654,5 @@
    "venue": "Gtech Community Stadium"
   }
  ],
- "updatedAt": "2026-11-28T16:07:38.275Z"
+ "updatedAt": "2026-11-28T18:54:42.256Z"
 }
