@@ -17,13 +17,13 @@
   {
    "rank": 2,
    "team": "Brighton & Hove Albion",
-   "p": 11,
+   "p": 12,
    "w": 7,
    "d": 1,
-   "l": 3,
+   "l": 4,
    "gf": 26,
-   "ga": 9,
-   "gd": 17,
+   "ga": 10,
+   "gd": 16,
    "pts": 22
   },
   {
@@ -41,17 +41,29 @@
   {
    "rank": 4,
    "team": "Liverpool",
-   "p": 11,
+   "p": 12,
    "w": 6,
-   "d": 3,
+   "d": 4,
    "l": 2,
-   "gf": 18,
-   "ga": 10,
+   "gf": 19,
+   "ga": 11,
    "gd": 8,
-   "pts": 21
+   "pts": 22
   },
   {
    "rank": 5,
+   "team": "AFC Bournemouth",
+   "p": 12,
+   "w": 6,
+   "d": 3,
+   "l": 3,
+   "gf": 20,
+   "ga": 15,
+   "gd": 5,
+   "pts": 21
+  },
+  {
+   "rank": 6,
    "team": "Brentford",
    "p": 12,
    "w": 5,
@@ -63,7 +75,7 @@
    "pts": 20
   },
   {
-   "rank": 6,
+   "rank": 7,
    "team": "Leeds United",
    "p": 12,
    "w": 5,
@@ -75,19 +87,43 @@
    "pts": 20
   },
   {
-   "rank": 7,
-   "team": "AFC Bournemouth",
-   "p": 11,
+   "rank": 8,
+   "team": "Tottenham Hotspur",
+   "p": 12,
    "w": 5,
    "d": 3,
-   "l": 3,
-   "gf": 18,
-   "ga": 14,
-   "gd": 4,
+   "l": 4,
+   "gf": 14,
+   "ga": 11,
+   "gd": 3,
    "pts": 18
   },
   {
-   "rank": 8,
+   "rank": 9,
+   "team": "Hull City",
+   "p": 12,
+   "w": 4,
+   "d": 5,
+   "l": 3,
+   "gf": 16,
+   "ga": 13,
+   "gd": 3,
+   "pts": 17
+  },
+  {
+   "rank": 10,
+   "team": "Everton",
+   "p": 12,
+   "w": 4,
+   "d": 5,
+   "l": 3,
+   "gf": 13,
+   "ga": 15,
+   "gd": -2,
+   "pts": 17
+  },
+  {
+   "rank": 11,
    "team": "Chelsea",
    "p": 12,
    "w": 5,
@@ -99,31 +135,19 @@
    "pts": 16
   },
   {
-   "rank": 9,
-   "team": "Everton",
-   "p": 11,
+   "rank": 12,
+   "team": "Newcastle United",
+   "p": 12,
    "w": 4,
    "d": 4,
-   "l": 3,
-   "gf": 12,
-   "ga": 14,
+   "l": 4,
+   "gf": 16,
+   "ga": 18,
    "gd": -2,
    "pts": 16
   },
   {
-   "rank": 10,
-   "team": "Tottenham Hotspur",
-   "p": 11,
-   "w": 4,
-   "d": 3,
-   "l": 4,
-   "gf": 12,
-   "ga": 11,
-   "gd": 1,
-   "pts": 15
-  },
-  {
-   "rank": 11,
+   "rank": 13,
    "team": "Aston Villa",
    "p": 12,
    "w": 3,
@@ -133,30 +157,6 @@
    "ga": 19,
    "gd": -3,
    "pts": 15
-  },
-  {
-   "rank": 12,
-   "team": "Hull City",
-   "p": 11,
-   "w": 3,
-   "d": 5,
-   "l": 3,
-   "gf": 13,
-   "ga": 11,
-   "gd": 2,
-   "pts": 14
-  },
-  {
-   "rank": 13,
-   "team": "Newcastle United",
-   "p": 11,
-   "w": 3,
-   "d": 4,
-   "l": 4,
-   "gf": 15,
-   "ga": 18,
-   "gd": -3,
-   "pts": 13
   },
   {
    "rank": 14,
@@ -197,25 +197,25 @@
   {
    "rank": 17,
    "team": "Fulham",
-   "p": 11,
+   "p": 12,
    "w": 2,
    "d": 5,
-   "l": 4,
-   "gf": 11,
-   "ga": 13,
-   "gd": -2,
+   "l": 5,
+   "gf": 12,
+   "ga": 15,
+   "gd": -3,
    "pts": 11
   },
   {
    "rank": 18,
    "team": "Sunderland",
-   "p": 11,
+   "p": 12,
    "w": 2,
    "d": 3,
-   "l": 6,
+   "l": 7,
    "gf": 8,
-   "ga": 17,
-   "gd": -9,
+   "ga": 19,
+   "gd": -11,
    "pts": 9
   },
   {
@@ -233,13 +233,13 @@
   {
    "rank": 20,
    "team": "Crystal Palace",
-   "p": 11,
+   "p": 12,
    "w": 2,
    "d": 1,
-   "l": 8,
-   "gf": 12,
-   "ga": 27,
-   "gd": -15,
+   "l": 9,
+   "gf": 14,
+   "ga": 30,
+   "gd": -16,
    "pts": 7
   }
  ],
@@ -320,73 +320,73 @@
    "hs": "2",
    "as": "2",
    "venue": "Portman Road"
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401879229",
    "date": "2026-11-29T12:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Everton",
    "away": "Liverpool",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "1",
    "venue": "Hill Dickinson Stadium"
   },
   {
    "id": "401879231",
    "date": "2026-11-29T14:05Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Brighton & Hove Albion",
    "away": "Newcastle United",
    "hs": "0",
-   "as": "0",
+   "as": "1",
    "venue": "American Express Stadium"
   },
   {
    "id": "401879230",
    "date": "2026-11-29T14:05Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Crystal Palace",
    "away": "Hull City",
-   "hs": "0",
-   "as": "0",
+   "hs": "2",
+   "as": "3",
    "venue": "Selhurst Park"
   },
   {
    "id": "401879228",
    "date": "2026-11-29T14:05Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Fulham",
    "away": "AFC Bournemouth",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "2",
    "venue": "Craven Cottage"
   },
   {
    "id": "401879224",
    "date": "2026-11-29T14:05Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Sunderland",
    "away": "Tottenham Hotspur",
    "hs": "0",
-   "as": "0",
+   "as": "2",
    "venue": "Stadium of Light"
-  },
+  }
+ ],
+ "fixtures": [
   {
    "id": "401878753",
    "date": "2026-11-29T16:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "78'",
    "home": "Arsenal",
    "away": "Manchester City",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "2",
    "venue": "Emirates Stadium"
   },
   {
@@ -610,5 +610,5 @@
    "venue": "Tottenham Hotspur Stadium"
   }
  ],
- "updatedAt": "2026-11-29T00:47:45.792Z"
+ "updatedAt": "2026-11-29T18:07:04.452Z"
 }

@@ -5,14 +5,14 @@
   {
    "rank": 1,
    "team": "Barcelona",
-   "p": 13,
-   "w": 12,
+   "p": 14,
+   "w": 13,
    "d": 0,
    "l": 1,
-   "gf": 51,
-   "ga": 15,
-   "gd": 36,
-   "pts": 36
+   "gf": 56,
+   "ga": 16,
+   "gd": 40,
+   "pts": 39
   },
   {
    "rank": 2,
@@ -112,6 +112,18 @@
   },
   {
    "rank": 10,
+   "team": "Osasuna",
+   "p": 14,
+   "w": 4,
+   "d": 4,
+   "l": 6,
+   "gf": 14,
+   "ga": 24,
+   "gd": -10,
+   "pts": 16
+  },
+  {
+   "rank": 11,
    "team": "Villarreal",
    "p": 13,
    "w": 4,
@@ -123,7 +135,7 @@
    "pts": 15
   },
   {
-   "rank": 11,
+   "rank": 12,
    "team": "Espanyol",
    "p": 13,
    "w": 4,
@@ -135,19 +147,19 @@
    "pts": 15
   },
   {
-   "rank": 12,
+   "rank": 13,
    "team": "Deportivo",
-   "p": 13,
+   "p": 14,
    "w": 3,
    "d": 6,
-   "l": 4,
-   "gf": 16,
-   "ga": 17,
-   "gd": -1,
+   "l": 5,
+   "gf": 17,
+   "ga": 22,
+   "gd": -5,
    "pts": 15
   },
   {
-   "rank": 13,
+   "rank": 14,
    "team": "Rayo Vallecano",
    "p": 13,
    "w": 4,
@@ -156,18 +168,6 @@
    "gf": 16,
    "ga": 22,
    "gd": -6,
-   "pts": 15
-  },
-  {
-   "rank": 14,
-   "team": "Osasuna",
-   "p": 13,
-   "w": 4,
-   "d": 3,
-   "l": 6,
-   "gf": 13,
-   "ga": 23,
-   "gd": -10,
    "pts": 15
   },
   {
@@ -184,6 +184,18 @@
   },
   {
    "rank": 16,
+   "team": "Valencia",
+   "p": 14,
+   "w": 3,
+   "d": 4,
+   "l": 7,
+   "gf": 10,
+   "ga": 21,
+   "gd": -11,
+   "pts": 13
+  },
+  {
+   "rank": 17,
    "team": "Levante",
    "p": 14,
    "w": 2,
@@ -192,18 +204,6 @@
    "gf": 18,
    "ga": 25,
    "gd": -7,
-   "pts": 12
-  },
-  {
-   "rank": 17,
-   "team": "Valencia",
-   "p": 13,
-   "w": 3,
-   "d": 3,
-   "l": 7,
-   "gf": 9,
-   "ga": 20,
-   "gd": -11,
    "pts": 12
   },
   {
@@ -353,40 +353,40 @@
    "hs": "1",
    "as": "2",
    "venue": "Santiago Bernabéu"
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401882787",
    "date": "2026-11-29T13:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Valencia",
    "away": "Osasuna",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "1",
    "venue": "Mestalla Stadium"
   },
   {
    "id": "401882794",
    "date": "2026-11-29T15:15Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Deportivo",
    "away": "Barcelona",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "5",
    "venue": "Riazor"
-  },
+  }
+ ],
+ "fixtures": [
   {
    "id": "401882795",
    "date": "2026-11-29T17:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "35'",
    "home": "Celta Vigo",
    "away": "Villarreal",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "1",
    "venue": "Balaidos"
   },
   {
@@ -533,5 +533,5 @@
    "venue": "Riyadh Air Metropolitano"
   }
  ],
- "updatedAt": "2026-11-29T00:47:45.982Z"
+ "updatedAt": "2026-11-29T18:07:04.660Z"
 }

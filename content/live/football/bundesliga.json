@@ -29,26 +29,26 @@
   {
    "rank": 3,
    "team": "SC Freiburg",
-   "p": 10,
+   "p": 11,
    "w": 7,
-   "d": 1,
+   "d": 2,
    "l": 2,
-   "gf": 21,
-   "ga": 10,
+   "gf": 23,
+   "ga": 12,
    "gd": 11,
-   "pts": 22
+   "pts": 23
   },
   {
    "rank": 4,
    "team": "RB Leipzig",
-   "p": 10,
+   "p": 11,
    "w": 7,
-   "d": 0,
+   "d": 1,
    "l": 3,
-   "gf": 32,
-   "ga": 14,
+   "gf": 34,
+   "ga": 16,
    "gd": 18,
-   "pts": 21
+   "pts": 22
   },
   {
    "rank": 5,
@@ -307,29 +307,29 @@
    "hs": "2",
    "as": "2",
    "venue": "MHPArena"
+  },
+  {
+   "id": "401884724",
+   "date": "2026-11-29T14:30Z",
+   "status": "post",
+   "detail": "FT",
+   "home": "SC Freiburg",
+   "away": "RB Leipzig",
+   "hs": "2",
+   "as": "2",
+   "venue": "Europa-Park Stadion"
   }
  ],
  "fixtures": [
   {
-   "id": "401884724",
-   "date": "2026-11-29T14:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
-   "home": "SC Freiburg",
-   "away": "RB Leipzig",
-   "hs": "0",
-   "as": "0",
-   "venue": "Europa-Park Stadion"
-  },
-  {
    "id": "401884725",
    "date": "2026-11-29T16:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "70'",
    "home": "TSG Hoffenheim",
    "away": "FC Augsburg",
    "hs": "0",
-   "as": "0",
+   "as": "4",
    "venue": "PreZero Arena"
   },
   {
@@ -443,5 +443,5 @@
    "venue": "URSAPHARM-Arena an der Kaiserlinde"
   }
  ],
- "updatedAt": "2026-11-29T00:47:46.403Z"
+ "updatedAt": "2026-11-29T18:07:05.689Z"
 }
