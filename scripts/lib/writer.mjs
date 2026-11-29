@@ -244,7 +244,11 @@ export async function generateJSON(prompt, schema, opts = {}) {
     let overload = 0;
     while (true) {
       try {
-        const { output } = await generateText({ model: opts.model ?? google(name), system: opts.system, prompt, output: Output.object({ schema }), temperature: opts.temperature ?? 0.7, maxRetries: 0 });
+        // opts.images: Buffer[] → 이미지와 함께 묻기 (사진 검사 등)
+        const input = opts.images?.length
+          ? { messages: [{ role: 'user', content: [{ type: 'text', text: prompt }, ...opts.images.map((image) => ({ type: 'image', image }))] }] }
+          : { prompt };
+        const { output } = await generateText({ model: opts.model ?? google(name), system: opts.system, ...input, output: Output.object({ schema }), temperature: opts.temperature ?? 0.7, maxRetries: 0 });
         return output;
       } catch (e) {
         lastErr = e;

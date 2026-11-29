@@ -12,6 +12,8 @@ import ffmpegPath from 'ffmpeg-static';
 import { fonts, thaiWrap } from './thumbs.mjs';
 import { questionOf } from './social.mjs';
 import crypto from 'node:crypto';
+import { z } from 'zod';
+import { generateJSON } from './writer.mjs';
 
 // 편집자 육성 (brand/voice/*.m4a, manifest.json): 릴스 앞뒤에 사람 목소리 → AI 낭독만 있는 영상과 구분
 //   intro-hello "สวัสดีครับ ผมยุนมิน" · intro-korea "ข่าวนี้คนเกาหลีก็พูดถึงครับ" · outro-question "คุณคิดว่าไงครับ คอมเมนต์บอกหน่อย" · outro-brand "ThaiBuzz ครับ"
@@ -49,11 +51,63 @@ const h = (type, style, children, extra = {}) => ({ type, props: { style, childr
 const dataUri = (buf, mime = 'image/jpeg') => `data:${mime};base64,${buf.toString('base64')}`;
 const img = (src, style, w, hh) => h('img', style, undefined, { src, width: w, height: hh });
 
+// 다른 언론사 로고·워터마크·뉴스 그래픽(큰 제목 띠) 검사 (Gemini 비전, 결과는 슬러그별 캐시)
+//   textOverlay → 사진 안 씀 / logoBox → 로고가 빠지는 가장 큰 영역으로 잘라냄 / 검사 실패 → 가장자리 잘라냄(위 16%·나머지 8%)
+const PHOTO_CHECK = path.join('.cache', 'photo-check.json');
+const PhotoCheck = z.object({
+  logo: z.boolean().describe('มีโลโก้/ลายน้ำ/ชื่อสำนักข่าวหรือช่องทีวีอยู่บนภาพหรือไม่'),
+  logoBox: z.array(z.number()).describe('กรอบที่ครอบโลโก้/ลายน้ำทั้งหมด [x0,y0,x1,y1] เป็นสัดส่วน 0-1 ของภาพ (ไม่มีให้เป็น [])'),
+  textOverlay: z.boolean().describe('ภาพเป็นกราฟิกข่าวที่มีพาดหัว/แถบข้อความตัวใหญ่ทับภาพ (ไม่นับโลโก้เล็กๆ)'),
+});
+async function photoCheck(slug, file) {
+  let cache = {};
+  try { cache = JSON.parse(fs.readFileSync(PHOTO_CHECK, 'utf8')); } catch {}
+  if (cache[slug]) return cache[slug];
+  if (!process.env.GOOGLE_GENERATIVE_AI_API_KEY || process.env.REELS_PHOTO_CHECK === 'false') return null;
+  try {
+    const small = await sharp(file).resize(768, 768, { fit: 'inside' }).jpeg({ quality: 80 }).toBuffer();
+    const r = await generateJSON('ตรวจภาพข่าวนี้: มีโลโก้ ลายน้ำ หรือชื่อสำนักข่าว/ช่องทีวี (เช่น MGR, Thairath, Ch7, newsplus) อยู่บนภาพไหม ถ้ามีให้บอกกรอบที่ครอบทั้งหมด และภาพเป็นกราฟิกข่าวที่มีพาดหัวตัวใหญ่ทับอยู่ไหม', PhotoCheck, { images: [small], temperature: 0 });
+    cache[slug] = { logo: !!r.logo, logoBox: r.logo && r.logoBox?.length === 4 ? r.logoBox.map((n) => Math.min(1, Math.max(0, Number(n) > 1 ? Number(n) / 1000 : Number(n)))) : [], textOverlay: !!r.textOverlay };
+    fs.mkdirSync('.cache', { recursive: true }); fs.writeFileSync(PHOTO_CHECK, JSON.stringify(cache));
+    console.log(`photo-check ${slug}:`, JSON.stringify(cache[slug]));
+    return cache[slug];
+  } catch (e) { console.warn(`photo-check 실패 ${slug}: ${String(e.message).slice(0, 120)}`); return null; }
+}
+// 로고 상자를 피하는 가장 큰 직사각형(위/아래/왼쪽/오른쪽 중) — 원본의 50% 미만이면 null(사진 안 씀)
+export function cropAround(w, hh, [x0, y0, x1, y1], pad = 0.03) {
+  const L = Math.max(0, x0 - pad) * w, T = Math.max(0, y0 - pad) * hh, R = Math.min(1, x1 + pad) * w, B = Math.min(1, y1 + pad) * hh;
+  const cands = [
+    { left: 0, top: 0, width: w, height: Math.floor(T) },
+    { left: 0, top: Math.ceil(B), width: w, height: Math.floor(hh - B) },
+    { left: 0, top: 0, width: Math.floor(L), height: hh },
+    { left: Math.ceil(R), top: 0, width: Math.floor(w - R), height: hh },
+  ].filter((c) => c.width > 0 && c.height > 0).sort((a, b) => b.width * b.height - a.width * a.height);
+  const best = cands[0];
+  return best && best.width * best.height >= 0.5 * w * hh ? best : null;
+}
+async function cleanSource(post, file) {
+  const meta = await sharp(file).metadata();
+  const w = meta.width, hh = meta.height;
+  const chk = await photoCheck(post.slug, file);
+  if (chk?.textOverlay) { console.log(`photo ${post.slug}: 뉴스 그래픽 → 사진 안 씀`); return null; }
+  if (chk?.logo && chk.logoBox.length === 4) {
+    const c = cropAround(w, hh, chk.logoBox);
+    if (!c) { console.log(`photo ${post.slug}: 로고가 너무 큼 → 사진 안 씀`); return null; }
+    return sharp(file).extract(c).toBuffer();
+  }
+  if (chk && !chk.logo) return fs.readFileSync(file);
+  // 검사 못 함 → 모서리 로고 대비로 가장자리를 잘라냄 (언론사 로고는 위쪽에 많아 위는 16%, 나머지 8%)
+  const m = 0.08, t = 0.16;
+  return sharp(file).extract({ left: Math.floor(w * m), top: Math.floor(hh * t), width: Math.floor(w * (1 - 2 * m)), height: Math.floor(hh * (1 - t - m)) }).toBuffer();
+}
+
 // 사진이 있으면: 흐린 전체 배경 + 카드용/상단용 크롭. 없으면 null (카테고리 색 배경 + 워터마크)
 async function visuals(post) {
   const file = post.thumbClean ? path.join('public', post.thumbClean) : '';
   if (!file || !fs.existsSync(file)) return { bg: null, card: null, top: null };
-  const src = sharp(file);
+  const buf = await cleanSource(post, file);
+  if (!buf) return { bg: null, card: null, top: null };
+  const src = sharp(buf);
   const [bg, card, top] = await Promise.all([
     src.clone().resize(W, H, { fit: 'cover' }).blur(30).modulate({ brightness: 0.5, saturation: 1.2 }).jpeg({ quality: 78 }).toBuffer(),
     src.clone().resize(1000, 700, { fit: 'cover', position: 'attention' }).jpeg({ quality: 88 }).toBuffer(),
@@ -202,7 +256,9 @@ function scenes(post, v, color) {
         text(q, 54, { justifyContent: 'center', textAlign: 'center', textShadow: 'none' }),
         h('div', { display: 'flex', background: YELLOW, color: '#111', fontSize: 40, padding: '12px 34px', borderRadius: 999, marginTop: 10 }, 'คอมเมนต์บอกหน่อย'),
       ]),
-      h('div', { fontSize: 36, opacity: 0.85, display: 'flex', marginTop: 24, fontWeight: 500 }, `อ่านฉบับเต็ม → ลิงก์ในโพสต์ · ${SITE_HOST}`),
+      // 사이트 주소를 크게 (쇼츠 설명란 링크는 눌리지 않음 → 화면에서 주소를 기억하게)
+      h('div', { fontSize: 40, opacity: 0.9, display: 'flex', marginTop: 28, fontWeight: 500 }, 'อ่านฉบับเต็มที่'),
+      h('div', { display: 'flex', background: YELLOW, color: '#111', fontSize: 104, lineHeight: 1.1, padding: '14px 48px', borderRadius: 28, letterSpacing: 1, boxShadow: '0 16px 50px rgba(0,0,0,0.45)' }, SITE_HOST),
       srcs && h('div', { display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 6, marginTop: 40 }, [
         h('div', { fontSize: 28, opacity: 0.6, display: 'flex', fontWeight: 500 }, 'ที่มา'),
         h('div', { fontSize: 32, opacity: 0.85, display: 'flex', fontWeight: 500, textAlign: 'center', justifyContent: 'center' }, srcs),
