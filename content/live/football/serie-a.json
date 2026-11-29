@@ -16,6 +16,18 @@
   },
   {
    "rank": 2,
+   "team": "Internazionale",
+   "p": 13,
+   "w": 10,
+   "d": 2,
+   "l": 1,
+   "gf": 36,
+   "ga": 17,
+   "gd": 19,
+   "pts": 32
+  },
+  {
+   "rank": 3,
    "team": "AS Roma",
    "p": 12,
    "w": 9,
@@ -25,18 +37,6 @@
    "ga": 11,
    "gd": 25,
    "pts": 30
-  },
-  {
-   "rank": 3,
-   "team": "Internazionale",
-   "p": 12,
-   "w": 9,
-   "d": 2,
-   "l": 1,
-   "gf": 32,
-   "ga": 17,
-   "gd": 15,
-   "pts": 29
   },
   {
    "rank": 4,
@@ -112,18 +112,6 @@
   },
   {
    "rank": 10,
-   "team": "Genoa",
-   "p": 12,
-   "w": 5,
-   "d": 1,
-   "l": 6,
-   "gf": 13,
-   "ga": 16,
-   "gd": -3,
-   "pts": 16
-  },
-  {
-   "rank": 11,
    "team": "Cagliari",
    "p": 12,
    "w": 5,
@@ -131,6 +119,18 @@
    "l": 6,
    "gf": 10,
    "ga": 17,
+   "gd": -7,
+   "pts": 16
+  },
+  {
+   "rank": 11,
+   "team": "Genoa",
+   "p": 13,
+   "w": 5,
+   "d": 1,
+   "l": 7,
+   "gf": 13,
+   "ga": 20,
    "gd": -7,
    "pts": 16
   },
@@ -245,50 +245,6 @@
  ],
  "results": [
   {
-   "id": "401875056",
-   "date": "2026-11-21T14:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Como",
-   "away": "Cagliari",
-   "hs": "2",
-   "as": "0",
-   "venue": "Giuseppe Sinigaglia"
-  },
-  {
-   "id": "401874981",
-   "date": "2026-11-21T14:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Lazio",
-   "away": "Lecce",
-   "hs": "3",
-   "as": "0",
-   "venue": "Olimpico"
-  },
-  {
-   "id": "401874967",
-   "date": "2026-11-21T17:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Parma",
-   "away": "AS Roma",
-   "hs": "1",
-   "as": "5",
-   "venue": "Ennio Tardini"
-  },
-  {
-   "id": "401875067",
-   "date": "2026-11-21T19:45Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Napoli",
-   "away": "Torino",
-   "hs": "1",
-   "as": "0",
-   "venue": "Stadio Diego Armando Maradona"
-  },
-  {
    "id": "401875008",
    "date": "2026-11-22T11:30Z",
    "status": "post",
@@ -386,20 +342,20 @@
    "hs": "1",
    "as": "2",
    "venue": "Stadio Olimpico Grande Torino"
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401874977",
    "date": "2026-11-28T19:45Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Internazionale",
    "away": "Genoa",
-   "hs": "0",
+   "hs": "4",
    "as": "0",
    "venue": "San Siro"
-  },
+  }
+ ],
+ "fixtures": [
   {
    "id": "401875031",
    "date": "2026-11-29T11:30Z",
@@ -509,7 +465,51 @@
    "hs": "0",
    "as": "0",
    "venue": "Stadio Diego Armando Maradona"
+  },
+  {
+   "id": "401875017",
+   "date": "2026-12-06T11:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Genoa",
+   "away": "Torino",
+   "hs": "0",
+   "as": "0",
+   "venue": "Stadio Luigi Ferraris"
+  },
+  {
+   "id": "401875029",
+   "date": "2026-12-06T14:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Lazio",
+   "away": "Atalanta",
+   "hs": "0",
+   "as": "0",
+   "venue": "Olimpico"
+  },
+  {
+   "id": "401875006",
+   "date": "2026-12-06T17:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Juventus",
+   "away": "Udinese",
+   "hs": "0",
+   "as": "0",
+   "venue": "Allianz Stadium"
+  },
+  {
+   "id": "401874995",
+   "date": "2026-12-06T19:45Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "AC Milan",
+   "away": "Parma",
+   "hs": "0",
+   "as": "0",
+   "venue": "San Siro"
   }
  ],
- "updatedAt": "2026-11-28T19:20:00.436Z"
+ "updatedAt": "2026-11-29T00:47:46.168Z"
 }

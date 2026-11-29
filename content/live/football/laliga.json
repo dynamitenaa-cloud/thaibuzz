@@ -16,27 +16,27 @@
   },
   {
    "rank": 2,
-   "team": "Real Madrid",
-   "p": 13,
+   "team": "Atlético Madrid",
+   "p": 14,
    "w": 11,
-   "d": 0,
+   "d": 1,
    "l": 2,
-   "gf": 33,
-   "ga": 11,
-   "gd": 22,
-   "pts": 33
+   "gf": 29,
+   "ga": 12,
+   "gd": 17,
+   "pts": 34
   },
   {
    "rank": 3,
-   "team": "Atlético Madrid",
-   "p": 13,
-   "w": 10,
-   "d": 1,
-   "l": 2,
-   "gf": 26,
-   "ga": 10,
-   "gd": 16,
-   "pts": 31
+   "team": "Real Madrid",
+   "p": 14,
+   "w": 11,
+   "d": 0,
+   "l": 3,
+   "gf": 34,
+   "ga": 13,
+   "gd": 21,
+   "pts": 33
   },
   {
    "rank": 4,
@@ -88,6 +88,18 @@
   },
   {
    "rank": 8,
+   "team": "Alavés",
+   "p": 14,
+   "w": 5,
+   "d": 4,
+   "l": 5,
+   "gf": 20,
+   "ga": 19,
+   "gd": 1,
+   "pts": 19
+  },
+  {
+   "rank": 9,
    "team": "Sevilla",
    "p": 13,
    "w": 5,
@@ -97,18 +109,6 @@
    "ga": 20,
    "gd": -2,
    "pts": 19
-  },
-  {
-   "rank": 9,
-   "team": "Alavés",
-   "p": 13,
-   "w": 4,
-   "d": 4,
-   "l": 5,
-   "gf": 18,
-   "ga": 18,
-   "gd": 0,
-   "pts": 16
   },
   {
    "rank": 10,
@@ -221,13 +221,13 @@
   {
    "rank": 19,
    "team": "Elche",
-   "p": 13,
+   "p": 14,
    "w": 2,
    "d": 5,
-   "l": 6,
-   "gf": 15,
-   "ga": 21,
-   "gd": -6,
+   "l": 7,
+   "gf": 17,
+   "ga": 24,
+   "gd": -7,
    "pts": 11
   },
   {
@@ -244,50 +244,6 @@
   }
  ],
  "results": [
-  {
-   "id": "401882806",
-   "date": "2026-11-21T13:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Alavés",
-   "away": "Deportivo",
-   "hs": "3",
-   "as": "1",
-   "venue": "Mendizorrotza"
-  },
-  {
-   "id": "401882799",
-   "date": "2026-11-21T15:15Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Rayo Vallecano",
-   "away": "Valencia",
-   "hs": "0",
-   "as": "1",
-   "venue": "Estadio de Vallecas"
-  },
-  {
-   "id": "401882797",
-   "date": "2026-11-21T17:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Sevilla",
-   "away": "Real Betis",
-   "hs": "1",
-   "as": "1",
-   "venue": "Ramón Sánchez Pizjuán Stadium"
-  },
-  {
-   "id": "401882798",
-   "date": "2026-11-21T20:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Real Madrid",
-   "away": "Celta Vigo",
-   "hs": "2",
-   "as": "1",
-   "venue": "Santiago Bernabéu"
-  },
   {
    "id": "401882804",
    "date": "2026-11-22T13:00Z",
@@ -375,14 +331,12 @@
    "hs": "3",
    "as": "4",
    "venue": "La Rosaleda"
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401882793",
    "date": "2026-11-28T17:30Z",
-   "status": "in",
-   "detail": "89'",
+   "status": "post",
+   "detail": "FT",
    "home": "Elche",
    "away": "Atlético Madrid",
    "hs": "2",
@@ -392,14 +346,16 @@
   {
    "id": "401882789",
    "date": "2026-11-28T20:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Real Madrid",
    "away": "Alavés",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "2",
    "venue": "Santiago Bernabéu"
-  },
+  }
+ ],
+ "fixtures": [
   {
    "id": "401882787",
    "date": "2026-11-29T13:00Z",
@@ -531,7 +487,51 @@
    "hs": "0",
    "as": "0",
    "venue": "Spotify Camp Nou"
+  },
+  {
+   "id": "401882781",
+   "date": "2026-12-06T13:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Osasuna",
+   "away": "Elche",
+   "hs": "0",
+   "as": "0",
+   "venue": "El Sadar"
+  },
+  {
+   "id": "401882785",
+   "date": "2026-12-06T15:15Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Athletic Club",
+   "away": "Real Madrid",
+   "hs": "0",
+   "as": "0",
+   "venue": "San Mamés"
+  },
+  {
+   "id": "401882782",
+   "date": "2026-12-06T17:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Getafe",
+   "away": "Valencia",
+   "hs": "0",
+   "as": "0",
+   "venue": "Estadio Coliseum"
+  },
+  {
+   "id": "401882784",
+   "date": "2026-12-06T20:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Atlético Madrid",
+   "away": "Real Betis",
+   "hs": "0",
+   "as": "0",
+   "venue": "Riyadh Air Metropolitano"
   }
  ],
- "updatedAt": "2026-11-28T19:20:00.126Z"
+ "updatedAt": "2026-11-29T00:47:45.982Z"
 }

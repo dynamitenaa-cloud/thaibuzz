@@ -77,17 +77,29 @@
   {
    "rank": 7,
    "team": "Eintracht Frankfurt",
-   "p": 10,
+   "p": 11,
    "w": 4,
-   "d": 3,
+   "d": 4,
    "l": 3,
-   "gf": 16,
-   "ga": 20,
+   "gf": 18,
+   "ga": 22,
    "gd": -4,
-   "pts": 15
+   "pts": 16
   },
   {
    "rank": 8,
+   "team": "VfB Stuttgart",
+   "p": 11,
+   "w": 4,
+   "d": 2,
+   "l": 5,
+   "gf": 17,
+   "ga": 17,
+   "gd": 0,
+   "pts": 14
+  },
+  {
+   "rank": 9,
    "team": "FC Cologne",
    "p": 11,
    "w": 3,
@@ -99,7 +111,7 @@
    "pts": 13
   },
   {
-   "rank": 9,
+   "rank": 10,
    "team": "SC Paderborn 07",
    "p": 11,
    "w": 3,
@@ -107,18 +119,6 @@
    "l": 4,
    "gf": 16,
    "ga": 16,
-   "gd": 0,
-   "pts": 13
-  },
-  {
-   "rank": 10,
-   "team": "VfB Stuttgart",
-   "p": 10,
-   "w": 4,
-   "d": 1,
-   "l": 5,
-   "gf": 15,
-   "ga": 15,
    "gd": 0,
    "pts": 13
   },
@@ -221,72 +221,6 @@
  ],
  "results": [
   {
-   "id": "401884732",
-   "date": "2026-11-21T14:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "1. FC Union Berlin",
-   "away": "RB Leipzig",
-   "hs": "1",
-   "as": "5",
-   "venue": "Stadion An der Alten Försterei"
-  },
-  {
-   "id": "401884735",
-   "date": "2026-11-21T14:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Bayer Leverkusen",
-   "away": "SC Paderborn 07",
-   "hs": "4",
-   "as": "0",
-   "venue": "BayArena"
-  },
-  {
-   "id": "401884731",
-   "date": "2026-11-21T14:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Borussia Mönchengladbach",
-   "away": "Borussia Dortmund",
-   "hs": "0",
-   "as": "1",
-   "venue": "BORUSSIA-PARK"
-  },
-  {
-   "id": "401884734",
-   "date": "2026-11-21T14:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Eintracht Frankfurt",
-   "away": "TSG Hoffenheim",
-   "hs": "1",
-   "as": "0",
-   "venue": "Deutsche Bank Park"
-  },
-  {
-   "id": "401884728",
-   "date": "2026-11-21T14:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "SV Elversberg",
-   "away": "SC Freiburg",
-   "hs": "0",
-   "as": "1",
-   "venue": "URSAPHARM-Arena an der Kaiserlinde"
-  },
-  {
-   "id": "401884729",
-   "date": "2026-11-21T17:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Schalke 04",
-   "away": "VfB Stuttgart",
-   "hs": "0",
-   "as": "0",
-   "venue": "Veltins Arena"
-  },
-  {
    "id": "401884733",
    "date": "2026-11-22T14:30Z",
    "status": "post",
@@ -362,20 +296,20 @@
    "hs": "8",
    "as": "1",
    "venue": "Home Deluxe Arena"
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401884726",
    "date": "2026-11-28T17:30Z",
-   "status": "in",
-   "detail": "88'",
+   "status": "post",
+   "detail": "FT",
    "home": "VfB Stuttgart",
    "away": "Eintracht Frankfurt",
    "hs": "2",
    "as": "2",
    "venue": "MHPArena"
-  },
+  }
+ ],
+ "fixtures": [
   {
    "id": "401884724",
    "date": "2026-11-29T14:30Z",
@@ -485,7 +419,29 @@
    "hs": "0",
    "as": "0",
    "venue": "Deutsche Bank Park"
+  },
+  {
+   "id": "401884711",
+   "date": "2026-12-06T14:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Schalke 04",
+   "away": "Borussia Dortmund",
+   "hs": "0",
+   "as": "0",
+   "venue": "Veltins Arena"
+  },
+  {
+   "id": "401884710",
+   "date": "2026-12-06T16:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "SV Elversberg",
+   "away": "VfB Stuttgart",
+   "hs": "0",
+   "as": "0",
+   "venue": "URSAPHARM-Arena an der Kaiserlinde"
   }
  ],
- "updatedAt": "2026-11-28T19:20:00.716Z"
+ "updatedAt": "2026-11-29T00:47:46.403Z"
 }

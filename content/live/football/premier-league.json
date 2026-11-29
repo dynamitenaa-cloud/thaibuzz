@@ -124,6 +124,18 @@
   },
   {
    "rank": 11,
+   "team": "Aston Villa",
+   "p": 12,
+   "w": 3,
+   "d": 6,
+   "l": 3,
+   "gf": 16,
+   "ga": 19,
+   "gd": -3,
+   "pts": 15
+  },
+  {
+   "rank": 12,
    "team": "Hull City",
    "p": 11,
    "w": 3,
@@ -132,18 +144,6 @@
    "gf": 13,
    "ga": 11,
    "gd": 2,
-   "pts": 14
-  },
-  {
-   "rank": 12,
-   "team": "Aston Villa",
-   "p": 11,
-   "w": 3,
-   "d": 5,
-   "l": 3,
-   "gf": 14,
-   "ga": 17,
-   "gd": -3,
    "pts": 14
   },
   {
@@ -172,6 +172,18 @@
   },
   {
    "rank": 15,
+   "team": "Ipswich Town",
+   "p": 12,
+   "w": 3,
+   "d": 3,
+   "l": 6,
+   "gf": 17,
+   "ga": 24,
+   "gd": -7,
+   "pts": 12
+  },
+  {
+   "rank": 16,
    "team": "Coventry City",
    "p": 12,
    "w": 4,
@@ -183,7 +195,7 @@
    "pts": 12
   },
   {
-   "rank": 16,
+   "rank": 17,
    "team": "Fulham",
    "p": 11,
    "w": 2,
@@ -192,18 +204,6 @@
    "gf": 11,
    "ga": 13,
    "gd": -2,
-   "pts": 11
-  },
-  {
-   "rank": 17,
-   "team": "Ipswich Town",
-   "p": 11,
-   "w": 3,
-   "d": 2,
-   "l": 6,
-   "gf": 15,
-   "ga": 22,
-   "gd": -7,
    "pts": 11
   },
   {
@@ -244,83 +244,6 @@
   }
  ],
  "results": [
-  {
-   "id": "401879233",
-   "date": "2026-11-21T12:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Manchester City",
-   "away": "Fulham",
-   "hs": "1",
-   "as": "1",
-   "venue": "Etihad Stadium"
-  },
-  {
-   "id": "401879238",
-   "date": "2026-11-21T15:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "AFC Bournemouth",
-   "away": "Nottingham Forest",
-   "hs": "2",
-   "as": "0",
-   "venue": "Vitality Stadium"
-  },
-  {
-   "id": "401878756",
-   "date": "2026-11-21T15:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Aston Villa",
-   "away": "Sunderland",
-   "hs": "0",
-   "as": "0",
-   "venue": "Villa Park"
-  },
-  {
-   "id": "401879236",
-   "date": "2026-11-21T15:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Chelsea",
-   "away": "Leeds United",
-   "hs": "1",
-   "as": "4",
-   "venue": "Stamford Bridge"
-  },
-  {
-   "id": "401879235",
-   "date": "2026-11-21T15:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Coventry City",
-   "away": "Crystal Palace",
-   "hs": "3",
-   "as": "2",
-   "venue": "Coventry Building Society Arena"
-  },
-  {
-   "id": "401878754",
-   "date": "2026-11-21T15:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Tottenham Hotspur",
-   "away": "Ipswich Town",
-   "hs": "2",
-   "as": "0",
-   "venue": "Tottenham Hotspur Stadium"
-  },
-  {
-   "id": "401879232",
-   "date": "2026-11-21T17:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Newcastle United",
-   "away": "Arsenal",
-   "hs": "2",
-   "as": "2",
-   "venue": "St. James' Park"
-  },
   {
    "id": "401879234",
    "date": "2026-11-22T14:00Z",
@@ -386,20 +309,20 @@
    "hs": "0",
    "as": "4",
    "venue": "Old Trafford"
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401878752",
    "date": "2026-11-28T17:30Z",
-   "status": "in",
-   "detail": "90'+2'",
+   "status": "post",
+   "detail": "FT",
    "home": "Ipswich Town",
    "away": "Aston Villa",
    "hs": "2",
    "as": "2",
    "venue": "Portman Road"
-  },
+  }
+ ],
+ "fixtures": [
   {
    "id": "401879229",
    "date": "2026-11-29T12:00Z",
@@ -652,7 +575,40 @@
    "hs": "0",
    "as": "0",
    "venue": "Gtech Community Stadium"
+  },
+  {
+   "id": "401879212",
+   "date": "2026-12-06T14:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Everton",
+   "away": "Fulham",
+   "hs": "0",
+   "as": "0",
+   "venue": "Hill Dickinson Stadium"
+  },
+  {
+   "id": "401878748",
+   "date": "2026-12-06T14:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Newcastle United",
+   "away": "Sunderland",
+   "hs": "0",
+   "as": "0",
+   "venue": "St. James' Park"
+  },
+  {
+   "id": "401879209",
+   "date": "2026-12-06T16:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Tottenham Hotspur",
+   "away": "Arsenal",
+   "hs": "0",
+   "as": "0",
+   "venue": "Tottenham Hotspur Stadium"
   }
  ],
- "updatedAt": "2026-11-28T19:19:59.984Z"
+ "updatedAt": "2026-11-29T00:47:45.792Z"
 }
