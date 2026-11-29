@@ -1,0 +1,111 @@
+{
+  "slug": "20261129-66734ce0",
+  "title": "เรอัลโซซิเอดัด พบ เซบิยา บุกสับเละคาถิ่นจริงไหม?",
+  "excerpt": "แฟนบอลแห่พูดถึงเกมเดือด ลา ลีกา หลัง เซบิยา บุกไปยิงถล่ม เรอัล โซเซียดัด คาบ้านสุดมันส์",
+  "summary": [
+    "เซบิยาบุกคว้าชัยเหนือเรอัล โซเซียดัด 4-2",
+    "เกมเตะกันที่สนามเรอาเล่ อเรนา",
+    "เซบิยานำก่อนในครึ่งแรก 2-0"
+  ],
+  "sections": [
+    {
+      "heading": "ความมันส์เต็มพิกัด",
+      "paragraphs": [
+        "เกมลา ลีกา สเปน เมื่อวันที่ 29 พฤศจิกายน 2569 สร้างความฮือฮาให้คอบอลไม่น้อย เมื่อเรอัล โซเซียดัด เปิดบ้านรับมือเซบิยา",
+        "ก่อนเกมเจ้าถิ่นดูมีภาษีดีกว่าเล็กน้อย แต่พอเอาเข้าจริงกลับกลายเป็นทีมเยือนที่โชว์ฟอร์มดุดันกว่ามาก",
+        "ครึ่งแรกเซบิยาซัดนำไปก่อนถึงสองประตูจาก เฟลิกซ์ คอร์เรีย และ อาร์มันโด วาร์กัส"
+      ]
+    },
+    {
+      "heading": "ครึ่งหลังเดือดไม่แพ้กัน",
+      "paragraphs": [
+        "เจ้าบ้านพยายามฮึดสู้เต็มที่ในครึ่งหลัง โดยได้ลูกตีไข่แตกเร็วจาก ลูกา ซูซิช ที่ยิงตามมาเป็น 1-2",
+        "แต่วันนี้เซบิยาคมกว่าชัดเจน มาบวกเพิ่มอีกสองลูกจาก ยุสซูฟ โฟฟานา และ อิซัค โรเมโร",
+        "แม้เจ้าบ้านจะได้ ดานี ดิอาซ ยิงไล่มาช่วงท้าย แต่ก็ไม่ทัน จบเกมเซบิยาบุกมาสับเละคว้าชัยไป 4-2"
+      ]
+    }
+  ],
+  "timeline": [],
+  "faq": [
+    {
+      "q": "ผลการแข่งขันเรอัล โซซิเอดัด พบ เซบิยา เป็นอย่างไร?",
+      "a": "เซบิยาบุกไปชนะเรอัล โซเซียดัด 4-2"
+    },
+    {
+      "q": "ใครทำประตูให้เซบิยาบ้าง?",
+      "a": "เฟลิกซ์ คอร์เรีย, อาร์มันโด วาร์กัส, ยุสซูฟ โฟฟานา และ อิซัค โรเมโร"
+    },
+    {
+      "q": "แข่งกันเมื่อไหร่?",
+      "a": "วันที่ 29 พฤศจิกายน 2569"
+    }
+  ],
+  "tags": [
+    "เรอัล โซเซียดัด",
+    "เซบิยา",
+    "เรอัลโซซิเอดัด",
+    "ลาลีกา",
+    "ผลบอลสด"
+  ],
+  "entities": [
+    {
+      "name": "เรอัล โซเซียดัด",
+      "type": "group"
+    },
+    {
+      "name": "เซบิยา",
+      "type": "group"
+    }
+  ],
+  "category": "กีฬา",
+  "thumb": "/thumbs/20261129-66734ce0.jpg",
+  "thumbSm": "/thumbs/20261129-66734ce0-sm.webp",
+  "thumbClean": "/thumbs/20261129-66734ce0-clean.webp",
+  "thumbLg": "/thumbs/20261129-66734ce0-clean.webp",
+  "imageAlt": "นักเตะเซบิยาดีใจหลังยิงประตูเรอัล โซเซียดัด",
+  "imageCredit": "BBC",
+  "createdAt": "2026-11-29T23:58:44.670Z",
+  "traffic": 1000,
+  "keyword": "เรอัลโซซิเอดัด พบ เซบิยา",
+  "format": "qa",
+  "hook": "เซบิยาบุกสับเรอัล โซเซียดัดคาบ้าน",
+  "question": "คิดว่าฟอร์มเซบิยาตอนนี้ลุ้นพื้นที่ยุโรปไหวไหม?",
+  "poll": [
+    "ไหวแน่",
+    "ยังลูกผีลูกคน",
+    "ยากมาก"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "sources": [
+    {
+      "title": "Real Sociedad vs Sevilla: Spanish La Liga stats & head-to-head",
+      "url": "https://www.bbc.com/sport/football/live/cmrlg0d0l015t",
+      "source": "BBC"
+    },
+    {
+      "title": "Real Sociedad vs. Sevilla - Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50637860/real-sociedad-vs-sevilla-game-highlights",
+      "source": "ESPN"
+    },
+    {
+      "title": "Real Sociedad Face Sevilla in Key LaLiga Clash at Anoeta",
+      "url": "https://cwibc.co.id/en/real-sociedad-sevilla-laliga-clash",
+      "source": "cwibc.co.id"
+    },
+    {
+      "title": "โซเซียดาดในบ้านยังเหนือกว่า น่าเบียดชนะเซบีย่าที่ฟอร์มร่วงในช่วงหลัง",
+      "url": "https://truevisions.co.th/sports/31817/",
+      "source": "TrueVisions"
+    },
+    {
+      "title": "การคาดการณ์ผลการแข่งขันระหว่าง เรอัล โซเซียดาด กับ เซบียา: ทีมเยือนประสบปัญหาเนื่องจากขาดแคลนผู้เล่น",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMDl0SVhfYjFQWVI3dlZ1aDYzYlg3VU1aR0t3MmhpQW4xOC1HNmhIRmd6dnRlUjlmaTRScERiRnotODQ2QllubFp0azJFbkpHV01zQl9uckVHMHF0MHZpaTA1T2h2SnlZa0psclZTZ3V1eWM5TTZRWUhibFV5VnIzUlZKejhIUzBDU3ItOUtxaV93N2F3Y0Y1dw?oc=5",
+      "source": "Vietnam.vn"
+    },
+    {
+      "title": "ดูบอลสด เรอัล โซเซียดาด VS เซบีย่า : พรีวิว ลา ลีกา 2026/27",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB3STJuaFVlclhPQjBkLWtsQk93TGtfeWZVbmViaXB0dTBJY0tyRzRPM2RlN0VkbHRBWDNBZEZTalJlVG54cDhiRkN1V0YzNmJaeHAzZFVwdw?oc=5",
+      "source": "TrueID"
+    }
+  ]
+}

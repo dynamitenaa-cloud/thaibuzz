@@ -5,17 +5,29 @@
   {
    "rank": 1,
    "team": "Arsenal",
-   "p": 11,
+   "p": 12,
    "w": 9,
-   "d": 1,
+   "d": 2,
    "l": 1,
-   "gf": 17,
-   "ga": 7,
+   "gf": 19,
+   "ga": 9,
    "gd": 10,
-   "pts": 28
+   "pts": 29
   },
   {
    "rank": 2,
+   "team": "Manchester City",
+   "p": 12,
+   "w": 7,
+   "d": 2,
+   "l": 3,
+   "gf": 24,
+   "ga": 16,
+   "gd": 8,
+   "pts": 23
+  },
+  {
+   "rank": 3,
    "team": "Brighton & Hove Albion",
    "p": 12,
    "w": 7,
@@ -24,18 +36,6 @@
    "gf": 26,
    "ga": 10,
    "gd": 16,
-   "pts": 22
-  },
-  {
-   "rank": 3,
-   "team": "Manchester City",
-   "p": 11,
-   "w": 7,
-   "d": 1,
-   "l": 3,
-   "gf": 22,
-   "ga": 14,
-   "gd": 8,
    "pts": 22
   },
   {
@@ -375,20 +375,20 @@
    "hs": "0",
    "as": "2",
    "venue": "Stadium of Light"
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401878753",
    "date": "2026-11-29T16:30Z",
-   "status": "in",
-   "detail": "78'",
+   "status": "post",
+   "detail": "FT",
    "home": "Arsenal",
    "away": "Manchester City",
-   "hs": "1",
+   "hs": "2",
    "as": "2",
    "venue": "Emirates Stadium"
-  },
+  }
+ ],
+ "fixtures": [
   {
    "id": "401879221",
    "date": "2026-12-01T20:00Z",
@@ -610,5 +610,5 @@
    "venue": "Tottenham Hotspur Stadium"
   }
  ],
- "updatedAt": "2026-11-29T18:07:04.452Z"
+ "updatedAt": "2026-11-29T23:59:03.456Z"
 }
