@@ -245,50 +245,6 @@
  ],
  "results": [
   {
-   "id": "401882804",
-   "date": "2026-11-22T13:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Barcelona",
-   "away": "Villarreal",
-   "hs": "3",
-   "as": "2",
-   "venue": "Spotify Camp Nou"
-  },
-  {
-   "id": "401882800",
-   "date": "2026-11-22T15:15Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Racing Santander",
-   "away": "Real Sociedad",
-   "hs": "3",
-   "as": "2",
-   "venue": "El Sardineros"
-  },
-  {
-   "id": "401882801",
-   "date": "2026-11-22T17:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Osasuna",
-   "away": "Málaga",
-   "hs": "1",
-   "as": "0",
-   "venue": "El Sadar"
-  },
-  {
-   "id": "401882803",
-   "date": "2026-11-22T20:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Getafe",
-   "away": "Atlético Madrid",
-   "hs": "0",
-   "as": "3",
-   "venue": "Estadio Coliseum"
-  },
-  {
    "id": "401882802",
    "date": "2026-11-23T20:00Z",
    "status": "post",
@@ -531,7 +487,18 @@
    "hs": "0",
    "as": "0",
    "venue": "Riyadh Air Metropolitano"
+  },
+  {
+   "id": "401882778",
+   "date": "2026-12-07T20:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Sevilla",
+   "away": "Málaga",
+   "hs": "0",
+   "as": "0",
+   "venue": "Ramón Sánchez Pizjuán Stadium"
   }
  ],
- "updatedAt": "2026-11-29T23:59:03.709Z"
+ "updatedAt": "2026-11-30T08:02:45.061Z"
 }

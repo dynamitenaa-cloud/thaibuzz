@@ -245,28 +245,6 @@
  ],
  "results": [
   {
-   "id": "401879234",
-   "date": "2026-11-22T14:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Hull City",
-   "away": "Brighton & Hove Albion",
-   "hs": "2",
-   "as": "0",
-   "venue": "The MKM Stadium"
-  },
-  {
-   "id": "401878755",
-   "date": "2026-11-22T16:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Liverpool",
-   "away": "Manchester United",
-   "hs": "4",
-   "as": "0",
-   "venue": "Anfield"
-  },
-  {
    "id": "401879237",
    "date": "2026-11-23T20:00Z",
    "status": "post",
@@ -610,5 +588,5 @@
    "venue": "Tottenham Hotspur Stadium"
   }
  ],
- "updatedAt": "2026-11-29T23:59:03.456Z"
+ "updatedAt": "2026-11-30T08:02:45.015Z"
 }

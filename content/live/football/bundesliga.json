@@ -221,28 +221,6 @@
  ],
  "results": [
   {
-   "id": "401884733",
-   "date": "2026-11-22T14:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "FC Augsburg",
-   "away": "Mainz",
-   "hs": "3",
-   "as": "1",
-   "venue": "WWK Arena"
-  },
-  {
-   "id": "401884730",
-   "date": "2026-11-22T16:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Werder Bremen",
-   "away": "Hamburg SV",
-   "hs": "4",
-   "as": "0",
-   "venue": "Weserstadion"
-  },
-  {
    "id": "401884720",
    "date": "2026-11-27T19:30Z",
    "status": "post",
@@ -443,5 +421,5 @@
    "venue": "URSAPHARM-Arena an der Kaiserlinde"
   }
  ],
- "updatedAt": "2026-11-29T23:59:04.030Z"
+ "updatedAt": "2026-11-30T08:02:45.197Z"
 }
