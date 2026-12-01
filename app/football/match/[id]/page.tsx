@@ -15,6 +15,7 @@ export const generateStaticParams = () => {
   return ms.length ? ms.map((m) => ({ id: m.id })) : [{ id: '0' }]; // output:export 는 빈 목록을 허용하지 않음 (0 은 notFound 처리)
 };
 
+const shortDate = (iso: string) => new Date(iso).toLocaleDateString('th-TH-u-ca-buddhist', { timeZone: 'Asia/Bangkok', day: 'numeric', month: 'short', year: '2-digit' });
 const dateStr = (iso: string) => new Date(iso).toLocaleDateString('th-TH', { timeZone: 'Asia/Bangkok', day: 'numeric', month: 'long', year: 'numeric' });
 
 export async function generateMetadata({ params }: P): Promise<Metadata> {
@@ -22,10 +23,13 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   if (!m) return { robots: { index: false } };
   const H = thTeam(m.home), A = thTeam(m.away);
   const done = m.status === 'post';
-  const title = done ? `ผลบอล ${H} ${m.hs}-${m.as} ${A} ${m.leagueName} (${dateStr(m.date)})` : `${H} พบ ${A} ${m.leagueName} วิเคราะห์ก่อนเตะ ทายผลบอล (${dateStr(m.date)})`;
+  const en = H !== m.home || A !== m.away ? ` (${m.home} vs ${m.away})` : '';
+  // 태국 검색어 형태: "X vs Y", "เตะกี่โมง" — 방송 채널은 자료에 없어 넣지 않음
+  // 검색 결과에서 잘리지 않게 60자 안팎: 리그명은 설명으로. 시간·날짜는 방콕 기준
+  const title = done ? `ผลบอล ${H} vs ${A} ${m.hs}-${m.as} (${shortDate(m.date)})` : `${H} vs ${A} เตะกี่โมง ${thTime(m.date)} น. วิเคราะห์ ทายผล (${shortDate(m.date)})`;
   const description = done
-    ? `ผลบอล ${H} ${m.hs}-${m.as} ${A} ศึก${m.leagueName} ${dateStr(m.date)} พร้อมสถิติตารางคะแนนและผลทายของแฟนบอลไทย`
-    : `${H} พบ ${A} ศึก${m.leagueName} เตะ ${dateStr(m.date)} เวลา ${thTime(m.date)} น. (เวลาไทย) ดูตารางคะแนน ฟอร์มล่าสุด และโหวตทายผลกับแฟนบอลไทย เล่นสนุก ไม่มีเงินเดิมพัน`;
+    ? `ผลบอล ${H} vs ${A}${en} จบที่ ${m.hs}-${m.as} ศึก${m.leagueName} ${dateStr(m.date)} พร้อมสถิติตารางคะแนนและผลทายของแฟนบอลไทย`
+    : `${H} vs ${A}${en} ศึก${m.leagueName} เตะ ${dateStr(m.date)} เวลา ${thTime(m.date)} น. (เวลาไทย) ดูตารางคะแนน ฟอร์มล่าสุด และโหวตทายผลกับแฟนบอลไทย เล่นสนุก ไม่มีเงินเดิมพัน`;
   const path = `/football/match/${m.id}/`;
   return { title, description, alternates: { canonical: path }, openGraph: og(path, title, { description }) };
 }
