@@ -245,17 +245,6 @@
  ],
  "results": [
   {
-   "id": "401879237",
-   "date": "2026-11-23T20:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Brentford",
-   "away": "Everton",
-   "hs": "4",
-   "as": "0",
-   "venue": "Gtech Community Stadium"
-  },
-  {
    "id": "401879225",
    "date": "2026-11-27T20:00Z",
    "status": "post",
@@ -588,5 +577,5 @@
    "venue": "Tottenham Hotspur Stadium"
   }
  ],
- "updatedAt": "2026-11-30T08:02:45.015Z"
+ "updatedAt": "2026-12-01T09:42:58.859Z"
 }

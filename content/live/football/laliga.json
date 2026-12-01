@@ -124,6 +124,18 @@
   },
   {
    "rank": 11,
+   "team": "Espanyol",
+   "p": 14,
+   "w": 4,
+   "d": 4,
+   "l": 6,
+   "gf": 14,
+   "ga": 14,
+   "gd": 0,
+   "pts": 16
+  },
+  {
+   "rank": 12,
    "team": "Osasuna",
    "p": 14,
    "w": 4,
@@ -133,18 +145,6 @@
    "ga": 24,
    "gd": -10,
    "pts": 16
-  },
-  {
-   "rank": 12,
-   "team": "Espanyol",
-   "p": 13,
-   "w": 4,
-   "d": 3,
-   "l": 6,
-   "gf": 14,
-   "ga": 14,
-   "gd": 0,
-   "pts": 15
   },
   {
    "rank": 13,
@@ -196,6 +196,18 @@
   },
   {
    "rank": 17,
+   "team": "Getafe",
+   "p": 14,
+   "w": 3,
+   "d": 4,
+   "l": 7,
+   "gf": 8,
+   "ga": 21,
+   "gd": -13,
+   "pts": 13
+  },
+  {
+   "rank": 18,
    "team": "Levante",
    "p": 14,
    "w": 2,
@@ -204,18 +216,6 @@
    "gf": 18,
    "ga": 25,
    "gd": -7,
-   "pts": 12
-  },
-  {
-   "rank": 18,
-   "team": "Getafe",
-   "p": 13,
-   "w": 3,
-   "d": 3,
-   "l": 7,
-   "gf": 8,
-   "ga": 21,
-   "gd": -13,
    "pts": 12
   },
   {
@@ -244,17 +244,6 @@
   }
  ],
  "results": [
-  {
-   "id": "401882802",
-   "date": "2026-11-23T20:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Levante",
-   "away": "Elche",
-   "hs": "1",
-   "as": "1",
-   "venue": "Estadi Ciutat de València"
-  },
   {
    "id": "401882791",
    "date": "2026-11-27T20:00Z",
@@ -353,20 +342,20 @@
    "hs": "2",
    "as": "4",
    "venue": "Reale Arena"
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401882792",
    "date": "2026-11-30T20:00Z",
-   "status": "in",
-   "detail": "55'",
+   "status": "post",
+   "detail": "FT",
    "home": "Espanyol",
    "away": "Getafe",
    "hs": "0",
    "as": "0",
    "venue": "RCDE Stadium"
-  },
+  }
+ ],
+ "fixtures": [
   {
    "id": "401882698",
    "date": "2026-12-02T18:00Z",
@@ -500,5 +489,5 @@
    "venue": "Ramón Sánchez Pizjuán Stadium"
   }
  ],
- "updatedAt": "2026-11-30T21:14:26.278Z"
+ "updatedAt": "2026-12-01T09:42:58.944Z"
 }

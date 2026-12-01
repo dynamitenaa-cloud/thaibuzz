@@ -40,6 +40,18 @@
   },
   {
    "rank": 4,
+   "team": "AC Milan",
+   "p": 13,
+   "w": 9,
+   "d": 3,
+   "l": 1,
+   "gf": 29,
+   "ga": 14,
+   "gd": 15,
+   "pts": 30
+  },
+  {
+   "rank": 5,
    "team": "Como",
    "p": 13,
    "w": 9,
@@ -49,18 +61,6 @@
    "ga": 10,
    "gd": 13,
    "pts": 29
-  },
-  {
-   "rank": 5,
-   "team": "AC Milan",
-   "p": 12,
-   "w": 8,
-   "d": 3,
-   "l": 1,
-   "gf": 28,
-   "ga": 14,
-   "gd": 14,
-   "pts": 27
   },
   {
    "rank": 6,
@@ -124,18 +124,6 @@
   },
   {
    "rank": 11,
-   "team": "Cagliari",
-   "p": 12,
-   "w": 5,
-   "d": 1,
-   "l": 6,
-   "gf": 10,
-   "ga": 17,
-   "gd": -7,
-   "pts": 16
-  },
-  {
-   "rank": 12,
    "team": "Genoa",
    "p": 13,
    "w": 5,
@@ -144,6 +132,18 @@
    "gf": 13,
    "ga": 20,
    "gd": -7,
+   "pts": 16
+  },
+  {
+   "rank": 12,
+   "team": "Cagliari",
+   "p": 13,
+   "w": 5,
+   "d": 1,
+   "l": 7,
+   "gf": 10,
+   "ga": 18,
+   "gd": -8,
    "pts": 16
   },
   {
@@ -245,17 +245,6 @@
  ],
  "results": [
   {
-   "id": "401875009",
-   "date": "2026-11-23T19:45Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Monza",
-   "away": "Fiorentina",
-   "hs": "3",
-   "as": "0",
-   "venue": "U-Power Stadium"
-  },
-  {
    "id": "401875004",
    "date": "2026-11-27T19:45Z",
    "status": "post",
@@ -353,20 +342,20 @@
    "hs": "1",
    "as": "2",
    "venue": "Via Del Mare"
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401875019",
    "date": "2026-11-30T19:45Z",
-   "status": "in",
-   "detail": "71'",
+   "status": "post",
+   "detail": "FT",
    "home": "Cagliari",
    "away": "AC Milan",
    "hs": "0",
    "as": "1",
    "venue": "Unipol Domus"
-  },
+  }
+ ],
+ "fixtures": [
   {
    "id": "401874984",
    "date": "2026-12-04T19:45Z",
@@ -478,5 +467,5 @@
    "venue": "Stadio Artemio Franchi"
   }
  ],
- "updatedAt": "2026-11-30T21:14:26.502Z"
+ "updatedAt": "2026-12-01T09:42:59.050Z"
 }

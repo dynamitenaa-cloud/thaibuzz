@@ -635,6 +635,106 @@
    "venue": "Estádio José Alvalade"
   }
  ],
- "fixtures": [],
- "updatedAt": "2026-11-25T22:28:41.627Z"
+ "fixtures": [
+  {
+   "id": "401915290",
+   "date": "2026-12-08T17:45Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Viking FK",
+   "away": "Feyenoord Rotterdam",
+   "hs": "0",
+   "as": "0",
+   "venue": "Viking Stadion"
+  },
+  {
+   "id": "401915372",
+   "date": "2026-12-08T17:45Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Villarreal",
+   "away": "Sabah FK",
+   "hs": "0",
+   "as": "0",
+   "venue": "Estadio de la Cerámica"
+  },
+  {
+   "id": "401915289",
+   "date": "2026-12-08T20:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "AEK Athens",
+   "away": "Galatasaray",
+   "hs": "0",
+   "as": "0",
+   "venue": "OPAP Arena"
+  },
+  {
+   "id": "401915288",
+   "date": "2026-12-08T20:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "AS Roma",
+   "away": "Sporting CP",
+   "hs": "0",
+   "as": "0",
+   "venue": "Olimpico"
+  },
+  {
+   "id": "401915286",
+   "date": "2026-12-08T20:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Aston Villa",
+   "away": "Paris Saint-Germain",
+   "hs": "0",
+   "as": "0",
+   "venue": "Villa Park"
+  },
+  {
+   "id": "401915285",
+   "date": "2026-12-08T20:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Barcelona",
+   "away": "Manchester City",
+   "hs": "0",
+   "as": "0",
+   "venue": "Spotify Camp Nou"
+  },
+  {
+   "id": "401915284",
+   "date": "2026-12-08T20:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Bayern Munich",
+   "away": "Slavia Prague",
+   "hs": "0",
+   "as": "0",
+   "venue": "Allianz Arena"
+  },
+  {
+   "id": "401915371",
+   "date": "2026-12-08T20:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Manchester United",
+   "away": "RB Leipzig",
+   "hs": "0",
+   "as": "0",
+   "venue": "Old Trafford"
+  },
+  {
+   "id": "401915287",
+   "date": "2026-12-08T20:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Napoli",
+   "away": "Club Brugge",
+   "hs": "0",
+   "as": "0",
+   "venue": "Stadio Diego Armando Maradona"
+  }
+ ],
+ "updatedAt": "2026-12-01T09:42:59.231Z"
 }
