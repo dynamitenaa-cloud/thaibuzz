@@ -52,4 +52,5 @@ export const thTeam = (en: string) => TH.find(([re]) => re.test(en.trim()))?.[1]
 export const thTime = (iso: string) => new Date(iso).toLocaleString('th-TH', { timeZone: 'Asia/Bangkok', hour: '2-digit', minute: '2-digit' });
 export const thDay = (iso: string) => new Date(iso).toLocaleDateString('th-TH', { timeZone: 'Asia/Bangkok', weekday: 'short', day: 'numeric', month: 'short' });
 export const thDayKey = (iso: string) => new Date(iso).toLocaleDateString('sv-SE', { timeZone: 'Asia/Bangkok' });
+// 정적 빌드라 빌드한 날짜가 찍힌다 (GitHub 예약 실행이 건너뛰어지면 하루 늦게 보일 수 있음)
 export const todayTh = () => new Date().toLocaleDateString('th-TH-u-ca-buddhist', { timeZone: 'Asia/Bangkok', day: 'numeric', month: 'short', year: '2-digit' });
