@@ -160,6 +160,18 @@
   },
   {
    "rank": 14,
+   "team": "Coventry City",
+   "p": 13,
+   "w": 5,
+   "d": 0,
+   "l": 8,
+   "gf": 15,
+   "ga": 24,
+   "gd": -9,
+   "pts": 15
+  },
+  {
+   "rank": 15,
    "team": "Nottingham Forest",
    "p": 12,
    "w": 3,
@@ -171,27 +183,15 @@
    "pts": 12
   },
   {
-   "rank": 15,
+   "rank": 16,
    "team": "Ipswich Town",
-   "p": 12,
+   "p": 13,
    "w": 3,
    "d": 3,
-   "l": 6,
+   "l": 7,
    "gf": 17,
-   "ga": 24,
-   "gd": -7,
-   "pts": 12
-  },
-  {
-   "rank": 16,
-   "team": "Coventry City",
-   "p": 12,
-   "w": 4,
-   "d": 0,
-   "l": 8,
-   "gf": 13,
-   "ga": 24,
-   "gd": -11,
+   "ga": 26,
+   "gd": -9,
    "pts": 12
   },
   {
@@ -353,20 +353,20 @@
    "hs": "2",
    "as": "2",
    "venue": "Emirates Stadium"
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401879221",
    "date": "2026-12-01T20:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Coventry City",
    "away": "Ipswich Town",
-   "hs": "0",
+   "hs": "2",
    "as": "0",
    "venue": "Coventry Building Society Arena"
-  },
+  }
+ ],
+ "fixtures": [
   {
    "id": "401879222",
    "date": "2026-12-02T19:30Z",
@@ -577,5 +577,5 @@
    "venue": "Tottenham Hotspur Stadium"
   }
  ],
- "updatedAt": "2026-12-01T09:42:58.859Z"
+ "updatedAt": "2026-12-01T23:02:56.428Z"
 }
