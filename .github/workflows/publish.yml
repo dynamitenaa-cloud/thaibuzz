@@ -3,6 +3,7 @@ name: publish
 on:
   schedule:
     - cron: '7 * * * *' # 매시 7분 (정각 혼잡 회피). GitHub 예약 실행은 수십 분 늦거나 건너뛰어질 수 있음
+    - cron: '37 5,11,17,23 * * *' # 보강: 방콕 00:37·06:37·12:37·18:37 (매시 실행이 건너뛰어질 때 대비. 글 생성·SNS 게시 한도는 그대로)
   workflow_dispatch:
     inputs:
       x_check:
