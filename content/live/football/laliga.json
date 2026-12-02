@@ -487,7 +487,18 @@
    "hs": "0",
    "as": "0",
    "venue": "Ramón Sánchez Pizjuán Stadium"
+  },
+  {
+   "id": "401882849",
+   "date": "2026-12-09T19:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Rayo Vallecano",
+   "away": "Athletic Club",
+   "hs": "0",
+   "as": "0",
+   "venue": "Estadio de Vallecas"
   }
  ],
- "updatedAt": "2026-12-01T09:42:58.944Z"
+ "updatedAt": "2026-12-02T00:15:52.152Z"
 }

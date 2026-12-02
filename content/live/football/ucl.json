@@ -437,105 +437,6 @@
  ],
  "results": [
   {
-   "id": "401915380",
-   "date": "2026-11-24T17:45Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Bodo/Glimt",
-   "away": "LASK Linz",
-   "hs": "1",
-   "as": "0",
-   "venue": "Aspmyra Stadion"
-  },
-  {
-   "id": "401915300",
-   "date": "2026-11-24T17:45Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Galatasaray",
-   "away": "Aston Villa",
-   "hs": "1",
-   "as": "0",
-   "venue": "RAMS Park"
-  },
-  {
-   "id": "401915295",
-   "date": "2026-11-24T20:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Arsenal",
-   "away": "Borussia Dortmund",
-   "hs": "1",
-   "as": "1",
-   "venue": "Emirates Stadium"
-  },
-  {
-   "id": "401915296",
-   "date": "2026-11-24T20:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Como",
-   "away": "AEK Athens",
-   "hs": "1",
-   "as": "0",
-   "venue": "Giuseppe Sinigaglia"
-  },
-  {
-   "id": "401915294",
-   "date": "2026-11-24T20:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Feyenoord Rotterdam",
-   "away": "FC Porto",
-   "hs": "0",
-   "as": "1",
-   "venue": "De Kuip"
-  },
-  {
-   "id": "401915379",
-   "date": "2026-11-24T20:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Manchester City",
-   "away": "Napoli",
-   "hs": "2",
-   "as": "2",
-   "venue": "Etihad Stadium"
-  },
-  {
-   "id": "401915299",
-   "date": "2026-11-24T20:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "RB Leipzig",
-   "away": "Lens",
-   "hs": "3",
-   "as": "1",
-   "venue": "Red Bull Arena"
-  },
-  {
-   "id": "401915298",
-   "date": "2026-11-24T20:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Real Madrid",
-   "away": "PSV Eindhoven",
-   "hs": "5",
-   "as": "1",
-   "venue": "Santiago Bernabéu"
-  },
-  {
-   "id": "401915297",
-   "date": "2026-11-24T20:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Slovan Bratislava",
-   "away": "Real Betis",
-   "hs": "0",
-   "as": "2",
-   "venue": "Národny Futbalovy Stadión"
-  },
-  {
    "id": "401915378",
    "date": "2026-11-25T17:45Z",
    "status": "post",
@@ -734,7 +635,106 @@
    "hs": "0",
    "as": "0",
    "venue": "Stadio Diego Armando Maradona"
+  },
+  {
+   "id": "401915283",
+   "date": "2026-12-09T17:45Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Real Betis",
+   "away": "Como",
+   "hs": "0",
+   "as": "0",
+   "venue": "Estadio La Cartuja"
+  },
+  {
+   "id": "401915282",
+   "date": "2026-12-09T17:45Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Slovan Bratislava",
+   "away": "Shakhtar Donetsk",
+   "hs": "0",
+   "as": "0",
+   "venue": "Národny Futbalovy Stadión"
+  },
+  {
+   "id": "401915367",
+   "date": "2026-12-09T20:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Arsenal",
+   "away": "Real Madrid",
+   "hs": "0",
+   "as": "0",
+   "venue": "Emirates Stadium"
+  },
+  {
+   "id": "401915368",
+   "date": "2026-12-09T20:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Borussia Dortmund",
+   "away": "Internazionale",
+   "hs": "0",
+   "as": "0",
+   "venue": "Signal Iduna Park"
+  },
+  {
+   "id": "401915281",
+   "date": "2026-12-09T20:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "LASK Linz",
+   "away": "Fenerbahce",
+   "hs": "0",
+   "as": "0",
+   "venue": "Raiffeisen Arena (Linz)"
+  },
+  {
+   "id": "401915370",
+   "date": "2026-12-09T20:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Lens",
+   "away": "Bodo/Glimt",
+   "hs": "0",
+   "as": "0",
+   "venue": "Stade Bollaert-Delelis"
+  },
+  {
+   "id": "401915369",
+   "date": "2026-12-09T20:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Liverpool",
+   "away": "FC Porto",
+   "hs": "0",
+   "as": "0",
+   "venue": "Anfield"
+  },
+  {
+   "id": "401915366",
+   "date": "2026-12-09T20:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "PSV Eindhoven",
+   "away": "Atlético Madrid",
+   "hs": "0",
+   "as": "0",
+   "venue": "Philips Stadion"
+  },
+  {
+   "id": "401915365",
+   "date": "2026-12-09T20:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "VfB Stuttgart",
+   "away": "Lille",
+   "hs": "0",
+   "as": "0",
+   "venue": "MHPArena"
   }
  ],
- "updatedAt": "2026-12-01T09:42:59.231Z"
+ "updatedAt": "2026-12-02T00:15:52.971Z"
 }
