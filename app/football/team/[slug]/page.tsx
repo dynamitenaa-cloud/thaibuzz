@@ -34,7 +34,7 @@ export default async function Page({ params }: P) {
   if (!t) notFound();
   const T = thTeam(t.name);
   const row = tableRow(t.league, t.name);
-  const form = formOf(t.name, 5);
+  const form = formOf(t.name, 20); // 보관 경기까지 링크 → 지난 경기 페이지가 고아가 되지 않게
   const next = allMatches().filter((m) => m.status !== 'post' && (m.home === t.name || m.away === t.name)).slice(0, 3);
   const news = getPosts().filter((p) => p.category === 'กีฬา' && [t.name, T].some((n) => [p.title, ...p.tags].join(' ').includes(n))).slice(0, 6);
   const upd = getRosters()?.updatedAt;

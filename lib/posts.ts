@@ -157,11 +157,10 @@ export function related(post: Post, n = 6) {
   const tags = new Set(post.tags);
   return getPosts()
     .filter((p) => p.slug !== post.slug)
-    .map((p) => ({
-      p,
-      score: p.tags.filter((t) => tags.has(t)).length * 3 + (p.category === post.category ? 1 : 0),
-    }))
-    .filter((x) => x.score > 0)
+    .map((p) => ({ p, base: p.tags.filter((t) => tags.has(t)).length * 3 + (p.category === post.category ? 1 : 0) }))
+    .filter((x) => x.base > 0)
+    // 색인 대상 글에 +1: 같은 점수면 noindex 글보다 색인 글로 내부 링크가 모이게(고아 색인 글 방지, 2026-12-04)
+    .map((x) => ({ p: x.p, score: x.base + (isIndexable(x.p) ? 1 : 0) }))
     .sort((a, b) => b.score - a.score || b.p.createdAt.localeCompare(a.p.createdAt))
     .slice(0, n)
     .map((x) => x.p);

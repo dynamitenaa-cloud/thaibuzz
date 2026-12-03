@@ -13,7 +13,10 @@ export const LEAGUES = [
 export type League = (typeof LEAGUES)[number];
 
 export type Row = { rank: number; team: string; p: number; w: number; d: number; l: number; gf: number; ga: number; gd: number; pts: number };
-export type Match = { id: string; date: string; status: 'pre' | 'in' | 'post'; detail: string; home: string; away: string; hs: string; as: string; venue: string };
+export type Match = { id: string; date: string; status: 'pre' | 'in' | 'post'; detail: string; home: string; away: string; hs: string; as: string; venue: string; city?: string; country?: string;
+  events?: { min: string; side: 'h' | 'a'; type: 'goal' | 'pen' | 'og' | 'red'; player: string }[];
+  stats?: { h: MatchStats; a: MatchStats } };
+export type MatchStats = { pos?: string; sh?: string; sot?: string; cor?: string; foul?: string };
 export type LeagueData = { slug: string; season: string; updatedAt: string; table: Row[]; results: Match[]; fixtures: Match[] };
 
 export const getLeagueData = cache((slug: string): LeagueData | null => {

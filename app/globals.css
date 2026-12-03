@@ -564,6 +564,8 @@ mark { background: color-mix(in srgb, var(--brand) 22%, transparent); color: inh
 @media (min-width: 700px) { .b11-modal { align-items: center; } .b11-panel { border-radius: 16px; } }
 
 /* 경기 프리뷰 / 팀 페이지 */
+.mp-events { list-style: none; padding: 0; margin: 8px 0; display: grid; gap: 6px; font-size: .92rem; }
+.mp-events b { display: inline-block; min-width: 3.2em; }
 .mp-form { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 8px 0; font-size: .9rem; }
 .mp-form b { margin-right: 4px; }
 .mp-form span, .mp-form a { padding: 3px 9px; border-radius: 999px; font-size: .82rem; font-weight: 600; text-decoration: none; }

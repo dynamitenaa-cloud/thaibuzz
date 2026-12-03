@@ -1,7 +1,8 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import { thDay, thTeam, thTime } from '@/lib/football';
-import { allMatches, formOf, getMatch, previewText, tableRow, teamByName } from '@/lib/football-match';
+import { thDay, thTeam, thTime, type Match, type MatchStats } from '@/lib/football';
+type MatchEvent = NonNullable<Match['events']>[number];
+import { allMatches, formOf, getMatch, previewText, resultText, tableRow, teamByName } from '@/lib/football-match';
 import { getPosts, postUrl } from '@/lib/posts';
 import { SITE } from '@/lib/site';
 import { og } from '@/lib/og';
@@ -18,6 +19,11 @@ export const generateStaticParams = () => {
 const shortDate = (iso: string) => new Date(iso).toLocaleDateString('th-TH-u-ca-buddhist', { timeZone: 'Asia/Bangkok', day: 'numeric', month: 'short', year: '2-digit' });
 const dateStr = (iso: string) => new Date(iso).toLocaleDateString('th-TH', { timeZone: 'Asia/Bangkok', day: 'numeric', month: 'long', year: 'numeric' });
 
+// 득점자 요약 (메타 설명용, 최대 4명): "Lovric 8', Kane 30' (จุดโทษ)"
+const scorers = (m: { events?: MatchEvent[] }) => (m.events || []).filter((e) => e.type !== 'red' && e.player).slice(0, 4)
+  .map((e) => `${e.player} ${e.min}${e.type === 'pen' ? ' (จุดโทษ)' : e.type === 'og' ? ' (ทำเข้าประตูตัวเอง)' : ''}`).join(', ');
+const STAT_ROWS: [keyof MatchStats, string, string][] = [['pos', 'ครองบอล', '%'], ['sh', 'ยิงทั้งหมด', ''], ['sot', 'ยิงตรงกรอบ', ''], ['cor', 'เตะมุม', ''], ['foul', 'ฟาวล์', '']];
+
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const m = getMatch((await params).id);
   if (!m) return { robots: { index: false } };
@@ -27,8 +33,9 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   // 태국 검색어 형태: "X vs Y", "เตะกี่โมง" — 방송 채널은 자료에 없어 넣지 않음
   // 검색 결과에서 잘리지 않게 60자 안팎: 리그명은 설명으로. 시간·날짜는 방콕 기준
   const title = done ? `ผลบอล ${H} vs ${A} ${m.hs}-${m.as} (${shortDate(m.date)})` : `${H} vs ${A} เตะกี่โมง ${thTime(m.date)} น. วิเคราะห์ ทายผล (${shortDate(m.date)})`;
+  const sc = scorers(m);
   const description = done
-    ? `ผลบอล ${H} vs ${A}${en} จบที่ ${m.hs}-${m.as} ศึก${m.leagueName} ${dateStr(m.date)} พร้อมสถิติตารางคะแนนและผลทายของแฟนบอลไทย`
+    ? `ผลบอล ${H} vs ${A}${en} จบที่ ${m.hs}-${m.as} ศึก${m.leagueName} ${dateStr(m.date)}${sc ? ` ยิงโดย ${sc}` : ''} พร้อมสถิติการแข่งขันและตารางคะแนน`
     : `${H} vs ${A}${en} ศึก${m.leagueName} เตะ ${dateStr(m.date)} เวลา ${thTime(m.date)} น. (เวลาไทย) ดูตารางคะแนน ฟอร์มล่าสุด และโหวตทายผลกับแฟนบอลไทย เล่นสนุก ไม่มีเงินเดิมพัน`;
   const path = `/football/match/${m.id}/`;
   return { title, description, alternates: { canonical: path }, openGraph: og(path, title, { description }) };
@@ -53,7 +60,12 @@ export default async function Page({ params }: P) {
     <>
       <JsonLd data={{ '@context': 'https://schema.org', '@graph': [
         { '@type': 'SportsEvent', name: `${m.home} vs ${m.away}`, startDate: m.date, eventStatus: done ? 'https://schema.org/EventCompleted' : 'https://schema.org/EventScheduled', url, sport: 'Association football',
-          location: { '@type': 'Place', name: m.venue || m.leagueEn }, organizer: { '@type': 'SportsOrganization', name: m.leagueEn },
+          // 구글 Event 필수: location.address. ESPN 경기장 도시·국가가 있을 때만 넣고 없으면 추측하지 않음
+          location: { '@type': 'Place', name: m.venue || m.leagueEn, ...(m.city || m.country ? { address: { '@type': 'PostalAddress', ...(m.city && { addressLocality: m.city }), ...(m.country && { addressCountry: m.country }) } } : {}) },
+          description: `${m.home} vs ${m.away} · ${m.leagueEn}${done ? ` · ${m.hs}-${m.as}` : ''}`,
+          endDate: new Date(Date.parse(m.date) + 2 * 36e5).toISOString(), // 90분+하프타임·추가시간 ≈ 2시간
+          image: [`${SITE.url}/og-default.jpg`],
+          organizer: { '@type': 'SportsOrganization', name: m.leagueEn },
           homeTeam: { '@type': 'SportsTeam', name: m.home }, awayTeam: { '@type': 'SportsTeam', name: m.away } },
         { '@type': 'BreadcrumbList', itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'หน้าแรก', item: SITE.url },
@@ -73,9 +85,32 @@ export default async function Page({ params }: P) {
           <p className="pm-rule">เล่นเพื่อความสนุกเท่านั้น ไม่มีเงินเดิมพัน ไม่มีรางวัล และไม่ใช่คำแนะนำการพนัน</p>
         </section>
 
+        {m.status !== 'pre' && m.events && m.events.length > 0 && (
+          <section>
+            <h2>เหตุการณ์สำคัญ</h2>
+            <ul className="mp-events">{m.events.map((e, i) => (
+              <li key={i}>{e.type === 'red' ? '🟥' : '⚽'} <b>{e.min}</b> {e.player || '-'} ({e.side === 'h' ? H : A}){e.type === 'pen' ? ' · จุดโทษ' : e.type === 'og' ? ' · ทำเข้าประตูตัวเอง' : e.type === 'red' ? ' · ใบแดง' : ''}</li>
+            ))}</ul>
+          </section>
+        )}
+
+        {m.status !== 'pre' && m.stats && (
+          <section>
+            <h2>สถิติการแข่งขัน</h2>
+            <div className="tbl-wrap">
+              <table className="fb-table">
+                <thead><tr><th>{H}</th><th className="tm">สถิติ</th><th>{A}</th></tr></thead>
+                <tbody>{STAT_ROWS.filter(([k]) => m.stats!.h[k] != null && m.stats!.a[k] != null).map(([k, label, u]) => (
+                  <tr key={k}><td>{m.stats!.h[k]}{u}</td><td className="tm">{label}</td><td>{m.stats!.a[k]}{u}</td></tr>
+                ))}</tbody>
+              </table>
+            </div>
+          </section>
+        )}
+
         <section>
-          <h2>สถานการณ์ก่อนเตะ</h2>
-          <p>{previewText(m)}</p>
+          <h2>{done ? 'ตารางคะแนนล่าสุดของทั้งสองทีม' : 'สถานการณ์ก่อนเตะ'}</h2>
+          <p>{done ? resultText(m) : previewText(m)}</p>
           {hr && ar && (
             <div className="tbl-wrap">
               <table className="fb-table">
