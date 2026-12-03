@@ -5,38 +5,38 @@
   {
    "rank": 1,
    "team": "Barcelona",
-   "p": 14,
-   "w": 13,
+   "p": 15,
+   "w": 14,
    "d": 0,
    "l": 1,
-   "gf": 56,
-   "ga": 16,
-   "gd": 40,
-   "pts": 39
+   "gf": 58,
+   "ga": 17,
+   "gd": 41,
+   "pts": 42
   },
   {
    "rank": 2,
-   "team": "Atlético Madrid",
-   "p": 14,
-   "w": 11,
-   "d": 1,
-   "l": 2,
-   "gf": 29,
-   "ga": 12,
-   "gd": 17,
-   "pts": 34
+   "team": "Real Madrid",
+   "p": 15,
+   "w": 12,
+   "d": 0,
+   "l": 3,
+   "gf": 38,
+   "ga": 13,
+   "gd": 25,
+   "pts": 36
   },
   {
    "rank": 3,
-   "team": "Real Madrid",
-   "p": 14,
+   "team": "Atlético Madrid",
+   "p": 15,
    "w": 11,
-   "d": 0,
+   "d": 1,
    "l": 3,
-   "gf": 34,
-   "ga": 13,
-   "gd": 21,
-   "pts": 33
+   "gf": 30,
+   "ga": 14,
+   "gd": 16,
+   "pts": 34
   },
   {
    "rank": 4,
@@ -65,13 +65,13 @@
   {
    "rank": 6,
    "team": "Real Sociedad",
-   "p": 14,
+   "p": 15,
    "w": 7,
    "d": 1,
-   "l": 6,
+   "l": 7,
    "gf": 25,
-   "ga": 27,
-   "gd": -2,
+   "ga": 31,
+   "gd": -6,
    "pts": 22
   },
   {
@@ -353,31 +353,31 @@
    "hs": "0",
    "as": "0",
    "venue": "RCDE Stadium"
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401882698",
    "date": "2026-12-02T18:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Real Sociedad",
    "away": "Real Madrid",
    "hs": "0",
-   "as": "0",
+   "as": "4",
    "venue": "Reale Arena"
   },
   {
    "id": "401882700",
    "date": "2026-12-02T20:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Barcelona",
    "away": "Atlético Madrid",
-   "hs": "0",
-   "as": "0",
+   "hs": "2",
+   "as": "1",
    "venue": "Spotify Camp Nou"
-  },
+  }
+ ],
+ "fixtures": [
   {
    "id": "401882786",
    "date": "2026-12-04T20:00Z",
@@ -500,5 +500,5 @@
    "venue": "Estadio de Vallecas"
   }
  ],
- "updatedAt": "2026-12-02T00:15:52.152Z"
+ "updatedAt": "2026-12-03T01:46:16.260Z"
 }

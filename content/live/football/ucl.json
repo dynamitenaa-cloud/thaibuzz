@@ -435,107 +435,7 @@
    "pts": 0
   }
  ],
- "results": [
-  {
-   "id": "401915378",
-   "date": "2026-11-25T17:45Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Sabah FK",
-   "away": "Barcelona",
-   "hs": "1",
-   "as": "4",
-   "venue": "Baku Olympic Stadium"
-  },
-  {
-   "id": "401915293",
-   "date": "2026-11-25T17:45Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Slavia Prague",
-   "away": "Villarreal",
-   "hs": "0",
-   "as": "1",
-   "venue": "Fortuna Arena"
-  },
-  {
-   "id": "401915291",
-   "date": "2026-11-25T20:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Atlético Madrid",
-   "away": "Viking FK",
-   "hs": "2",
-   "as": "0",
-   "venue": "Riyadh Air Metropolitano"
-  },
-  {
-   "id": "401915292",
-   "date": "2026-11-25T20:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Club Brugge",
-   "away": "Liverpool",
-   "hs": "0",
-   "as": "3",
-   "venue": "Jan Breydel Stadium"
-  },
-  {
-   "id": "401915376",
-   "date": "2026-11-25T20:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Internazionale",
-   "away": "VfB Stuttgart",
-   "hs": "2",
-   "as": "0",
-   "venue": "San Siro"
-  },
-  {
-   "id": "401915377",
-   "date": "2026-11-25T20:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Lille",
-   "away": "Bayern Munich",
-   "hs": "2",
-   "as": "1",
-   "venue": "Decathlon Arena - Stade Pierre-Mauroy"
-  },
-  {
-   "id": "401915374",
-   "date": "2026-11-25T20:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Paris Saint-Germain",
-   "away": "AS Roma",
-   "hs": "2",
-   "as": "2",
-   "venue": "Parc des Princes"
-  },
-  {
-   "id": "401915375",
-   "date": "2026-11-25T20:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Shakhtar Donetsk",
-   "away": "Fenerbahce",
-   "hs": "0",
-   "as": "1",
-   "venue": "Stamford Bridge"
-  },
-  {
-   "id": "401915373",
-   "date": "2026-11-25T20:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Sporting CP",
-   "away": "Manchester United",
-   "hs": "2",
-   "as": "2",
-   "venue": "Estádio José Alvalade"
-  }
- ],
+ "results": [],
  "fixtures": [
   {
    "id": "401915290",
@@ -736,5 +636,5 @@
    "venue": "MHPArena"
   }
  ],
- "updatedAt": "2026-12-02T00:15:52.971Z"
+ "updatedAt": "2026-12-03T01:46:22.801Z"
 }
