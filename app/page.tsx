@@ -25,7 +25,7 @@ export default function Home() {
       <h1 className="sr-only">{SITE.name} {SITE.tagline}</h1>
       <section className="hero" aria-label="ข่าวเด่น">
         <Lead p={top[0]} />
-        {top.length > 1 && <div className="hero-side">{top.slice(1).map((p: Post) => <Card key={p.slug} p={p} priority />)}</div>}
+        {top.length > 1 && <div className="hero-side">{top.slice(1).map((p: Post) => <Card key={p.slug} p={p} />)}</div>}
       </section>
 
       {(draw || gold) && (

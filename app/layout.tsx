@@ -8,8 +8,8 @@ import JsonLd from '@/components/JsonLd';
 import { SITE } from '@/lib/site';
 import { editorPerson } from '@/lib/editor';
 
-const body = Noto_Sans_Thai({ subsets: ['thai', 'latin'], weight: ['400', '600'], variable: '--font-body', display: 'optional' });
-const head = Prompt({ subsets: ['thai', 'latin'], weight: ['600', '700'], variable: '--font-head', display: 'optional' });
+const body = Noto_Sans_Thai({ subsets: ['thai'], weight: ['400', '600'], variable: '--font-body', display: 'optional' });
+const head = Prompt({ subsets: ['thai'], weight: ['600', '700'], variable: '--font-head', display: 'optional' });
 
 // <meta ... content="값" /> 태그 전체를 붙여넣어도 content 값만 추출
 const rawVerification = process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION ?? '';
