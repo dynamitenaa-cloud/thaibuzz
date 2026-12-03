@@ -253,7 +253,26 @@
    "away": "Bologna",
    "hs": "0",
    "as": "0",
-   "venue": "Stadio Pier Luigi Penzo"
+   "venue": "Stadio Pier Luigi Penzo",
+   "city": "Venezia",
+   "country": "Italy",
+   "events": [],
+   "stats": {
+    "h": {
+     "foul": "11",
+     "cor": "3",
+     "pos": "49.9",
+     "sot": "5",
+     "sh": "14"
+    },
+    "a": {
+     "foul": "11",
+     "cor": "6",
+     "pos": "50.1",
+     "sot": "6",
+     "sh": "13"
+    }
+   }
   },
   {
    "id": "401875081",
@@ -264,7 +283,45 @@
    "away": "Parma",
    "hs": "3",
    "as": "0",
-   "venue": "Stadio Benito Stirpe"
+   "venue": "Stadio Benito Stirpe",
+   "city": "Frosinone",
+   "country": "Italy",
+   "events": [
+    {
+     "min": "55'",
+     "side": "h",
+     "type": "goal",
+     "player": "Tomas Bobcek"
+    },
+    {
+     "min": "61'",
+     "side": "h",
+     "type": "goal",
+     "player": "Tomas Bobcek"
+    },
+    {
+     "min": "79'",
+     "side": "h",
+     "type": "goal",
+     "player": "Tomas Bobcek"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "19",
+     "cor": "10",
+     "pos": "54.6",
+     "sot": "10",
+     "sh": "21"
+    },
+    "a": {
+     "foul": "7",
+     "cor": "5",
+     "pos": "45.4",
+     "sot": "4",
+     "sh": "14"
+    }
+   }
   },
   {
    "id": "401874826",
@@ -275,7 +332,45 @@
    "away": "Lazio",
    "hs": "1",
    "as": "2",
-   "venue": "Stadio Olimpico Grande Torino"
+   "venue": "Stadio Olimpico Grande Torino",
+   "city": "Torino",
+   "country": "Italy",
+   "events": [
+    {
+     "min": "42'",
+     "side": "a",
+     "type": "goal",
+     "player": "Oliver Provstgaard"
+    },
+    {
+     "min": "44'",
+     "side": "a",
+     "type": "goal",
+     "player": "Gustav Isaksen"
+    },
+    {
+     "min": "62'",
+     "side": "h",
+     "type": "goal",
+     "player": "Ché Adams"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "13",
+     "cor": "3",
+     "pos": "40.1",
+     "sot": "7",
+     "sh": "12"
+    },
+    "a": {
+     "foul": "11",
+     "cor": "8",
+     "pos": "59.9",
+     "sot": "4",
+     "sh": "20"
+    }
+   }
   },
   {
    "id": "401874977",
@@ -286,7 +381,51 @@
    "away": "Genoa",
    "hs": "4",
    "as": "0",
-   "venue": "San Siro"
+   "venue": "San Siro",
+   "city": "Milano",
+   "country": "Italy",
+   "events": [
+    {
+     "min": "29'",
+     "side": "h",
+     "type": "goal",
+     "player": "Lautaro Martínez"
+    },
+    {
+     "min": "40'",
+     "side": "h",
+     "type": "goal",
+     "player": "Marcus Thuram"
+    },
+    {
+     "min": "45'+3'",
+     "side": "h",
+     "type": "pen",
+     "player": "Petar Sucic"
+    },
+    {
+     "min": "54'",
+     "side": "h",
+     "type": "goal",
+     "player": "Marcus Thuram"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "6",
+     "cor": "4",
+     "pos": "71.2",
+     "sot": "4",
+     "sh": "15"
+    },
+    "a": {
+     "foul": "5",
+     "cor": "7",
+     "pos": "28.8",
+     "sot": "3",
+     "sh": "11"
+    }
+   }
   },
   {
    "id": "401875031",
@@ -297,7 +436,33 @@
    "away": "Fiorentina",
    "hs": "1",
    "as": "0",
-   "venue": "Stadio Friuli"
+   "venue": "Stadio Friuli",
+   "city": "Udine",
+   "country": "Italy",
+   "events": [
+    {
+     "min": "8'",
+     "side": "h",
+     "type": "goal",
+     "player": "Sandi Lovric"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "12",
+     "cor": "3",
+     "pos": "46.6",
+     "sot": "4",
+     "sh": "14"
+    },
+    "a": {
+     "foul": "11",
+     "cor": "4",
+     "pos": "53.4",
+     "sot": "3",
+     "sh": "7"
+    }
+   }
   },
   {
    "id": "401874992",
@@ -308,7 +473,26 @@
    "away": "Napoli",
    "hs": "0",
    "as": "0",
-   "venue": "Mapei Stadium"
+   "venue": "Mapei Stadium",
+   "city": "Reggio Emilia",
+   "country": "Italy",
+   "events": [],
+   "stats": {
+    "h": {
+     "foul": "9",
+     "cor": "1",
+     "pos": "39.5",
+     "sot": "1",
+     "sh": "11"
+    },
+    "a": {
+     "foul": "8",
+     "cor": "10",
+     "pos": "60.5",
+     "sot": "8",
+     "sh": "21"
+    }
+   }
   },
   {
    "id": "401874769",
@@ -319,7 +503,51 @@
    "away": "Monza",
    "hs": "4",
    "as": "0",
-   "venue": "Olimpico"
+   "venue": "Olimpico",
+   "city": "Roma",
+   "country": "Italy",
+   "events": [
+    {
+     "min": "12'",
+     "side": "h",
+     "type": "goal",
+     "player": "Donyell Malen"
+    },
+    {
+     "min": "24'",
+     "side": "h",
+     "type": "goal",
+     "player": "Matìas Soulè"
+    },
+    {
+     "min": "36'",
+     "side": "h",
+     "type": "goal",
+     "player": "Matìas Soulè"
+    },
+    {
+     "min": "90'+1'",
+     "side": "h",
+     "type": "goal",
+     "player": "Santiago Castro"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "9",
+     "cor": "3",
+     "pos": "59.2",
+     "sot": "8",
+     "sh": "19"
+    },
+    "a": {
+     "foul": "8",
+     "cor": "4",
+     "pos": "40.8",
+     "sot": "3",
+     "sh": "15"
+    }
+   }
   },
   {
    "id": "401874994",
@@ -330,7 +558,51 @@
    "away": "Juventus",
    "hs": "3",
    "as": "0",
-   "venue": "Giuseppe Sinigaglia"
+   "venue": "Giuseppe Sinigaglia",
+   "city": "Como",
+   "country": "Italy",
+   "events": [
+    {
+     "min": "5'",
+     "side": "a",
+     "type": "red",
+     "player": "Randal Kolo Muani"
+    },
+    {
+     "min": "45'+1'",
+     "side": "h",
+     "type": "goal",
+     "player": "Nico Paz"
+    },
+    {
+     "min": "63'",
+     "side": "h",
+     "type": "goal",
+     "player": "Tasos Douvikas"
+    },
+    {
+     "min": "80'",
+     "side": "h",
+     "type": "goal",
+     "player": "Tasos Douvikas"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "8",
+     "cor": "11",
+     "pos": "74.8",
+     "sot": "8",
+     "sh": "18"
+    },
+    "a": {
+     "foul": "6",
+     "cor": "3",
+     "pos": "25.2",
+     "sot": "1",
+     "sh": "6"
+    }
+   }
   },
   {
    "id": "401875095",
@@ -341,7 +613,45 @@
    "away": "Atalanta",
    "hs": "1",
    "as": "2",
-   "venue": "Via Del Mare"
+   "venue": "Via Del Mare",
+   "city": "Lecce",
+   "country": "Italy",
+   "events": [
+    {
+     "min": "5'",
+     "side": "a",
+     "type": "goal",
+     "player": "Eljif Elmas"
+    },
+    {
+     "min": "6'",
+     "side": "a",
+     "type": "goal",
+     "player": "Nikola Krstovic"
+    },
+    {
+     "min": "8'",
+     "side": "h",
+     "type": "goal",
+     "player": "Medon Berisha"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "13",
+     "cor": "10",
+     "pos": "41.3",
+     "sot": "8",
+     "sh": "20"
+    },
+    "a": {
+     "foul": "10",
+     "cor": "2",
+     "pos": "58.7",
+     "sot": "4",
+     "sh": "8"
+    }
+   }
   },
   {
    "id": "401875019",
@@ -352,7 +662,33 @@
    "away": "AC Milan",
    "hs": "0",
    "as": "1",
-   "venue": "Unipol Domus"
+   "venue": "Unipol Domus",
+   "city": "Cagliari",
+   "country": "Italy",
+   "events": [
+    {
+     "min": "8'",
+     "side": "a",
+     "type": "goal",
+     "player": "Adrien Rabiot"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "9",
+     "cor": "2",
+     "pos": "52.3",
+     "sot": "3",
+     "sh": "13"
+    },
+    "a": {
+     "foul": "11",
+     "cor": "7",
+     "pos": "47.7",
+     "sot": "4",
+     "sh": "14"
+    }
+   }
   }
  ],
  "fixtures": [
@@ -365,7 +701,9 @@
    "away": "AS Roma",
    "hs": "0",
    "as": "0",
-   "venue": "Renato Dall'Ara"
+   "venue": "Renato Dall'Ara",
+   "city": "Bologna",
+   "country": "Italy"
   },
   {
    "id": "401874975",
@@ -376,7 +714,9 @@
    "away": "Como",
    "hs": "0",
    "as": "0",
-   "venue": "U-Power Stadium"
+   "venue": "U-Power Stadium",
+   "city": "Monza",
+   "country": "Italy"
   },
   {
    "id": "401875023",
@@ -387,7 +727,9 @@
    "away": "Internazionale",
    "hs": "0",
    "as": "0",
-   "venue": "Stadio Benito Stirpe"
+   "venue": "Stadio Benito Stirpe",
+   "city": "Frosinone",
+   "country": "Italy"
   },
   {
    "id": "401874788",
@@ -398,7 +740,9 @@
    "away": "Lecce",
    "hs": "0",
    "as": "0",
-   "venue": "Stadio Diego Armando Maradona"
+   "venue": "Stadio Diego Armando Maradona",
+   "city": "Napoli",
+   "country": "Italy"
   },
   {
    "id": "401875017",
@@ -409,7 +753,9 @@
    "away": "Torino",
    "hs": "0",
    "as": "0",
-   "venue": "Stadio Luigi Ferraris"
+   "venue": "Stadio Luigi Ferraris",
+   "city": "Genova",
+   "country": "Italy"
   },
   {
    "id": "401875029",
@@ -420,7 +766,9 @@
    "away": "Atalanta",
    "hs": "0",
    "as": "0",
-   "venue": "Olimpico"
+   "venue": "Olimpico",
+   "city": "Roma",
+   "country": "Italy"
   },
   {
    "id": "401875006",
@@ -431,7 +779,9 @@
    "away": "Udinese",
    "hs": "0",
    "as": "0",
-   "venue": "Allianz Stadium"
+   "venue": "Allianz Stadium",
+   "city": "Torino",
+   "country": "Italy"
   },
   {
    "id": "401874995",
@@ -442,7 +792,9 @@
    "away": "Parma",
    "hs": "0",
    "as": "0",
-   "venue": "San Siro"
+   "venue": "San Siro",
+   "city": "Milano",
+   "country": "Italy"
   },
   {
    "id": "401875011",
@@ -453,7 +805,9 @@
    "away": "Sassuolo",
    "hs": "0",
    "as": "0",
-   "venue": "Stadio Pier Luigi Penzo"
+   "venue": "Stadio Pier Luigi Penzo",
+   "city": "Venezia",
+   "country": "Italy"
   },
   {
    "id": "401875107",
@@ -464,8 +818,10 @@
    "away": "Cagliari",
    "hs": "0",
    "as": "0",
-   "venue": "Stadio Artemio Franchi"
+   "venue": "Stadio Artemio Franchi",
+   "city": "Firenze",
+   "country": "Italy"
   }
  ],
- "updatedAt": "2026-12-01T09:42:59.050Z"
+ "updatedAt": "2026-12-03T20:22:16.843Z"
 }

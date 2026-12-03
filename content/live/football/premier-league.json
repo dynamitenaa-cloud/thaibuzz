@@ -253,7 +253,57 @@
    "away": "Chelsea",
    "hs": "3",
    "as": "2",
-   "venue": "The City Ground"
+   "venue": "The City Ground",
+   "city": "Nottingham",
+   "country": "England",
+   "events": [
+    {
+     "min": "5'",
+     "side": "h",
+     "type": "goal",
+     "player": "Igor Jesus"
+    },
+    {
+     "min": "51'",
+     "side": "h",
+     "type": "pen",
+     "player": "Morgan Gibbs-White"
+    },
+    {
+     "min": "54'",
+     "side": "a",
+     "type": "goal",
+     "player": "Emmanuel Emegha"
+    },
+    {
+     "min": "72'",
+     "side": "h",
+     "type": "goal",
+     "player": "Morgan Gibbs-White"
+    },
+    {
+     "min": "89'",
+     "side": "a",
+     "type": "goal",
+     "player": "Emmanuel Emegha"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "15",
+     "cor": "1",
+     "pos": "35.2",
+     "sot": "7",
+     "sh": "10"
+    },
+    "a": {
+     "foul": "11",
+     "cor": "2",
+     "pos": "64.8",
+     "sot": "3",
+     "sh": "9"
+    }
+   }
   },
   {
    "id": "401879227",
@@ -264,7 +314,45 @@
    "away": "Coventry City",
    "hs": "3",
    "as": "0",
-   "venue": "Elland Road"
+   "venue": "Elland Road",
+   "city": "Leeds",
+   "country": "England",
+   "events": [
+    {
+     "min": "40'",
+     "side": "h",
+     "type": "goal",
+     "player": "Dominic Calvert-Lewin"
+    },
+    {
+     "min": "45'",
+     "side": "h",
+     "type": "goal",
+     "player": "Sean Longstaff"
+    },
+    {
+     "min": "66'",
+     "side": "h",
+     "type": "goal",
+     "player": "Sean Longstaff"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "12",
+     "cor": "9",
+     "pos": "53.7",
+     "sot": "6",
+     "sh": "22"
+    },
+    "a": {
+     "foul": "11",
+     "cor": "3",
+     "pos": "46.3",
+     "sot": "3",
+     "sh": "8"
+    }
+   }
   },
   {
    "id": "401879226",
@@ -275,7 +363,51 @@
    "away": "Brentford",
    "hs": "0",
    "as": "4",
-   "venue": "Old Trafford"
+   "venue": "Old Trafford",
+   "city": "Manchester",
+   "country": "England",
+   "events": [
+    {
+     "min": "19'",
+     "side": "a",
+     "type": "goal",
+     "player": "Callum Wilson"
+    },
+    {
+     "min": "32'",
+     "side": "a",
+     "type": "goal",
+     "player": "Callum Wilson"
+    },
+    {
+     "min": "82'",
+     "side": "a",
+     "type": "goal",
+     "player": "Kristoffer Ajer"
+    },
+    {
+     "min": "90'+1'",
+     "side": "a",
+     "type": "goal",
+     "player": "Kevin Schade"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "9",
+     "cor": "5",
+     "pos": "59.2",
+     "sot": "8",
+     "sh": "25"
+    },
+    "a": {
+     "foul": "17",
+     "cor": "5",
+     "pos": "40.8",
+     "sot": "4",
+     "sh": "12"
+    }
+   }
   },
   {
    "id": "401878752",
@@ -286,7 +418,51 @@
    "away": "Aston Villa",
    "hs": "2",
    "as": "2",
-   "venue": "Portman Road"
+   "venue": "Portman Road",
+   "city": "Ipswich",
+   "country": "England",
+   "events": [
+    {
+     "min": "16'",
+     "side": "a",
+     "type": "goal",
+     "player": "Alysson"
+    },
+    {
+     "min": "18'",
+     "side": "h",
+     "type": "goal",
+     "player": "Emersonn"
+    },
+    {
+     "min": "26'",
+     "side": "a",
+     "type": "goal",
+     "player": "João Gomes"
+    },
+    {
+     "min": "56'",
+     "side": "h",
+     "type": "goal",
+     "player": "Leif Davis"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "16",
+     "cor": "4",
+     "pos": "33.9",
+     "sot": "5",
+     "sh": "14"
+    },
+    "a": {
+     "foul": "11",
+     "cor": "7",
+     "pos": "66.1",
+     "sot": "8",
+     "sh": "21"
+    }
+   }
   },
   {
    "id": "401879229",
@@ -297,7 +473,39 @@
    "away": "Liverpool",
    "hs": "1",
    "as": "1",
-   "venue": "Hill Dickinson Stadium"
+   "venue": "Hill Dickinson Stadium",
+   "city": "Liverpool",
+   "country": "England",
+   "events": [
+    {
+     "min": "5'",
+     "side": "a",
+     "type": "goal",
+     "player": "Dominik Szoboszlai"
+    },
+    {
+     "min": "25'",
+     "side": "h",
+     "type": "og",
+     "player": "Jeremie Frimpong"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "13",
+     "cor": "5",
+     "pos": "36.1",
+     "sot": "4",
+     "sh": "14"
+    },
+    "a": {
+     "foul": "8",
+     "cor": "9",
+     "pos": "63.9",
+     "sot": "3",
+     "sh": "21"
+    }
+   }
   },
   {
    "id": "401879231",
@@ -308,7 +516,33 @@
    "away": "Newcastle United",
    "hs": "0",
    "as": "1",
-   "venue": "American Express Stadium"
+   "venue": "American Express Stadium",
+   "city": "Falmer",
+   "country": "England",
+   "events": [
+    {
+     "min": "8'",
+     "side": "a",
+     "type": "pen",
+     "player": "Harvey Barnes"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "16",
+     "cor": "3",
+     "pos": "64.5",
+     "sot": "8",
+     "sh": "25"
+    },
+    "a": {
+     "foul": "12",
+     "cor": "5",
+     "pos": "35.5",
+     "sot": "2",
+     "sh": "6"
+    }
+   }
   },
   {
    "id": "401879230",
@@ -319,7 +553,57 @@
    "away": "Hull City",
    "hs": "2",
    "as": "3",
-   "venue": "Selhurst Park"
+   "venue": "Selhurst Park",
+   "city": "London",
+   "country": "England",
+   "events": [
+    {
+     "min": "38'",
+     "side": "a",
+     "type": "goal",
+     "player": "Oliver McBurnie"
+    },
+    {
+     "min": "48'",
+     "side": "a",
+     "type": "goal",
+     "player": "Sorba Thomas"
+    },
+    {
+     "min": "80'",
+     "side": "a",
+     "type": "goal",
+     "player": "Regan Slater"
+    },
+    {
+     "min": "90'",
+     "side": "h",
+     "type": "goal",
+     "player": "Jørgen Strand Larsen"
+    },
+    {
+     "min": "90'+5'",
+     "side": "h",
+     "type": "goal",
+     "player": "Adam Wharton"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "9",
+     "cor": "5",
+     "pos": "67",
+     "sot": "4",
+     "sh": "9"
+    },
+    "a": {
+     "foul": "11",
+     "cor": "5",
+     "pos": "33",
+     "sot": "5",
+     "sh": "11"
+    }
+   }
   },
   {
    "id": "401879228",
@@ -330,7 +614,51 @@
    "away": "AFC Bournemouth",
    "hs": "1",
    "as": "2",
-   "venue": "Craven Cottage"
+   "venue": "Craven Cottage",
+   "city": "London",
+   "country": "England",
+   "events": [
+    {
+     "min": "21'",
+     "side": "a",
+     "type": "goal",
+     "player": "Marcus Tavernier"
+    },
+    {
+     "min": "28'",
+     "side": "h",
+     "type": "pen",
+     "player": "Rodrigo Muniz"
+    },
+    {
+     "min": "62'",
+     "side": "a",
+     "type": "goal",
+     "player": "Justin Kluivert"
+    },
+    {
+     "min": "90'+6'",
+     "side": "a",
+     "type": "red",
+     "player": "Justin Kluivert"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "15",
+     "cor": "3",
+     "pos": "52.4",
+     "sot": "3",
+     "sh": "8"
+    },
+    "a": {
+     "foul": "13",
+     "cor": "2",
+     "pos": "47.6",
+     "sot": "6",
+     "sh": "11"
+    }
+   }
   },
   {
    "id": "401879224",
@@ -341,7 +669,45 @@
    "away": "Tottenham Hotspur",
    "hs": "0",
    "as": "2",
-   "venue": "Stadium of Light"
+   "venue": "Stadium of Light",
+   "city": "Sunderland",
+   "country": "England",
+   "events": [
+    {
+     "min": "12'",
+     "side": "h",
+     "type": "red",
+     "player": "Thomas Meunier"
+    },
+    {
+     "min": "35'",
+     "side": "a",
+     "type": "goal",
+     "player": "James Maddison"
+    },
+    {
+     "min": "70'",
+     "side": "a",
+     "type": "goal",
+     "player": "James Maddison"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "10",
+     "cor": "1",
+     "pos": "23.7",
+     "sot": "1",
+     "sh": "7"
+    },
+    "a": {
+     "foul": "13",
+     "cor": "6",
+     "pos": "76.3",
+     "sot": "4",
+     "sh": "10"
+    }
+   }
   },
   {
    "id": "401878753",
@@ -352,7 +718,51 @@
    "away": "Manchester City",
    "hs": "2",
    "as": "2",
-   "venue": "Emirates Stadium"
+   "venue": "Emirates Stadium",
+   "city": "London",
+   "country": "England",
+   "events": [
+    {
+     "min": "34'",
+     "side": "a",
+     "type": "goal",
+     "player": "Erling Haaland"
+    },
+    {
+     "min": "40'",
+     "side": "h",
+     "type": "goal",
+     "player": "Kai Havertz"
+    },
+    {
+     "min": "48'",
+     "side": "a",
+     "type": "goal",
+     "player": "Enzo Fernández"
+    },
+    {
+     "min": "83'",
+     "side": "h",
+     "type": "goal",
+     "player": "Jurriën Timber"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "18",
+     "cor": "6",
+     "pos": "55.8",
+     "sot": "5",
+     "sh": "13"
+    },
+    "a": {
+     "foul": "14",
+     "cor": "3",
+     "pos": "44.2",
+     "sot": "5",
+     "sh": "15"
+    }
+   }
   },
   {
    "id": "401879221",
@@ -363,7 +773,39 @@
    "away": "Ipswich Town",
    "hs": "2",
    "as": "0",
-   "venue": "Coventry Building Society Arena"
+   "venue": "Coventry Building Society Arena",
+   "city": "Coventry",
+   "country": "England",
+   "events": [
+    {
+     "min": "42'",
+     "side": "h",
+     "type": "goal",
+     "player": "Brandon Thomas-Asante"
+    },
+    {
+     "min": "88'",
+     "side": "h",
+     "type": "goal",
+     "player": "Brandon Thomas-Asante"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "8",
+     "cor": "4",
+     "pos": "46.2",
+     "sot": "8",
+     "sh": "21"
+    },
+    "a": {
+     "foul": "13",
+     "cor": "7",
+     "pos": "53.8",
+     "sot": "2",
+     "sh": "13"
+    }
+   }
   },
   {
    "id": "401879222",
@@ -374,7 +816,45 @@
    "away": "Crystal Palace",
    "hs": "2",
    "as": "1",
-   "venue": "Stamford Bridge"
+   "venue": "Stamford Bridge",
+   "city": "London",
+   "country": "England",
+   "events": [
+    {
+     "min": "49'",
+     "side": "a",
+     "type": "goal",
+     "player": "Jean-Philippe Mateta"
+    },
+    {
+     "min": "90'+4'",
+     "side": "h",
+     "type": "goal",
+     "player": "Levi Colwill"
+    },
+    {
+     "min": "90'+6'",
+     "side": "h",
+     "type": "goal",
+     "player": "Estêvão"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "4",
+     "cor": "12",
+     "pos": "73.2",
+     "sot": "10",
+     "sh": "24"
+    },
+    "a": {
+     "foul": "12",
+     "cor": "1",
+     "pos": "26.8",
+     "sot": "2",
+     "sh": "9"
+    }
+   }
   },
   {
    "id": "401879220",
@@ -385,7 +865,39 @@
    "away": "Nottingham Forest",
    "hs": "1",
    "as": "1",
-   "venue": "The MKM Stadium"
+   "venue": "The MKM Stadium",
+   "city": "Hull",
+   "country": "England",
+   "events": [
+    {
+     "min": "43'",
+     "side": "a",
+     "type": "goal",
+     "player": "Ryan Yates"
+    },
+    {
+     "min": "45'+10'",
+     "side": "h",
+     "type": "pen",
+     "player": "Oliver McBurnie"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "11",
+     "cor": "8",
+     "pos": "37.2",
+     "sot": "6",
+     "sh": "17"
+    },
+    "a": {
+     "foul": "13",
+     "cor": "2",
+     "pos": "62.8",
+     "sot": "4",
+     "sh": "12"
+    }
+   }
   },
   {
    "id": "401879219",
@@ -396,7 +908,45 @@
    "away": "Sunderland",
    "hs": "2",
    "as": "1",
-   "venue": "Anfield"
+   "venue": "Anfield",
+   "city": "Liverpool",
+   "country": "England",
+   "events": [
+    {
+     "min": "9'",
+     "side": "h",
+     "type": "goal",
+     "player": "Florian Wirtz"
+    },
+    {
+     "min": "33'",
+     "side": "a",
+     "type": "goal",
+     "player": "Wilson Isidor"
+    },
+    {
+     "min": "90'+5'",
+     "side": "h",
+     "type": "goal",
+     "player": "Bradley Barcola"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "6",
+     "cor": "10",
+     "pos": "69.3",
+     "sot": "7",
+     "sh": "27"
+    },
+    "a": {
+     "foul": "8",
+     "cor": "2",
+     "pos": "30.7",
+     "sot": "2",
+     "sh": "10"
+    }
+   }
   },
   {
    "id": "401879218",
@@ -407,7 +957,39 @@
    "away": "Leeds United",
    "hs": "2",
    "as": "0",
-   "venue": "Etihad Stadium"
+   "venue": "Etihad Stadium",
+   "city": "Manchester",
+   "country": "England",
+   "events": [
+    {
+     "min": "28'",
+     "side": "h",
+     "type": "goal",
+     "player": "Enzo Fernández"
+    },
+    {
+     "min": "40'",
+     "side": "h",
+     "type": "goal",
+     "player": "Erling Haaland"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "9",
+     "cor": "5",
+     "pos": "51.3",
+     "sot": "3",
+     "sh": "11"
+    },
+    "a": {
+     "foul": "13",
+     "cor": "5",
+     "pos": "48.7",
+     "sot": "1",
+     "sh": "9"
+    }
+   }
   },
   {
    "id": "401879223",
@@ -418,7 +1000,26 @@
    "away": "Brighton & Hove Albion",
    "hs": "0",
    "as": "0",
-   "venue": "Vitality Stadium"
+   "venue": "Vitality Stadium",
+   "city": "Bournemouth",
+   "country": "England",
+   "events": [],
+   "stats": {
+    "h": {
+     "foul": "13",
+     "cor": "1",
+     "pos": "46.1",
+     "sot": "4",
+     "sh": "13"
+    },
+    "a": {
+     "foul": "19",
+     "cor": "7",
+     "pos": "53.9",
+     "sot": "3",
+     "sh": "15"
+    }
+   }
   },
   {
    "id": "401878751",
@@ -429,7 +1030,45 @@
    "away": "Everton",
    "hs": "2",
    "as": "1",
-   "venue": "Villa Park"
+   "venue": "Villa Park",
+   "city": "Birmingham",
+   "country": "England",
+   "events": [
+    {
+     "min": "7'",
+     "side": "a",
+     "type": "goal",
+     "player": "Jake O'Brien"
+    },
+    {
+     "min": "60'",
+     "side": "h",
+     "type": "goal",
+     "player": "João Gomes"
+    },
+    {
+     "min": "75'",
+     "side": "h",
+     "type": "goal",
+     "player": "Brian Madjo"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "9",
+     "cor": "9",
+     "pos": "56.4",
+     "sot": "4",
+     "sh": "14"
+    },
+    "a": {
+     "foul": "9",
+     "cor": "6",
+     "pos": "43.6",
+     "sot": "3",
+     "sh": "14"
+    }
+   }
   },
   {
    "id": "401878750",
@@ -440,7 +1079,39 @@
    "away": "Arsenal",
    "hs": "1",
    "as": "1",
-   "venue": "Gtech Community Stadium"
+   "venue": "Gtech Community Stadium",
+   "city": "Brentford",
+   "country": "England",
+   "events": [
+    {
+     "min": "29'",
+     "side": "a",
+     "type": "goal",
+     "player": "Eberechi Eze"
+    },
+    {
+     "min": "88'",
+     "side": "h",
+     "type": "goal",
+     "player": "Dango Ouattara"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "8",
+     "cor": "3",
+     "pos": "50",
+     "sot": "4",
+     "sh": "13"
+    },
+    "a": {
+     "foul": "11",
+     "cor": "3",
+     "pos": "50",
+     "sot": "6",
+     "sh": "17"
+    }
+   }
   },
   {
    "id": "401879217",
@@ -451,20 +1122,84 @@
    "away": "Manchester United",
    "hs": "2",
    "as": "1",
-   "venue": "St. James' Park"
+   "venue": "St. James' Park",
+   "city": "Newcastle-upon-Tyne",
+   "country": "England",
+   "events": [
+    {
+     "min": "30'",
+     "side": "h",
+     "type": "goal",
+     "player": "Harvey Barnes"
+    },
+    {
+     "min": "85'",
+     "side": "h",
+     "type": "goal",
+     "player": "Harvey Barnes"
+    },
+    {
+     "min": "88'",
+     "side": "a",
+     "type": "goal",
+     "player": "Luke Shaw"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "15",
+     "cor": "4",
+     "pos": "40.1",
+     "sot": "5",
+     "sh": "12"
+    },
+    "a": {
+     "foul": "11",
+     "cor": "3",
+     "pos": "59.9",
+     "sot": "3",
+     "sh": "13"
+    }
+   }
   }
  ],
  "fixtures": [
   {
    "id": "401878749",
    "date": "2026-12-03T20:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "22'",
    "home": "Tottenham Hotspur",
    "away": "Fulham",
    "hs": "0",
-   "as": "0",
-   "venue": "Tottenham Hotspur Stadium"
+   "as": "1",
+   "venue": "Tottenham Hotspur Stadium",
+   "city": "London",
+   "country": "England",
+   "events": [
+    {
+     "min": "21'",
+     "side": "a",
+     "type": "goal",
+     "player": "Rodrigo Muniz"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "5",
+     "cor": "0",
+     "pos": "58.5",
+     "sot": "0",
+     "sh": "1"
+    },
+    "a": {
+     "foul": "1",
+     "cor": "0",
+     "pos": "41.5",
+     "sot": "1",
+     "sh": "2"
+    }
+   }
   },
   {
    "id": "401879213",
@@ -475,7 +1210,9 @@
    "away": "Liverpool",
    "hs": "0",
    "as": "0",
-   "venue": "Stamford Bridge"
+   "venue": "Stamford Bridge",
+   "city": "London",
+   "country": "England"
   },
   {
    "id": "401879216",
@@ -486,7 +1223,9 @@
    "away": "Hull City",
    "hs": "0",
    "as": "0",
-   "venue": "Vitality Stadium"
+   "venue": "Vitality Stadium",
+   "city": "Bournemouth",
+   "country": "England"
   },
   {
    "id": "401879215",
@@ -497,7 +1236,9 @@
    "away": "Crystal Palace",
    "hs": "0",
    "as": "0",
-   "venue": "Villa Park"
+   "venue": "Villa Park",
+   "city": "Birmingham",
+   "country": "England"
   },
   {
    "id": "401879211",
@@ -508,7 +1249,9 @@
    "away": "Ipswich Town",
    "hs": "0",
    "as": "0",
-   "venue": "Elland Road"
+   "venue": "Elland Road",
+   "city": "Leeds",
+   "country": "England"
   },
   {
    "id": "401879210",
@@ -519,7 +1262,9 @@
    "away": "Coventry City",
    "hs": "0",
    "as": "0",
-   "venue": "Old Trafford"
+   "venue": "Old Trafford",
+   "city": "Manchester",
+   "country": "England"
   },
   {
    "id": "401878747",
@@ -530,7 +1275,9 @@
    "away": "Brighton & Hove Albion",
    "hs": "0",
    "as": "0",
-   "venue": "The City Ground"
+   "venue": "The City Ground",
+   "city": "Nottingham",
+   "country": "England"
   },
   {
    "id": "401879214",
@@ -541,7 +1288,9 @@
    "away": "Manchester City",
    "hs": "0",
    "as": "0",
-   "venue": "Gtech Community Stadium"
+   "venue": "Gtech Community Stadium",
+   "city": "Brentford",
+   "country": "England"
   },
   {
    "id": "401879212",
@@ -552,7 +1301,9 @@
    "away": "Fulham",
    "hs": "0",
    "as": "0",
-   "venue": "Hill Dickinson Stadium"
+   "venue": "Hill Dickinson Stadium",
+   "city": "Liverpool",
+   "country": "England"
   },
   {
    "id": "401878748",
@@ -563,7 +1314,9 @@
    "away": "Sunderland",
    "hs": "0",
    "as": "0",
-   "venue": "St. James' Park"
+   "venue": "St. James' Park",
+   "city": "Newcastle-upon-Tyne",
+   "country": "England"
   },
   {
    "id": "401879209",
@@ -574,8 +1327,10 @@
    "away": "Arsenal",
    "hs": "0",
    "as": "0",
-   "venue": "Tottenham Hotspur Stadium"
+   "venue": "Tottenham Hotspur Stadium",
+   "city": "London",
+   "country": "England"
   }
  ],
- "updatedAt": "2026-12-03T01:46:15.289Z"
+ "updatedAt": "2026-12-03T20:22:16.559Z"
 }

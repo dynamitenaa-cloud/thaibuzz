@@ -9,7 +9,6 @@
     "hs": "4",
     "as": "0",
     "venue": "Olimpico",
-    "league": "serie-a",
     "city": "Roma",
     "country": "Italy",
     "events": [
@@ -53,7 +52,8 @@
         "sot": "3",
         "sh": "15"
       }
-    }
+    },
+    "league": "serie-a"
   },
   "401874772": {
     "id": "401874772",
@@ -853,7 +853,6 @@
     "hs": "1",
     "as": "2",
     "venue": "Stadio Olimpico Grande Torino",
-    "league": "serie-a",
     "city": "Torino",
     "country": "Italy",
     "events": [
@@ -891,7 +890,8 @@
         "sot": "4",
         "sh": "20"
       }
-    }
+    },
+    "league": "serie-a"
   },
   "401874948": {
     "id": "401874948",
@@ -1836,7 +1836,6 @@
     "hs": "4",
     "as": "0",
     "venue": "San Siro",
-    "league": "serie-a",
     "city": "Milano",
     "country": "Italy",
     "events": [
@@ -1880,7 +1879,8 @@
         "sot": "3",
         "sh": "11"
       }
-    }
+    },
+    "league": "serie-a"
   },
   "401874980": {
     "id": "401874980",
@@ -2270,7 +2270,6 @@
     "hs": "0",
     "as": "0",
     "venue": "Mapei Stadium",
-    "league": "serie-a",
     "city": "Reggio Emilia",
     "country": "Italy",
     "events": [],
@@ -2289,7 +2288,8 @@
         "sot": "8",
         "sh": "21"
       }
-    }
+    },
+    "league": "serie-a"
   },
   "401874993": {
     "id": "401874993",
@@ -2369,7 +2369,6 @@
     "hs": "3",
     "as": "0",
     "venue": "Giuseppe Sinigaglia",
-    "league": "serie-a",
     "city": "Como",
     "country": "Italy",
     "events": [
@@ -2413,7 +2412,8 @@
         "sot": "1",
         "sh": "6"
       }
-    }
+    },
+    "league": "serie-a"
   },
   "401875001": {
     "id": "401875001",
@@ -2599,7 +2599,6 @@
     "hs": "0",
     "as": "0",
     "venue": "Stadio Pier Luigi Penzo",
-    "league": "serie-a",
     "city": "Venezia",
     "country": "Italy",
     "events": [],
@@ -2618,7 +2617,8 @@
         "sot": "6",
         "sh": "13"
       }
-    }
+    },
+    "league": "serie-a"
   },
   "401875008": {
     "id": "401875008",
@@ -2786,7 +2786,6 @@
     "hs": "0",
     "as": "1",
     "venue": "Unipol Domus",
-    "league": "serie-a",
     "city": "Cagliari",
     "country": "Italy",
     "events": [
@@ -2812,7 +2811,8 @@
         "sot": "4",
         "sh": "14"
       }
-    }
+    },
+    "league": "serie-a"
   },
   "401875031": {
     "id": "401875031",
@@ -2824,7 +2824,6 @@
     "hs": "1",
     "as": "0",
     "venue": "Stadio Friuli",
-    "league": "serie-a",
     "city": "Udine",
     "country": "Italy",
     "events": [
@@ -2850,7 +2849,8 @@
         "sot": "3",
         "sh": "7"
       }
-    }
+    },
+    "league": "serie-a"
   },
   "401875036": {
     "id": "401875036",
@@ -3038,7 +3038,6 @@
     "hs": "3",
     "as": "0",
     "venue": "Stadio Benito Stirpe",
-    "league": "serie-a",
     "city": "Frosinone",
     "country": "Italy",
     "events": [
@@ -3076,7 +3075,8 @@
         "sot": "4",
         "sh": "14"
       }
-    }
+    },
+    "league": "serie-a"
   },
   "401875095": {
     "id": "401875095",
@@ -3088,7 +3088,6 @@
     "hs": "1",
     "as": "2",
     "venue": "Via Del Mare",
-    "league": "serie-a",
     "city": "Lecce",
     "country": "Italy",
     "events": [
@@ -3126,7 +3125,8 @@
         "sot": "4",
         "sh": "8"
       }
-    }
+    },
+    "league": "serie-a"
   },
   "401878750": {
     "id": "401878750",
@@ -3138,7 +3138,6 @@
     "hs": "1",
     "as": "1",
     "venue": "Gtech Community Stadium",
-    "league": "premier-league",
     "city": "Brentford",
     "country": "England",
     "events": [
@@ -3170,7 +3169,8 @@
         "sot": "6",
         "sh": "17"
       }
-    }
+    },
+    "league": "premier-league"
   },
   "401878751": {
     "id": "401878751",
@@ -3182,7 +3182,6 @@
     "hs": "2",
     "as": "1",
     "venue": "Villa Park",
-    "league": "premier-league",
     "city": "Birmingham",
     "country": "England",
     "events": [
@@ -3220,7 +3219,8 @@
         "sot": "3",
         "sh": "14"
       }
-    }
+    },
+    "league": "premier-league"
   },
   "401878752": {
     "id": "401878752",
@@ -3232,7 +3232,6 @@
     "hs": "2",
     "as": "2",
     "venue": "Portman Road",
-    "league": "premier-league",
     "city": "Ipswich",
     "country": "England",
     "events": [
@@ -3276,7 +3275,8 @@
         "sot": "8",
         "sh": "21"
       }
-    }
+    },
+    "league": "premier-league"
   },
   "401878753": {
     "id": "401878753",
@@ -3288,7 +3288,6 @@
     "hs": "2",
     "as": "2",
     "venue": "Emirates Stadium",
-    "league": "premier-league",
     "city": "London",
     "country": "England",
     "events": [
@@ -3332,7 +3331,8 @@
         "sot": "5",
         "sh": "15"
       }
-    }
+    },
+    "league": "premier-league"
   },
   "401878754": {
     "id": "401878754",
@@ -4026,7 +4026,6 @@
     "hs": "2",
     "as": "1",
     "venue": "St. James' Park",
-    "league": "premier-league",
     "city": "Newcastle-upon-Tyne",
     "country": "England",
     "events": [
@@ -4064,7 +4063,8 @@
         "sot": "3",
         "sh": "13"
       }
-    }
+    },
+    "league": "premier-league"
   },
   "401879218": {
     "id": "401879218",
@@ -4076,7 +4076,6 @@
     "hs": "2",
     "as": "0",
     "venue": "Etihad Stadium",
-    "league": "premier-league",
     "city": "Manchester",
     "country": "England",
     "events": [
@@ -4108,7 +4107,8 @@
         "sot": "1",
         "sh": "9"
       }
-    }
+    },
+    "league": "premier-league"
   },
   "401879219": {
     "id": "401879219",
@@ -4120,7 +4120,6 @@
     "hs": "2",
     "as": "1",
     "venue": "Anfield",
-    "league": "premier-league",
     "city": "Liverpool",
     "country": "England",
     "events": [
@@ -4158,7 +4157,8 @@
         "sot": "2",
         "sh": "10"
       }
-    }
+    },
+    "league": "premier-league"
   },
   "401879220": {
     "id": "401879220",
@@ -4170,7 +4170,6 @@
     "hs": "1",
     "as": "1",
     "venue": "The MKM Stadium",
-    "league": "premier-league",
     "city": "Hull",
     "country": "England",
     "events": [
@@ -4202,7 +4201,8 @@
         "sot": "4",
         "sh": "12"
       }
-    }
+    },
+    "league": "premier-league"
   },
   "401879221": {
     "id": "401879221",
@@ -4214,7 +4214,6 @@
     "hs": "2",
     "as": "0",
     "venue": "Coventry Building Society Arena",
-    "league": "premier-league",
     "city": "Coventry",
     "country": "England",
     "events": [
@@ -4246,7 +4245,8 @@
         "sot": "2",
         "sh": "13"
       }
-    }
+    },
+    "league": "premier-league"
   },
   "401879222": {
     "id": "401879222",
@@ -4258,7 +4258,6 @@
     "hs": "2",
     "as": "1",
     "venue": "Stamford Bridge",
-    "league": "premier-league",
     "city": "London",
     "country": "England",
     "events": [
@@ -4296,7 +4295,8 @@
         "sot": "2",
         "sh": "9"
       }
-    }
+    },
+    "league": "premier-league"
   },
   "401879223": {
     "id": "401879223",
@@ -4308,7 +4308,6 @@
     "hs": "0",
     "as": "0",
     "venue": "Vitality Stadium",
-    "league": "premier-league",
     "city": "Bournemouth",
     "country": "England",
     "events": [],
@@ -4327,7 +4326,8 @@
         "sot": "3",
         "sh": "15"
       }
-    }
+    },
+    "league": "premier-league"
   },
   "401879224": {
     "id": "401879224",
@@ -4339,7 +4339,6 @@
     "hs": "0",
     "as": "2",
     "venue": "Stadium of Light",
-    "league": "premier-league",
     "city": "Sunderland",
     "country": "England",
     "events": [
@@ -4377,7 +4376,8 @@
         "sot": "4",
         "sh": "10"
       }
-    }
+    },
+    "league": "premier-league"
   },
   "401879225": {
     "id": "401879225",
@@ -4389,7 +4389,6 @@
     "hs": "3",
     "as": "2",
     "venue": "The City Ground",
-    "league": "premier-league",
     "city": "Nottingham",
     "country": "England",
     "events": [
@@ -4439,7 +4438,8 @@
         "sot": "3",
         "sh": "9"
       }
-    }
+    },
+    "league": "premier-league"
   },
   "401879226": {
     "id": "401879226",
@@ -4451,7 +4451,6 @@
     "hs": "0",
     "as": "4",
     "venue": "Old Trafford",
-    "league": "premier-league",
     "city": "Manchester",
     "country": "England",
     "events": [
@@ -4495,7 +4494,8 @@
         "sot": "4",
         "sh": "12"
       }
-    }
+    },
+    "league": "premier-league"
   },
   "401879227": {
     "id": "401879227",
@@ -4507,7 +4507,6 @@
     "hs": "3",
     "as": "0",
     "venue": "Elland Road",
-    "league": "premier-league",
     "city": "Leeds",
     "country": "England",
     "events": [
@@ -4545,7 +4544,8 @@
         "sot": "3",
         "sh": "8"
       }
-    }
+    },
+    "league": "premier-league"
   },
   "401879228": {
     "id": "401879228",
@@ -4557,7 +4557,6 @@
     "hs": "1",
     "as": "2",
     "venue": "Craven Cottage",
-    "league": "premier-league",
     "city": "London",
     "country": "England",
     "events": [
@@ -4601,7 +4600,8 @@
         "sot": "6",
         "sh": "11"
       }
-    }
+    },
+    "league": "premier-league"
   },
   "401879229": {
     "id": "401879229",
@@ -4613,7 +4613,6 @@
     "hs": "1",
     "as": "1",
     "venue": "Hill Dickinson Stadium",
-    "league": "premier-league",
     "city": "Liverpool",
     "country": "England",
     "events": [
@@ -4645,7 +4644,8 @@
         "sot": "3",
         "sh": "21"
       }
-    }
+    },
+    "league": "premier-league"
   },
   "401879230": {
     "id": "401879230",
@@ -4657,7 +4657,6 @@
     "hs": "2",
     "as": "3",
     "venue": "Selhurst Park",
-    "league": "premier-league",
     "city": "London",
     "country": "England",
     "events": [
@@ -4707,7 +4706,8 @@
         "sot": "5",
         "sh": "11"
       }
-    }
+    },
+    "league": "premier-league"
   },
   "401879231": {
     "id": "401879231",
@@ -4719,7 +4719,6 @@
     "hs": "0",
     "as": "1",
     "venue": "American Express Stadium",
-    "league": "premier-league",
     "city": "Falmer",
     "country": "England",
     "events": [
@@ -4745,7 +4744,8 @@
         "sot": "2",
         "sh": "6"
       }
-    }
+    },
+    "league": "premier-league"
   },
   "401879232": {
     "id": "401879232",
@@ -6007,7 +6007,6 @@
     "hs": "0",
     "as": "4",
     "venue": "Reale Arena",
-    "league": "laliga",
     "city": "San Sebastian",
     "country": "Spain",
     "events": [
@@ -6051,7 +6050,8 @@
         "sot": "9",
         "sh": "16"
       }
-    }
+    },
+    "league": "laliga"
   },
   "401882700": {
     "id": "401882700",
@@ -6063,7 +6063,6 @@
     "hs": "2",
     "as": "1",
     "venue": "Spotify Camp Nou",
-    "league": "laliga",
     "city": "Barcelona",
     "country": "Spain",
     "events": [
@@ -6101,7 +6100,8 @@
         "sot": "5",
         "sh": "10"
       }
-    }
+    },
+    "league": "laliga"
   },
   "401882787": {
     "id": "401882787",
@@ -6113,7 +6113,6 @@
     "hs": "1",
     "as": "1",
     "venue": "Mestalla Stadium",
-    "league": "laliga",
     "city": "Manises",
     "country": "Spain",
     "events": [
@@ -6145,7 +6144,8 @@
         "sot": "5",
         "sh": "13"
       }
-    }
+    },
+    "league": "laliga"
   },
   "401882788": {
     "id": "401882788",
@@ -6157,7 +6157,6 @@
     "hs": "2",
     "as": "4",
     "venue": "Reale Arena",
-    "league": "laliga",
     "city": "San Sebastian",
     "country": "Spain",
     "events": [
@@ -6213,7 +6212,8 @@
         "sot": "7",
         "sh": "9"
       }
-    }
+    },
+    "league": "laliga"
   },
   "401882789": {
     "id": "401882789",
@@ -6225,7 +6225,6 @@
     "hs": "1",
     "as": "2",
     "venue": "Santiago Bernabéu",
-    "league": "laliga",
     "city": "Madrid",
     "country": "Spain",
     "events": [
@@ -6269,7 +6268,8 @@
         "sot": "2",
         "sh": "8"
       }
-    }
+    },
+    "league": "laliga"
   },
   "401882790": {
     "id": "401882790",
@@ -6281,7 +6281,6 @@
     "hs": "3",
     "as": "4",
     "venue": "La Rosaleda",
-    "league": "laliga",
     "city": "Malaga",
     "country": "Spain",
     "events": [
@@ -6343,7 +6342,8 @@
         "sot": "8",
         "sh": "15"
       }
-    }
+    },
+    "league": "laliga"
   },
   "401882791": {
     "id": "401882791",
@@ -6355,7 +6355,6 @@
     "hs": "1",
     "as": "3",
     "venue": "Estadi Ciutat de València",
-    "league": "laliga",
     "city": "Manises",
     "country": "Spain",
     "events": [
@@ -6399,7 +6398,8 @@
         "sot": "8",
         "sh": "15"
       }
-    }
+    },
+    "league": "laliga"
   },
   "401882792": {
     "id": "401882792",
@@ -6411,7 +6411,6 @@
     "hs": "0",
     "as": "0",
     "venue": "RCDE Stadium",
-    "league": "laliga",
     "city": "Barcelona",
     "country": "Spain",
     "events": [],
@@ -6430,7 +6429,8 @@
         "sot": "3",
         "sh": "11"
       }
-    }
+    },
+    "league": "laliga"
   },
   "401882793": {
     "id": "401882793",
@@ -6442,7 +6442,6 @@
     "hs": "2",
     "as": "3",
     "venue": "Estadio Martínez Valero",
-    "league": "laliga",
     "city": "Elche",
     "country": "Spain",
     "events": [
@@ -6492,7 +6491,8 @@
         "sot": "4",
         "sh": "14"
       }
-    }
+    },
+    "league": "laliga"
   },
   "401882794": {
     "id": "401882794",
@@ -6504,7 +6504,6 @@
     "hs": "1",
     "as": "5",
     "venue": "Riazor",
-    "league": "laliga",
     "city": "La Coruña",
     "country": "Spain",
     "events": [
@@ -6560,7 +6559,8 @@
         "sot": "12",
         "sh": "23"
       }
-    }
+    },
+    "league": "laliga"
   },
   "401882795": {
     "id": "401882795",
@@ -6572,7 +6572,6 @@
     "hs": "1",
     "as": "2",
     "venue": "Balaidos",
-    "league": "laliga",
     "city": "Vigo",
     "country": "Spain",
     "events": [
@@ -6610,7 +6609,8 @@
         "sot": "2",
         "sh": "5"
       }
-    }
+    },
+    "league": "laliga"
   },
   "401882796": {
     "id": "401882796",
@@ -6622,7 +6622,6 @@
     "hs": "0",
     "as": "1",
     "venue": "Estadio La Cartuja",
-    "league": "laliga",
     "city": "Sevilla",
     "country": "Spain",
     "events": [
@@ -6648,7 +6647,8 @@
         "sot": "4",
         "sh": "13"
       }
-    }
+    },
+    "league": "laliga"
   },
   "401882797": {
     "id": "401882797",
@@ -8578,7 +8578,6 @@
     "hs": "8",
     "as": "1",
     "venue": "Home Deluxe Arena",
-    "league": "bundesliga",
     "city": "Paderborn",
     "country": "Germany",
     "events": [
@@ -8652,7 +8651,8 @@
         "sot": "3",
         "sh": "8"
       }
-    }
+    },
+    "league": "bundesliga"
   },
   "401884720": {
     "id": "401884720",
@@ -8664,7 +8664,6 @@
     "hs": "3",
     "as": "3",
     "venue": "Weserstadion",
-    "league": "bundesliga",
     "city": "Bremen",
     "country": "Germany",
     "events": [
@@ -8720,7 +8719,8 @@
         "sot": "6",
         "sh": "20"
       }
-    }
+    },
+    "league": "bundesliga"
   },
   "401884721": {
     "id": "401884721",
@@ -8732,7 +8732,6 @@
     "hs": "5",
     "as": "0",
     "venue": "RheinEnergieStadion",
-    "league": "bundesliga",
     "city": "Cologne",
     "country": "Germany",
     "events": [
@@ -8782,7 +8781,8 @@
         "sot": "6",
         "sh": "24"
       }
-    }
+    },
+    "league": "bundesliga"
   },
   "401884722": {
     "id": "401884722",
@@ -8794,7 +8794,6 @@
     "hs": "0",
     "as": "0",
     "venue": "Volksparkstadion",
-    "league": "bundesliga",
     "city": "Hamburg Norderstedt",
     "country": "Germany",
     "events": [
@@ -8820,7 +8819,8 @@
         "sot": "0",
         "sh": "11"
       }
-    }
+    },
+    "league": "bundesliga"
   },
   "401884723": {
     "id": "401884723",
@@ -8832,7 +8832,6 @@
     "hs": "2",
     "as": "1",
     "venue": "MEWA ARENA",
-    "league": "bundesliga",
     "city": "Mainz",
     "country": "Germany",
     "events": [
@@ -8870,7 +8869,8 @@
         "sot": "4",
         "sh": "10"
       }
-    }
+    },
+    "league": "bundesliga"
   },
   "401884724": {
     "id": "401884724",
@@ -8882,7 +8882,6 @@
     "hs": "2",
     "as": "2",
     "venue": "Europa-Park Stadion",
-    "league": "bundesliga",
     "city": "Freiburg im Breisgau",
     "country": "Germany",
     "events": [
@@ -8926,7 +8925,8 @@
         "sot": "6",
         "sh": "16"
       }
-    }
+    },
+    "league": "bundesliga"
   },
   "401884725": {
     "id": "401884725",
@@ -8938,7 +8938,6 @@
     "hs": "0",
     "as": "4",
     "venue": "PreZero Arena",
-    "league": "bundesliga",
     "city": "Sinsheim",
     "country": "Germany",
     "events": [
@@ -8988,7 +8987,8 @@
         "sot": "8",
         "sh": "19"
       }
-    }
+    },
+    "league": "bundesliga"
   },
   "401884726": {
     "id": "401884726",
@@ -9000,7 +9000,6 @@
     "hs": "2",
     "as": "2",
     "venue": "MHPArena",
-    "league": "bundesliga",
     "city": "Stuttgart",
     "country": "Germany",
     "events": [
@@ -9044,7 +9043,8 @@
         "sot": "7",
         "sh": "20"
       }
-    }
+    },
+    "league": "bundesliga"
   },
   "401884727": {
     "id": "401884727",
@@ -9056,7 +9056,6 @@
     "hs": "1",
     "as": "2",
     "venue": "Signal Iduna Park",
-    "league": "bundesliga",
     "city": "Aue",
     "country": "Germany",
     "events": [
@@ -9094,7 +9093,8 @@
         "sot": "7",
         "sh": "25"
       }
-    }
+    },
+    "league": "bundesliga"
   },
   "401884728": {
     "id": "401884728",

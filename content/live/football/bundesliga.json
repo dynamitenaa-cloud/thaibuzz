@@ -229,7 +229,63 @@
    "away": "Borussia Mönchengladbach",
    "hs": "3",
    "as": "3",
-   "venue": "Weserstadion"
+   "venue": "Weserstadion",
+   "city": "Bremen",
+   "country": "Germany",
+   "events": [
+    {
+     "min": "27'",
+     "side": "a",
+     "type": "pen",
+     "player": "Kevin Diks"
+    },
+    {
+     "min": "38'",
+     "side": "h",
+     "type": "goal",
+     "player": "Eren Dinkci"
+    },
+    {
+     "min": "46'",
+     "side": "a",
+     "type": "goal",
+     "player": "Franck Honorat"
+    },
+    {
+     "min": "78'",
+     "side": "a",
+     "type": "goal",
+     "player": "Franck Honorat"
+    },
+    {
+     "min": "85'",
+     "side": "h",
+     "type": "goal",
+     "player": "Eren Dinkci"
+    },
+    {
+     "min": "90'+2'",
+     "side": "h",
+     "type": "goal",
+     "player": "Niclas Füllkrug"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "10",
+     "cor": "7",
+     "pos": "59.1",
+     "sot": "8",
+     "sh": "20"
+    },
+    "a": {
+     "foul": "11",
+     "cor": "4",
+     "pos": "40.9",
+     "sot": "6",
+     "sh": "20"
+    }
+   }
   },
   {
    "id": "401884721",
@@ -240,7 +296,57 @@
    "away": "SV Elversberg",
    "hs": "5",
    "as": "0",
-   "venue": "RheinEnergieStadion"
+   "venue": "RheinEnergieStadion",
+   "city": "Cologne",
+   "country": "Germany",
+   "events": [
+    {
+     "min": "8'",
+     "side": "h",
+     "type": "goal",
+     "player": "Marius Bulter"
+    },
+    {
+     "min": "16'",
+     "side": "h",
+     "type": "goal",
+     "player": "Said El Mala"
+    },
+    {
+     "min": "39'",
+     "side": "h",
+     "type": "goal",
+     "player": "Marius Bulter"
+    },
+    {
+     "min": "63'",
+     "side": "h",
+     "type": "goal",
+     "player": "Marius Bulter"
+    },
+    {
+     "min": "68'",
+     "side": "h",
+     "type": "goal",
+     "player": "Said El Mala"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "5",
+     "cor": "5",
+     "pos": "46.6",
+     "sot": "6",
+     "sh": "19"
+    },
+    "a": {
+     "foul": "10",
+     "cor": "10",
+     "pos": "53.4",
+     "sot": "6",
+     "sh": "24"
+    }
+   }
   },
   {
    "id": "401884722",
@@ -251,7 +357,33 @@
    "away": "Bayern Munich",
    "hs": "0",
    "as": "0",
-   "venue": "Volksparkstadion"
+   "venue": "Volksparkstadion",
+   "city": "Hamburg Norderstedt",
+   "country": "Germany",
+   "events": [
+    {
+     "min": "44'",
+     "side": "a",
+     "type": "red",
+     "player": "Joshua Kimmich"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "15",
+     "cor": "4",
+     "pos": "26.8",
+     "sot": "3",
+     "sh": "9"
+    },
+    "a": {
+     "foul": "8",
+     "cor": "4",
+     "pos": "73.2",
+     "sot": "0",
+     "sh": "11"
+    }
+   }
   },
   {
    "id": "401884723",
@@ -262,7 +394,45 @@
    "away": "1. FC Union Berlin",
    "hs": "2",
    "as": "1",
-   "venue": "MEWA ARENA"
+   "venue": "MEWA ARENA",
+   "city": "Mainz",
+   "country": "Germany",
+   "events": [
+    {
+     "min": "37'",
+     "side": "a",
+     "type": "goal",
+     "player": "Janik Haberer"
+    },
+    {
+     "min": "85'",
+     "side": "h",
+     "type": "goal",
+     "player": "Phillip Tietz"
+    },
+    {
+     "min": "90'+2'",
+     "side": "h",
+     "type": "goal",
+     "player": "Anthony Caci"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "10",
+     "cor": "6",
+     "pos": "51.8",
+     "sot": "6",
+     "sh": "17"
+    },
+    "a": {
+     "foul": "12",
+     "cor": "4",
+     "pos": "48.2",
+     "sot": "4",
+     "sh": "10"
+    }
+   }
   },
   {
    "id": "401884719",
@@ -273,7 +443,81 @@
    "away": "Schalke 04",
    "hs": "8",
    "as": "1",
-   "venue": "Home Deluxe Arena"
+   "venue": "Home Deluxe Arena",
+   "city": "Paderborn",
+   "country": "Germany",
+   "events": [
+    {
+     "min": "21'",
+     "side": "h",
+     "type": "goal",
+     "player": "Jano Horst"
+    },
+    {
+     "min": "39'",
+     "side": "h",
+     "type": "goal",
+     "player": "Stefano Marino"
+    },
+    {
+     "min": "45'+4'",
+     "side": "h",
+     "type": "goal",
+     "player": "Stefano Marino"
+    },
+    {
+     "min": "55'",
+     "side": "h",
+     "type": "goal",
+     "player": "Steffen Tigges"
+    },
+    {
+     "min": "57'",
+     "side": "h",
+     "type": "goal",
+     "player": "Stefano Marino"
+    },
+    {
+     "min": "59'",
+     "side": "a",
+     "type": "goal",
+     "player": "Adil Aouchiche"
+    },
+    {
+     "min": "73'",
+     "side": "h",
+     "type": "goal",
+     "player": "Deniz Zeitler"
+    },
+    {
+     "min": "85'",
+     "side": "h",
+     "type": "pen",
+     "player": "Gabriel Vidovic"
+    },
+    {
+     "min": "90'+5'",
+     "side": "h",
+     "type": "goal",
+     "player": "Felix Götze"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "7",
+     "cor": "2",
+     "pos": "56.5",
+     "sot": "11",
+     "sh": "24"
+    },
+    "a": {
+     "foul": "8",
+     "cor": "3",
+     "pos": "43.5",
+     "sot": "3",
+     "sh": "8"
+    }
+   }
   },
   {
    "id": "401884726",
@@ -284,7 +528,51 @@
    "away": "Eintracht Frankfurt",
    "hs": "2",
    "as": "2",
-   "venue": "MHPArena"
+   "venue": "MHPArena",
+   "city": "Stuttgart",
+   "country": "Germany",
+   "events": [
+    {
+     "min": "42'",
+     "side": "h",
+     "type": "goal",
+     "player": "Grischa Prömel"
+    },
+    {
+     "min": "45'+2'",
+     "side": "a",
+     "type": "goal",
+     "player": "Ansgar Knauff"
+    },
+    {
+     "min": "53'",
+     "side": "h",
+     "type": "goal",
+     "player": "Luca Jaquez"
+    },
+    {
+     "min": "62'",
+     "side": "a",
+     "type": "goal",
+     "player": "Younes Ebnoutalib"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "13",
+     "cor": "6",
+     "pos": "47.5",
+     "sot": "5",
+     "sh": "19"
+    },
+    "a": {
+     "foul": "9",
+     "cor": "8",
+     "pos": "52.5",
+     "sot": "7",
+     "sh": "20"
+    }
+   }
   },
   {
    "id": "401884724",
@@ -295,7 +583,51 @@
    "away": "RB Leipzig",
    "hs": "2",
    "as": "2",
-   "venue": "Europa-Park Stadion"
+   "venue": "Europa-Park Stadion",
+   "city": "Freiburg im Breisgau",
+   "country": "Germany",
+   "events": [
+    {
+     "min": "11'",
+     "side": "h",
+     "type": "goal",
+     "player": "Igor Matanovic"
+    },
+    {
+     "min": "43'",
+     "side": "h",
+     "type": "pen",
+     "player": "Maximilian Eggestein"
+    },
+    {
+     "min": "53'",
+     "side": "a",
+     "type": "pen",
+     "player": "Christopher Nkunku"
+    },
+    {
+     "min": "90'+3'",
+     "side": "a",
+     "type": "goal",
+     "player": "Christoph Baumgartner"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "10",
+     "cor": "4",
+     "pos": "46.9",
+     "sot": "3",
+     "sh": "13"
+    },
+    "a": {
+     "foul": "15",
+     "cor": "4",
+     "pos": "53.1",
+     "sot": "6",
+     "sh": "16"
+    }
+   }
   },
   {
    "id": "401884725",
@@ -306,7 +638,57 @@
    "away": "FC Augsburg",
    "hs": "0",
    "as": "4",
-   "venue": "PreZero Arena"
+   "venue": "PreZero Arena",
+   "city": "Sinsheim",
+   "country": "Germany",
+   "events": [
+    {
+     "min": "12'",
+     "side": "a",
+     "type": "goal",
+     "player": "Yannik Keitel"
+    },
+    {
+     "min": "20'",
+     "side": "h",
+     "type": "red",
+     "player": "Mats Rots"
+    },
+    {
+     "min": "23'",
+     "side": "a",
+     "type": "goal",
+     "player": "Fabian Rieder"
+    },
+    {
+     "min": "34'",
+     "side": "a",
+     "type": "goal",
+     "player": "Marius Wolf"
+    },
+    {
+     "min": "45'+7'",
+     "side": "a",
+     "type": "goal",
+     "player": "Juma Bah"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "10",
+     "cor": "8",
+     "pos": "47.2",
+     "sot": "4",
+     "sh": "13"
+    },
+    "a": {
+     "foul": "12",
+     "cor": "7",
+     "pos": "52.8",
+     "sot": "8",
+     "sh": "19"
+    }
+   }
   },
   {
    "id": "401884727",
@@ -317,7 +699,45 @@
    "away": "Bayer Leverkusen",
    "hs": "1",
    "as": "2",
-   "venue": "Signal Iduna Park"
+   "venue": "Signal Iduna Park",
+   "city": "Aue",
+   "country": "Germany",
+   "events": [
+    {
+     "min": "8'",
+     "side": "h",
+     "type": "goal",
+     "player": "Felix Nmecha"
+    },
+    {
+     "min": "69'",
+     "side": "a",
+     "type": "goal",
+     "player": "Patrik Schick"
+    },
+    {
+     "min": "80'",
+     "side": "a",
+     "type": "goal",
+     "player": "Ezequiel Fernández"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "11",
+     "cor": "2",
+     "pos": "48.6",
+     "sot": "4",
+     "sh": "13"
+    },
+    "a": {
+     "foul": "7",
+     "cor": "5",
+     "pos": "51.4",
+     "sot": "7",
+     "sh": "25"
+    }
+   }
   }
  ],
  "fixtures": [
@@ -330,7 +750,9 @@
    "away": "SC Paderborn 07",
    "hs": "0",
    "as": "0",
-   "venue": "Allianz Arena"
+   "venue": "Allianz Arena",
+   "city": "München",
+   "country": "Germany"
   },
   {
    "id": "401884712",
@@ -341,7 +763,9 @@
    "away": "Hamburg SV",
    "hs": "0",
    "as": "0",
-   "venue": "Stadion An der Alten Försterei"
+   "venue": "Stadion An der Alten Försterei",
+   "city": "Berlin",
+   "country": "Germany"
   },
   {
    "id": "401884716",
@@ -352,7 +776,9 @@
    "away": "Borussia Mönchengladbach",
    "hs": "0",
    "as": "0",
-   "venue": "BayArena"
+   "venue": "BayArena",
+   "city": "Leverkusen",
+   "country": "Germany"
   },
   {
    "id": "401884713",
@@ -363,7 +789,9 @@
    "away": "FC Cologne",
    "hs": "0",
    "as": "0",
-   "venue": "WWK Arena"
+   "venue": "WWK Arena",
+   "city": "Augsburg",
+   "country": "Germany"
   },
   {
    "id": "401884717",
@@ -374,7 +802,9 @@
    "away": "Mainz",
    "hs": "0",
    "as": "0",
-   "venue": "Red Bull Arena"
+   "venue": "Red Bull Arena",
+   "city": "Leipzig",
+   "country": "Germany"
   },
   {
    "id": "401884715",
@@ -385,7 +815,9 @@
    "away": "TSG Hoffenheim",
    "hs": "0",
    "as": "0",
-   "venue": "Europa-Park Stadion"
+   "venue": "Europa-Park Stadion",
+   "city": "Freiburg im Breisgau",
+   "country": "Germany"
   },
   {
    "id": "401884714",
@@ -396,7 +828,9 @@
    "away": "Werder Bremen",
    "hs": "0",
    "as": "0",
-   "venue": "Deutsche Bank Park"
+   "venue": "Deutsche Bank Park",
+   "city": "Frankfurt",
+   "country": "Germany"
   },
   {
    "id": "401884711",
@@ -407,7 +841,9 @@
    "away": "Borussia Dortmund",
    "hs": "0",
    "as": "0",
-   "venue": "Veltins Arena"
+   "venue": "Veltins Arena",
+   "city": "Gelsenkirchen",
+   "country": "Germany"
   },
   {
    "id": "401884710",
@@ -418,8 +854,10 @@
    "away": "VfB Stuttgart",
    "hs": "0",
    "as": "0",
-   "venue": "URSAPHARM-Arena an der Kaiserlinde"
+   "venue": "URSAPHARM-Arena an der Kaiserlinde",
+   "city": "Spiesen-Elversberg",
+   "country": "Germany"
   }
  ],
- "updatedAt": "2026-11-30T08:02:45.197Z"
+ "updatedAt": "2026-12-03T20:22:16.998Z"
 }

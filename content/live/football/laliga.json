@@ -253,7 +253,51 @@
    "away": "Racing Santander",
    "hs": "1",
    "as": "3",
-   "venue": "Estadi Ciutat de València"
+   "venue": "Estadi Ciutat de València",
+   "city": "Manises",
+   "country": "Spain",
+   "events": [
+    {
+     "min": "42'",
+     "side": "h",
+     "type": "goal",
+     "player": "Iván Romero"
+    },
+    {
+     "min": "66'",
+     "side": "a",
+     "type": "goal",
+     "player": "Pablo García"
+    },
+    {
+     "min": "81'",
+     "side": "a",
+     "type": "goal",
+     "player": "Yassir Zabiri"
+    },
+    {
+     "min": "90'+5'",
+     "side": "a",
+     "type": "goal",
+     "player": "Pablo García"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "16",
+     "cor": "9",
+     "pos": "56.2",
+     "sot": "3",
+     "sh": "23"
+    },
+    "a": {
+     "foul": "11",
+     "cor": "5",
+     "pos": "43.8",
+     "sot": "8",
+     "sh": "15"
+    }
+   }
   },
   {
    "id": "401882796",
@@ -264,7 +308,33 @@
    "away": "Rayo Vallecano",
    "hs": "0",
    "as": "1",
-   "venue": "Estadio La Cartuja"
+   "venue": "Estadio La Cartuja",
+   "city": "Sevilla",
+   "country": "Spain",
+   "events": [
+    {
+     "min": "72'",
+     "side": "a",
+     "type": "goal",
+     "player": "Jorge de Frutos"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "10",
+     "cor": "9",
+     "pos": "54.7",
+     "sot": "5",
+     "sh": "14"
+    },
+    "a": {
+     "foul": "14",
+     "cor": "2",
+     "pos": "45.3",
+     "sot": "4",
+     "sh": "13"
+    }
+   }
   },
   {
    "id": "401882790",
@@ -275,7 +345,69 @@
    "away": "Athletic Club",
    "hs": "3",
    "as": "4",
-   "venue": "La Rosaleda"
+   "venue": "La Rosaleda",
+   "city": "Malaga",
+   "country": "Spain",
+   "events": [
+    {
+     "min": "27'",
+     "side": "a",
+     "type": "goal",
+     "player": "Oihan Sancet"
+    },
+    {
+     "min": "34'",
+     "side": "a",
+     "type": "goal",
+     "player": "Álex Berenguer"
+    },
+    {
+     "min": "36'",
+     "side": "h",
+     "type": "goal",
+     "player": "Jens Cajuste"
+    },
+    {
+     "min": "38'",
+     "side": "a",
+     "type": "goal",
+     "player": "Nico Williams"
+    },
+    {
+     "min": "44'",
+     "side": "a",
+     "type": "goal",
+     "player": "Hugo Rincón"
+    },
+    {
+     "min": "49'",
+     "side": "h",
+     "type": "goal",
+     "player": "Adrián Niño"
+    },
+    {
+     "min": "82'",
+     "side": "h",
+     "type": "goal",
+     "player": "Adrián Niño"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "13",
+     "cor": "9",
+     "pos": "50.6",
+     "sot": "5",
+     "sh": "18"
+    },
+    "a": {
+     "foul": "6",
+     "cor": "5",
+     "pos": "49.4",
+     "sot": "8",
+     "sh": "15"
+    }
+   }
   },
   {
    "id": "401882793",
@@ -286,7 +418,57 @@
    "away": "Atlético Madrid",
    "hs": "2",
    "as": "3",
-   "venue": "Estadio Martínez Valero"
+   "venue": "Estadio Martínez Valero",
+   "city": "Elche",
+   "country": "Spain",
+   "events": [
+    {
+     "min": "5'",
+     "side": "a",
+     "type": "pen",
+     "player": "Alejandro Grimaldo"
+    },
+    {
+     "min": "7'",
+     "side": "a",
+     "type": "goal",
+     "player": "Lee Kang-In"
+    },
+    {
+     "min": "26'",
+     "side": "h",
+     "type": "goal",
+     "player": "Martim Neto"
+    },
+    {
+     "min": "41'",
+     "side": "a",
+     "type": "goal",
+     "player": "Julián Álvarez"
+    },
+    {
+     "min": "48'",
+     "side": "h",
+     "type": "goal",
+     "player": "Buba Sangaré"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "16",
+     "cor": "5",
+     "pos": "52.2",
+     "sot": "5",
+     "sh": "10"
+    },
+    "a": {
+     "foul": "13",
+     "cor": "1",
+     "pos": "47.8",
+     "sot": "4",
+     "sh": "14"
+    }
+   }
   },
   {
    "id": "401882789",
@@ -297,7 +479,51 @@
    "away": "Alavés",
    "hs": "1",
    "as": "2",
-   "venue": "Santiago Bernabéu"
+   "venue": "Santiago Bernabéu",
+   "city": "Madrid",
+   "country": "Spain",
+   "events": [
+    {
+     "min": "22'",
+     "side": "a",
+     "type": "goal",
+     "player": "Toni Martínez"
+    },
+    {
+     "min": "61'",
+     "side": "a",
+     "type": "goal",
+     "player": "Ángel Pérez"
+    },
+    {
+     "min": "69'",
+     "side": "h",
+     "type": "goal",
+     "player": "Kylian Mbappé"
+    },
+    {
+     "min": "88'",
+     "side": "h",
+     "type": "red",
+     "player": "Jude Bellingham"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "9",
+     "cor": "13",
+     "pos": "74.3",
+     "sot": "7",
+     "sh": "24"
+    },
+    "a": {
+     "foul": "11",
+     "cor": "1",
+     "pos": "25.7",
+     "sot": "2",
+     "sh": "8"
+    }
+   }
   },
   {
    "id": "401882787",
@@ -308,7 +534,39 @@
    "away": "Osasuna",
    "hs": "1",
    "as": "1",
-   "venue": "Mestalla Stadium"
+   "venue": "Mestalla Stadium",
+   "city": "Manises",
+   "country": "Spain",
+   "events": [
+    {
+     "min": "63'",
+     "side": "a",
+     "type": "goal",
+     "player": "Rubén García"
+    },
+    {
+     "min": "74'",
+     "side": "h",
+     "type": "goal",
+     "player": "Hugo Duro"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "11",
+     "cor": "6",
+     "pos": "54.6",
+     "sot": "3",
+     "sh": "13"
+    },
+    "a": {
+     "foul": "16",
+     "cor": "5",
+     "pos": "45.4",
+     "sot": "5",
+     "sh": "13"
+    }
+   }
   },
   {
    "id": "401882794",
@@ -319,7 +577,63 @@
    "away": "Barcelona",
    "hs": "1",
    "as": "5",
-   "venue": "Riazor"
+   "venue": "Riazor",
+   "city": "La Coruña",
+   "country": "Spain",
+   "events": [
+    {
+     "min": "2'",
+     "side": "a",
+     "type": "goal",
+     "player": "Lamine Yamal"
+    },
+    {
+     "min": "9'",
+     "side": "h",
+     "type": "goal",
+     "player": "Pierre-Emerick Aubameyang"
+    },
+    {
+     "min": "20'",
+     "side": "a",
+     "type": "goal",
+     "player": "Dani Olmo"
+    },
+    {
+     "min": "50'",
+     "side": "a",
+     "type": "goal",
+     "player": "Raphinha"
+    },
+    {
+     "min": "83'",
+     "side": "a",
+     "type": "goal",
+     "player": "Raphinha"
+    },
+    {
+     "min": "90'+1'",
+     "side": "a",
+     "type": "goal",
+     "player": "Raphinha"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "15",
+     "cor": "4",
+     "pos": "26",
+     "sot": "5",
+     "sh": "7"
+    },
+    "a": {
+     "foul": "8",
+     "cor": "8",
+     "pos": "74",
+     "sot": "12",
+     "sh": "23"
+    }
+   }
   },
   {
    "id": "401882795",
@@ -330,7 +644,45 @@
    "away": "Villarreal",
    "hs": "1",
    "as": "2",
-   "venue": "Balaidos"
+   "venue": "Balaidos",
+   "city": "Vigo",
+   "country": "Spain",
+   "events": [
+    {
+     "min": "3'",
+     "side": "a",
+     "type": "pen",
+     "player": "Georges Mikautadze"
+    },
+    {
+     "min": "30'",
+     "side": "h",
+     "type": "goal",
+     "player": "Ferran Jutglà"
+    },
+    {
+     "min": "54'",
+     "side": "a",
+     "type": "goal",
+     "player": "Georges Mikautadze"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "14",
+     "cor": "3",
+     "pos": "59",
+     "sot": "3",
+     "sh": "11"
+    },
+    "a": {
+     "foul": "15",
+     "cor": "2",
+     "pos": "41",
+     "sot": "2",
+     "sh": "5"
+    }
+   }
   },
   {
    "id": "401882788",
@@ -341,7 +693,63 @@
    "away": "Sevilla",
    "hs": "2",
    "as": "4",
-   "venue": "Reale Arena"
+   "venue": "Reale Arena",
+   "city": "San Sebastian",
+   "country": "Spain",
+   "events": [
+    {
+     "min": "2'",
+     "side": "a",
+     "type": "goal",
+     "player": "Felix Correia"
+    },
+    {
+     "min": "37'",
+     "side": "a",
+     "type": "goal",
+     "player": "Rubén Vargas"
+    },
+    {
+     "min": "49'",
+     "side": "h",
+     "type": "goal",
+     "player": "Luka Sucic"
+    },
+    {
+     "min": "84'",
+     "side": "a",
+     "type": "goal",
+     "player": "Youssouf Fofana"
+    },
+    {
+     "min": "90'",
+     "side": "h",
+     "type": "goal",
+     "player": "Daniel Díaz"
+    },
+    {
+     "min": "90'+6'",
+     "side": "a",
+     "type": "goal",
+     "player": "Isaac Romero"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "7",
+     "cor": "2",
+     "pos": "69.3",
+     "sot": "9",
+     "sh": "20"
+    },
+    "a": {
+     "foul": "14",
+     "cor": "3",
+     "pos": "30.7",
+     "sot": "7",
+     "sh": "9"
+    }
+   }
   },
   {
    "id": "401882792",
@@ -352,7 +760,26 @@
    "away": "Getafe",
    "hs": "0",
    "as": "0",
-   "venue": "RCDE Stadium"
+   "venue": "RCDE Stadium",
+   "city": "Barcelona",
+   "country": "Spain",
+   "events": [],
+   "stats": {
+    "h": {
+     "foul": "12",
+     "cor": "4",
+     "pos": "70.1",
+     "sot": "3",
+     "sh": "12"
+    },
+    "a": {
+     "foul": "20",
+     "cor": "3",
+     "pos": "29.9",
+     "sot": "3",
+     "sh": "11"
+    }
+   }
   },
   {
    "id": "401882698",
@@ -363,7 +790,51 @@
    "away": "Real Madrid",
    "hs": "0",
    "as": "4",
-   "venue": "Reale Arena"
+   "venue": "Reale Arena",
+   "city": "San Sebastian",
+   "country": "Spain",
+   "events": [
+    {
+     "min": "51'",
+     "side": "a",
+     "type": "goal",
+     "player": "Eduardo Camavinga"
+    },
+    {
+     "min": "65'",
+     "side": "a",
+     "type": "goal",
+     "player": "Antonio Rüdiger"
+    },
+    {
+     "min": "71'",
+     "side": "a",
+     "type": "goal",
+     "player": "Arda Güler"
+    },
+    {
+     "min": "76'",
+     "side": "a",
+     "type": "goal",
+     "player": "Vinícius Júnior"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "10",
+     "cor": "4",
+     "pos": "43.7",
+     "sot": "3",
+     "sh": "8"
+    },
+    "a": {
+     "foul": "9",
+     "cor": "12",
+     "pos": "56.3",
+     "sot": "9",
+     "sh": "16"
+    }
+   }
   },
   {
    "id": "401882700",
@@ -374,7 +845,45 @@
    "away": "Atlético Madrid",
    "hs": "2",
    "as": "1",
-   "venue": "Spotify Camp Nou"
+   "venue": "Spotify Camp Nou",
+   "city": "Barcelona",
+   "country": "Spain",
+   "events": [
+    {
+     "min": "27'",
+     "side": "h",
+     "type": "pen",
+     "player": "Raphinha"
+    },
+    {
+     "min": "50'",
+     "side": "h",
+     "type": "goal",
+     "player": "Lamine Yamal"
+    },
+    {
+     "min": "88'",
+     "side": "a",
+     "type": "goal",
+     "player": "Jonathan David"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "10",
+     "cor": "5",
+     "pos": "56.9",
+     "sot": "7",
+     "sh": "13"
+    },
+    "a": {
+     "foul": "11",
+     "cor": "7",
+     "pos": "43.1",
+     "sot": "5",
+     "sh": "10"
+    }
+   }
   }
  ],
  "fixtures": [
@@ -387,7 +896,9 @@
    "away": "Espanyol",
    "hs": "0",
    "as": "0",
-   "venue": "Mendizorrotza"
+   "venue": "Mendizorrotza",
+   "city": "Vitoria-Gasteiz",
+   "country": "Spain"
   },
   {
    "id": "401882780",
@@ -398,7 +909,9 @@
    "away": "Deportivo",
    "hs": "0",
    "as": "0",
-   "venue": "El Sardineros"
+   "venue": "El Sardineros",
+   "city": "Santander",
+   "country": "Spain"
   },
   {
    "id": "401882779",
@@ -409,7 +922,9 @@
    "away": "Levante",
    "hs": "0",
    "as": "0",
-   "venue": "Estadio de Vallecas"
+   "venue": "Estadio de Vallecas",
+   "city": "Madrid",
+   "country": "Spain"
   },
   {
    "id": "401882777",
@@ -420,7 +935,9 @@
    "away": "Real Sociedad",
    "hs": "0",
    "as": "0",
-   "venue": "Estadio de la Cerámica"
+   "venue": "Estadio de la Cerámica",
+   "city": "Villarreal",
+   "country": "Spain"
   },
   {
    "id": "401882783",
@@ -431,7 +948,9 @@
    "away": "Celta Vigo",
    "hs": "0",
    "as": "0",
-   "venue": "Spotify Camp Nou"
+   "venue": "Spotify Camp Nou",
+   "city": "Barcelona",
+   "country": "Spain"
   },
   {
    "id": "401882781",
@@ -442,7 +961,9 @@
    "away": "Elche",
    "hs": "0",
    "as": "0",
-   "venue": "El Sadar"
+   "venue": "El Sadar",
+   "city": "Pamplona",
+   "country": "Spain"
   },
   {
    "id": "401882785",
@@ -453,7 +974,9 @@
    "away": "Real Madrid",
    "hs": "0",
    "as": "0",
-   "venue": "San Mamés"
+   "venue": "San Mamés",
+   "city": "Bilbao",
+   "country": "Spain"
   },
   {
    "id": "401882782",
@@ -464,7 +987,9 @@
    "away": "Valencia",
    "hs": "0",
    "as": "0",
-   "venue": "Estadio Coliseum"
+   "venue": "Estadio Coliseum",
+   "city": "Getafe",
+   "country": "Spain"
   },
   {
    "id": "401882784",
@@ -475,7 +1000,9 @@
    "away": "Real Betis",
    "hs": "0",
    "as": "0",
-   "venue": "Riyadh Air Metropolitano"
+   "venue": "Riyadh Air Metropolitano",
+   "city": "Madrid",
+   "country": "Spain"
   },
   {
    "id": "401882778",
@@ -486,7 +1013,9 @@
    "away": "Málaga",
    "hs": "0",
    "as": "0",
-   "venue": "Ramón Sánchez Pizjuán Stadium"
+   "venue": "Ramón Sánchez Pizjuán Stadium",
+   "city": "Sevilla",
+   "country": "Spain"
   },
   {
    "id": "401882849",
@@ -497,8 +1026,10 @@
    "away": "Athletic Club",
    "hs": "0",
    "as": "0",
-   "venue": "Estadio de Vallecas"
+   "venue": "Estadio de Vallecas",
+   "city": "Madrid",
+   "country": "Spain"
   }
  ],
- "updatedAt": "2026-12-03T01:46:16.260Z"
+ "updatedAt": "2026-12-03T20:22:16.708Z"
 }

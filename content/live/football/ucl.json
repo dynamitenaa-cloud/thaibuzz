@@ -446,7 +446,9 @@
    "away": "Feyenoord Rotterdam",
    "hs": "0",
    "as": "0",
-   "venue": "Viking Stadion"
+   "venue": "Viking Stadion",
+   "city": "Stavanger",
+   "country": "Norway"
   },
   {
    "id": "401915372",
@@ -457,7 +459,9 @@
    "away": "Sabah FK",
    "hs": "0",
    "as": "0",
-   "venue": "Estadio de la Cerámica"
+   "venue": "Estadio de la Cerámica",
+   "city": "Villarreal",
+   "country": "Spain"
   },
   {
    "id": "401915289",
@@ -468,7 +472,9 @@
    "away": "Galatasaray",
    "hs": "0",
    "as": "0",
-   "venue": "OPAP Arena"
+   "venue": "OPAP Arena",
+   "city": "Athens",
+   "country": "Greece"
   },
   {
    "id": "401915288",
@@ -479,7 +485,9 @@
    "away": "Sporting CP",
    "hs": "0",
    "as": "0",
-   "venue": "Olimpico"
+   "venue": "Olimpico",
+   "city": "Roma",
+   "country": "Italy"
   },
   {
    "id": "401915286",
@@ -490,7 +498,9 @@
    "away": "Paris Saint-Germain",
    "hs": "0",
    "as": "0",
-   "venue": "Villa Park"
+   "venue": "Villa Park",
+   "city": "Birmingham",
+   "country": "England"
   },
   {
    "id": "401915285",
@@ -501,7 +511,9 @@
    "away": "Manchester City",
    "hs": "0",
    "as": "0",
-   "venue": "Spotify Camp Nou"
+   "venue": "Spotify Camp Nou",
+   "city": "Barcelona",
+   "country": "Spain"
   },
   {
    "id": "401915284",
@@ -512,7 +524,9 @@
    "away": "Slavia Prague",
    "hs": "0",
    "as": "0",
-   "venue": "Allianz Arena"
+   "venue": "Allianz Arena",
+   "city": "München",
+   "country": "Germany"
   },
   {
    "id": "401915371",
@@ -523,7 +537,9 @@
    "away": "RB Leipzig",
    "hs": "0",
    "as": "0",
-   "venue": "Old Trafford"
+   "venue": "Old Trafford",
+   "city": "Manchester",
+   "country": "England"
   },
   {
    "id": "401915287",
@@ -534,7 +550,9 @@
    "away": "Club Brugge",
    "hs": "0",
    "as": "0",
-   "venue": "Stadio Diego Armando Maradona"
+   "venue": "Stadio Diego Armando Maradona",
+   "city": "Napoli",
+   "country": "Italy"
   },
   {
    "id": "401915283",
@@ -545,7 +563,9 @@
    "away": "Como",
    "hs": "0",
    "as": "0",
-   "venue": "Estadio La Cartuja"
+   "venue": "Estadio La Cartuja",
+   "city": "Sevilla",
+   "country": "Spain"
   },
   {
    "id": "401915282",
@@ -556,7 +576,9 @@
    "away": "Shakhtar Donetsk",
    "hs": "0",
    "as": "0",
-   "venue": "Národny Futbalovy Stadión"
+   "venue": "Národny Futbalovy Stadión",
+   "city": "Bratislava",
+   "country": "Slovakia"
   },
   {
    "id": "401915367",
@@ -567,7 +589,9 @@
    "away": "Real Madrid",
    "hs": "0",
    "as": "0",
-   "venue": "Emirates Stadium"
+   "venue": "Emirates Stadium",
+   "city": "London",
+   "country": "England"
   },
   {
    "id": "401915368",
@@ -578,7 +602,9 @@
    "away": "Internazionale",
    "hs": "0",
    "as": "0",
-   "venue": "Signal Iduna Park"
+   "venue": "Signal Iduna Park",
+   "city": "Aue",
+   "country": "Germany"
   },
   {
    "id": "401915281",
@@ -589,7 +615,9 @@
    "away": "Fenerbahce",
    "hs": "0",
    "as": "0",
-   "venue": "Raiffeisen Arena (Linz)"
+   "venue": "Raiffeisen Arena (Linz)",
+   "city": "Linz",
+   "country": "Austria"
   },
   {
    "id": "401915370",
@@ -600,7 +628,9 @@
    "away": "Bodo/Glimt",
    "hs": "0",
    "as": "0",
-   "venue": "Stade Bollaert-Delelis"
+   "venue": "Stade Bollaert-Delelis",
+   "city": "Lens",
+   "country": "France"
   },
   {
    "id": "401915369",
@@ -611,7 +641,9 @@
    "away": "FC Porto",
    "hs": "0",
    "as": "0",
-   "venue": "Anfield"
+   "venue": "Anfield",
+   "city": "Liverpool",
+   "country": "England"
   },
   {
    "id": "401915366",
@@ -622,7 +654,9 @@
    "away": "Atlético Madrid",
    "hs": "0",
    "as": "0",
-   "venue": "Philips Stadion"
+   "venue": "Philips Stadion",
+   "city": "Eindhoven",
+   "country": "Netherlands"
   },
   {
    "id": "401915365",
@@ -633,8 +667,10 @@
    "away": "Lille",
    "hs": "0",
    "as": "0",
-   "venue": "MHPArena"
+   "venue": "MHPArena",
+   "city": "Stuttgart",
+   "country": "Germany"
   }
  ],
- "updatedAt": "2026-12-03T01:46:22.801Z"
+ "updatedAt": "2026-12-03T20:22:17.103Z"
 }
