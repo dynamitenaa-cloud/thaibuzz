@@ -744,15 +744,39 @@
   {
    "id": "401884718",
    "date": "2026-12-04T19:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "28'",
    "home": "Bayern Munich",
    "away": "SC Paderborn 07",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
    "venue": "Allianz Arena",
    "city": "München",
-   "country": "Germany"
+   "country": "Germany",
+   "events": [
+    {
+     "min": "11'",
+     "side": "h",
+     "type": "goal",
+     "player": "Michael Olise"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "1",
+     "cor": "1",
+     "pos": "62.3",
+     "sot": "2",
+     "sh": "5"
+    },
+    "a": {
+     "foul": "4",
+     "cor": "0",
+     "pos": "37.7",
+     "sot": "0",
+     "sh": "3"
+    }
+   }
   },
   {
    "id": "401884712",
@@ -872,5 +896,5 @@
    "country": "Germany"
   }
  ],
- "updatedAt": "2026-12-04T06:22:02.177Z"
+ "updatedAt": "2026-12-04T19:58:14.298Z"
 }

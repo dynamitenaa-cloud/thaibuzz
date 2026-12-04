@@ -695,15 +695,32 @@
   {
    "id": "401874984",
    "date": "2026-12-04T19:45Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "12'",
    "home": "Bologna",
    "away": "AS Roma",
    "hs": "0",
    "as": "0",
    "venue": "Renato Dall'Ara",
    "city": "Bologna",
-   "country": "Italy"
+   "country": "Italy",
+   "events": [],
+   "stats": {
+    "h": {
+     "foul": "2",
+     "cor": "1",
+     "pos": "40.5",
+     "sot": "1",
+     "sh": "5"
+    },
+    "a": {
+     "foul": "3",
+     "cor": "1",
+     "pos": "59.5",
+     "sot": "0",
+     "sh": "2"
+    }
+   }
   },
   {
    "id": "401874975",
@@ -836,5 +853,5 @@
    "country": "Italy"
   }
  ],
- "updatedAt": "2026-12-04T06:22:02.105Z"
+ "updatedAt": "2026-12-04T19:58:14.177Z"
 }
