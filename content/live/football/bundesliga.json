@@ -857,7 +857,20 @@
    "venue": "URSAPHARM-Arena an der Kaiserlinde",
    "city": "Spiesen-Elversberg",
    "country": "Germany"
+  },
+  {
+   "id": "401884704",
+   "date": "2026-12-11T19:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Hamburg SV",
+   "away": "Schalke 04",
+   "hs": "0",
+   "as": "0",
+   "venue": "Volksparkstadion",
+   "city": "Hamburg Norderstedt",
+   "country": "Germany"
   }
  ],
- "updatedAt": "2026-12-03T20:22:16.998Z"
+ "updatedAt": "2026-12-04T06:22:02.177Z"
 }

@@ -88,6 +88,18 @@
   },
   {
    "rank": 8,
+   "team": "Tottenham Hotspur",
+   "p": 13,
+   "w": 5,
+   "d": 4,
+   "l": 4,
+   "gf": 15,
+   "ga": 12,
+   "gd": 3,
+   "pts": 19
+  },
+  {
+   "rank": 9,
    "team": "Chelsea",
    "p": 13,
    "w": 6,
@@ -99,7 +111,7 @@
    "pts": 19
   },
   {
-   "rank": 9,
+   "rank": 10,
    "team": "Newcastle United",
    "p": 13,
    "w": 5,
@@ -111,7 +123,7 @@
    "pts": 19
   },
   {
-   "rank": 10,
+   "rank": 11,
    "team": "Hull City",
    "p": 13,
    "w": 4,
@@ -119,18 +131,6 @@
    "l": 3,
    "gf": 17,
    "ga": 14,
-   "gd": 3,
-   "pts": 18
-  },
-  {
-   "rank": 11,
-   "team": "Tottenham Hotspur",
-   "p": 12,
-   "w": 5,
-   "d": 3,
-   "l": 4,
-   "gf": 14,
-   "ga": 11,
    "gd": 3,
    "pts": 18
   },
@@ -184,6 +184,18 @@
   },
   {
    "rank": 16,
+   "team": "Fulham",
+   "p": 13,
+   "w": 2,
+   "d": 6,
+   "l": 5,
+   "gf": 13,
+   "ga": 16,
+   "gd": -3,
+   "pts": 12
+  },
+  {
+   "rank": 17,
    "team": "Ipswich Town",
    "p": 13,
    "w": 3,
@@ -193,18 +205,6 @@
    "ga": 26,
    "gd": -9,
    "pts": 12
-  },
-  {
-   "rank": 17,
-   "team": "Fulham",
-   "p": 12,
-   "w": 2,
-   "d": 5,
-   "l": 5,
-   "gf": 12,
-   "ga": 15,
-   "gd": -3,
-   "pts": 11
   },
   {
    "rank": 18,
@@ -1161,17 +1161,15 @@
      "sh": "13"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401878749",
    "date": "2026-12-03T20:00Z",
-   "status": "in",
-   "detail": "22'",
+   "status": "post",
+   "detail": "FT",
    "home": "Tottenham Hotspur",
    "away": "Fulham",
-   "hs": "0",
+   "hs": "1",
    "as": "1",
    "venue": "Tottenham Hotspur Stadium",
    "city": "London",
@@ -1182,25 +1180,33 @@
      "side": "a",
      "type": "goal",
      "player": "Rodrigo Muniz"
+    },
+    {
+     "min": "60'",
+     "side": "h",
+     "type": "goal",
+     "player": "Lucas Bergvall"
     }
    ],
    "stats": {
     "h": {
-     "foul": "5",
-     "cor": "0",
-     "pos": "58.5",
-     "sot": "0",
-     "sh": "1"
+     "foul": "15",
+     "cor": "5",
+     "pos": "56.6",
+     "sot": "1",
+     "sh": "12"
     },
     "a": {
-     "foul": "1",
-     "cor": "0",
-     "pos": "41.5",
-     "sot": "1",
-     "sh": "2"
+     "foul": "8",
+     "cor": "1",
+     "pos": "43.4",
+     "sot": "4",
+     "sh": "9"
     }
    }
-  },
+  }
+ ],
+ "fixtures": [
   {
    "id": "401879213",
    "date": "2026-12-05T12:30Z",
@@ -1332,5 +1338,5 @@
    "country": "England"
   }
  ],
- "updatedAt": "2026-12-03T20:22:16.559Z"
+ "updatedAt": "2026-12-04T06:22:01.944Z"
 }

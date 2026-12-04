@@ -821,7 +821,20 @@
    "venue": "Stadio Artemio Franchi",
    "city": "Firenze",
    "country": "Italy"
+  },
+  {
+   "id": "401874775",
+   "date": "2026-12-11T19:45Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Udinese",
+   "away": "Frosinone",
+   "hs": "0",
+   "as": "0",
+   "venue": "Stadio Friuli",
+   "city": "Udine",
+   "country": "Italy"
   }
  ],
- "updatedAt": "2026-12-03T20:22:16.843Z"
+ "updatedAt": "2026-12-04T06:22:02.105Z"
 }
