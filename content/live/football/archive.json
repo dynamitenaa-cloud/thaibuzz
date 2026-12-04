@@ -2074,6 +2074,44 @@
       }
     }
   },
+  "401874984": {
+    "id": "401874984",
+    "date": "2026-12-04T19:45Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Bologna",
+    "away": "AS Roma",
+    "hs": "1",
+    "as": "0",
+    "venue": "Renato Dall'Ara",
+    "city": "Bologna",
+    "country": "Italy",
+    "events": [
+      {
+        "min": "44'",
+        "side": "h",
+        "type": "goal",
+        "player": "Tommaso Pobega"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "14",
+        "cor": "3",
+        "pos": "34.6",
+        "sot": "7",
+        "sh": "13"
+      },
+      "a": {
+        "foul": "19",
+        "cor": "10",
+        "pos": "65.4",
+        "sot": "4",
+        "sh": "21"
+      }
+    },
+    "league": "serie-a"
+  },
   "401874988": {
     "id": "401874988",
     "date": "2026-10-28T19:45Z",
@@ -6147,6 +6185,68 @@
     },
     "league": "laliga"
   },
+  "401882786": {
+    "id": "401882786",
+    "date": "2026-12-04T20:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Alavés",
+    "away": "Espanyol",
+    "hs": "2",
+    "as": "2",
+    "venue": "Mendizorrotza",
+    "city": "Vitoria-Gasteiz",
+    "country": "Spain",
+    "events": [
+      {
+        "min": "11'",
+        "side": "h",
+        "type": "pen",
+        "player": "Lucas Boyé"
+      },
+      {
+        "min": "43'",
+        "side": "a",
+        "type": "goal",
+        "player": "Clemens Riedel"
+      },
+      {
+        "min": "76'",
+        "side": "a",
+        "type": "goal",
+        "player": "Roberto Fernández"
+      },
+      {
+        "min": "90'+3'",
+        "side": "a",
+        "type": "red",
+        "player": "Omar El Hilali"
+      },
+      {
+        "min": "90'+4'",
+        "side": "h",
+        "type": "pen",
+        "player": "Toni Martínez"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "15",
+        "cor": "9",
+        "pos": "44",
+        "sot": "5",
+        "sh": "19"
+      },
+      "a": {
+        "foul": "12",
+        "cor": "7",
+        "pos": "56",
+        "sot": "4",
+        "sh": "15"
+      }
+    },
+    "league": "laliga"
+  },
   "401882787": {
     "id": "401882787",
     "date": "2026-11-29T13:00Z",
@@ -8611,6 +8711,44 @@
         "sh": "7"
       }
     }
+  },
+  "401884718": {
+    "id": "401884718",
+    "date": "2026-12-04T19:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Bayern Munich",
+    "away": "SC Paderborn 07",
+    "hs": "1",
+    "as": "0",
+    "venue": "Allianz Arena",
+    "city": "München",
+    "country": "Germany",
+    "events": [
+      {
+        "min": "11'",
+        "side": "h",
+        "type": "goal",
+        "player": "Michael Olise"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "6",
+        "cor": "7",
+        "pos": "59.1",
+        "sot": "8",
+        "sh": "23"
+      },
+      "a": {
+        "foul": "7",
+        "cor": "4",
+        "pos": "40.9",
+        "sot": "6",
+        "sh": "18"
+      }
+    },
+    "league": "bundesliga"
   },
   "401884719": {
     "id": "401884719",

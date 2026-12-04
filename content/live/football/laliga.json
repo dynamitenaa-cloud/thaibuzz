@@ -76,6 +76,18 @@
   },
   {
    "rank": 7,
+   "team": "Alavés",
+   "p": 15,
+   "w": 5,
+   "d": 5,
+   "l": 5,
+   "gf": 22,
+   "ga": 21,
+   "gd": 1,
+   "pts": 20
+  },
+  {
+   "rank": 8,
    "team": "Racing Santander",
    "p": 14,
    "w": 6,
@@ -87,7 +99,7 @@
    "pts": 20
   },
   {
-   "rank": 8,
+   "rank": 9,
    "team": "Athletic Club",
    "p": 13,
    "w": 5,
@@ -96,18 +108,6 @@
    "gf": 19,
    "ga": 15,
    "gd": 4,
-   "pts": 19
-  },
-  {
-   "rank": 9,
-   "team": "Alavés",
-   "p": 14,
-   "w": 5,
-   "d": 4,
-   "l": 5,
-   "gf": 20,
-   "ga": 19,
-   "gd": 1,
    "pts": 19
   },
   {
@@ -125,14 +125,14 @@
   {
    "rank": 11,
    "team": "Espanyol",
-   "p": 14,
+   "p": 15,
    "w": 4,
-   "d": 4,
+   "d": 5,
    "l": 6,
-   "gf": 14,
-   "ga": 14,
+   "gf": 16,
+   "ga": 16,
    "gd": 0,
-   "pts": 16
+   "pts": 17
   },
   {
    "rank": 12,
@@ -884,22 +884,70 @@
      "sh": "10"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401882786",
    "date": "2026-12-04T20:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Alavés",
    "away": "Espanyol",
-   "hs": "0",
-   "as": "0",
+   "hs": "2",
+   "as": "2",
    "venue": "Mendizorrotza",
    "city": "Vitoria-Gasteiz",
-   "country": "Spain"
-  },
+   "country": "Spain",
+   "events": [
+    {
+     "min": "11'",
+     "side": "h",
+     "type": "pen",
+     "player": "Lucas Boyé"
+    },
+    {
+     "min": "43'",
+     "side": "a",
+     "type": "goal",
+     "player": "Clemens Riedel"
+    },
+    {
+     "min": "76'",
+     "side": "a",
+     "type": "goal",
+     "player": "Roberto Fernández"
+    },
+    {
+     "min": "90'+3'",
+     "side": "a",
+     "type": "red",
+     "player": "Omar El Hilali"
+    },
+    {
+     "min": "90'+4'",
+     "side": "h",
+     "type": "pen",
+     "player": "Toni Martínez"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "15",
+     "cor": "9",
+     "pos": "44",
+     "sot": "5",
+     "sh": "19"
+    },
+    "a": {
+     "foul": "12",
+     "cor": "7",
+     "pos": "56",
+     "sot": "4",
+     "sh": "15"
+    }
+   }
+  }
+ ],
+ "fixtures": [
   {
    "id": "401882780",
    "date": "2026-12-05T13:00Z",
@@ -1044,5 +1092,5 @@
    "country": "Spain"
   }
  ],
- "updatedAt": "2026-12-04T06:22:02.043Z"
+ "updatedAt": "2026-12-04T23:49:35.102Z"
 }

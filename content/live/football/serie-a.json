@@ -17,13 +17,13 @@
   {
    "rank": 2,
    "team": "AS Roma",
-   "p": 13,
+   "p": 14,
    "w": 10,
    "d": 3,
-   "l": 0,
+   "l": 1,
    "gf": 40,
-   "ga": 11,
-   "gd": 29,
+   "ga": 12,
+   "gd": 28,
    "pts": 33
   },
   {
@@ -76,6 +76,18 @@
   },
   {
    "rank": 7,
+   "team": "Bologna",
+   "p": 14,
+   "w": 6,
+   "d": 4,
+   "l": 4,
+   "gf": 18,
+   "ga": 15,
+   "gd": 3,
+   "pts": 22
+  },
+  {
+   "rank": 8,
    "team": "Juventus",
    "p": 13,
    "w": 6,
@@ -87,7 +99,7 @@
    "pts": 21
   },
   {
-   "rank": 8,
+   "rank": 9,
    "team": "Napoli",
    "p": 13,
    "w": 5,
@@ -96,18 +108,6 @@
    "gf": 19,
    "ga": 14,
    "gd": 5,
-   "pts": 19
-  },
-  {
-   "rank": 9,
-   "team": "Bologna",
-   "p": 13,
-   "w": 5,
-   "d": 4,
-   "l": 4,
-   "gf": 17,
-   "ga": 15,
-   "gd": 2,
    "pts": 19
   },
   {
@@ -689,39 +689,46 @@
      "sh": "14"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401874984",
    "date": "2026-12-04T19:45Z",
-   "status": "in",
-   "detail": "12'",
+   "status": "post",
+   "detail": "FT",
    "home": "Bologna",
    "away": "AS Roma",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
    "venue": "Renato Dall'Ara",
    "city": "Bologna",
    "country": "Italy",
-   "events": [],
+   "events": [
+    {
+     "min": "44'",
+     "side": "h",
+     "type": "goal",
+     "player": "Tommaso Pobega"
+    }
+   ],
    "stats": {
     "h": {
-     "foul": "2",
-     "cor": "1",
-     "pos": "40.5",
-     "sot": "1",
-     "sh": "5"
+     "foul": "14",
+     "cor": "3",
+     "pos": "34.6",
+     "sot": "7",
+     "sh": "13"
     },
     "a": {
-     "foul": "3",
-     "cor": "1",
-     "pos": "59.5",
-     "sot": "0",
-     "sh": "2"
+     "foul": "19",
+     "cor": "10",
+     "pos": "65.4",
+     "sot": "4",
+     "sh": "21"
     }
    }
-  },
+  }
+ ],
+ "fixtures": [
   {
    "id": "401874975",
    "date": "2026-12-05T14:00Z",
@@ -853,5 +860,5 @@
    "country": "Italy"
   }
  ],
- "updatedAt": "2026-12-04T19:58:14.177Z"
+ "updatedAt": "2026-12-04T23:49:35.353Z"
 }

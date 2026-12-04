@@ -4,6 +4,18 @@
  "table": [
   {
    "rank": 1,
+   "team": "Bayern Munich",
+   "p": 12,
+   "w": 7,
+   "d": 5,
+   "l": 0,
+   "gf": 31,
+   "ga": 10,
+   "gd": 21,
+   "pts": 26
+  },
+  {
+   "rank": 2,
    "team": "Borussia Dortmund",
    "p": 11,
    "w": 7,
@@ -13,18 +25,6 @@
    "ga": 9,
    "gd": 9,
    "pts": 24
-  },
-  {
-   "rank": 2,
-   "team": "Bayern Munich",
-   "p": 11,
-   "w": 6,
-   "d": 5,
-   "l": 0,
-   "gf": 30,
-   "ga": 10,
-   "gd": 20,
-   "pts": 23
   },
   {
    "rank": 3,
@@ -125,13 +125,13 @@
   {
    "rank": 11,
    "team": "SC Paderborn 07",
-   "p": 11,
+   "p": 12,
    "w": 3,
    "d": 4,
-   "l": 4,
+   "l": 5,
    "gf": 16,
-   "ga": 16,
-   "gd": 0,
+   "ga": 17,
+   "gd": -1,
    "pts": 13
   },
   {
@@ -738,14 +738,12 @@
      "sh": "25"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401884718",
    "date": "2026-12-04T19:30Z",
-   "status": "in",
-   "detail": "28'",
+   "status": "post",
+   "detail": "FT",
    "home": "Bayern Munich",
    "away": "SC Paderborn 07",
    "hs": "1",
@@ -763,21 +761,23 @@
    ],
    "stats": {
     "h": {
-     "foul": "1",
-     "cor": "1",
-     "pos": "62.3",
-     "sot": "2",
-     "sh": "5"
+     "foul": "6",
+     "cor": "7",
+     "pos": "59.1",
+     "sot": "8",
+     "sh": "23"
     },
     "a": {
-     "foul": "4",
-     "cor": "0",
-     "pos": "37.7",
-     "sot": "0",
-     "sh": "3"
+     "foul": "7",
+     "cor": "4",
+     "pos": "40.9",
+     "sot": "6",
+     "sh": "18"
     }
    }
-  },
+  }
+ ],
+ "fixtures": [
   {
    "id": "401884712",
    "date": "2026-12-05T14:30Z",
@@ -896,5 +896,5 @@
    "country": "Germany"
   }
  ],
- "updatedAt": "2026-12-04T19:58:14.298Z"
+ "updatedAt": "2026-12-04T23:49:35.543Z"
 }
