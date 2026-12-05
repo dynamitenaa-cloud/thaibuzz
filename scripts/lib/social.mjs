@@ -71,7 +71,8 @@ export function caption(p, kind, url = '') {
     case 'reel':
       return `${first}\n\n${q}\n\n${closer} ${url}\n\n${tagsOf(p, 4)} ${extraTags}`;
     case 'instagram':
-      return `${first}\n\n${second}\n\n${q}\n\n🔗 อ่านฉบับเต็มที่ลิงก์ในโปรไฟล์ (${url.replace(/^https?:\/\//, '').replace(/\/post\/.*$/, '')})\n\n${tagsOf(p, 5)} ${extraTags} #ไทยบัซ`;
+      // 실험(2026-12-05~): 인스타만 질문을 첫 줄로 (페북은 비교군으로 그대로). 기록: 사무실/공용/홍보/실험기록_media.md
+      return `${q}\n\n${first}\n\n${second}\n\n🔗 อ่านฉบับเต็มที่ลิงก์ในโปรไฟล์ (${url.replace(/^https?:\/\//, '').replace(/\/post\/.*$/, '')})\n\n${tagsOf(p, 5)} ${extraTags} #ไทยบัซ`;
     case 'x': {
       // X: 280자 제한 (링크는 23자로 계산). 훅/제목 → 질문 → 링크 → 태그 3~4개. 넘치면 제목부터 줄임
       const tags = `${tagsOf(p, 3)} ${isK ? '#kpop #ThaiBuzz' : '#ThaiBuzz'}`;
