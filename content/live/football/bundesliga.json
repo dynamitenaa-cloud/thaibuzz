@@ -715,29 +715,42 @@
    "id": "401884712",
    "date": "2026-12-05T14:30Z",
    "status": "in",
-   "detail": "12'",
+   "detail": "43'",
    "home": "1. FC Union Berlin",
    "away": "Hamburg SV",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "1",
    "venue": "Stadion An der Alten Försterei",
    "city": "Berlin",
    "country": "Germany",
-   "events": [],
+   "events": [
+    {
+     "min": "17'",
+     "side": "a",
+     "type": "pen",
+     "player": "Fabio Vieira"
+    },
+    {
+     "min": "20'",
+     "side": "h",
+     "type": "goal",
+     "player": "Andrej Ilić"
+    }
+   ],
    "stats": {
     "h": {
-     "foul": "0",
+     "foul": "5",
      "cor": "0",
-     "pos": "43.4",
-     "sot": "0",
-     "sh": "1"
+     "pos": "43.9",
+     "sot": "2",
+     "sh": "8"
     },
     "a": {
-     "foul": "2",
-     "cor": "0",
-     "pos": "56.6",
-     "sot": "0",
-     "sh": "0"
+     "foul": "5",
+     "cor": "2",
+     "pos": "56.1",
+     "sot": "2",
+     "sh": "4"
     }
    }
   },
@@ -745,7 +758,7 @@
    "id": "401884716",
    "date": "2026-12-05T14:30Z",
    "status": "in",
-   "detail": "12'",
+   "detail": "43'",
    "home": "Bayer Leverkusen",
    "away": "Borussia Mönchengladbach",
    "hs": "0",
@@ -763,18 +776,18 @@
    ],
    "stats": {
     "h": {
-     "foul": "1",
-     "cor": "1",
-     "pos": "66",
-     "sot": "0",
-     "sh": "1"
+     "foul": "6",
+     "cor": "7",
+     "pos": "68.8",
+     "sot": "2",
+     "sh": "8"
     },
     "a": {
-     "foul": "3",
-     "cor": "1",
-     "pos": "34",
-     "sot": "1",
-     "sh": "1"
+     "foul": "6",
+     "cor": "2",
+     "pos": "31.2",
+     "sot": "3",
+     "sh": "6"
     }
    }
   },
@@ -782,7 +795,7 @@
    "id": "401884713",
    "date": "2026-12-05T14:30Z",
    "status": "in",
-   "detail": "12'",
+   "detail": "43'",
    "home": "FC Augsburg",
    "away": "FC Cologne",
    "hs": "0",
@@ -793,18 +806,18 @@
    "events": [],
    "stats": {
     "h": {
-     "foul": "0",
-     "cor": "1",
-     "pos": "36.8",
-     "sot": "0",
-     "sh": "0"
+     "foul": "3",
+     "cor": "3",
+     "pos": "40.3",
+     "sot": "2",
+     "sh": "5"
     },
     "a": {
-     "foul": "1",
-     "cor": "1",
-     "pos": "63.2",
-     "sot": "1",
-     "sh": "3"
+     "foul": "4",
+     "cor": "2",
+     "pos": "59.7",
+     "sot": "2",
+     "sh": "6"
     }
    }
   },
@@ -812,7 +825,7 @@
    "id": "401884717",
    "date": "2026-12-05T14:30Z",
    "status": "in",
-   "detail": "12'",
+   "detail": "43'",
    "home": "RB Leipzig",
    "away": "Mainz",
    "hs": "1",
@@ -836,18 +849,18 @@
    ],
    "stats": {
     "h": {
-     "foul": "0",
-     "cor": "0",
-     "pos": "67.8",
+     "foul": "2",
+     "cor": "2",
+     "pos": "62.6",
      "sot": "2",
-     "sh": "5"
+     "sh": "10"
     },
     "a": {
-     "foul": "0",
-     "cor": "0",
-     "pos": "32.2",
-     "sot": "1",
-     "sh": "1"
+     "foul": "5",
+     "cor": "2",
+     "pos": "37.4",
+     "sot": "3",
+     "sh": "6"
     }
    }
   },
@@ -855,29 +868,42 @@
    "id": "401884715",
    "date": "2026-12-05T14:30Z",
    "status": "in",
-   "detail": "11'",
+   "detail": "42'",
    "home": "SC Freiburg",
    "away": "TSG Hoffenheim",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "1",
    "venue": "Europa-Park Stadion",
    "city": "Freiburg im Breisgau",
    "country": "Germany",
-   "events": [],
+   "events": [
+    {
+     "min": "26'",
+     "side": "h",
+     "type": "goal",
+     "player": "Vincenzo Grifo"
+    },
+    {
+     "min": "37'",
+     "side": "a",
+     "type": "goal",
+     "player": "Adam Daghim"
+    }
+   ],
    "stats": {
     "h": {
-     "foul": "0",
-     "cor": "1",
-     "pos": "67.3",
-     "sot": "1",
-     "sh": "1"
+     "foul": "2",
+     "cor": "2",
+     "pos": "58.6",
+     "sot": "5",
+     "sh": "7"
     },
     "a": {
-     "foul": "1",
-     "cor": "0",
-     "pos": "32.7",
-     "sot": "0",
-     "sh": "1"
+     "foul": "3",
+     "cor": "1",
+     "pos": "41.4",
+     "sot": "1",
+     "sh": "6"
     }
    }
   },
@@ -999,5 +1025,5 @@
    "country": "Germany"
   }
  ],
- "updatedAt": "2026-12-05T14:42:10.500Z"
+ "updatedAt": "2026-12-05T15:13:26.605Z"
 }

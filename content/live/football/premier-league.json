@@ -1204,54 +1204,129 @@
   {
    "id": "401879216",
    "date": "2026-12-05T15:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "13'",
    "home": "AFC Bournemouth",
    "away": "Hull City",
    "hs": "0",
    "as": "0",
    "venue": "Vitality Stadium",
    "city": "Bournemouth",
-   "country": "England"
+   "country": "England",
+   "events": [],
+   "stats": {
+    "h": {
+     "foul": "2",
+     "cor": "1",
+     "pos": "80.3",
+     "sot": "0",
+     "sh": "1"
+    },
+    "a": {
+     "foul": "2",
+     "cor": "0",
+     "pos": "19.7",
+     "sot": "0",
+     "sh": "0"
+    }
+   }
   },
   {
    "id": "401879215",
    "date": "2026-12-05T15:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "13'",
    "home": "Aston Villa",
    "away": "Crystal Palace",
    "hs": "0",
    "as": "0",
    "venue": "Villa Park",
    "city": "Birmingham",
-   "country": "England"
+   "country": "England",
+   "events": [],
+   "stats": {
+    "h": {
+     "foul": "2",
+     "cor": "0",
+     "pos": "41",
+     "sot": "0",
+     "sh": "0"
+    },
+    "a": {
+     "foul": "1",
+     "cor": "0",
+     "pos": "59",
+     "sot": "0",
+     "sh": "0"
+    }
+   }
   },
   {
    "id": "401879211",
    "date": "2026-12-05T15:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "13'",
    "home": "Leeds United",
    "away": "Ipswich Town",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
    "venue": "Elland Road",
    "city": "Leeds",
-   "country": "England"
+   "country": "England",
+   "events": [
+    {
+     "min": "4'",
+     "side": "h",
+     "type": "goal",
+     "player": "Dominic Calvert-Lewin"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "0",
+     "cor": "1",
+     "pos": "76.6",
+     "sot": "1",
+     "sh": "2"
+    },
+    "a": {
+     "foul": "3",
+     "cor": "0",
+     "pos": "23.4",
+     "sot": "0",
+     "sh": "0"
+    }
+   }
   },
   {
    "id": "401879210",
    "date": "2026-12-05T15:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "Delay",
    "home": "Manchester United",
    "away": "Coventry City",
    "hs": "0",
    "as": "0",
    "venue": "Old Trafford",
    "city": "Manchester",
-   "country": "England"
+   "country": "England",
+   "events": [],
+   "stats": {
+    "h": {
+     "foul": "0",
+     "cor": "0",
+     "pos": "0",
+     "sot": "0",
+     "sh": "0"
+    },
+    "a": {
+     "foul": "0",
+     "cor": "0",
+     "pos": "0",
+     "sot": "0",
+     "sh": "0"
+    }
+   }
   },
   {
    "id": "401878747",
@@ -1371,5 +1446,5 @@
    "country": "England"
   }
  ],
- "updatedAt": "2026-12-05T14:42:09.095Z"
+ "updatedAt": "2026-12-05T15:13:25.933Z"
 }
