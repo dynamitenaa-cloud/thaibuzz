@@ -245,67 +245,6 @@
  ],
  "results": [
   {
-   "id": "401879225",
-   "date": "2026-11-27T20:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Nottingham Forest",
-   "away": "Chelsea",
-   "hs": "3",
-   "as": "2",
-   "venue": "The City Ground",
-   "city": "Nottingham",
-   "country": "England",
-   "events": [
-    {
-     "min": "5'",
-     "side": "h",
-     "type": "goal",
-     "player": "Igor Jesus"
-    },
-    {
-     "min": "51'",
-     "side": "h",
-     "type": "pen",
-     "player": "Morgan Gibbs-White"
-    },
-    {
-     "min": "54'",
-     "side": "a",
-     "type": "goal",
-     "player": "Emmanuel Emegha"
-    },
-    {
-     "min": "72'",
-     "side": "h",
-     "type": "goal",
-     "player": "Morgan Gibbs-White"
-    },
-    {
-     "min": "89'",
-     "side": "a",
-     "type": "goal",
-     "player": "Emmanuel Emegha"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "15",
-     "cor": "1",
-     "pos": "35.2",
-     "sot": "7",
-     "sh": "10"
-    },
-    "a": {
-     "foul": "11",
-     "cor": "2",
-     "pos": "64.8",
-     "sot": "3",
-     "sh": "9"
-    }
-   }
-  },
-  {
    "id": "401879227",
    "date": "2026-11-28T15:00Z",
    "status": "post",
@@ -1336,7 +1275,59 @@
    "venue": "Tottenham Hotspur Stadium",
    "city": "London",
    "country": "England"
+  },
+  {
+   "id": "401879206",
+   "date": "2026-12-12T15:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Fulham",
+   "away": "Brentford",
+   "hs": "0",
+   "as": "0",
+   "venue": "Craven Cottage",
+   "city": "London",
+   "country": "England"
+  },
+  {
+   "id": "401878744",
+   "date": "2026-12-12T15:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Ipswich Town",
+   "away": "Newcastle United",
+   "hs": "0",
+   "as": "0",
+   "venue": "Portman Road",
+   "city": "Ipswich",
+   "country": "England"
+  },
+  {
+   "id": "401878743",
+   "date": "2026-12-12T15:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Liverpool",
+   "away": "Leeds United",
+   "hs": "0",
+   "as": "0",
+   "venue": "Anfield",
+   "city": "Liverpool",
+   "country": "England"
+  },
+  {
+   "id": "401878742",
+   "date": "2026-12-12T17:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Manchester City",
+   "away": "Chelsea",
+   "hs": "0",
+   "as": "0",
+   "venue": "Etihad Stadium",
+   "city": "Manchester",
+   "country": "England"
   }
  ],
- "updatedAt": "2026-12-04T06:22:01.944Z"
+ "updatedAt": "2026-12-05T04:45:03.726Z"
 }

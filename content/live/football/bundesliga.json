@@ -221,73 +221,6 @@
  ],
  "results": [
   {
-   "id": "401884720",
-   "date": "2026-11-27T19:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Werder Bremen",
-   "away": "Borussia Mönchengladbach",
-   "hs": "3",
-   "as": "3",
-   "venue": "Weserstadion",
-   "city": "Bremen",
-   "country": "Germany",
-   "events": [
-    {
-     "min": "27'",
-     "side": "a",
-     "type": "pen",
-     "player": "Kevin Diks"
-    },
-    {
-     "min": "38'",
-     "side": "h",
-     "type": "goal",
-     "player": "Eren Dinkci"
-    },
-    {
-     "min": "46'",
-     "side": "a",
-     "type": "goal",
-     "player": "Franck Honorat"
-    },
-    {
-     "min": "78'",
-     "side": "a",
-     "type": "goal",
-     "player": "Franck Honorat"
-    },
-    {
-     "min": "85'",
-     "side": "h",
-     "type": "goal",
-     "player": "Eren Dinkci"
-    },
-    {
-     "min": "90'+2'",
-     "side": "h",
-     "type": "goal",
-     "player": "Niclas Füllkrug"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "10",
-     "cor": "7",
-     "pos": "59.1",
-     "sot": "8",
-     "sh": "20"
-    },
-    "a": {
-     "foul": "11",
-     "cor": "4",
-     "pos": "40.9",
-     "sot": "6",
-     "sh": "20"
-    }
-   }
-  },
-  {
    "id": "401884721",
    "date": "2026-11-28T14:30Z",
    "status": "post",
@@ -894,7 +827,72 @@
    "venue": "Volksparkstadion",
    "city": "Hamburg Norderstedt",
    "country": "Germany"
+  },
+  {
+   "id": "401884709",
+   "date": "2026-12-12T14:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Borussia Dortmund",
+   "away": "FC Augsburg",
+   "hs": "0",
+   "as": "0",
+   "venue": "Signal Iduna Park",
+   "city": "Aue",
+   "country": "Germany"
+  },
+  {
+   "id": "401884703",
+   "date": "2026-12-12T14:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "FC Cologne",
+   "away": "RB Leipzig",
+   "hs": "0",
+   "as": "0",
+   "venue": "RheinEnergieStadion",
+   "city": "Cologne",
+   "country": "Germany"
+  },
+  {
+   "id": "401884701",
+   "date": "2026-12-12T14:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "SC Paderborn 07",
+   "away": "SV Elversberg",
+   "hs": "0",
+   "as": "0",
+   "venue": "Home Deluxe Arena",
+   "city": "Paderborn",
+   "country": "Germany"
+  },
+  {
+   "id": "401884708",
+   "date": "2026-12-12T14:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "VfB Stuttgart",
+   "away": "1. FC Union Berlin",
+   "hs": "0",
+   "as": "0",
+   "venue": "MHPArena",
+   "city": "Stuttgart",
+   "country": "Germany"
+  },
+  {
+   "id": "401884705",
+   "date": "2026-12-12T17:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Borussia Mönchengladbach",
+   "away": "Eintracht Frankfurt",
+   "hs": "0",
+   "as": "0",
+   "venue": "BORUSSIA-PARK",
+   "city": "Mönchengladbach",
+   "country": "Germany"
   }
  ],
- "updatedAt": "2026-12-04T23:49:35.543Z"
+ "updatedAt": "2026-12-05T04:45:04.437Z"
 }

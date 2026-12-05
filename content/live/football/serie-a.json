@@ -245,36 +245,6 @@
  ],
  "results": [
   {
-   "id": "401875004",
-   "date": "2026-11-27T19:45Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Venezia",
-   "away": "Bologna",
-   "hs": "0",
-   "as": "0",
-   "venue": "Stadio Pier Luigi Penzo",
-   "city": "Venezia",
-   "country": "Italy",
-   "events": [],
-   "stats": {
-    "h": {
-     "foul": "11",
-     "cor": "3",
-     "pos": "49.9",
-     "sot": "5",
-     "sh": "14"
-    },
-    "a": {
-     "foul": "11",
-     "cor": "6",
-     "pos": "50.1",
-     "sot": "6",
-     "sh": "13"
-    }
-   }
-  },
-  {
    "id": "401875081",
    "date": "2026-11-28T14:00Z",
    "status": "post",
@@ -858,7 +828,46 @@
    "venue": "Stadio Friuli",
    "city": "Udine",
    "country": "Italy"
+  },
+  {
+   "id": "401874820",
+   "date": "2026-12-12T14:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Cagliari",
+   "away": "Venezia",
+   "hs": "0",
+   "as": "0",
+   "venue": "Unipol Domus",
+   "city": "Cagliari",
+   "country": "Italy"
+  },
+  {
+   "id": "401874982",
+   "date": "2026-12-12T17:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Lecce",
+   "away": "Sassuolo",
+   "hs": "0",
+   "as": "0",
+   "venue": "Via Del Mare",
+   "city": "Lecce",
+   "country": "Italy"
+  },
+  {
+   "id": "401874821",
+   "date": "2026-12-12T19:45Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Como",
+   "away": "Bologna",
+   "hs": "0",
+   "as": "0",
+   "venue": "Giuseppe Sinigaglia",
+   "city": "Como",
+   "country": "Italy"
   }
  ],
- "updatedAt": "2026-12-04T23:49:35.353Z"
+ "updatedAt": "2026-12-05T04:45:04.230Z"
 }
