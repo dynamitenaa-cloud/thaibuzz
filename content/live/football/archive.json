@@ -1758,6 +1758,50 @@
       }
     }
   },
+  "401874975": {
+    "id": "401874975",
+    "date": "2026-12-05T14:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Monza",
+    "away": "Como",
+    "hs": "2",
+    "as": "0",
+    "venue": "U-Power Stadium",
+    "city": "Monza",
+    "country": "Italy",
+    "events": [
+      {
+        "min": "29'",
+        "side": "h",
+        "type": "goal",
+        "player": "Gustavo Varela"
+      },
+      {
+        "min": "56'",
+        "side": "h",
+        "type": "goal",
+        "player": "Ricardo Mangas"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "13",
+        "cor": "1",
+        "pos": "32.7",
+        "sot": "4",
+        "sh": "11"
+      },
+      "a": {
+        "foul": "9",
+        "cor": "5",
+        "pos": "67.3",
+        "sot": "3",
+        "sh": "14"
+      }
+    },
+    "league": "serie-a"
+  },
   "401874976": {
     "id": "401874976",
     "date": "2026-10-29T17:30Z",
@@ -4098,6 +4142,56 @@
       }
     }
   },
+  "401879211": {
+    "id": "401879211",
+    "date": "2026-12-05T15:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Leeds United",
+    "away": "Ipswich Town",
+    "hs": "2",
+    "as": "1",
+    "venue": "Elland Road",
+    "city": "Leeds",
+    "country": "England",
+    "events": [
+      {
+        "min": "4'",
+        "side": "h",
+        "type": "goal",
+        "player": "Dominic Calvert-Lewin"
+      },
+      {
+        "min": "68'",
+        "side": "a",
+        "type": "goal",
+        "player": "Florentino"
+      },
+      {
+        "min": "90'+1'",
+        "side": "h",
+        "type": "goal",
+        "player": "Dominic Calvert-Lewin"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "14",
+        "cor": "3",
+        "pos": "57.8",
+        "sot": "3",
+        "sh": "10"
+      },
+      "a": {
+        "foul": "12",
+        "cor": "2",
+        "pos": "42.2",
+        "sot": "1",
+        "sh": "6"
+      }
+    },
+    "league": "premier-league"
+  },
   "401879213": {
     "id": "401879213",
     "date": "2026-12-05T12:30Z",
@@ -4150,6 +4244,118 @@
         "pos": "46.1",
         "sot": "2",
         "sh": "9"
+      }
+    },
+    "league": "premier-league"
+  },
+  "401879215": {
+    "id": "401879215",
+    "date": "2026-12-05T15:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Aston Villa",
+    "away": "Crystal Palace",
+    "hs": "3",
+    "as": "3",
+    "venue": "Villa Park",
+    "city": "Birmingham",
+    "country": "England",
+    "events": [
+      {
+        "min": "13'",
+        "side": "a",
+        "type": "goal",
+        "player": "Jean-Philippe Mateta"
+      },
+      {
+        "min": "35'",
+        "side": "a",
+        "type": "goal",
+        "player": "Yéremy Pino"
+      },
+      {
+        "min": "42'",
+        "side": "a",
+        "type": "goal",
+        "player": "Jean-Philippe Mateta"
+      },
+      {
+        "min": "79'",
+        "side": "h",
+        "type": "goal",
+        "player": "Alysson"
+      },
+      {
+        "min": "84'",
+        "side": "h",
+        "type": "goal",
+        "player": "Brian Madjo"
+      },
+      {
+        "min": "90'+5'",
+        "side": "h",
+        "type": "goal",
+        "player": "Ibrahim Mbaye"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "9",
+        "cor": "12",
+        "pos": "67.7",
+        "sot": "7",
+        "sh": "22"
+      },
+      "a": {
+        "foul": "12",
+        "cor": "0",
+        "pos": "32.3",
+        "sot": "4",
+        "sh": "5"
+      }
+    },
+    "league": "premier-league"
+  },
+  "401879216": {
+    "id": "401879216",
+    "date": "2026-12-05T15:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "AFC Bournemouth",
+    "away": "Hull City",
+    "hs": "0",
+    "as": "2",
+    "venue": "Vitality Stadium",
+    "city": "Bournemouth",
+    "country": "England",
+    "events": [
+      {
+        "min": "29'",
+        "side": "a",
+        "type": "goal",
+        "player": "Lucas Gourna-Douath"
+      },
+      {
+        "min": "67'",
+        "side": "a",
+        "type": "goal",
+        "player": "Mohamed Belloumi"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "10",
+        "cor": "13",
+        "pos": "72.8",
+        "sot": "8",
+        "sh": "24"
+      },
+      "a": {
+        "foul": "8",
+        "cor": "2",
+        "pos": "27.2",
+        "sot": "4",
+        "sh": "6"
       }
     },
     "league": "premier-league"
@@ -8817,6 +9023,256 @@
         "sh": "7"
       }
     }
+  },
+  "401884712": {
+    "id": "401884712",
+    "date": "2026-12-05T14:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "1. FC Union Berlin",
+    "away": "Hamburg SV",
+    "hs": "1",
+    "as": "2",
+    "venue": "Stadion An der Alten Försterei",
+    "city": "Berlin",
+    "country": "Germany",
+    "events": [
+      {
+        "min": "17'",
+        "side": "a",
+        "type": "pen",
+        "player": "Fabio Vieira"
+      },
+      {
+        "min": "20'",
+        "side": "h",
+        "type": "goal",
+        "player": "Andrej Ilić"
+      },
+      {
+        "min": "90'+2'",
+        "side": "a",
+        "type": "goal",
+        "player": "Nicolás Capaldo"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "9",
+        "cor": "3",
+        "pos": "49.1",
+        "sot": "4",
+        "sh": "22"
+      },
+      "a": {
+        "foul": "12",
+        "cor": "4",
+        "pos": "50.9",
+        "sot": "6",
+        "sh": "14"
+      }
+    },
+    "league": "bundesliga"
+  },
+  "401884713": {
+    "id": "401884713",
+    "date": "2026-12-05T14:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "FC Augsburg",
+    "away": "FC Cologne",
+    "hs": "2",
+    "as": "0",
+    "venue": "WWK Arena",
+    "city": "Augsburg",
+    "country": "Germany",
+    "events": [
+      {
+        "min": "75'",
+        "side": "h",
+        "type": "og",
+        "player": "Borna Sosa"
+      },
+      {
+        "min": "90'+1'",
+        "side": "h",
+        "type": "og",
+        "player": "Jahmai Simpson-Pusey"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "7",
+        "cor": "7",
+        "pos": "45.3",
+        "sot": "7",
+        "sh": "17"
+      },
+      "a": {
+        "foul": "9",
+        "cor": "2",
+        "pos": "54.7",
+        "sot": "3",
+        "sh": "7"
+      }
+    },
+    "league": "bundesliga"
+  },
+  "401884715": {
+    "id": "401884715",
+    "date": "2026-12-05T14:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "SC Freiburg",
+    "away": "TSG Hoffenheim",
+    "hs": "1",
+    "as": "1",
+    "venue": "Europa-Park Stadion",
+    "city": "Freiburg im Breisgau",
+    "country": "Germany",
+    "events": [
+      {
+        "min": "26'",
+        "side": "h",
+        "type": "goal",
+        "player": "Vincenzo Grifo"
+      },
+      {
+        "min": "37'",
+        "side": "a",
+        "type": "goal",
+        "player": "Adam Daghim"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "9",
+        "cor": "3",
+        "pos": "53.2",
+        "sot": "7",
+        "sh": "14"
+      },
+      "a": {
+        "foul": "12",
+        "cor": "5",
+        "pos": "46.8",
+        "sot": "2",
+        "sh": "12"
+      }
+    },
+    "league": "bundesliga"
+  },
+  "401884716": {
+    "id": "401884716",
+    "date": "2026-12-05T14:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Bayer Leverkusen",
+    "away": "Borussia Mönchengladbach",
+    "hs": "3",
+    "as": "1",
+    "venue": "BayArena",
+    "city": "Leverkusen",
+    "country": "Germany",
+    "events": [
+      {
+        "min": "4'",
+        "side": "a",
+        "type": "goal",
+        "player": "Wael Mohya"
+      },
+      {
+        "min": "80'",
+        "side": "h",
+        "type": "pen",
+        "player": "Patrik Schick"
+      },
+      {
+        "min": "89'",
+        "side": "h",
+        "type": "goal",
+        "player": "Patrik Schick"
+      },
+      {
+        "min": "90'+6'",
+        "side": "h",
+        "type": "pen",
+        "player": "Patrik Schick"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "10",
+        "cor": "14",
+        "pos": "71.5",
+        "sot": "10",
+        "sh": "27"
+      },
+      "a": {
+        "foul": "10",
+        "cor": "2",
+        "pos": "28.5",
+        "sot": "5",
+        "sh": "11"
+      }
+    },
+    "league": "bundesliga"
+  },
+  "401884717": {
+    "id": "401884717",
+    "date": "2026-12-05T14:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "RB Leipzig",
+    "away": "Mainz",
+    "hs": "1",
+    "as": "3",
+    "venue": "Red Bull Arena",
+    "city": "Leipzig",
+    "country": "Germany",
+    "events": [
+      {
+        "min": "2'",
+        "side": "a",
+        "type": "goal",
+        "player": "Phillip Tietz"
+      },
+      {
+        "min": "10'",
+        "side": "h",
+        "type": "goal",
+        "player": "Rocco Reitz"
+      },
+      {
+        "min": "82'",
+        "side": "a",
+        "type": "goal",
+        "player": "Lee Jae-Sung"
+      },
+      {
+        "min": "85'",
+        "side": "a",
+        "type": "og",
+        "player": "Max Finkgrafe"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "8",
+        "cor": "7",
+        "pos": "62.3",
+        "sot": "6",
+        "sh": "18"
+      },
+      "a": {
+        "foul": "17",
+        "cor": "6",
+        "pos": "37.7",
+        "sot": "7",
+        "sh": "17"
+      }
+    },
+    "league": "bundesliga"
   },
   "401884718": {
     "id": "401884718",

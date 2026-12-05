@@ -53,13 +53,13 @@
   {
    "rank": 5,
    "team": "Como",
-   "p": 13,
+   "p": 14,
    "w": 9,
    "d": 2,
-   "l": 2,
+   "l": 3,
    "gf": 23,
-   "ga": 10,
-   "gd": 13,
+   "ga": 12,
+   "gd": 11,
    "pts": 29
   },
   {
@@ -161,14 +161,14 @@
   {
    "rank": 14,
    "team": "Monza",
-   "p": 13,
-   "w": 3,
+   "p": 14,
+   "w": 4,
    "d": 1,
    "l": 9,
-   "gf": 20,
+   "gf": 22,
    "ga": 29,
-   "gd": -9,
-   "pts": 10
+   "gd": -7,
+   "pts": 13
   },
   {
    "rank": 15,
@@ -696,17 +696,15 @@
      "sh": "21"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401874975",
    "date": "2026-12-05T14:00Z",
-   "status": "in",
-   "detail": "52'",
+   "status": "post",
+   "detail": "FT",
    "home": "Monza",
    "away": "Como",
-   "hs": "1",
+   "hs": "2",
    "as": "0",
    "venue": "U-Power Stadium",
    "city": "Monza",
@@ -717,37 +715,69 @@
      "side": "h",
      "type": "goal",
      "player": "Gustavo Varela"
+    },
+    {
+     "min": "56'",
+     "side": "h",
+     "type": "goal",
+     "player": "Ricardo Mangas"
     }
    ],
    "stats": {
     "h": {
-     "foul": "6",
+     "foul": "13",
      "cor": "1",
-     "pos": "35.3",
-     "sot": "3",
-     "sh": "7"
+     "pos": "32.7",
+     "sot": "4",
+     "sh": "11"
     },
     "a": {
-     "foul": "7",
-     "cor": "0",
-     "pos": "64.7",
-     "sot": "1",
-     "sh": "1"
+     "foul": "9",
+     "cor": "5",
+     "pos": "67.3",
+     "sot": "3",
+     "sh": "14"
     }
    }
-  },
+  }
+ ],
+ "fixtures": [
   {
    "id": "401875023",
    "date": "2026-12-05T17:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "5'",
    "home": "Frosinone",
    "away": "Internazionale",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
    "venue": "Stadio Benito Stirpe",
    "city": "Frosinone",
-   "country": "Italy"
+   "country": "Italy",
+   "events": [
+    {
+     "min": "2'",
+     "side": "h",
+     "type": "goal",
+     "player": "Farès Ghedjemis"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "0",
+     "cor": "1",
+     "pos": "33.3",
+     "sot": "1",
+     "sh": "1"
+    },
+    "a": {
+     "foul": "0",
+     "cor": "1",
+     "pos": "66.7",
+     "sot": "0",
+     "sh": "1"
+    }
+   }
   },
   {
    "id": "401874788",
@@ -893,5 +923,5 @@
    "country": "Italy"
   }
  ],
- "updatedAt": "2026-12-05T15:13:26.438Z"
+ "updatedAt": "2026-12-05T17:06:37.410Z"
 }

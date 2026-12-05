@@ -945,15 +945,51 @@
   {
    "id": "401882779",
    "date": "2026-12-05T15:15Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "90'+2'",
    "home": "Rayo Vallecano",
    "away": "Levante",
-   "hs": "0",
-   "as": "0",
+   "hs": "2",
+   "as": "1",
    "venue": "Estadio de Vallecas",
    "city": "Madrid",
-   "country": "Spain"
+   "country": "Spain",
+   "events": [
+    {
+     "min": "24'",
+     "side": "h",
+     "type": "goal",
+     "player": "Jorge de Frutos"
+    },
+    {
+     "min": "57'",
+     "side": "h",
+     "type": "goal",
+     "player": "Álvaro García"
+    },
+    {
+     "min": "79'",
+     "side": "a",
+     "type": "goal",
+     "player": "Etta Eyong"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "11",
+     "cor": "9",
+     "pos": "45",
+     "sot": "6",
+     "sh": "22"
+    },
+    "a": {
+     "foul": "13",
+     "cor": "6",
+     "pos": "55",
+     "sot": "4",
+     "sh": "13"
+    }
+   }
   },
   {
    "id": "401882777",
@@ -1125,5 +1161,5 @@
    "country": "Spain"
   }
  ],
- "updatedAt": "2026-12-05T15:13:26.324Z"
+ "updatedAt": "2026-12-05T17:06:37.187Z"
 }

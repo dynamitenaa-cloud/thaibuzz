@@ -52,15 +52,15 @@
   },
   {
    "rank": 5,
-   "team": "AFC Bournemouth",
-   "p": 13,
+   "team": "Leeds United",
+   "p": 14,
    "w": 6,
-   "d": 4,
+   "d": 5,
    "l": 3,
-   "gf": 20,
-   "ga": 15,
-   "gd": 5,
-   "pts": 22
+   "gf": 19,
+   "ga": 12,
+   "gd": 7,
+   "pts": 23
   },
   {
    "rank": 6,
@@ -76,6 +76,18 @@
   },
   {
    "rank": 7,
+   "team": "AFC Bournemouth",
+   "p": 14,
+   "w": 6,
+   "d": 4,
+   "l": 4,
+   "gf": 20,
+   "ga": 17,
+   "gd": 3,
+   "pts": 22
+  },
+  {
+   "rank": 8,
    "team": "Brentford",
    "p": 13,
    "w": 5,
@@ -87,19 +99,19 @@
    "pts": 21
   },
   {
-   "rank": 8,
-   "team": "Leeds United",
-   "p": 13,
+   "rank": 9,
+   "team": "Hull City",
+   "p": 14,
    "w": 5,
-   "d": 5,
+   "d": 6,
    "l": 3,
-   "gf": 17,
-   "ga": 11,
-   "gd": 6,
-   "pts": 20
+   "gf": 19,
+   "ga": 14,
+   "gd": 5,
+   "pts": 21
   },
   {
-   "rank": 9,
+   "rank": 10,
    "team": "Tottenham Hotspur",
    "p": 13,
    "w": 5,
@@ -111,7 +123,7 @@
    "pts": 19
   },
   {
-   "rank": 10,
+   "rank": 11,
    "team": "Newcastle United",
    "p": 13,
    "w": 5,
@@ -123,28 +135,16 @@
    "pts": 19
   },
   {
-   "rank": 11,
-   "team": "Hull City",
-   "p": 13,
-   "w": 4,
-   "d": 6,
-   "l": 3,
-   "gf": 17,
-   "ga": 14,
-   "gd": 3,
-   "pts": 18
-  },
-  {
    "rank": 12,
    "team": "Aston Villa",
-   "p": 13,
+   "p": 14,
    "w": 4,
-   "d": 6,
+   "d": 7,
    "l": 3,
-   "gf": 18,
-   "ga": 20,
+   "gf": 21,
+   "ga": 23,
    "gd": -2,
-   "pts": 18
+   "pts": 19
   },
   {
    "rank": 13,
@@ -197,13 +197,13 @@
   {
    "rank": 17,
    "team": "Ipswich Town",
-   "p": 13,
+   "p": 14,
    "w": 3,
    "d": 3,
-   "l": 7,
-   "gf": 17,
-   "ga": 26,
-   "gd": -9,
+   "l": 8,
+   "gf": 18,
+   "ga": 28,
+   "gd": -10,
    "pts": 12
   },
   {
@@ -233,14 +233,14 @@
   {
    "rank": 20,
    "team": "Crystal Palace",
-   "p": 13,
+   "p": 14,
    "w": 2,
-   "d": 1,
+   "d": 2,
    "l": 10,
-   "gf": 15,
-   "ga": 32,
+   "gf": 18,
+   "ga": 35,
    "gd": -17,
-   "pts": 7
+   "pts": 8
   }
  ],
  "results": [
@@ -1198,78 +1198,126 @@
      "sh": "9"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401879216",
    "date": "2026-12-05T15:00Z",
-   "status": "in",
-   "detail": "13'",
+   "status": "post",
+   "detail": "FT",
    "home": "AFC Bournemouth",
    "away": "Hull City",
    "hs": "0",
-   "as": "0",
+   "as": "2",
    "venue": "Vitality Stadium",
    "city": "Bournemouth",
    "country": "England",
-   "events": [],
+   "events": [
+    {
+     "min": "29'",
+     "side": "a",
+     "type": "goal",
+     "player": "Lucas Gourna-Douath"
+    },
+    {
+     "min": "67'",
+     "side": "a",
+     "type": "goal",
+     "player": "Mohamed Belloumi"
+    }
+   ],
    "stats": {
     "h": {
-     "foul": "2",
-     "cor": "1",
-     "pos": "80.3",
-     "sot": "0",
-     "sh": "1"
+     "foul": "10",
+     "cor": "13",
+     "pos": "72.8",
+     "sot": "8",
+     "sh": "24"
     },
     "a": {
-     "foul": "2",
-     "cor": "0",
-     "pos": "19.7",
-     "sot": "0",
-     "sh": "0"
+     "foul": "8",
+     "cor": "2",
+     "pos": "27.2",
+     "sot": "4",
+     "sh": "6"
     }
    }
   },
   {
    "id": "401879215",
    "date": "2026-12-05T15:00Z",
-   "status": "in",
-   "detail": "13'",
+   "status": "post",
+   "detail": "FT",
    "home": "Aston Villa",
    "away": "Crystal Palace",
-   "hs": "0",
-   "as": "0",
+   "hs": "3",
+   "as": "3",
    "venue": "Villa Park",
    "city": "Birmingham",
    "country": "England",
-   "events": [],
+   "events": [
+    {
+     "min": "13'",
+     "side": "a",
+     "type": "goal",
+     "player": "Jean-Philippe Mateta"
+    },
+    {
+     "min": "35'",
+     "side": "a",
+     "type": "goal",
+     "player": "Yéremy Pino"
+    },
+    {
+     "min": "42'",
+     "side": "a",
+     "type": "goal",
+     "player": "Jean-Philippe Mateta"
+    },
+    {
+     "min": "79'",
+     "side": "h",
+     "type": "goal",
+     "player": "Alysson"
+    },
+    {
+     "min": "84'",
+     "side": "h",
+     "type": "goal",
+     "player": "Brian Madjo"
+    },
+    {
+     "min": "90'+5'",
+     "side": "h",
+     "type": "goal",
+     "player": "Ibrahim Mbaye"
+    }
+   ],
    "stats": {
     "h": {
-     "foul": "2",
-     "cor": "0",
-     "pos": "41",
-     "sot": "0",
-     "sh": "0"
+     "foul": "9",
+     "cor": "12",
+     "pos": "67.7",
+     "sot": "7",
+     "sh": "22"
     },
     "a": {
-     "foul": "1",
+     "foul": "12",
      "cor": "0",
-     "pos": "59",
-     "sot": "0",
-     "sh": "0"
+     "pos": "32.3",
+     "sot": "4",
+     "sh": "5"
     }
    }
   },
   {
    "id": "401879211",
    "date": "2026-12-05T15:00Z",
-   "status": "in",
-   "detail": "13'",
+   "status": "post",
+   "detail": "FT",
    "home": "Leeds United",
    "away": "Ipswich Town",
-   "hs": "1",
-   "as": "0",
+   "hs": "2",
+   "as": "1",
    "venue": "Elland Road",
    "city": "Leeds",
    "country": "England",
@@ -1279,52 +1327,79 @@
      "side": "h",
      "type": "goal",
      "player": "Dominic Calvert-Lewin"
+    },
+    {
+     "min": "68'",
+     "side": "a",
+     "type": "goal",
+     "player": "Florentino"
+    },
+    {
+     "min": "90'+1'",
+     "side": "h",
+     "type": "goal",
+     "player": "Dominic Calvert-Lewin"
     }
    ],
    "stats": {
     "h": {
-     "foul": "0",
-     "cor": "1",
-     "pos": "76.6",
-     "sot": "1",
-     "sh": "2"
+     "foul": "14",
+     "cor": "3",
+     "pos": "57.8",
+     "sot": "3",
+     "sh": "10"
     },
     "a": {
-     "foul": "3",
-     "cor": "0",
-     "pos": "23.4",
-     "sot": "0",
-     "sh": "0"
+     "foul": "12",
+     "cor": "2",
+     "pos": "42.2",
+     "sot": "1",
+     "sh": "6"
     }
    }
-  },
+  }
+ ],
+ "fixtures": [
   {
    "id": "401879210",
-   "date": "2026-12-05T15:00Z",
+   "date": "2026-12-05T16:35Z",
    "status": "in",
-   "detail": "Delay",
+   "detail": "29'",
    "home": "Manchester United",
    "away": "Coventry City",
-   "hs": "0",
+   "hs": "2",
    "as": "0",
    "venue": "Old Trafford",
    "city": "Manchester",
    "country": "England",
-   "events": [],
+   "events": [
+    {
+     "min": "8'",
+     "side": "h",
+     "type": "goal",
+     "player": "Matheus Cunha"
+    },
+    {
+     "min": "10'",
+     "side": "h",
+     "type": "goal",
+     "player": "Matheus Cunha"
+    }
+   ],
    "stats": {
     "h": {
-     "foul": "0",
+     "foul": "4",
      "cor": "0",
-     "pos": "0",
-     "sot": "0",
-     "sh": "0"
+     "pos": "64.5",
+     "sot": "4",
+     "sh": "11"
     },
     "a": {
-     "foul": "0",
+     "foul": "2",
      "cor": "0",
-     "pos": "0",
-     "sot": "0",
-     "sh": "0"
+     "pos": "35.5",
+     "sot": "1",
+     "sh": "1"
     }
    }
   },
@@ -1446,5 +1521,5 @@
    "country": "England"
   }
  ],
- "updatedAt": "2026-12-05T15:13:25.933Z"
+ "updatedAt": "2026-12-05T17:06:36.901Z"
 }
