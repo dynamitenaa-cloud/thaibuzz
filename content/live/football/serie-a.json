@@ -29,14 +29,14 @@
   {
    "rank": 3,
    "team": "Internazionale",
-   "p": 13,
+   "p": 14,
    "w": 10,
-   "d": 2,
+   "d": 3,
    "l": 1,
-   "gf": 36,
-   "ga": 17,
+   "gf": 40,
+   "ga": 21,
    "gd": 19,
-   "pts": 32
+   "pts": 33
   },
   {
    "rank": 4,
@@ -65,14 +65,14 @@
   {
    "rank": 6,
    "team": "Frosinone",
-   "p": 13,
+   "p": 14,
    "w": 7,
-   "d": 2,
+   "d": 3,
    "l": 4,
-   "gf": 28,
-   "ga": 20,
+   "gf": 32,
+   "ga": 24,
    "gd": 8,
-   "pts": 23
+   "pts": 24
   },
   {
    "rank": 7,
@@ -101,13 +101,13 @@
   {
    "rank": 9,
    "team": "Napoli",
-   "p": 13,
+   "p": 14,
    "w": 5,
    "d": 4,
-   "l": 4,
+   "l": 5,
    "gf": 19,
-   "ga": 14,
-   "gd": 5,
+   "ga": 15,
+   "gd": 4,
    "pts": 19
   },
   {
@@ -173,14 +173,14 @@
   {
    "rank": 15,
    "team": "Lecce",
-   "p": 13,
-   "w": 3,
+   "p": 14,
+   "w": 4,
    "d": 1,
    "l": 9,
-   "gf": 13,
+   "gf": 14,
    "ga": 27,
-   "gd": -14,
-   "pts": 10
+   "gd": -13,
+   "pts": 13
   },
   {
    "rank": 16,
@@ -739,18 +739,16 @@
      "sh": "14"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401875023",
    "date": "2026-12-05T17:00Z",
-   "status": "in",
-   "detail": "5'",
+   "status": "post",
+   "detail": "FT",
    "home": "Frosinone",
    "away": "Internazionale",
-   "hs": "1",
-   "as": "0",
+   "hs": "4",
+   "as": "4",
    "venue": "Stadio Benito Stirpe",
    "city": "Frosinone",
    "country": "Italy",
@@ -760,38 +758,106 @@
      "side": "h",
      "type": "goal",
      "player": "Farès Ghedjemis"
+    },
+    {
+     "min": "9'",
+     "side": "a",
+     "type": "goal",
+     "player": "Marcus Thuram"
+    },
+    {
+     "min": "23'",
+     "side": "h",
+     "type": "goal",
+     "player": "Anthony Oyono"
+    },
+    {
+     "min": "30'",
+     "side": "h",
+     "type": "goal",
+     "player": "Tomas Bobcek"
+    },
+    {
+     "min": "45'+2'",
+     "side": "h",
+     "type": "goal",
+     "player": "Alessio Zerbin"
+    },
+    {
+     "min": "73'",
+     "side": "a",
+     "type": "goal",
+     "player": "Pio Esposito"
+    },
+    {
+     "min": "90'",
+     "side": "a",
+     "type": "goal",
+     "player": "Luis Henrique"
+    },
+    {
+     "min": "90'+1'",
+     "side": "a",
+     "type": "goal",
+     "player": "Pio Esposito"
     }
    ],
    "stats": {
     "h": {
-     "foul": "0",
-     "cor": "1",
-     "pos": "33.3",
-     "sot": "1",
-     "sh": "1"
+     "foul": "20",
+     "cor": "5",
+     "pos": "30.4",
+     "sot": "9",
+     "sh": "19"
     },
     "a": {
-     "foul": "0",
-     "cor": "1",
-     "pos": "66.7",
-     "sot": "0",
-     "sh": "1"
+     "foul": "11",
+     "cor": "7",
+     "pos": "69.6",
+     "sot": "11",
+     "sh": "30"
     }
    }
   },
   {
    "id": "401874788",
    "date": "2026-12-05T19:45Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Napoli",
    "away": "Lecce",
    "hs": "0",
-   "as": "0",
+   "as": "1",
    "venue": "Stadio Diego Armando Maradona",
    "city": "Napoli",
-   "country": "Italy"
-  },
+   "country": "Italy",
+   "events": [
+    {
+     "min": "10'",
+     "side": "a",
+     "type": "goal",
+     "player": "Willem Geubbels"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "10",
+     "cor": "12",
+     "pos": "68.6",
+     "sot": "4",
+     "sh": "24"
+    },
+    "a": {
+     "foul": "8",
+     "cor": "3",
+     "pos": "31.4",
+     "sot": "3",
+     "sh": "5"
+    }
+   }
+  }
+ ],
+ "fixtures": [
   {
    "id": "401875017",
    "date": "2026-12-06T11:30Z",
@@ -923,5 +989,5 @@
    "country": "Italy"
   }
  ],
- "updatedAt": "2026-12-05T17:06:37.410Z"
+ "updatedAt": "2026-12-05T23:06:39.758Z"
 }

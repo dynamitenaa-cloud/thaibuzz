@@ -65,17 +65,29 @@
   {
    "rank": 6,
    "team": "Werder Bremen",
-   "p": 11,
+   "p": 12,
    "w": 5,
    "d": 4,
-   "l": 2,
-   "gf": 24,
-   "ga": 18,
-   "gd": 6,
+   "l": 3,
+   "gf": 25,
+   "ga": 20,
+   "gd": 5,
    "pts": 19
   },
   {
    "rank": 7,
+   "team": "Eintracht Frankfurt",
+   "p": 12,
+   "w": 5,
+   "d": 4,
+   "l": 3,
+   "gf": 20,
+   "ga": 23,
+   "gd": -3,
+   "pts": 19
+  },
+  {
+   "rank": 8,
    "team": "FC Augsburg",
    "p": 12,
    "w": 5,
@@ -87,7 +99,7 @@
    "pts": 18
   },
   {
-   "rank": 8,
+   "rank": 9,
    "team": "Mainz",
    "p": 12,
    "w": 5,
@@ -96,18 +108,6 @@
    "gf": 24,
    "ga": 24,
    "gd": 0,
-   "pts": 16
-  },
-  {
-   "rank": 9,
-   "team": "Eintracht Frankfurt",
-   "p": 11,
-   "w": 4,
-   "d": 4,
-   "l": 3,
-   "gf": 18,
-   "ga": 22,
-   "gd": -4,
    "pts": 16
   },
   {
@@ -953,22 +953,58 @@
      "sh": "12"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401884714",
    "date": "2026-12-05T17:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Eintracht Frankfurt",
    "away": "Werder Bremen",
-   "hs": "0",
-   "as": "0",
+   "hs": "2",
+   "as": "1",
    "venue": "Deutsche Bank Park",
    "city": "Frankfurt",
-   "country": "Germany"
-  },
+   "country": "Germany",
+   "events": [
+    {
+     "min": "20'",
+     "side": "a",
+     "type": "goal",
+     "player": "Mick Schmetgens"
+    },
+    {
+     "min": "29'",
+     "side": "h",
+     "type": "og",
+     "player": "Marco Friedl"
+    },
+    {
+     "min": "64'",
+     "side": "h",
+     "type": "goal",
+     "player": "Farès Chaïbi"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "11",
+     "cor": "14",
+     "pos": "64.5",
+     "sot": "4",
+     "sh": "27"
+    },
+    "a": {
+     "foul": "10",
+     "cor": "1",
+     "pos": "35.5",
+     "sot": "4",
+     "sh": "12"
+    }
+   }
+  }
+ ],
+ "fixtures": [
   {
    "id": "401884711",
    "date": "2026-12-06T14:30Z",
@@ -1074,5 +1110,5 @@
    "country": "Germany"
   }
  ],
- "updatedAt": "2026-12-05T17:06:37.519Z"
+ "updatedAt": "2026-12-05T23:06:39.965Z"
 }

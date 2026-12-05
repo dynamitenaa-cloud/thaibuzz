@@ -361,6 +361,44 @@
       }
     }
   },
+  "401874788": {
+    "id": "401874788",
+    "date": "2026-12-05T19:45Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Napoli",
+    "away": "Lecce",
+    "hs": "0",
+    "as": "1",
+    "venue": "Stadio Diego Armando Maradona",
+    "city": "Napoli",
+    "country": "Italy",
+    "events": [
+      {
+        "min": "10'",
+        "side": "a",
+        "type": "goal",
+        "player": "Willem Geubbels"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "10",
+        "cor": "12",
+        "pos": "68.6",
+        "sot": "4",
+        "sh": "24"
+      },
+      "a": {
+        "foul": "8",
+        "cor": "3",
+        "pos": "31.4",
+        "sot": "3",
+        "sh": "5"
+      }
+    },
+    "league": "serie-a"
+  },
   "401874791": {
     "id": "401874791",
     "date": "2026-11-07T14:00Z",
@@ -2896,6 +2934,86 @@
     },
     "league": "serie-a"
   },
+  "401875023": {
+    "id": "401875023",
+    "date": "2026-12-05T17:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Frosinone",
+    "away": "Internazionale",
+    "hs": "4",
+    "as": "4",
+    "venue": "Stadio Benito Stirpe",
+    "city": "Frosinone",
+    "country": "Italy",
+    "events": [
+      {
+        "min": "2'",
+        "side": "h",
+        "type": "goal",
+        "player": "Farès Ghedjemis"
+      },
+      {
+        "min": "9'",
+        "side": "a",
+        "type": "goal",
+        "player": "Marcus Thuram"
+      },
+      {
+        "min": "23'",
+        "side": "h",
+        "type": "goal",
+        "player": "Anthony Oyono"
+      },
+      {
+        "min": "30'",
+        "side": "h",
+        "type": "goal",
+        "player": "Tomas Bobcek"
+      },
+      {
+        "min": "45'+2'",
+        "side": "h",
+        "type": "goal",
+        "player": "Alessio Zerbin"
+      },
+      {
+        "min": "73'",
+        "side": "a",
+        "type": "goal",
+        "player": "Pio Esposito"
+      },
+      {
+        "min": "90'",
+        "side": "a",
+        "type": "goal",
+        "player": "Luis Henrique"
+      },
+      {
+        "min": "90'+1'",
+        "side": "a",
+        "type": "goal",
+        "player": "Pio Esposito"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "20",
+        "cor": "5",
+        "pos": "30.4",
+        "sot": "9",
+        "sh": "19"
+      },
+      "a": {
+        "foul": "11",
+        "cor": "7",
+        "pos": "69.6",
+        "sot": "11",
+        "sh": "30"
+      }
+    },
+    "league": "serie-a"
+  },
   "401875031": {
     "id": "401875031",
     "date": "2026-11-29T11:30Z",
@@ -3209,6 +3327,37 @@
       }
     },
     "league": "serie-a"
+  },
+  "401878747": {
+    "id": "401878747",
+    "date": "2026-12-05T17:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Nottingham Forest",
+    "away": "Brighton & Hove Albion",
+    "hs": "0",
+    "as": "0",
+    "venue": "The City Ground",
+    "city": "Nottingham",
+    "country": "England",
+    "events": [],
+    "stats": {
+      "h": {
+        "foul": "9",
+        "cor": "5",
+        "pos": "36.3",
+        "sot": "2",
+        "sh": "14"
+      },
+      "a": {
+        "foul": "10",
+        "cor": "4",
+        "pos": "63.7",
+        "sot": "1",
+        "sh": "16"
+      }
+    },
+    "league": "premier-league"
   },
   "401878749": {
     "id": "401878749",
@@ -4142,6 +4291,62 @@
       }
     }
   },
+  "401879210": {
+    "id": "401879210",
+    "date": "2026-12-05T16:35Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Manchester United",
+    "away": "Coventry City",
+    "hs": "3",
+    "as": "1",
+    "venue": "Old Trafford",
+    "city": "Manchester",
+    "country": "England",
+    "events": [
+      {
+        "min": "8'",
+        "side": "h",
+        "type": "goal",
+        "player": "Matheus Cunha"
+      },
+      {
+        "min": "10'",
+        "side": "h",
+        "type": "goal",
+        "player": "Matheus Cunha"
+      },
+      {
+        "min": "30'",
+        "side": "h",
+        "type": "goal",
+        "player": "Bruno Fernandes"
+      },
+      {
+        "min": "53'",
+        "side": "a",
+        "type": "pen",
+        "player": "Jack Rudoni"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "14",
+        "cor": "4",
+        "pos": "56.5",
+        "sot": "10",
+        "sh": "24"
+      },
+      "a": {
+        "foul": "10",
+        "cor": "5",
+        "pos": "43.5",
+        "sot": "6",
+        "sh": "10"
+      }
+    },
+    "league": "premier-league"
+  },
   "401879211": {
     "id": "401879211",
     "date": "2026-12-05T15:00Z",
@@ -4244,6 +4449,50 @@
         "pos": "46.1",
         "sot": "2",
         "sh": "9"
+      }
+    },
+    "league": "premier-league"
+  },
+  "401879214": {
+    "id": "401879214",
+    "date": "2026-12-05T20:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Brentford",
+    "away": "Manchester City",
+    "hs": "1",
+    "as": "1",
+    "venue": "Gtech Community Stadium",
+    "city": "Brentford",
+    "country": "England",
+    "events": [
+      {
+        "min": "45'",
+        "side": "a",
+        "type": "pen",
+        "player": "Erling Haaland"
+      },
+      {
+        "min": "88'",
+        "side": "h",
+        "type": "goal",
+        "player": "Igor Thiago"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "19",
+        "cor": "7",
+        "pos": "54.1",
+        "sot": "4",
+        "sh": "14"
+      },
+      "a": {
+        "foul": "15",
+        "cor": "4",
+        "pos": "45.9",
+        "sot": "7",
+        "sh": "17"
       }
     },
     "league": "premier-league"
@@ -6447,6 +6696,112 @@
     },
     "league": "laliga"
   },
+  "401882777": {
+    "id": "401882777",
+    "date": "2026-12-05T17:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Villarreal",
+    "away": "Real Sociedad",
+    "hs": "3",
+    "as": "1",
+    "venue": "Estadio de la Cerámica",
+    "city": "Villarreal",
+    "country": "Spain",
+    "events": [
+      {
+        "min": "57'",
+        "side": "h",
+        "type": "goal",
+        "player": "Carlos Romero"
+      },
+      {
+        "min": "67'",
+        "side": "h",
+        "type": "goal",
+        "player": "Georges Mikautadze"
+      },
+      {
+        "min": "78'",
+        "side": "a",
+        "type": "goal",
+        "player": "Luka Sucic"
+      },
+      {
+        "min": "89'",
+        "side": "h",
+        "type": "goal",
+        "player": "Ayoze Pérez"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "6",
+        "cor": "8",
+        "pos": "51.1",
+        "sot": "7",
+        "sh": "19"
+      },
+      "a": {
+        "foul": "9",
+        "cor": "6",
+        "pos": "48.9",
+        "sot": "2",
+        "sh": "12"
+      }
+    },
+    "league": "laliga"
+  },
+  "401882779": {
+    "id": "401882779",
+    "date": "2026-12-05T15:15Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Rayo Vallecano",
+    "away": "Levante",
+    "hs": "2",
+    "as": "1",
+    "venue": "Estadio de Vallecas",
+    "city": "Madrid",
+    "country": "Spain",
+    "events": [
+      {
+        "min": "24'",
+        "side": "h",
+        "type": "goal",
+        "player": "Jorge de Frutos"
+      },
+      {
+        "min": "57'",
+        "side": "h",
+        "type": "goal",
+        "player": "Álvaro García"
+      },
+      {
+        "min": "79'",
+        "side": "a",
+        "type": "goal",
+        "player": "Etta Eyong"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "13",
+        "cor": "10",
+        "pos": "44.8",
+        "sot": "7",
+        "sh": "24"
+      },
+      "a": {
+        "foul": "13",
+        "cor": "6",
+        "pos": "55.2",
+        "sot": "4",
+        "sh": "14"
+      }
+    },
+    "league": "laliga"
+  },
   "401882780": {
     "id": "401882780",
     "date": "2026-12-05T13:00Z",
@@ -6493,6 +6848,68 @@
         "pos": "44.4",
         "sot": "5",
         "sh": "13"
+      }
+    },
+    "league": "laliga"
+  },
+  "401882783": {
+    "id": "401882783",
+    "date": "2026-12-05T20:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Barcelona",
+    "away": "Celta Vigo",
+    "hs": "4",
+    "as": "1",
+    "venue": "Spotify Camp Nou",
+    "city": "Barcelona",
+    "country": "Spain",
+    "events": [
+      {
+        "min": "42'",
+        "side": "h",
+        "type": "goal",
+        "player": "Gavi"
+      },
+      {
+        "min": "57'",
+        "side": "h",
+        "type": "goal",
+        "player": "Anthony Gordon"
+      },
+      {
+        "min": "68'",
+        "side": "h",
+        "type": "goal",
+        "player": "Raphinha"
+      },
+      {
+        "min": "81'",
+        "side": "h",
+        "type": "goal",
+        "player": "Raphinha"
+      },
+      {
+        "min": "89'",
+        "side": "a",
+        "type": "goal",
+        "player": "Williot Swedberg"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "14",
+        "cor": "2",
+        "pos": "63.9",
+        "sot": "6",
+        "sh": "21"
+      },
+      "a": {
+        "foul": "14",
+        "cor": "3",
+        "pos": "36.1",
+        "sot": "5",
+        "sh": "8"
       }
     },
     "league": "laliga"
@@ -9114,6 +9531,56 @@
         "pos": "54.7",
         "sot": "3",
         "sh": "7"
+      }
+    },
+    "league": "bundesliga"
+  },
+  "401884714": {
+    "id": "401884714",
+    "date": "2026-12-05T17:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Eintracht Frankfurt",
+    "away": "Werder Bremen",
+    "hs": "2",
+    "as": "1",
+    "venue": "Deutsche Bank Park",
+    "city": "Frankfurt",
+    "country": "Germany",
+    "events": [
+      {
+        "min": "20'",
+        "side": "a",
+        "type": "goal",
+        "player": "Mick Schmetgens"
+      },
+      {
+        "min": "29'",
+        "side": "h",
+        "type": "og",
+        "player": "Marco Friedl"
+      },
+      {
+        "min": "64'",
+        "side": "h",
+        "type": "goal",
+        "player": "Farès Chaïbi"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "11",
+        "cor": "14",
+        "pos": "64.5",
+        "sot": "4",
+        "sh": "27"
+      },
+      "a": {
+        "foul": "10",
+        "cor": "1",
+        "pos": "35.5",
+        "sot": "4",
+        "sh": "12"
       }
     },
     "league": "bundesliga"

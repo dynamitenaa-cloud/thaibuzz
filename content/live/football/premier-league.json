@@ -17,14 +17,14 @@
   {
    "rank": 2,
    "team": "Manchester City",
-   "p": 13,
+   "p": 14,
    "w": 8,
-   "d": 2,
+   "d": 3,
    "l": 3,
-   "gf": 26,
-   "ga": 16,
+   "gf": 27,
+   "ga": 17,
    "gd": 10,
-   "pts": 26
+   "pts": 27
   },
   {
    "rank": 3,
@@ -41,14 +41,14 @@
   {
    "rank": 4,
    "team": "Brighton & Hove Albion",
-   "p": 13,
+   "p": 14,
    "w": 7,
-   "d": 2,
+   "d": 3,
    "l": 4,
    "gf": 26,
    "ga": 10,
    "gd": 16,
-   "pts": 23
+   "pts": 24
   },
   {
    "rank": 5,
@@ -64,6 +64,18 @@
   },
   {
    "rank": 6,
+   "team": "Brentford",
+   "p": 14,
+   "w": 5,
+   "d": 7,
+   "l": 2,
+   "gf": 26,
+   "ga": 13,
+   "gd": 13,
+   "pts": 22
+  },
+  {
+   "rank": 7,
    "team": "Chelsea",
    "p": 14,
    "w": 7,
@@ -75,7 +87,7 @@
    "pts": 22
   },
   {
-   "rank": 7,
+   "rank": 8,
    "team": "AFC Bournemouth",
    "p": 14,
    "w": 6,
@@ -85,18 +97,6 @@
    "ga": 17,
    "gd": 3,
    "pts": 22
-  },
-  {
-   "rank": 8,
-   "team": "Brentford",
-   "p": 13,
-   "w": 5,
-   "d": 6,
-   "l": 2,
-   "gf": 25,
-   "ga": 12,
-   "gd": 13,
-   "pts": 21
   },
   {
    "rank": 9,
@@ -161,26 +161,26 @@
   {
    "rank": 14,
    "team": "Coventry City",
-   "p": 13,
+   "p": 14,
    "w": 5,
    "d": 0,
-   "l": 8,
-   "gf": 15,
-   "ga": 24,
-   "gd": -9,
+   "l": 9,
+   "gf": 16,
+   "ga": 27,
+   "gd": -11,
    "pts": 15
   },
   {
    "rank": 15,
    "team": "Nottingham Forest",
-   "p": 13,
+   "p": 14,
    "w": 3,
-   "d": 4,
+   "d": 5,
    "l": 6,
    "gf": 13,
    "ga": 18,
    "gd": -5,
-   "pts": 13
+   "pts": 14
   },
   {
    "rank": 16,
@@ -208,6 +208,18 @@
   },
   {
    "rank": 18,
+   "team": "Manchester United",
+   "p": 14,
+   "w": 2,
+   "d": 5,
+   "l": 7,
+   "gf": 18,
+   "ga": 30,
+   "gd": -12,
+   "pts": 11
+  },
+  {
+   "rank": 19,
    "team": "Sunderland",
    "p": 13,
    "w": 2,
@@ -217,18 +229,6 @@
    "ga": 21,
    "gd": -12,
    "pts": 9
-  },
-  {
-   "rank": 19,
-   "team": "Manchester United",
-   "p": 13,
-   "w": 1,
-   "d": 5,
-   "l": 7,
-   "gf": 15,
-   "ga": 29,
-   "gd": -14,
-   "pts": 8
   },
   {
    "rank": 20,
@@ -1357,18 +1357,16 @@
      "sh": "6"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401879210",
    "date": "2026-12-05T16:35Z",
-   "status": "in",
-   "detail": "29'",
+   "status": "post",
+   "detail": "FT",
    "home": "Manchester United",
    "away": "Coventry City",
-   "hs": "2",
-   "as": "0",
+   "hs": "3",
+   "as": "1",
    "venue": "Old Trafford",
    "city": "Manchester",
    "country": "England",
@@ -1384,51 +1382,112 @@
      "side": "h",
      "type": "goal",
      "player": "Matheus Cunha"
+    },
+    {
+     "min": "30'",
+     "side": "h",
+     "type": "goal",
+     "player": "Bruno Fernandes"
+    },
+    {
+     "min": "53'",
+     "side": "a",
+     "type": "pen",
+     "player": "Jack Rudoni"
     }
    ],
    "stats": {
     "h": {
-     "foul": "4",
-     "cor": "0",
-     "pos": "64.5",
-     "sot": "4",
-     "sh": "11"
+     "foul": "14",
+     "cor": "4",
+     "pos": "56.5",
+     "sot": "10",
+     "sh": "24"
     },
     "a": {
-     "foul": "2",
-     "cor": "0",
-     "pos": "35.5",
-     "sot": "1",
-     "sh": "1"
+     "foul": "10",
+     "cor": "5",
+     "pos": "43.5",
+     "sot": "6",
+     "sh": "10"
     }
    }
   },
   {
    "id": "401878747",
    "date": "2026-12-05T17:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Nottingham Forest",
    "away": "Brighton & Hove Albion",
    "hs": "0",
    "as": "0",
    "venue": "The City Ground",
    "city": "Nottingham",
-   "country": "England"
+   "country": "England",
+   "events": [],
+   "stats": {
+    "h": {
+     "foul": "9",
+     "cor": "5",
+     "pos": "36.3",
+     "sot": "2",
+     "sh": "14"
+    },
+    "a": {
+     "foul": "10",
+     "cor": "4",
+     "pos": "63.7",
+     "sot": "1",
+     "sh": "16"
+    }
+   }
   },
   {
    "id": "401879214",
    "date": "2026-12-05T20:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Brentford",
    "away": "Manchester City",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "1",
    "venue": "Gtech Community Stadium",
    "city": "Brentford",
-   "country": "England"
-  },
+   "country": "England",
+   "events": [
+    {
+     "min": "45'",
+     "side": "a",
+     "type": "pen",
+     "player": "Erling Haaland"
+    },
+    {
+     "min": "88'",
+     "side": "h",
+     "type": "goal",
+     "player": "Igor Thiago"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "19",
+     "cor": "7",
+     "pos": "54.1",
+     "sot": "4",
+     "sh": "14"
+    },
+    "a": {
+     "foul": "15",
+     "cor": "4",
+     "pos": "45.9",
+     "sot": "7",
+     "sh": "17"
+    }
+   }
+  }
+ ],
+ "fixtures": [
   {
    "id": "401879212",
    "date": "2026-12-06T14:00Z",
@@ -1521,5 +1580,5 @@
    "country": "England"
   }
  ],
- "updatedAt": "2026-12-05T17:06:36.901Z"
+ "updatedAt": "2026-12-05T23:06:39.117Z"
 }

@@ -5,14 +5,14 @@
   {
    "rank": 1,
    "team": "Barcelona",
-   "p": 15,
-   "w": 14,
+   "p": 16,
+   "w": 15,
    "d": 0,
    "l": 1,
-   "gf": 58,
-   "ga": 17,
-   "gd": 41,
-   "pts": 42
+   "gf": 62,
+   "ga": 18,
+   "gd": 44,
+   "pts": 45
   },
   {
    "rank": 2,
@@ -65,17 +65,29 @@
   {
    "rank": 6,
    "team": "Real Sociedad",
-   "p": 15,
+   "p": 16,
    "w": 7,
    "d": 1,
-   "l": 7,
-   "gf": 25,
-   "ga": 31,
-   "gd": -6,
+   "l": 8,
+   "gf": 26,
+   "ga": 34,
+   "gd": -8,
    "pts": 22
   },
   {
    "rank": 7,
+   "team": "Villarreal",
+   "p": 15,
+   "w": 6,
+   "d": 3,
+   "l": 6,
+   "gf": 24,
+   "ga": 20,
+   "gd": 4,
+   "pts": 21
+  },
+  {
+   "rank": 8,
    "team": "Alavés",
    "p": 15,
    "w": 5,
@@ -87,7 +99,7 @@
    "pts": 20
   },
   {
-   "rank": 8,
+   "rank": 9,
    "team": "Racing Santander",
    "p": 15,
    "w": 6,
@@ -99,7 +111,7 @@
    "pts": 20
   },
   {
-   "rank": 9,
+   "rank": 10,
    "team": "Athletic Club",
    "p": 13,
    "w": 5,
@@ -109,18 +121,6 @@
    "ga": 15,
    "gd": 4,
    "pts": 19
-  },
-  {
-   "rank": 10,
-   "team": "Villarreal",
-   "p": 14,
-   "w": 5,
-   "d": 3,
-   "l": 6,
-   "gf": 21,
-   "ga": 19,
-   "gd": 2,
-   "pts": 18
   },
   {
    "rank": 11,
@@ -136,6 +136,18 @@
   },
   {
    "rank": 12,
+   "team": "Rayo Vallecano",
+   "p": 14,
+   "w": 5,
+   "d": 3,
+   "l": 6,
+   "gf": 18,
+   "ga": 23,
+   "gd": -5,
+   "pts": 18
+  },
+  {
+   "rank": 13,
    "team": "Espanyol",
    "p": 15,
    "w": 4,
@@ -147,7 +159,7 @@
    "pts": 17
   },
   {
-   "rank": 13,
+   "rank": 14,
    "team": "Osasuna",
    "p": 14,
    "w": 4,
@@ -159,27 +171,15 @@
    "pts": 16
   },
   {
-   "rank": 14,
-   "team": "Rayo Vallecano",
-   "p": 13,
-   "w": 4,
-   "d": 3,
-   "l": 6,
-   "gf": 16,
-   "ga": 22,
-   "gd": -6,
-   "pts": 15
-  },
-  {
    "rank": 15,
    "team": "Celta Vigo",
-   "p": 14,
+   "p": 15,
    "w": 2,
    "d": 7,
-   "l": 5,
-   "gf": 12,
-   "ga": 14,
-   "gd": -2,
+   "l": 6,
+   "gf": 13,
+   "ga": 18,
+   "gd": -5,
    "pts": 13
   },
   {
@@ -209,13 +209,13 @@
   {
    "rank": 18,
    "team": "Levante",
-   "p": 14,
+   "p": 15,
    "w": 2,
    "d": 6,
-   "l": 6,
-   "gf": 18,
-   "ga": 25,
-   "gd": -7,
+   "l": 7,
+   "gf": 19,
+   "ga": 27,
+   "gd": -8,
    "pts": 12
   },
   {
@@ -939,14 +939,12 @@
      "sh": "13"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401882779",
    "date": "2026-12-05T15:15Z",
-   "status": "in",
-   "detail": "90'+2'",
+   "status": "post",
+   "detail": "FT",
    "home": "Rayo Vallecano",
    "away": "Levante",
    "hs": "2",
@@ -976,47 +974,139 @@
    ],
    "stats": {
     "h": {
-     "foul": "11",
-     "cor": "9",
-     "pos": "45",
-     "sot": "6",
-     "sh": "22"
+     "foul": "13",
+     "cor": "10",
+     "pos": "44.8",
+     "sot": "7",
+     "sh": "24"
     },
     "a": {
      "foul": "13",
      "cor": "6",
-     "pos": "55",
+     "pos": "55.2",
      "sot": "4",
-     "sh": "13"
+     "sh": "14"
     }
    }
   },
   {
    "id": "401882777",
    "date": "2026-12-05T17:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Villarreal",
    "away": "Real Sociedad",
-   "hs": "0",
-   "as": "0",
+   "hs": "3",
+   "as": "1",
    "venue": "Estadio de la Cerámica",
    "city": "Villarreal",
-   "country": "Spain"
+   "country": "Spain",
+   "events": [
+    {
+     "min": "57'",
+     "side": "h",
+     "type": "goal",
+     "player": "Carlos Romero"
+    },
+    {
+     "min": "67'",
+     "side": "h",
+     "type": "goal",
+     "player": "Georges Mikautadze"
+    },
+    {
+     "min": "78'",
+     "side": "a",
+     "type": "goal",
+     "player": "Luka Sucic"
+    },
+    {
+     "min": "89'",
+     "side": "h",
+     "type": "goal",
+     "player": "Ayoze Pérez"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "6",
+     "cor": "8",
+     "pos": "51.1",
+     "sot": "7",
+     "sh": "19"
+    },
+    "a": {
+     "foul": "9",
+     "cor": "6",
+     "pos": "48.9",
+     "sot": "2",
+     "sh": "12"
+    }
+   }
   },
   {
    "id": "401882783",
    "date": "2026-12-05T20:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Barcelona",
    "away": "Celta Vigo",
-   "hs": "0",
-   "as": "0",
+   "hs": "4",
+   "as": "1",
    "venue": "Spotify Camp Nou",
    "city": "Barcelona",
-   "country": "Spain"
-  },
+   "country": "Spain",
+   "events": [
+    {
+     "min": "42'",
+     "side": "h",
+     "type": "goal",
+     "player": "Gavi"
+    },
+    {
+     "min": "57'",
+     "side": "h",
+     "type": "goal",
+     "player": "Anthony Gordon"
+    },
+    {
+     "min": "68'",
+     "side": "h",
+     "type": "goal",
+     "player": "Raphinha"
+    },
+    {
+     "min": "81'",
+     "side": "h",
+     "type": "goal",
+     "player": "Raphinha"
+    },
+    {
+     "min": "89'",
+     "side": "a",
+     "type": "goal",
+     "player": "Williot Swedberg"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "14",
+     "cor": "2",
+     "pos": "63.9",
+     "sot": "6",
+     "sh": "21"
+    },
+    "a": {
+     "foul": "14",
+     "cor": "3",
+     "pos": "36.1",
+     "sot": "5",
+     "sh": "8"
+    }
+   }
+  }
+ ],
+ "fixtures": [
   {
    "id": "401882781",
    "date": "2026-12-06T13:00Z",
@@ -1161,5 +1251,5 @@
    "country": "Spain"
   }
  ],
- "updatedAt": "2026-12-05T17:06:37.187Z"
+ "updatedAt": "2026-12-05T23:06:39.598Z"
 }
