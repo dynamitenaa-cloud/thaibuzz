@@ -4098,6 +4098,62 @@
       }
     }
   },
+  "401879213": {
+    "id": "401879213",
+    "date": "2026-12-05T12:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Chelsea",
+    "away": "Liverpool",
+    "hs": "3",
+    "as": "0",
+    "venue": "Stamford Bridge",
+    "city": "London",
+    "country": "England",
+    "events": [
+      {
+        "min": "17'",
+        "side": "h",
+        "type": "goal",
+        "player": "Moisés Caicedo"
+      },
+      {
+        "min": "60'",
+        "side": "a",
+        "type": "red",
+        "player": "Bradley Barcola"
+      },
+      {
+        "min": "82'",
+        "side": "h",
+        "type": "goal",
+        "player": "Emmanuel Emegha"
+      },
+      {
+        "min": "87'",
+        "side": "h",
+        "type": "goal",
+        "player": "Estêvão"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "13",
+        "cor": "7",
+        "pos": "53.9",
+        "sot": "10",
+        "sh": "23"
+      },
+      "a": {
+        "foul": "13",
+        "cor": "3",
+        "pos": "46.1",
+        "sot": "2",
+        "sh": "9"
+      }
+    },
+    "league": "premier-league"
+  },
   "401879217": {
     "id": "401879217",
     "date": "2026-12-02T20:15Z",

@@ -896,15 +896,51 @@
   {
    "id": "401882780",
    "date": "2026-12-05T13:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "84'",
    "home": "Racing Santander",
    "away": "Deportivo",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "2",
    "venue": "El Sardineros",
    "city": "Santander",
-   "country": "Spain"
+   "country": "Spain",
+   "events": [
+    {
+     "min": "26'",
+     "side": "h",
+     "type": "goal",
+     "player": "Sergio Canales"
+    },
+    {
+     "min": "38'",
+     "side": "a",
+     "type": "goal",
+     "player": "Giacomo Quagliata"
+    },
+    {
+     "min": "47'",
+     "side": "a",
+     "type": "goal",
+     "player": "Pierre-Emerick Aubameyang"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "8",
+     "cor": "7",
+     "pos": "54.9",
+     "sot": "5",
+     "sh": "17"
+    },
+    "a": {
+     "foul": "9",
+     "cor": "10",
+     "pos": "45.1",
+     "sot": "5",
+     "sh": "13"
+    }
+   }
   },
   {
    "id": "401882779",
@@ -1089,5 +1125,5 @@
    "country": "Spain"
   }
  ],
- "updatedAt": "2026-12-05T04:45:04.015Z"
+ "updatedAt": "2026-12-05T14:42:09.771Z"
 }

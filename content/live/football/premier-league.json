@@ -29,13 +29,13 @@
   {
    "rank": 3,
    "team": "Liverpool",
-   "p": 13,
+   "p": 14,
    "w": 7,
    "d": 4,
-   "l": 2,
+   "l": 3,
    "gf": 21,
-   "ga": 12,
-   "gd": 9,
+   "ga": 15,
+   "gd": 6,
    "pts": 25
   },
   {
@@ -64,6 +64,18 @@
   },
   {
    "rank": 6,
+   "team": "Chelsea",
+   "p": 14,
+   "w": 7,
+   "d": 1,
+   "l": 6,
+   "gf": 27,
+   "ga": 24,
+   "gd": 3,
+   "pts": 22
+  },
+  {
+   "rank": 7,
    "team": "Brentford",
    "p": 13,
    "w": 5,
@@ -75,7 +87,7 @@
    "pts": 21
   },
   {
-   "rank": 7,
+   "rank": 8,
    "team": "Leeds United",
    "p": 13,
    "w": 5,
@@ -87,7 +99,7 @@
    "pts": 20
   },
   {
-   "rank": 8,
+   "rank": 9,
    "team": "Tottenham Hotspur",
    "p": 13,
    "w": 5,
@@ -96,18 +108,6 @@
    "gf": 15,
    "ga": 12,
    "gd": 3,
-   "pts": 19
-  },
-  {
-   "rank": 9,
-   "team": "Chelsea",
-   "p": 13,
-   "w": 6,
-   "d": 1,
-   "l": 6,
-   "gf": 24,
-   "ga": 24,
-   "gd": 0,
    "pts": 19
   },
   {
@@ -1143,22 +1143,64 @@
      "sh": "9"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401879213",
    "date": "2026-12-05T12:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Chelsea",
    "away": "Liverpool",
-   "hs": "0",
+   "hs": "3",
    "as": "0",
    "venue": "Stamford Bridge",
    "city": "London",
-   "country": "England"
-  },
+   "country": "England",
+   "events": [
+    {
+     "min": "17'",
+     "side": "h",
+     "type": "goal",
+     "player": "Moisés Caicedo"
+    },
+    {
+     "min": "60'",
+     "side": "a",
+     "type": "red",
+     "player": "Bradley Barcola"
+    },
+    {
+     "min": "82'",
+     "side": "h",
+     "type": "goal",
+     "player": "Emmanuel Emegha"
+    },
+    {
+     "min": "87'",
+     "side": "h",
+     "type": "goal",
+     "player": "Estêvão"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "13",
+     "cor": "7",
+     "pos": "53.9",
+     "sot": "10",
+     "sh": "23"
+    },
+    "a": {
+     "foul": "13",
+     "cor": "3",
+     "pos": "46.1",
+     "sot": "2",
+     "sh": "9"
+    }
+   }
+  }
+ ],
+ "fixtures": [
   {
    "id": "401879216",
    "date": "2026-12-05T15:00Z",
@@ -1329,5 +1371,5 @@
    "country": "England"
   }
  ],
- "updatedAt": "2026-12-05T04:45:03.726Z"
+ "updatedAt": "2026-12-05T14:42:09.095Z"
 }

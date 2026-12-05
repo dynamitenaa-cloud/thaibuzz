@@ -702,15 +702,39 @@
   {
    "id": "401874975",
    "date": "2026-12-05T14:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "38'",
    "home": "Monza",
    "away": "Como",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
    "venue": "U-Power Stadium",
    "city": "Monza",
-   "country": "Italy"
+   "country": "Italy",
+   "events": [
+    {
+     "min": "29'",
+     "side": "h",
+     "type": "goal",
+     "player": "Gustavo Varela"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "4",
+     "cor": "1",
+     "pos": "37.3",
+     "sot": "3",
+     "sh": "7"
+    },
+    "a": {
+     "foul": "4",
+     "cor": "0",
+     "pos": "62.7",
+     "sot": "0",
+     "sh": "0"
+    }
+   }
   },
   {
    "id": "401875023",
@@ -869,5 +893,5 @@
    "country": "Italy"
   }
  ],
- "updatedAt": "2026-12-05T04:45:04.230Z"
+ "updatedAt": "2026-12-05T14:42:10.019Z"
 }

@@ -1,0 +1,104 @@
+{
+  "slug": "20261205-b1109245",
+  "title": "แอสตันวิลลา พบ คริสตัลพาเลซ ล่าตั๋วบอลยุโรป",
+  "excerpt": "แฟนบอลแห่โฟกัสเกมพรีเมียร์ลีกคืนนี้ เมื่อสิงห์ผงาดอันดับ 12 เตรียมเปิดรังวิลล่า พาร์ค รับมือทีมบ๊วยอย่างคริสตัลพาเลซ ในเวลา 22.00 น.",
+  "summary": [
+    "แอสตัน วิลล่า รั้งอันดับ 12 ของตารางพรีเมียร์ลีกเตรียมเปิดบ้านรับการมาเยือนของ คริสตัล พาเลซ ทีมอันดับ 20 ในวันที่ 5 ธันวาคม 2569 เวลา 22.00 น.",
+    "สถิติการพบกัน 5 นัดหลังสุดเป็นฝั่งคริสตัล พาเลซทำผลงานได้ดีกว่าโดยไม่แพ้เลย แบ่งเป็นชนะ 3 และเสมอ 2 นัด"
+  ],
+  "sections": [
+    {
+      "heading": "ความพร้อมก่อนเกม",
+      "paragraphs": [
+        "เจ้าบ้านแอสตัน วิลล่าภายใต้การนำของอูไน เอเมรี่ จะยังไม่สามารถใช้งานอมาดู โอนาน่า ที่บาดเจ็บหัวเข่า รวมถึงมัตเตโอ รุจเจรี่ และอารอน วาน-บิสซาก้า ที่ต้องรอเช็กความฟิต แต่ยังมีตัวหลักอย่างนิโกลัส แจ็คสัน และจอห์น แม็คกินน์ พร้อมลงสนามล่าสามคะแนนในบ้าน",
+        "ฝั่งทีมเยือนคริสตัล พาเลซประสบปัญหานักเตะบาดเจ็บหลายรายเช่นกัน ทั้งชาดี รีอาด, อิสไมล่า ซาร์ และทาเคฮิโระ โทมิยาสึ แต่วิงแบ็กและกองหลังตัวเก๋าพร้อมสลับกันลงสนามเพื่อพยายามเก็บแต้มหนีโซนอันตรายให้ได้"
+      ]
+    },
+    {
+      "heading": "สถิติและสถานการณ์",
+      "paragraphs": [
+        "สถานการณ์บนตารางคะแนนปัจจุบันทั้งสองทีมมีแต้มห่างกันค่อนข้างมาก โดยเจ้าถิ่นหวังเก็บชัยชนะเพื่อขยับอันดับเข้าใกล้โซนฟุตบอลยุโรป ขณะที่ทีมเยือนต้องการคะแนนอย่างยิ่งยวดเพื่อดึงตัวเองขึ้นจากก้นตาราง"
+      ]
+    }
+  ],
+  "timeline": [],
+  "faq": [
+    {
+      "q": "แอสตันวิลลา พบ คริสตัลพาเลซ เตะกี่โมงและดูช่องไหน?",
+      "a": "การแข่งขันจะมีขึ้นในวันที่ 5 ธันวาคม 2569 เวลา 22.00 น. ตามเวลาประเทศไทย ถ่ายทอดสดผ่านทางช่อง MONOMAX"
+    }
+  ],
+  "tags": [
+    "แอสตัน วิลล่า",
+    "คริสตัล พาเลซ",
+    "อูไน เอเมรี่",
+    "พรีเมียร์ลีก",
+    "วิเคราะห์บอล",
+    "ผลบอลสด"
+  ],
+  "entities": [
+    {
+      "name": "แอสตัน วิลล่า",
+      "type": "group"
+    },
+    {
+      "name": "คริสตัล พาเลซ",
+      "type": "group"
+    },
+    {
+      "name": "อูไน เอเมรี่",
+      "type": "person"
+    }
+  ],
+  "category": "กีฬา",
+  "thumb": "/thumbs/20261205-b1109245.jpg",
+  "thumbSm": "/thumbs/20261205-b1109245-sm.webp",
+  "thumbClean": "/thumbs/20261205-b1109245-clean.webp",
+  "thumbLg": "/thumbs/20261205-b1109245-clean.webp",
+  "imageAlt": "นักฟุตบอลแอสตันวิลลาในสนามแข่งขัน",
+  "imageCredit": "Siamsport",
+  "createdAt": "2026-12-05T14:41:39.122Z",
+  "traffic": 1000,
+  "keyword": "แอสตันวิลลา พบ คริสตัลพาเลซ",
+  "format": "brief",
+  "hook": "คืนนี้สิงห์ผงาดเปิดบ้านรับมือทีมบ๊วย",
+  "question": "คิดว่าแอสตันวิลล่าจะเก็บสามแต้มได้ไหม?",
+  "poll": [
+    "แอสตันวิลล่าชนะ ⚽",
+    "คริสตัลพาเลซเซอร์ไพรส์ 🦅",
+    "แบ่งแต้มกันไป 🤝"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "sources": [
+    {
+      "title": "วิเคราะห์บอล แอสตัน วิลล่า vs คริสตัล พาเลซ 5 ธ.ค. 69 สิงห์ผงาดเจอทีมบ๊วย มีโอกาสขยับอันดับ",
+      "url": "https://www.siamsport.co.th/football-international/premierleague/112931/",
+      "source": "Siamsport"
+    },
+    {
+      "title": "พรีวิวการแข่งขันระหว่างแอสตันวิลล่ากับคริสตัลพาเลซ: จุดสนใจสำคัญในการแย่งชิงตำแหน่งสูงสุด",
+      "url": "https://www.vietnam.vn/th/nhan-dinh-aston-villa-vs-crystal-palace-diem-nong-cuoc-dua-top-dau",
+      "source": "Vietnam.vn"
+    },
+    {
+      "title": "LIVE : ดูบอลสด แอสตัน วิลล่า พบ คริสตัล พาเลซ ฟุตบอลพรีเมียร์ลีก เวลา 22.00 น.",
+      "url": "https://www.sportingnews.com/th/football/news/live-watch-aston-villa-vs-crystal-palace-premier-league-2026-27/0f003ee5399b106b173e3755",
+      "source": "Sporting News"
+    },
+    {
+      "title": "ถ่ายทอดสด แอสตัน วิลล่า พบ คริสตัล พาเลซ พรีเมียร์ลีก วันนี้ 5 ธ.ค.69",
+      "url": "https://www.posttoday.com/lifestyle/752971",
+      "source": "posttoday"
+    },
+    {
+      "title": "ดูบอลสด บอร์นมัธ vs ฮัลล์ ซิตี้ – ลิงก์ถ่ายทอดสด พรีเมียร์ลีก ฟรีแบบ HD | All Football",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtbDUzU18tTkdmTnJFYzZLQncxRTRnS2FtXzZqRGNjemhpbHlTT1Q1c296blVvTU4zSHdneWpydTFiRHhSQ3dyRGljOG0tVUFG?oc=5",
+      "source": "懂球帝"
+    },
+    {
+      "title": "Nhận định trận đấu Aston Villa vs Crystal Palace, 22h00 ngày 5.12: Thời cơ bước ngoặt",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZWJNc1FwamtwVWtFSVZ5MEpzbDdMc3VnM0ZiWTFuMGdRVnRfcUd1enF1cjYzN3IzcnM4aThQZGJyMXduOEVtYUZ6SzlVZ2JaX1pOVU1ka3ZtT0h1WXNHRzlkQ1d3Uk5heWdlWEtad0VVcllHN3p6eTJXVWVuZE0tS3pCZGZuRTd2U0c0X3VpeGFwZlBMLS1lU3R6U0FxQlJOUmx6TzVXQm5ydmtxX2c?oc=5",
+      "source": "Vietnam.vn"
+    }
+  ]
+}

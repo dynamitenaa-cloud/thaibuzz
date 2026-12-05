@@ -714,67 +714,172 @@
   {
    "id": "401884712",
    "date": "2026-12-05T14:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "12'",
    "home": "1. FC Union Berlin",
    "away": "Hamburg SV",
    "hs": "0",
    "as": "0",
    "venue": "Stadion An der Alten Försterei",
    "city": "Berlin",
-   "country": "Germany"
+   "country": "Germany",
+   "events": [],
+   "stats": {
+    "h": {
+     "foul": "0",
+     "cor": "0",
+     "pos": "43.4",
+     "sot": "0",
+     "sh": "1"
+    },
+    "a": {
+     "foul": "2",
+     "cor": "0",
+     "pos": "56.6",
+     "sot": "0",
+     "sh": "0"
+    }
+   }
   },
   {
    "id": "401884716",
    "date": "2026-12-05T14:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "12'",
    "home": "Bayer Leverkusen",
    "away": "Borussia Mönchengladbach",
    "hs": "0",
-   "as": "0",
+   "as": "1",
    "venue": "BayArena",
    "city": "Leverkusen",
-   "country": "Germany"
+   "country": "Germany",
+   "events": [
+    {
+     "min": "4'",
+     "side": "a",
+     "type": "goal",
+     "player": "Wael Mohya"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "1",
+     "cor": "1",
+     "pos": "66",
+     "sot": "0",
+     "sh": "1"
+    },
+    "a": {
+     "foul": "3",
+     "cor": "1",
+     "pos": "34",
+     "sot": "1",
+     "sh": "1"
+    }
+   }
   },
   {
    "id": "401884713",
    "date": "2026-12-05T14:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "12'",
    "home": "FC Augsburg",
    "away": "FC Cologne",
    "hs": "0",
    "as": "0",
    "venue": "WWK Arena",
    "city": "Augsburg",
-   "country": "Germany"
+   "country": "Germany",
+   "events": [],
+   "stats": {
+    "h": {
+     "foul": "0",
+     "cor": "1",
+     "pos": "36.8",
+     "sot": "0",
+     "sh": "0"
+    },
+    "a": {
+     "foul": "1",
+     "cor": "1",
+     "pos": "63.2",
+     "sot": "1",
+     "sh": "3"
+    }
+   }
   },
   {
    "id": "401884717",
    "date": "2026-12-05T14:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "12'",
    "home": "RB Leipzig",
    "away": "Mainz",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "1",
    "venue": "Red Bull Arena",
    "city": "Leipzig",
-   "country": "Germany"
+   "country": "Germany",
+   "events": [
+    {
+     "min": "2'",
+     "side": "a",
+     "type": "goal",
+     "player": "Phillip Tietz"
+    },
+    {
+     "min": "10'",
+     "side": "h",
+     "type": "goal",
+     "player": "Rocco Reitz"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "0",
+     "cor": "0",
+     "pos": "67.8",
+     "sot": "2",
+     "sh": "5"
+    },
+    "a": {
+     "foul": "0",
+     "cor": "0",
+     "pos": "32.2",
+     "sot": "1",
+     "sh": "1"
+    }
+   }
   },
   {
    "id": "401884715",
    "date": "2026-12-05T14:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "11'",
    "home": "SC Freiburg",
    "away": "TSG Hoffenheim",
    "hs": "0",
    "as": "0",
    "venue": "Europa-Park Stadion",
    "city": "Freiburg im Breisgau",
-   "country": "Germany"
+   "country": "Germany",
+   "events": [],
+   "stats": {
+    "h": {
+     "foul": "0",
+     "cor": "1",
+     "pos": "67.3",
+     "sot": "1",
+     "sh": "1"
+    },
+    "a": {
+     "foul": "1",
+     "cor": "0",
+     "pos": "32.7",
+     "sot": "0",
+     "sh": "1"
+    }
+   }
   },
   {
    "id": "401884714",
@@ -894,5 +999,5 @@
    "country": "Germany"
   }
  ],
- "updatedAt": "2026-12-05T04:45:04.437Z"
+ "updatedAt": "2026-12-05T14:42:10.500Z"
 }
