@@ -884,15 +884,39 @@
   {
    "id": "401882781",
    "date": "2026-12-06T13:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "19'",
    "home": "Osasuna",
    "away": "Elche",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
    "venue": "El Sadar",
    "city": "Pamplona",
-   "country": "Spain"
+   "country": "Spain",
+   "events": [
+    {
+     "min": "3'",
+     "side": "h",
+     "type": "goal",
+     "player": "Aimar Oroz"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "2",
+     "cor": "0",
+     "pos": "38.6",
+     "sot": "1",
+     "sh": "2"
+    },
+    "a": {
+     "foul": "0",
+     "cor": "2",
+     "pos": "61.4",
+     "sot": "1",
+     "sh": "3"
+    }
+   }
   },
   {
    "id": "401882785",
@@ -1077,5 +1101,5 @@
    "country": "Spain"
   }
  ],
- "updatedAt": "2026-12-06T03:54:46.351Z"
+ "updatedAt": "2026-12-06T13:20:11.026Z"
 }
