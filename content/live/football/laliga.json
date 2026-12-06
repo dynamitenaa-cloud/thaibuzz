@@ -1032,11 +1032,11 @@
    "id": "401882784",
    "date": "2026-12-06T20:00Z",
    "status": "in",
-   "detail": "HT",
+   "detail": "86'",
    "home": "Atlético Madrid",
    "away": "Real Betis",
-   "hs": "2",
-   "as": "1",
+   "hs": "5",
+   "as": "4",
    "venue": "Riyadh Air Metropolitano",
    "city": "Madrid",
    "country": "Spain",
@@ -1058,22 +1058,58 @@
      "side": "a",
      "type": "goal",
      "player": "Isco"
+    },
+    {
+     "min": "46'",
+     "side": "a",
+     "type": "goal",
+     "player": "Abde Ezzalzouli"
+    },
+    {
+     "min": "51'",
+     "side": "a",
+     "type": "goal",
+     "player": "Cucho Hernández"
+    },
+    {
+     "min": "55'",
+     "side": "a",
+     "type": "goal",
+     "player": "Nelson Deossa"
+    },
+    {
+     "min": "64'",
+     "side": "h",
+     "type": "goal",
+     "player": "Álex Baena"
+    },
+    {
+     "min": "67'",
+     "side": "h",
+     "type": "goal",
+     "player": "Jonathan David"
+    },
+    {
+     "min": "81'",
+     "side": "h",
+     "type": "pen",
+     "player": "Alejandro Grimaldo"
     }
    ],
    "stats": {
     "h": {
-     "foul": "8",
-     "cor": "3",
-     "pos": "55.6",
-     "sot": "3",
-     "sh": "5"
+     "foul": "10",
+     "cor": "5",
+     "pos": "59.5",
+     "sot": "7",
+     "sh": "14"
     },
     "a": {
-     "foul": "1",
-     "cor": "2",
-     "pos": "44.4",
-     "sot": "4",
-     "sh": "7"
+     "foul": "4",
+     "cor": "3",
+     "pos": "40.5",
+     "sot": "7",
+     "sh": "11"
     }
    }
   },
@@ -1221,5 +1257,5 @@
    "country": "Spain"
   }
  ],
- "updatedAt": "2026-12-06T20:57:49.790Z"
+ "updatedAt": "2026-12-06T21:48:34.120Z"
 }

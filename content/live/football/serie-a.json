@@ -41,14 +41,14 @@
   {
    "rank": 4,
    "team": "AC Milan",
-   "p": 13,
-   "w": 9,
+   "p": 14,
+   "w": 10,
    "d": 3,
    "l": 1,
-   "gf": 29,
+   "gf": 30,
    "ga": 14,
-   "gd": 15,
-   "pts": 30
+   "gd": 16,
+   "pts": 33
   },
   {
    "rank": 5,
@@ -221,13 +221,13 @@
   {
    "rank": 19,
    "team": "Parma",
-   "p": 13,
+   "p": 14,
    "w": 2,
    "d": 2,
-   "l": 9,
+   "l": 10,
    "gf": 10,
-   "ga": 25,
-   "gd": -15,
+   "ga": 26,
+   "gd": -16,
    "pts": 8
   },
   {
@@ -873,39 +873,52 @@
      "sh": "4"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401874995",
    "date": "2026-12-06T19:45Z",
-   "status": "in",
-   "detail": "55'",
+   "status": "post",
+   "detail": "FT",
    "home": "AC Milan",
    "away": "Parma",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
    "venue": "San Siro",
    "city": "Milano",
    "country": "Italy",
-   "events": [],
+   "events": [
+    {
+     "min": "83'",
+     "side": "h",
+     "type": "goal",
+     "player": "Ardon Jashari"
+    },
+    {
+     "min": "90'+5'",
+     "side": "a",
+     "type": "red",
+     "player": "Giovanni Fabbian"
+    }
+   ],
    "stats": {
     "h": {
-     "foul": "4",
-     "cor": "6",
-     "pos": "66.9",
-     "sot": "1",
-     "sh": "6"
+     "foul": "9",
+     "cor": "11",
+     "pos": "64.7",
+     "sot": "4",
+     "sh": "19"
     },
     "a": {
-     "foul": "7",
+     "foul": "11",
      "cor": "0",
-     "pos": "33.1",
+     "pos": "35.3",
      "sot": "0",
-     "sh": "3"
+     "sh": "4"
     }
    }
-  },
+  }
+ ],
+ "fixtures": [
   {
    "id": "401875011",
    "date": "2026-12-07T17:30Z",
@@ -1037,5 +1050,5 @@
    "country": "Italy"
   }
  ],
- "updatedAt": "2026-12-06T20:57:50.367Z"
+ "updatedAt": "2026-12-06T21:48:34.550Z"
 }
