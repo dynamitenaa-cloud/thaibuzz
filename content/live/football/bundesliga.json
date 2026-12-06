@@ -721,15 +721,32 @@
   {
    "id": "401884711",
    "date": "2026-12-06T14:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "11'",
    "home": "Schalke 04",
    "away": "Borussia Dortmund",
    "hs": "0",
    "as": "0",
    "venue": "Veltins Arena",
    "city": "Gelsenkirchen",
-   "country": "Germany"
+   "country": "Germany",
+   "events": [],
+   "stats": {
+    "h": {
+     "foul": "0",
+     "cor": "0",
+     "pos": "34.2",
+     "sot": "0",
+     "sh": "1"
+    },
+    "a": {
+     "foul": "1",
+     "cor": "0",
+     "pos": "65.8",
+     "sot": "0",
+     "sh": "4"
+    }
+   }
   },
   {
    "id": "401884710",
@@ -862,5 +879,5 @@
    "country": "Germany"
   }
  ],
- "updatedAt": "2026-12-06T03:54:46.787Z"
+ "updatedAt": "2026-12-06T14:40:49.826Z"
 }

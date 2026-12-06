@@ -2846,6 +2846,62 @@
       }
     }
   },
+  "401875017": {
+    "id": "401875017",
+    "date": "2026-12-06T11:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Genoa",
+    "away": "Torino",
+    "hs": "2",
+    "as": "2",
+    "venue": "Stadio Luigi Ferraris",
+    "city": "Genova",
+    "country": "Italy",
+    "events": [
+      {
+        "min": "13'",
+        "side": "a",
+        "type": "goal",
+        "player": "Cesare Casadei"
+      },
+      {
+        "min": "35'",
+        "side": "h",
+        "type": "goal",
+        "player": "Hamed Traoré"
+      },
+      {
+        "min": "61'",
+        "side": "h",
+        "type": "goal",
+        "player": "Junior Messias"
+      },
+      {
+        "min": "89'",
+        "side": "a",
+        "type": "goal",
+        "player": "Pietro Pellegri"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "13",
+        "cor": "5",
+        "pos": "53.2",
+        "sot": "3",
+        "sh": "12"
+      },
+      "a": {
+        "foul": "12",
+        "cor": "2",
+        "pos": "46.8",
+        "sot": "4",
+        "sh": "15"
+      }
+    },
+    "league": "serie-a"
+  },
   "401875018": {
     "id": "401875018",
     "date": "2026-11-08T14:00Z",

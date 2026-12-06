@@ -1332,28 +1332,75 @@
   {
    "id": "401879212",
    "date": "2026-12-06T14:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "40'",
    "home": "Everton",
    "away": "Fulham",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "1",
    "venue": "Hill Dickinson Stadium",
    "city": "Liverpool",
-   "country": "England"
+   "country": "England",
+   "events": [
+    {
+     "min": "19'",
+     "side": "h",
+     "type": "goal",
+     "player": "Thierno Barry"
+    },
+    {
+     "min": "22'",
+     "side": "a",
+     "type": "goal",
+     "player": "Hugo Larsson"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "4",
+     "cor": "5",
+     "pos": "48.8",
+     "sot": "2",
+     "sh": "7"
+    },
+    "a": {
+     "foul": "5",
+     "cor": "0",
+     "pos": "51.2",
+     "sot": "3",
+     "sh": "5"
+    }
+   }
   },
   {
    "id": "401878748",
    "date": "2026-12-06T14:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "41'",
    "home": "Newcastle United",
    "away": "Sunderland",
    "hs": "0",
    "as": "0",
    "venue": "St. James' Park",
    "city": "Newcastle-upon-Tyne",
-   "country": "England"
+   "country": "England",
+   "events": [],
+   "stats": {
+    "h": {
+     "foul": "4",
+     "cor": "6",
+     "pos": "67.1",
+     "sot": "1",
+     "sh": "6"
+    },
+    "a": {
+     "foul": "8",
+     "cor": "0",
+     "pos": "32.9",
+     "sot": "0",
+     "sh": "0"
+    }
+   }
   },
   {
    "id": "401879209",
@@ -1486,5 +1533,5 @@
    "country": "England"
   }
  ],
- "updatedAt": "2026-12-06T03:54:46.220Z"
+ "updatedAt": "2026-12-06T14:40:49.519Z"
 }

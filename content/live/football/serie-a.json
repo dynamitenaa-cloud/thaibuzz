@@ -125,14 +125,14 @@
   {
    "rank": 11,
    "team": "Genoa",
-   "p": 13,
+   "p": 14,
    "w": 5,
-   "d": 1,
+   "d": 2,
    "l": 7,
-   "gf": 13,
-   "ga": 20,
+   "gf": 15,
+   "ga": 22,
    "gd": -7,
-   "pts": 16
+   "pts": 17
   },
   {
    "rank": 12,
@@ -149,14 +149,14 @@
   {
    "rank": 13,
    "team": "Torino",
-   "p": 13,
+   "p": 14,
    "w": 4,
-   "d": 2,
+   "d": 3,
    "l": 7,
-   "gf": 16,
-   "ga": 20,
+   "gf": 18,
+   "ga": 22,
    "gd": -4,
-   "pts": 14
+   "pts": 15
   },
   {
    "rank": 14,
@@ -702,14 +702,12 @@
      "sh": "5"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401875017",
    "date": "2026-12-06T11:30Z",
-   "status": "in",
-   "detail": "90'",
+   "status": "post",
+   "detail": "FT",
    "home": "Genoa",
    "away": "Torino",
    "hs": "2",
@@ -745,33 +743,71 @@
    ],
    "stats": {
     "h": {
-     "foul": "12",
+     "foul": "13",
      "cor": "5",
-     "pos": "53.6",
+     "pos": "53.2",
      "sot": "3",
-     "sh": "11"
+     "sh": "12"
     },
     "a": {
      "foul": "12",
      "cor": "2",
-     "pos": "46.4",
+     "pos": "46.8",
      "sot": "4",
      "sh": "15"
     }
    }
-  },
+  }
+ ],
+ "fixtures": [
   {
    "id": "401875029",
    "date": "2026-12-06T14:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "39'",
    "home": "Lazio",
    "away": "Atalanta",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "2",
    "venue": "Olimpico",
    "city": "Roma",
-   "country": "Italy"
+   "country": "Italy",
+   "events": [
+    {
+     "min": "20'",
+     "side": "a",
+     "type": "pen",
+     "player": "Franck Kessié"
+    },
+    {
+     "min": "27'",
+     "side": "a",
+     "type": "goal",
+     "player": "Nikola Krstovic"
+    },
+    {
+     "min": "35'",
+     "side": "h",
+     "type": "goal",
+     "player": "Romano Floriani"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "4",
+     "cor": "3",
+     "pos": "61.2",
+     "sot": "2",
+     "sh": "7"
+    },
+    "a": {
+     "foul": "6",
+     "cor": "1",
+     "pos": "38.8",
+     "sot": "5",
+     "sh": "8"
+    }
+   }
   },
   {
    "id": "401875006",
@@ -930,5 +966,5 @@
    "country": "Italy"
   }
  ],
- "updatedAt": "2026-12-06T13:20:11.423Z"
+ "updatedAt": "2026-12-06T14:40:49.732Z"
 }
