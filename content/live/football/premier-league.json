@@ -245,165 +245,6 @@
  ],
  "results": [
   {
-   "id": "401879227",
-   "date": "2026-11-28T15:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Leeds United",
-   "away": "Coventry City",
-   "hs": "3",
-   "as": "0",
-   "venue": "Elland Road",
-   "city": "Leeds",
-   "country": "England",
-   "events": [
-    {
-     "min": "40'",
-     "side": "h",
-     "type": "goal",
-     "player": "Dominic Calvert-Lewin"
-    },
-    {
-     "min": "45'",
-     "side": "h",
-     "type": "goal",
-     "player": "Sean Longstaff"
-    },
-    {
-     "min": "66'",
-     "side": "h",
-     "type": "goal",
-     "player": "Sean Longstaff"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "12",
-     "cor": "9",
-     "pos": "53.7",
-     "sot": "6",
-     "sh": "22"
-    },
-    "a": {
-     "foul": "11",
-     "cor": "3",
-     "pos": "46.3",
-     "sot": "3",
-     "sh": "8"
-    }
-   }
-  },
-  {
-   "id": "401879226",
-   "date": "2026-11-28T15:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Manchester United",
-   "away": "Brentford",
-   "hs": "0",
-   "as": "4",
-   "venue": "Old Trafford",
-   "city": "Manchester",
-   "country": "England",
-   "events": [
-    {
-     "min": "19'",
-     "side": "a",
-     "type": "goal",
-     "player": "Callum Wilson"
-    },
-    {
-     "min": "32'",
-     "side": "a",
-     "type": "goal",
-     "player": "Callum Wilson"
-    },
-    {
-     "min": "82'",
-     "side": "a",
-     "type": "goal",
-     "player": "Kristoffer Ajer"
-    },
-    {
-     "min": "90'+1'",
-     "side": "a",
-     "type": "goal",
-     "player": "Kevin Schade"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "9",
-     "cor": "5",
-     "pos": "59.2",
-     "sot": "8",
-     "sh": "25"
-    },
-    "a": {
-     "foul": "17",
-     "cor": "5",
-     "pos": "40.8",
-     "sot": "4",
-     "sh": "12"
-    }
-   }
-  },
-  {
-   "id": "401878752",
-   "date": "2026-11-28T17:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Ipswich Town",
-   "away": "Aston Villa",
-   "hs": "2",
-   "as": "2",
-   "venue": "Portman Road",
-   "city": "Ipswich",
-   "country": "England",
-   "events": [
-    {
-     "min": "16'",
-     "side": "a",
-     "type": "goal",
-     "player": "Alysson"
-    },
-    {
-     "min": "18'",
-     "side": "h",
-     "type": "goal",
-     "player": "Emersonn"
-    },
-    {
-     "min": "26'",
-     "side": "a",
-     "type": "goal",
-     "player": "João Gomes"
-    },
-    {
-     "min": "56'",
-     "side": "h",
-     "type": "goal",
-     "player": "Leif Davis"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "16",
-     "cor": "4",
-     "pos": "33.9",
-     "sot": "5",
-     "sh": "14"
-    },
-    "a": {
-     "foul": "11",
-     "cor": "7",
-     "pos": "66.1",
-     "sot": "8",
-     "sh": "21"
-    }
-   }
-  },
-  {
    "id": "401879229",
    "date": "2026-11-29T12:00Z",
    "status": "post",
@@ -1578,7 +1419,72 @@
    "venue": "Etihad Stadium",
    "city": "Manchester",
    "country": "England"
+  },
+  {
+   "id": "401878746",
+   "date": "2026-12-13T14:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Arsenal",
+   "away": "AFC Bournemouth",
+   "hs": "0",
+   "as": "0",
+   "venue": "Emirates Stadium",
+   "city": "London",
+   "country": "England"
+  },
+  {
+   "id": "401878745",
+   "date": "2026-12-13T14:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Brighton & Hove Albion",
+   "away": "Everton",
+   "hs": "0",
+   "as": "0",
+   "venue": "American Express Stadium",
+   "city": "Falmer",
+   "country": "England"
+  },
+  {
+   "id": "401878741",
+   "date": "2026-12-13T14:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Sunderland",
+   "away": "Nottingham Forest",
+   "hs": "0",
+   "as": "0",
+   "venue": "Stadium of Light",
+   "city": "Sunderland",
+   "country": "England"
+  },
+  {
+   "id": "401879208",
+   "date": "2026-12-13T16:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Coventry City",
+   "away": "Aston Villa",
+   "hs": "0",
+   "as": "0",
+   "venue": "Coventry Building Society Arena",
+   "city": "Coventry",
+   "country": "England"
+  },
+  {
+   "id": "401879207",
+   "date": "2026-12-13T19:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Crystal Palace",
+   "away": "Manchester United",
+   "hs": "0",
+   "as": "0",
+   "venue": "Selhurst Park",
+   "city": "London",
+   "country": "England"
   }
  ],
- "updatedAt": "2026-12-05T23:06:39.117Z"
+ "updatedAt": "2026-12-06T03:54:46.220Z"
 }

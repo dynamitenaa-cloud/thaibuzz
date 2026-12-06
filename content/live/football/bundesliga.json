@@ -221,293 +221,6 @@
  ],
  "results": [
   {
-   "id": "401884721",
-   "date": "2026-11-28T14:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "FC Cologne",
-   "away": "SV Elversberg",
-   "hs": "5",
-   "as": "0",
-   "venue": "RheinEnergieStadion",
-   "city": "Cologne",
-   "country": "Germany",
-   "events": [
-    {
-     "min": "8'",
-     "side": "h",
-     "type": "goal",
-     "player": "Marius Bulter"
-    },
-    {
-     "min": "16'",
-     "side": "h",
-     "type": "goal",
-     "player": "Said El Mala"
-    },
-    {
-     "min": "39'",
-     "side": "h",
-     "type": "goal",
-     "player": "Marius Bulter"
-    },
-    {
-     "min": "63'",
-     "side": "h",
-     "type": "goal",
-     "player": "Marius Bulter"
-    },
-    {
-     "min": "68'",
-     "side": "h",
-     "type": "goal",
-     "player": "Said El Mala"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "5",
-     "cor": "5",
-     "pos": "46.6",
-     "sot": "6",
-     "sh": "19"
-    },
-    "a": {
-     "foul": "10",
-     "cor": "10",
-     "pos": "53.4",
-     "sot": "6",
-     "sh": "24"
-    }
-   }
-  },
-  {
-   "id": "401884722",
-   "date": "2026-11-28T14:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Hamburg SV",
-   "away": "Bayern Munich",
-   "hs": "0",
-   "as": "0",
-   "venue": "Volksparkstadion",
-   "city": "Hamburg Norderstedt",
-   "country": "Germany",
-   "events": [
-    {
-     "min": "44'",
-     "side": "a",
-     "type": "red",
-     "player": "Joshua Kimmich"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "15",
-     "cor": "4",
-     "pos": "26.8",
-     "sot": "3",
-     "sh": "9"
-    },
-    "a": {
-     "foul": "8",
-     "cor": "4",
-     "pos": "73.2",
-     "sot": "0",
-     "sh": "11"
-    }
-   }
-  },
-  {
-   "id": "401884723",
-   "date": "2026-11-28T14:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Mainz",
-   "away": "1. FC Union Berlin",
-   "hs": "2",
-   "as": "1",
-   "venue": "MEWA ARENA",
-   "city": "Mainz",
-   "country": "Germany",
-   "events": [
-    {
-     "min": "37'",
-     "side": "a",
-     "type": "goal",
-     "player": "Janik Haberer"
-    },
-    {
-     "min": "85'",
-     "side": "h",
-     "type": "goal",
-     "player": "Phillip Tietz"
-    },
-    {
-     "min": "90'+2'",
-     "side": "h",
-     "type": "goal",
-     "player": "Anthony Caci"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "10",
-     "cor": "6",
-     "pos": "51.8",
-     "sot": "6",
-     "sh": "17"
-    },
-    "a": {
-     "foul": "12",
-     "cor": "4",
-     "pos": "48.2",
-     "sot": "4",
-     "sh": "10"
-    }
-   }
-  },
-  {
-   "id": "401884719",
-   "date": "2026-11-28T14:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "SC Paderborn 07",
-   "away": "Schalke 04",
-   "hs": "8",
-   "as": "1",
-   "venue": "Home Deluxe Arena",
-   "city": "Paderborn",
-   "country": "Germany",
-   "events": [
-    {
-     "min": "21'",
-     "side": "h",
-     "type": "goal",
-     "player": "Jano Horst"
-    },
-    {
-     "min": "39'",
-     "side": "h",
-     "type": "goal",
-     "player": "Stefano Marino"
-    },
-    {
-     "min": "45'+4'",
-     "side": "h",
-     "type": "goal",
-     "player": "Stefano Marino"
-    },
-    {
-     "min": "55'",
-     "side": "h",
-     "type": "goal",
-     "player": "Steffen Tigges"
-    },
-    {
-     "min": "57'",
-     "side": "h",
-     "type": "goal",
-     "player": "Stefano Marino"
-    },
-    {
-     "min": "59'",
-     "side": "a",
-     "type": "goal",
-     "player": "Adil Aouchiche"
-    },
-    {
-     "min": "73'",
-     "side": "h",
-     "type": "goal",
-     "player": "Deniz Zeitler"
-    },
-    {
-     "min": "85'",
-     "side": "h",
-     "type": "pen",
-     "player": "Gabriel Vidovic"
-    },
-    {
-     "min": "90'+5'",
-     "side": "h",
-     "type": "goal",
-     "player": "Felix Götze"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "7",
-     "cor": "2",
-     "pos": "56.5",
-     "sot": "11",
-     "sh": "24"
-    },
-    "a": {
-     "foul": "8",
-     "cor": "3",
-     "pos": "43.5",
-     "sot": "3",
-     "sh": "8"
-    }
-   }
-  },
-  {
-   "id": "401884726",
-   "date": "2026-11-28T17:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "VfB Stuttgart",
-   "away": "Eintracht Frankfurt",
-   "hs": "2",
-   "as": "2",
-   "venue": "MHPArena",
-   "city": "Stuttgart",
-   "country": "Germany",
-   "events": [
-    {
-     "min": "42'",
-     "side": "h",
-     "type": "goal",
-     "player": "Grischa Prömel"
-    },
-    {
-     "min": "45'+2'",
-     "side": "a",
-     "type": "goal",
-     "player": "Ansgar Knauff"
-    },
-    {
-     "min": "53'",
-     "side": "h",
-     "type": "goal",
-     "player": "Luca Jaquez"
-    },
-    {
-     "min": "62'",
-     "side": "a",
-     "type": "goal",
-     "player": "Younes Ebnoutalib"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "13",
-     "cor": "6",
-     "pos": "47.5",
-     "sot": "5",
-     "sh": "19"
-    },
-    "a": {
-     "foul": "9",
-     "cor": "8",
-     "pos": "52.5",
-     "sot": "7",
-     "sh": "20"
-    }
-   }
-  },
-  {
    "id": "401884724",
    "date": "2026-11-29T14:30Z",
    "status": "post",
@@ -1108,7 +821,46 @@
    "venue": "BORUSSIA-PARK",
    "city": "Mönchengladbach",
    "country": "Germany"
+  },
+  {
+   "id": "401884706",
+   "date": "2026-12-13T14:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Mainz",
+   "away": "SC Freiburg",
+   "hs": "0",
+   "as": "0",
+   "venue": "MEWA ARENA",
+   "city": "Mainz",
+   "country": "Germany"
+  },
+  {
+   "id": "401884707",
+   "date": "2026-12-13T16:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "TSG Hoffenheim",
+   "away": "Bayern Munich",
+   "hs": "0",
+   "as": "0",
+   "venue": "PreZero Arena",
+   "city": "Sinsheim",
+   "country": "Germany"
+  },
+  {
+   "id": "401884702",
+   "date": "2026-12-13T18:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Werder Bremen",
+   "away": "Bayer Leverkusen",
+   "hs": "0",
+   "as": "0",
+   "venue": "Weserstadion",
+   "city": "Bremen",
+   "country": "Germany"
   }
  ],
- "updatedAt": "2026-12-05T23:06:39.965Z"
+ "updatedAt": "2026-12-06T03:54:46.787Z"
 }

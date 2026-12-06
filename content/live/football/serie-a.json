@@ -245,159 +245,6 @@
  ],
  "results": [
   {
-   "id": "401875081",
-   "date": "2026-11-28T14:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Frosinone",
-   "away": "Parma",
-   "hs": "3",
-   "as": "0",
-   "venue": "Stadio Benito Stirpe",
-   "city": "Frosinone",
-   "country": "Italy",
-   "events": [
-    {
-     "min": "55'",
-     "side": "h",
-     "type": "goal",
-     "player": "Tomas Bobcek"
-    },
-    {
-     "min": "61'",
-     "side": "h",
-     "type": "goal",
-     "player": "Tomas Bobcek"
-    },
-    {
-     "min": "79'",
-     "side": "h",
-     "type": "goal",
-     "player": "Tomas Bobcek"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "19",
-     "cor": "10",
-     "pos": "54.6",
-     "sot": "10",
-     "sh": "21"
-    },
-    "a": {
-     "foul": "7",
-     "cor": "5",
-     "pos": "45.4",
-     "sot": "4",
-     "sh": "14"
-    }
-   }
-  },
-  {
-   "id": "401874826",
-   "date": "2026-11-28T17:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Torino",
-   "away": "Lazio",
-   "hs": "1",
-   "as": "2",
-   "venue": "Stadio Olimpico Grande Torino",
-   "city": "Torino",
-   "country": "Italy",
-   "events": [
-    {
-     "min": "42'",
-     "side": "a",
-     "type": "goal",
-     "player": "Oliver Provstgaard"
-    },
-    {
-     "min": "44'",
-     "side": "a",
-     "type": "goal",
-     "player": "Gustav Isaksen"
-    },
-    {
-     "min": "62'",
-     "side": "h",
-     "type": "goal",
-     "player": "Ché Adams"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "13",
-     "cor": "3",
-     "pos": "40.1",
-     "sot": "7",
-     "sh": "12"
-    },
-    "a": {
-     "foul": "11",
-     "cor": "8",
-     "pos": "59.9",
-     "sot": "4",
-     "sh": "20"
-    }
-   }
-  },
-  {
-   "id": "401874977",
-   "date": "2026-11-28T19:45Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Internazionale",
-   "away": "Genoa",
-   "hs": "4",
-   "as": "0",
-   "venue": "San Siro",
-   "city": "Milano",
-   "country": "Italy",
-   "events": [
-    {
-     "min": "29'",
-     "side": "h",
-     "type": "goal",
-     "player": "Lautaro Martínez"
-    },
-    {
-     "min": "40'",
-     "side": "h",
-     "type": "goal",
-     "player": "Marcus Thuram"
-    },
-    {
-     "min": "45'+3'",
-     "side": "h",
-     "type": "pen",
-     "player": "Petar Sucic"
-    },
-    {
-     "min": "54'",
-     "side": "h",
-     "type": "goal",
-     "player": "Marcus Thuram"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "6",
-     "cor": "4",
-     "pos": "71.2",
-     "sot": "4",
-     "sh": "15"
-    },
-    "a": {
-     "foul": "5",
-     "cor": "7",
-     "pos": "28.8",
-     "sot": "3",
-     "sh": "11"
-    }
-   }
-  },
-  {
    "id": "401875031",
    "date": "2026-11-29T11:30Z",
    "status": "post",
@@ -987,7 +834,59 @@
    "venue": "Giuseppe Sinigaglia",
    "city": "Como",
    "country": "Italy"
+  },
+  {
+   "id": "401875007",
+   "date": "2026-12-13T11:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Lazio",
+   "away": "AS Roma",
+   "hs": "0",
+   "as": "0",
+   "venue": "Olimpico",
+   "city": "Roma",
+   "country": "Italy"
+  },
+  {
+   "id": "401874766",
+   "date": "2026-12-13T14:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Internazionale",
+   "away": "Torino",
+   "hs": "0",
+   "as": "0",
+   "venue": "San Siro",
+   "city": "Milano",
+   "country": "Italy"
+  },
+  {
+   "id": "401874761",
+   "date": "2026-12-13T17:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Parma",
+   "away": "Fiorentina",
+   "hs": "0",
+   "as": "0",
+   "venue": "Ennio Tardini",
+   "city": "Parma",
+   "country": "Italy"
+  },
+  {
+   "id": "401875028",
+   "date": "2026-12-13T19:45Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Napoli",
+   "away": "AC Milan",
+   "hs": "0",
+   "as": "0",
+   "venue": "Stadio Diego Armando Maradona",
+   "city": "Napoli",
+   "country": "Italy"
   }
  ],
- "updatedAt": "2026-12-05T23:06:39.758Z"
+ "updatedAt": "2026-12-06T03:54:46.588Z"
 }

@@ -245,232 +245,6 @@
  ],
  "results": [
   {
-   "id": "401882796",
-   "date": "2026-11-28T13:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Real Betis",
-   "away": "Rayo Vallecano",
-   "hs": "0",
-   "as": "1",
-   "venue": "Estadio La Cartuja",
-   "city": "Sevilla",
-   "country": "Spain",
-   "events": [
-    {
-     "min": "72'",
-     "side": "a",
-     "type": "goal",
-     "player": "Jorge de Frutos"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "10",
-     "cor": "9",
-     "pos": "54.7",
-     "sot": "5",
-     "sh": "14"
-    },
-    "a": {
-     "foul": "14",
-     "cor": "2",
-     "pos": "45.3",
-     "sot": "4",
-     "sh": "13"
-    }
-   }
-  },
-  {
-   "id": "401882790",
-   "date": "2026-11-28T15:15Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Málaga",
-   "away": "Athletic Club",
-   "hs": "3",
-   "as": "4",
-   "venue": "La Rosaleda",
-   "city": "Malaga",
-   "country": "Spain",
-   "events": [
-    {
-     "min": "27'",
-     "side": "a",
-     "type": "goal",
-     "player": "Oihan Sancet"
-    },
-    {
-     "min": "34'",
-     "side": "a",
-     "type": "goal",
-     "player": "Álex Berenguer"
-    },
-    {
-     "min": "36'",
-     "side": "h",
-     "type": "goal",
-     "player": "Jens Cajuste"
-    },
-    {
-     "min": "38'",
-     "side": "a",
-     "type": "goal",
-     "player": "Nico Williams"
-    },
-    {
-     "min": "44'",
-     "side": "a",
-     "type": "goal",
-     "player": "Hugo Rincón"
-    },
-    {
-     "min": "49'",
-     "side": "h",
-     "type": "goal",
-     "player": "Adrián Niño"
-    },
-    {
-     "min": "82'",
-     "side": "h",
-     "type": "goal",
-     "player": "Adrián Niño"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "13",
-     "cor": "9",
-     "pos": "50.6",
-     "sot": "5",
-     "sh": "18"
-    },
-    "a": {
-     "foul": "6",
-     "cor": "5",
-     "pos": "49.4",
-     "sot": "8",
-     "sh": "15"
-    }
-   }
-  },
-  {
-   "id": "401882793",
-   "date": "2026-11-28T17:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Elche",
-   "away": "Atlético Madrid",
-   "hs": "2",
-   "as": "3",
-   "venue": "Estadio Martínez Valero",
-   "city": "Elche",
-   "country": "Spain",
-   "events": [
-    {
-     "min": "5'",
-     "side": "a",
-     "type": "pen",
-     "player": "Alejandro Grimaldo"
-    },
-    {
-     "min": "7'",
-     "side": "a",
-     "type": "goal",
-     "player": "Lee Kang-In"
-    },
-    {
-     "min": "26'",
-     "side": "h",
-     "type": "goal",
-     "player": "Martim Neto"
-    },
-    {
-     "min": "41'",
-     "side": "a",
-     "type": "goal",
-     "player": "Julián Álvarez"
-    },
-    {
-     "min": "48'",
-     "side": "h",
-     "type": "goal",
-     "player": "Buba Sangaré"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "16",
-     "cor": "5",
-     "pos": "52.2",
-     "sot": "5",
-     "sh": "10"
-    },
-    "a": {
-     "foul": "13",
-     "cor": "1",
-     "pos": "47.8",
-     "sot": "4",
-     "sh": "14"
-    }
-   }
-  },
-  {
-   "id": "401882789",
-   "date": "2026-11-28T20:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Real Madrid",
-   "away": "Alavés",
-   "hs": "1",
-   "as": "2",
-   "venue": "Santiago Bernabéu",
-   "city": "Madrid",
-   "country": "Spain",
-   "events": [
-    {
-     "min": "22'",
-     "side": "a",
-     "type": "goal",
-     "player": "Toni Martínez"
-    },
-    {
-     "min": "61'",
-     "side": "a",
-     "type": "goal",
-     "player": "Ángel Pérez"
-    },
-    {
-     "min": "69'",
-     "side": "h",
-     "type": "goal",
-     "player": "Kylian Mbappé"
-    },
-    {
-     "min": "88'",
-     "side": "h",
-     "type": "red",
-     "player": "Jude Bellingham"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "9",
-     "cor": "13",
-     "pos": "74.3",
-     "sot": "7",
-     "sh": "24"
-    },
-    "a": {
-     "foul": "11",
-     "cor": "1",
-     "pos": "25.7",
-     "sot": "2",
-     "sh": "8"
-    }
-   }
-  },
-  {
    "id": "401882787",
    "date": "2026-11-29T13:00Z",
    "status": "post",
@@ -1249,7 +1023,59 @@
    "venue": "Estadio La Cartuja",
    "city": "Sevilla",
    "country": "Spain"
+  },
+  {
+   "id": "401882776",
+   "date": "2026-12-13T13:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Atlético Madrid",
+   "away": "Valencia",
+   "hs": "0",
+   "as": "0",
+   "venue": "Riyadh Air Metropolitano",
+   "city": "Madrid",
+   "country": "Spain"
+  },
+  {
+   "id": "401882774",
+   "date": "2026-12-13T15:15Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Deportivo",
+   "away": "Athletic Club",
+   "hs": "0",
+   "as": "0",
+   "venue": "Riazor",
+   "city": "La Coruña",
+   "country": "Spain"
+  },
+  {
+   "id": "401882768",
+   "date": "2026-12-13T17:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Real Sociedad",
+   "away": "Getafe",
+   "hs": "0",
+   "as": "0",
+   "venue": "Reale Arena",
+   "city": "San Sebastian",
+   "country": "Spain"
+  },
+  {
+   "id": "401882769",
+   "date": "2026-12-13T20:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Real Madrid",
+   "away": "Osasuna",
+   "hs": "0",
+   "as": "0",
+   "venue": "Santiago Bernabéu",
+   "city": "Madrid",
+   "country": "Spain"
   }
  ],
- "updatedAt": "2026-12-05T23:06:39.598Z"
+ "updatedAt": "2026-12-06T03:54:46.351Z"
 }
