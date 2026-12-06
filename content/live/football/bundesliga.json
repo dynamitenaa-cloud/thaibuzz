@@ -4,6 +4,18 @@
  "table": [
   {
    "rank": 1,
+   "team": "Borussia Dortmund",
+   "p": 12,
+   "w": 8,
+   "d": 3,
+   "l": 1,
+   "gf": 19,
+   "ga": 9,
+   "gd": 10,
+   "pts": 27
+  },
+  {
+   "rank": 2,
    "team": "Bayern Munich",
    "p": 12,
    "w": 7,
@@ -15,7 +27,7 @@
    "pts": 26
   },
   {
-   "rank": 2,
+   "rank": 3,
    "team": "Bayer Leverkusen",
    "p": 12,
    "w": 8,
@@ -27,7 +39,7 @@
    "pts": 25
   },
   {
-   "rank": 3,
+   "rank": 4,
    "team": "SC Freiburg",
    "p": 12,
    "w": 7,
@@ -36,18 +48,6 @@
    "gf": 24,
    "ga": 13,
    "gd": 11,
-   "pts": 24
-  },
-  {
-   "rank": 4,
-   "team": "Borussia Dortmund",
-   "p": 11,
-   "w": 7,
-   "d": 3,
-   "l": 1,
-   "gf": 18,
-   "ga": 9,
-   "gd": 9,
    "pts": 24
   },
   {
@@ -112,6 +112,18 @@
   },
   {
    "rank": 10,
+   "team": "SV Elversberg",
+   "p": 12,
+   "w": 5,
+   "d": 1,
+   "l": 6,
+   "gf": 22,
+   "ga": 26,
+   "gd": -4,
+   "pts": 16
+  },
+  {
+   "rank": 11,
    "team": "Hamburg SV",
    "p": 12,
    "w": 5,
@@ -123,19 +135,19 @@
    "pts": 16
   },
   {
-   "rank": 11,
+   "rank": 12,
    "team": "VfB Stuttgart",
-   "p": 11,
+   "p": 12,
    "w": 4,
    "d": 2,
-   "l": 5,
-   "gf": 17,
-   "ga": 17,
-   "gd": 0,
+   "l": 6,
+   "gf": 19,
+   "ga": 22,
+   "gd": -3,
    "pts": 14
   },
   {
-   "rank": 12,
+   "rank": 13,
    "team": "FC Cologne",
    "p": 12,
    "w": 3,
@@ -147,7 +159,7 @@
    "pts": 13
   },
   {
-   "rank": 13,
+   "rank": 14,
    "team": "SC Paderborn 07",
    "p": 12,
    "w": 3,
@@ -159,7 +171,7 @@
    "pts": 13
   },
   {
-   "rank": 14,
+   "rank": 15,
    "team": "TSG Hoffenheim",
    "p": 12,
    "w": 4,
@@ -171,27 +183,15 @@
    "pts": 13
   },
   {
-   "rank": 15,
-   "team": "SV Elversberg",
-   "p": 11,
-   "w": 4,
-   "d": 1,
-   "l": 6,
-   "gf": 17,
-   "ga": 24,
-   "gd": -7,
-   "pts": 13
-  },
-  {
    "rank": 16,
    "team": "Schalke 04",
-   "p": 11,
+   "p": 12,
    "w": 1,
    "d": 4,
-   "l": 6,
+   "l": 7,
    "gf": 6,
-   "ga": 19,
-   "gd": -13,
+   "ga": 20,
+   "gd": -14,
    "pts": 7
   },
   {
@@ -715,52 +715,119 @@
      "sh": "12"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401884711",
    "date": "2026-12-06T14:30Z",
-   "status": "in",
-   "detail": "11'",
+   "status": "post",
+   "detail": "FT",
    "home": "Schalke 04",
    "away": "Borussia Dortmund",
    "hs": "0",
-   "as": "0",
+   "as": "1",
    "venue": "Veltins Arena",
    "city": "Gelsenkirchen",
    "country": "Germany",
-   "events": [],
+   "events": [
+    {
+     "min": "19'",
+     "side": "a",
+     "type": "goal",
+     "player": "Serhou Guirassy"
+    }
+   ],
    "stats": {
     "h": {
-     "foul": "0",
-     "cor": "0",
-     "pos": "34.2",
-     "sot": "0",
-     "sh": "1"
+     "foul": "7",
+     "cor": "2",
+     "pos": "37.6",
+     "sot": "3",
+     "sh": "15"
     },
     "a": {
-     "foul": "1",
-     "cor": "0",
-     "pos": "65.8",
-     "sot": "0",
-     "sh": "4"
+     "foul": "10",
+     "cor": "4",
+     "pos": "62.4",
+     "sot": "2",
+     "sh": "15"
     }
    }
   },
   {
    "id": "401884710",
    "date": "2026-12-06T16:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "SV Elversberg",
    "away": "VfB Stuttgart",
-   "hs": "0",
-   "as": "0",
+   "hs": "5",
+   "as": "2",
    "venue": "URSAPHARM-Arena an der Kaiserlinde",
    "city": "Spiesen-Elversberg",
-   "country": "Germany"
-  },
+   "country": "Germany",
+   "events": [
+    {
+     "min": "13'",
+     "side": "h",
+     "type": "goal",
+     "player": "Francis-Ikechukwu Onyeka"
+    },
+    {
+     "min": "19'",
+     "side": "h",
+     "type": "goal",
+     "player": "Noel Futkeu"
+    },
+    {
+     "min": "41'",
+     "side": "h",
+     "type": "goal",
+     "player": "Noel Futkeu"
+    },
+    {
+     "min": "72'",
+     "side": "h",
+     "type": "goal",
+     "player": "Maurice Krattenmacher"
+    },
+    {
+     "min": "74'",
+     "side": "a",
+     "type": "goal",
+     "player": "Deniz Undav"
+    },
+    {
+     "min": "76'",
+     "side": "a",
+     "type": "goal",
+     "player": "Dzenan Pejcinovic"
+    },
+    {
+     "min": "79'",
+     "side": "h",
+     "type": "goal",
+     "player": "Lasse Günther"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "12",
+     "cor": "6",
+     "pos": "35",
+     "sot": "10",
+     "sh": "24"
+    },
+    "a": {
+     "foul": "10",
+     "cor": "7",
+     "pos": "65",
+     "sot": "4",
+     "sh": "21"
+    }
+   }
+  }
+ ],
+ "fixtures": [
   {
    "id": "401884704",
    "date": "2026-12-11T19:30Z",
@@ -879,5 +946,5 @@
    "country": "Germany"
   }
  ],
- "updatedAt": "2026-12-06T14:40:49.826Z"
+ "updatedAt": "2026-12-06T20:57:50.747Z"
 }

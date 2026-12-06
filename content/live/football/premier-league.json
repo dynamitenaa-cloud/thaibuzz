@@ -5,14 +5,14 @@
   {
    "rank": 1,
    "team": "Arsenal",
-   "p": 13,
+   "p": 14,
    "w": 9,
-   "d": 3,
+   "d": 4,
    "l": 1,
-   "gf": 20,
-   "ga": 10,
+   "gf": 21,
+   "ga": 11,
    "gd": 10,
-   "pts": 30
+   "pts": 31
   },
   {
    "rank": 2,
@@ -113,29 +113,17 @@
   {
    "rank": 10,
    "team": "Tottenham Hotspur",
-   "p": 13,
+   "p": 14,
    "w": 5,
-   "d": 4,
+   "d": 5,
    "l": 4,
-   "gf": 15,
-   "ga": 12,
+   "gf": 16,
+   "ga": 13,
    "gd": 3,
-   "pts": 19
+   "pts": 20
   },
   {
    "rank": 11,
-   "team": "Newcastle United",
-   "p": 13,
-   "w": 5,
-   "d": 4,
-   "l": 4,
-   "gf": 18,
-   "ga": 19,
-   "gd": -1,
-   "pts": 19
-  },
-  {
-   "rank": 12,
    "team": "Aston Villa",
    "p": 14,
    "w": 4,
@@ -147,16 +135,28 @@
    "pts": 19
   },
   {
+   "rank": 12,
+   "team": "Newcastle United",
+   "p": 14,
+   "w": 5,
+   "d": 4,
+   "l": 5,
+   "gf": 18,
+   "ga": 20,
+   "gd": -2,
+   "pts": 19
+  },
+  {
    "rank": 13,
    "team": "Everton",
-   "p": 13,
+   "p": 14,
    "w": 4,
-   "d": 5,
+   "d": 6,
    "l": 4,
-   "gf": 14,
-   "ga": 17,
+   "gf": 16,
+   "ga": 19,
    "gd": -3,
-   "pts": 17
+   "pts": 18
   },
   {
    "rank": 14,
@@ -185,14 +185,14 @@
   {
    "rank": 16,
    "team": "Fulham",
-   "p": 13,
+   "p": 14,
    "w": 2,
-   "d": 6,
+   "d": 7,
    "l": 5,
-   "gf": 13,
-   "ga": 16,
+   "gf": 15,
+   "ga": 18,
    "gd": -3,
-   "pts": 12
+   "pts": 13
   },
   {
    "rank": 17,
@@ -208,6 +208,18 @@
   },
   {
    "rank": 18,
+   "team": "Sunderland",
+   "p": 14,
+   "w": 3,
+   "d": 3,
+   "l": 8,
+   "gf": 10,
+   "ga": 21,
+   "gd": -11,
+   "pts": 12
+  },
+  {
+   "rank": 19,
    "team": "Manchester United",
    "p": 14,
    "w": 2,
@@ -217,18 +229,6 @@
    "ga": 30,
    "gd": -12,
    "pts": 11
-  },
-  {
-   "rank": 19,
-   "team": "Sunderland",
-   "p": 13,
-   "w": 2,
-   "d": 3,
-   "l": 8,
-   "gf": 9,
-   "ga": 21,
-   "gd": -12,
-   "pts": 9
   },
   {
    "rank": 20,
@@ -1326,18 +1326,16 @@
      "sh": "17"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401879212",
    "date": "2026-12-06T14:00Z",
-   "status": "in",
-   "detail": "40'",
+   "status": "post",
+   "detail": "FT",
    "home": "Everton",
    "away": "Fulham",
-   "hs": "1",
-   "as": "1",
+   "hs": "2",
+   "as": "2",
    "venue": "Hill Dickinson Stadium",
    "city": "Liverpool",
    "country": "England",
@@ -1353,68 +1351,125 @@
      "side": "a",
      "type": "goal",
      "player": "Hugo Larsson"
+    },
+    {
+     "min": "68'",
+     "side": "h",
+     "type": "goal",
+     "player": "Kiernan Dewsbury-Hall"
+    },
+    {
+     "min": "82'",
+     "side": "a",
+     "type": "goal",
+     "player": "Kenny Tete"
     }
    ],
    "stats": {
     "h": {
-     "foul": "4",
-     "cor": "5",
+     "foul": "5",
+     "cor": "11",
      "pos": "48.8",
-     "sot": "2",
-     "sh": "7"
+     "sot": "6",
+     "sh": "20"
     },
     "a": {
-     "foul": "5",
-     "cor": "0",
+     "foul": "12",
+     "cor": "5",
      "pos": "51.2",
-     "sot": "3",
-     "sh": "5"
+     "sot": "6",
+     "sh": "15"
     }
    }
   },
   {
    "id": "401878748",
    "date": "2026-12-06T14:00Z",
-   "status": "in",
-   "detail": "41'",
+   "status": "post",
+   "detail": "FT",
    "home": "Newcastle United",
    "away": "Sunderland",
    "hs": "0",
-   "as": "0",
+   "as": "1",
    "venue": "St. James' Park",
    "city": "Newcastle-upon-Tyne",
    "country": "England",
-   "events": [],
+   "events": [
+    {
+     "min": "45'+5'",
+     "side": "a",
+     "type": "pen",
+     "player": "Trai Hume"
+    },
+    {
+     "min": "45'+7'",
+     "side": "h",
+     "type": "red",
+     "player": "Amar Dedic"
+    }
+   ],
    "stats": {
     "h": {
-     "foul": "4",
-     "cor": "6",
-     "pos": "67.1",
-     "sot": "1",
-     "sh": "6"
+     "foul": "13",
+     "cor": "16",
+     "pos": "69",
+     "sot": "4",
+     "sh": "20"
     },
     "a": {
-     "foul": "8",
+     "foul": "16",
      "cor": "0",
-     "pos": "32.9",
-     "sot": "0",
-     "sh": "0"
+     "pos": "31",
+     "sot": "3",
+     "sh": "5"
     }
    }
   },
   {
    "id": "401879209",
    "date": "2026-12-06T16:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Tottenham Hotspur",
    "away": "Arsenal",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "1",
    "venue": "Tottenham Hotspur Stadium",
    "city": "London",
-   "country": "England"
-  },
+   "country": "England",
+   "events": [
+    {
+     "min": "37'",
+     "side": "h",
+     "type": "goal",
+     "player": "Mohammed Kudus"
+    },
+    {
+     "min": "74'",
+     "side": "a",
+     "type": "goal",
+     "player": "Gabriel Magalhães"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "16",
+     "cor": "3",
+     "pos": "38.9",
+     "sot": "4",
+     "sh": "13"
+    },
+    "a": {
+     "foul": "12",
+     "cor": "3",
+     "pos": "61.1",
+     "sot": "4",
+     "sh": "10"
+    }
+   }
+  }
+ ],
+ "fixtures": [
   {
    "id": "401879206",
    "date": "2026-12-12T15:00Z",
@@ -1533,5 +1588,5 @@
    "country": "England"
   }
  ],
- "updatedAt": "2026-12-06T14:40:49.519Z"
+ "updatedAt": "2026-12-06T20:57:49.654Z"
 }

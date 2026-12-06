@@ -2740,6 +2740,62 @@
     },
     "league": "serie-a"
   },
+  "401875006": {
+    "id": "401875006",
+    "date": "2026-12-06T17:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Juventus",
+    "away": "Udinese",
+    "hs": "4",
+    "as": "0",
+    "venue": "Allianz Stadium",
+    "city": "Torino",
+    "country": "Italy",
+    "events": [
+      {
+        "min": "17'",
+        "side": "h",
+        "type": "og",
+        "player": "Christian Kabasele"
+      },
+      {
+        "min": "51'",
+        "side": "h",
+        "type": "goal",
+        "player": "Nick Woltemade"
+      },
+      {
+        "min": "77'",
+        "side": "h",
+        "type": "goal",
+        "player": "Kerim Alajbegovic"
+      },
+      {
+        "min": "80'",
+        "side": "h",
+        "type": "goal",
+        "player": "Jérémie Boga"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "11",
+        "cor": "10",
+        "pos": "51.3",
+        "sot": "6",
+        "sh": "16"
+      },
+      "a": {
+        "foul": "5",
+        "cor": "0",
+        "pos": "48.7",
+        "sot": "0",
+        "sh": "4"
+      }
+    },
+    "league": "serie-a"
+  },
   "401875008": {
     "id": "401875008",
     "date": "2026-11-22T11:30Z",
@@ -3066,6 +3122,68 @@
         "pos": "69.6",
         "sot": "11",
         "sh": "30"
+      }
+    },
+    "league": "serie-a"
+  },
+  "401875029": {
+    "id": "401875029",
+    "date": "2026-12-06T14:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Lazio",
+    "away": "Atalanta",
+    "hs": "2",
+    "as": "2",
+    "venue": "Olimpico",
+    "city": "Roma",
+    "country": "Italy",
+    "events": [
+      {
+        "min": "20'",
+        "side": "a",
+        "type": "pen",
+        "player": "Franck Kessié"
+      },
+      {
+        "min": "27'",
+        "side": "a",
+        "type": "goal",
+        "player": "Nikola Krstovic"
+      },
+      {
+        "min": "35'",
+        "side": "h",
+        "type": "goal",
+        "player": "Romano Floriani"
+      },
+      {
+        "min": "46'",
+        "side": "h",
+        "type": "goal",
+        "player": "Mattia Zaccagni"
+      },
+      {
+        "min": "74'",
+        "side": "h",
+        "type": "red",
+        "player": "Fisayo Dele-Bashiru"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "9",
+        "cor": "8",
+        "pos": "57",
+        "sot": "5",
+        "sh": "15"
+      },
+      "a": {
+        "foul": "13",
+        "cor": "3",
+        "pos": "43",
+        "sot": "8",
+        "sh": "14"
       }
     },
     "league": "serie-a"
@@ -3411,6 +3529,50 @@
         "pos": "63.7",
         "sot": "1",
         "sh": "16"
+      }
+    },
+    "league": "premier-league"
+  },
+  "401878748": {
+    "id": "401878748",
+    "date": "2026-12-06T14:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Newcastle United",
+    "away": "Sunderland",
+    "hs": "0",
+    "as": "1",
+    "venue": "St. James' Park",
+    "city": "Newcastle-upon-Tyne",
+    "country": "England",
+    "events": [
+      {
+        "min": "45'+5'",
+        "side": "a",
+        "type": "pen",
+        "player": "Trai Hume"
+      },
+      {
+        "min": "45'+7'",
+        "side": "h",
+        "type": "red",
+        "player": "Amar Dedic"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "13",
+        "cor": "16",
+        "pos": "69",
+        "sot": "4",
+        "sh": "20"
+      },
+      "a": {
+        "foul": "16",
+        "cor": "0",
+        "pos": "31",
+        "sot": "3",
+        "sh": "5"
       }
     },
     "league": "premier-league"
@@ -4347,6 +4509,50 @@
       }
     }
   },
+  "401879209": {
+    "id": "401879209",
+    "date": "2026-12-06T16:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Tottenham Hotspur",
+    "away": "Arsenal",
+    "hs": "1",
+    "as": "1",
+    "venue": "Tottenham Hotspur Stadium",
+    "city": "London",
+    "country": "England",
+    "events": [
+      {
+        "min": "37'",
+        "side": "h",
+        "type": "goal",
+        "player": "Mohammed Kudus"
+      },
+      {
+        "min": "74'",
+        "side": "a",
+        "type": "goal",
+        "player": "Gabriel Magalhães"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "16",
+        "cor": "3",
+        "pos": "38.9",
+        "sot": "4",
+        "sh": "13"
+      },
+      "a": {
+        "foul": "12",
+        "cor": "3",
+        "pos": "61.1",
+        "sot": "4",
+        "sh": "10"
+      }
+    },
+    "league": "premier-league"
+  },
   "401879210": {
     "id": "401879210",
     "date": "2026-12-05T16:35Z",
@@ -4449,6 +4655,62 @@
         "pos": "42.2",
         "sot": "1",
         "sh": "6"
+      }
+    },
+    "league": "premier-league"
+  },
+  "401879212": {
+    "id": "401879212",
+    "date": "2026-12-06T14:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Everton",
+    "away": "Fulham",
+    "hs": "2",
+    "as": "2",
+    "venue": "Hill Dickinson Stadium",
+    "city": "Liverpool",
+    "country": "England",
+    "events": [
+      {
+        "min": "19'",
+        "side": "h",
+        "type": "goal",
+        "player": "Thierno Barry"
+      },
+      {
+        "min": "22'",
+        "side": "a",
+        "type": "goal",
+        "player": "Hugo Larsson"
+      },
+      {
+        "min": "68'",
+        "side": "h",
+        "type": "goal",
+        "player": "Kiernan Dewsbury-Hall"
+      },
+      {
+        "min": "82'",
+        "side": "a",
+        "type": "goal",
+        "player": "Kenny Tete"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "5",
+        "cor": "11",
+        "pos": "48.8",
+        "sot": "6",
+        "sh": "20"
+      },
+      "a": {
+        "foul": "12",
+        "cor": "5",
+        "pos": "51.2",
+        "sot": "6",
+        "sh": "15"
       }
     },
     "league": "premier-league"
@@ -6908,6 +7170,106 @@
     },
     "league": "laliga"
   },
+  "401882781": {
+    "id": "401882781",
+    "date": "2026-12-06T13:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Osasuna",
+    "away": "Elche",
+    "hs": "2",
+    "as": "0",
+    "venue": "El Sadar",
+    "city": "Pamplona",
+    "country": "Spain",
+    "events": [
+      {
+        "min": "3'",
+        "side": "h",
+        "type": "goal",
+        "player": "Aimar Oroz"
+      },
+      {
+        "min": "50'",
+        "side": "h",
+        "type": "pen",
+        "player": "Ante Budimir"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "15",
+        "cor": "1",
+        "pos": "28.6",
+        "sot": "4",
+        "sh": "11"
+      },
+      "a": {
+        "foul": "12",
+        "cor": "11",
+        "pos": "71.4",
+        "sot": "4",
+        "sh": "15"
+      }
+    },
+    "league": "laliga"
+  },
+  "401882782": {
+    "id": "401882782",
+    "date": "2026-12-06T17:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Getafe",
+    "away": "Valencia",
+    "hs": "0",
+    "as": "3",
+    "venue": "Estadio Coliseum",
+    "city": "Getafe",
+    "country": "Spain",
+    "events": [
+      {
+        "min": "65'",
+        "side": "a",
+        "type": "pen",
+        "player": "Pepelu"
+      },
+      {
+        "min": "68'",
+        "side": "a",
+        "type": "goal",
+        "player": "Arnaut Danjuma"
+      },
+      {
+        "min": "78'",
+        "side": "a",
+        "type": "goal",
+        "player": "Arnaut Danjuma"
+      },
+      {
+        "min": "90'+2'",
+        "side": "h",
+        "type": "red",
+        "player": "Sebastián Boselli"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "14",
+        "cor": "6",
+        "pos": "59.5",
+        "sot": "4",
+        "sh": "19"
+      },
+      "a": {
+        "foul": "15",
+        "cor": "1",
+        "pos": "40.5",
+        "sot": "3",
+        "sh": "5"
+      }
+    },
+    "league": "laliga"
+  },
   "401882783": {
     "id": "401882783",
     "date": "2026-12-05T20:00Z",
@@ -6966,6 +7328,56 @@
         "pos": "36.1",
         "sot": "5",
         "sh": "8"
+      }
+    },
+    "league": "laliga"
+  },
+  "401882785": {
+    "id": "401882785",
+    "date": "2026-12-06T15:15Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Athletic Club",
+    "away": "Real Madrid",
+    "hs": "1",
+    "as": "1",
+    "venue": "San Mamés",
+    "city": "Bilbao",
+    "country": "Spain",
+    "events": [
+      {
+        "min": "33'",
+        "side": "a",
+        "type": "red",
+        "player": "Aurélien Tchouaméni"
+      },
+      {
+        "min": "51'",
+        "side": "h",
+        "type": "goal",
+        "player": "Aymeric Laporte"
+      },
+      {
+        "min": "56'",
+        "side": "a",
+        "type": "goal",
+        "player": "Dean Huijsen"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "27",
+        "cor": "8",
+        "pos": "59.3",
+        "sot": "5",
+        "sh": "18"
+      },
+      "a": {
+        "foul": "8",
+        "cor": "4",
+        "pos": "40.7",
+        "sot": "3",
+        "sh": "9"
       }
     },
     "league": "laliga"
@@ -9496,6 +9908,118 @@
         "sh": "7"
       }
     }
+  },
+  "401884710": {
+    "id": "401884710",
+    "date": "2026-12-06T16:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "SV Elversberg",
+    "away": "VfB Stuttgart",
+    "hs": "5",
+    "as": "2",
+    "venue": "URSAPHARM-Arena an der Kaiserlinde",
+    "city": "Spiesen-Elversberg",
+    "country": "Germany",
+    "events": [
+      {
+        "min": "13'",
+        "side": "h",
+        "type": "goal",
+        "player": "Francis-Ikechukwu Onyeka"
+      },
+      {
+        "min": "19'",
+        "side": "h",
+        "type": "goal",
+        "player": "Noel Futkeu"
+      },
+      {
+        "min": "41'",
+        "side": "h",
+        "type": "goal",
+        "player": "Noel Futkeu"
+      },
+      {
+        "min": "72'",
+        "side": "h",
+        "type": "goal",
+        "player": "Maurice Krattenmacher"
+      },
+      {
+        "min": "74'",
+        "side": "a",
+        "type": "goal",
+        "player": "Deniz Undav"
+      },
+      {
+        "min": "76'",
+        "side": "a",
+        "type": "goal",
+        "player": "Dzenan Pejcinovic"
+      },
+      {
+        "min": "79'",
+        "side": "h",
+        "type": "goal",
+        "player": "Lasse Günther"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "12",
+        "cor": "6",
+        "pos": "35",
+        "sot": "10",
+        "sh": "24"
+      },
+      "a": {
+        "foul": "10",
+        "cor": "7",
+        "pos": "65",
+        "sot": "4",
+        "sh": "21"
+      }
+    },
+    "league": "bundesliga"
+  },
+  "401884711": {
+    "id": "401884711",
+    "date": "2026-12-06T14:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Schalke 04",
+    "away": "Borussia Dortmund",
+    "hs": "0",
+    "as": "1",
+    "venue": "Veltins Arena",
+    "city": "Gelsenkirchen",
+    "country": "Germany",
+    "events": [
+      {
+        "min": "19'",
+        "side": "a",
+        "type": "goal",
+        "player": "Serhou Guirassy"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "7",
+        "cor": "2",
+        "pos": "37.6",
+        "sot": "3",
+        "sh": "15"
+      },
+      "a": {
+        "foul": "10",
+        "cor": "4",
+        "pos": "62.4",
+        "sot": "2",
+        "sh": "15"
+      }
+    },
+    "league": "bundesliga"
   },
   "401884712": {
     "id": "401884712",

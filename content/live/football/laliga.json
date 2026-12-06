@@ -17,14 +17,14 @@
   {
    "rank": 2,
    "team": "Real Madrid",
-   "p": 15,
+   "p": 16,
    "w": 12,
-   "d": 0,
+   "d": 1,
    "l": 3,
-   "gf": 38,
-   "ga": 13,
+   "gf": 39,
+   "ga": 14,
    "gd": 25,
-   "pts": 36
+   "pts": 37
   },
   {
    "rank": 3,
@@ -88,6 +88,18 @@
   },
   {
    "rank": 8,
+   "team": "Athletic Club",
+   "p": 14,
+   "w": 5,
+   "d": 5,
+   "l": 4,
+   "gf": 20,
+   "ga": 16,
+   "gd": 4,
+   "pts": 20
+  },
+  {
+   "rank": 9,
    "team": "Alavés",
    "p": 15,
    "w": 5,
@@ -99,7 +111,7 @@
    "pts": 20
   },
   {
-   "rank": 9,
+   "rank": 10,
    "team": "Racing Santander",
    "p": 15,
    "w": 6,
@@ -111,19 +123,19 @@
    "pts": 20
   },
   {
-   "rank": 10,
-   "team": "Athletic Club",
-   "p": 13,
+   "rank": 11,
+   "team": "Osasuna",
+   "p": 15,
    "w": 5,
    "d": 4,
-   "l": 4,
-   "gf": 19,
-   "ga": 15,
-   "gd": 4,
+   "l": 6,
+   "gf": 16,
+   "ga": 24,
+   "gd": -8,
    "pts": 19
   },
   {
-   "rank": 11,
+   "rank": 12,
    "team": "Deportivo",
    "p": 15,
    "w": 4,
@@ -135,7 +147,7 @@
    "pts": 18
   },
   {
-   "rank": 12,
+   "rank": 13,
    "team": "Rayo Vallecano",
    "p": 14,
    "w": 5,
@@ -147,7 +159,7 @@
    "pts": 18
   },
   {
-   "rank": 13,
+   "rank": 14,
    "team": "Espanyol",
    "p": 15,
    "w": 4,
@@ -159,19 +171,19 @@
    "pts": 17
   },
   {
-   "rank": 14,
-   "team": "Osasuna",
-   "p": 14,
+   "rank": 15,
+   "team": "Valencia",
+   "p": 15,
    "w": 4,
    "d": 4,
-   "l": 6,
-   "gf": 14,
-   "ga": 24,
-   "gd": -10,
+   "l": 7,
+   "gf": 13,
+   "ga": 21,
+   "gd": -8,
    "pts": 16
   },
   {
-   "rank": 15,
+   "rank": 16,
    "team": "Celta Vigo",
    "p": 15,
    "w": 2,
@@ -183,27 +195,15 @@
    "pts": 13
   },
   {
-   "rank": 16,
-   "team": "Valencia",
-   "p": 14,
-   "w": 3,
-   "d": 4,
-   "l": 7,
-   "gf": 10,
-   "ga": 21,
-   "gd": -11,
-   "pts": 13
-  },
-  {
    "rank": 17,
    "team": "Getafe",
-   "p": 14,
+   "p": 15,
    "w": 3,
    "d": 4,
-   "l": 7,
+   "l": 8,
    "gf": 8,
-   "ga": 21,
-   "gd": -13,
+   "ga": 24,
+   "gd": -16,
    "pts": 13
   },
   {
@@ -221,13 +221,13 @@
   {
    "rank": 19,
    "team": "Elche",
-   "p": 14,
+   "p": 15,
    "w": 2,
    "d": 5,
-   "l": 7,
+   "l": 8,
    "gf": 17,
-   "ga": 24,
-   "gd": -7,
+   "ga": 26,
+   "gd": -9,
    "pts": 11
   },
   {
@@ -878,14 +878,12 @@
      "sh": "8"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401882781",
    "date": "2026-12-06T13:00Z",
-   "status": "in",
-   "detail": "83'",
+   "status": "post",
+   "detail": "FT",
    "home": "Osasuna",
    "away": "Elche",
    "hs": "2",
@@ -909,59 +907,175 @@
    ],
    "stats": {
     "h": {
-     "foul": "10",
-     "cor": "0",
-     "pos": "29.2",
-     "sot": "3",
-     "sh": "8"
+     "foul": "15",
+     "cor": "1",
+     "pos": "28.6",
+     "sot": "4",
+     "sh": "11"
     },
     "a": {
-     "foul": "10",
-     "cor": "8",
-     "pos": "70.8",
+     "foul": "12",
+     "cor": "11",
+     "pos": "71.4",
      "sot": "4",
-     "sh": "13"
+     "sh": "15"
     }
    }
   },
   {
    "id": "401882785",
    "date": "2026-12-06T15:15Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Athletic Club",
    "away": "Real Madrid",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "1",
    "venue": "San Mamés",
    "city": "Bilbao",
-   "country": "Spain"
+   "country": "Spain",
+   "events": [
+    {
+     "min": "33'",
+     "side": "a",
+     "type": "red",
+     "player": "Aurélien Tchouaméni"
+    },
+    {
+     "min": "51'",
+     "side": "h",
+     "type": "goal",
+     "player": "Aymeric Laporte"
+    },
+    {
+     "min": "56'",
+     "side": "a",
+     "type": "goal",
+     "player": "Dean Huijsen"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "27",
+     "cor": "8",
+     "pos": "59.3",
+     "sot": "5",
+     "sh": "18"
+    },
+    "a": {
+     "foul": "8",
+     "cor": "4",
+     "pos": "40.7",
+     "sot": "3",
+     "sh": "9"
+    }
+   }
   },
   {
    "id": "401882782",
    "date": "2026-12-06T17:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Getafe",
    "away": "Valencia",
    "hs": "0",
-   "as": "0",
+   "as": "3",
    "venue": "Estadio Coliseum",
    "city": "Getafe",
-   "country": "Spain"
-  },
+   "country": "Spain",
+   "events": [
+    {
+     "min": "65'",
+     "side": "a",
+     "type": "pen",
+     "player": "Pepelu"
+    },
+    {
+     "min": "68'",
+     "side": "a",
+     "type": "goal",
+     "player": "Arnaut Danjuma"
+    },
+    {
+     "min": "78'",
+     "side": "a",
+     "type": "goal",
+     "player": "Arnaut Danjuma"
+    },
+    {
+     "min": "90'+2'",
+     "side": "h",
+     "type": "red",
+     "player": "Sebastián Boselli"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "14",
+     "cor": "6",
+     "pos": "59.5",
+     "sot": "4",
+     "sh": "19"
+    },
+    "a": {
+     "foul": "15",
+     "cor": "1",
+     "pos": "40.5",
+     "sot": "3",
+     "sh": "5"
+    }
+   }
+  }
+ ],
+ "fixtures": [
   {
    "id": "401882784",
    "date": "2026-12-06T20:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "HT",
    "home": "Atlético Madrid",
    "away": "Real Betis",
-   "hs": "0",
-   "as": "0",
+   "hs": "2",
+   "as": "1",
    "venue": "Riyadh Air Metropolitano",
    "city": "Madrid",
-   "country": "Spain"
+   "country": "Spain",
+   "events": [
+    {
+     "min": "6'",
+     "side": "h",
+     "type": "goal",
+     "player": "Marc Pubill"
+    },
+    {
+     "min": "31'",
+     "side": "h",
+     "type": "goal",
+     "player": "Giuliano Simeone"
+    },
+    {
+     "min": "39'",
+     "side": "a",
+     "type": "goal",
+     "player": "Isco"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "8",
+     "cor": "3",
+     "pos": "55.6",
+     "sot": "3",
+     "sh": "5"
+    },
+    "a": {
+     "foul": "1",
+     "cor": "2",
+     "pos": "44.4",
+     "sot": "4",
+     "sh": "7"
+    }
+   }
   },
   {
    "id": "401882778",
@@ -1107,5 +1221,5 @@
    "country": "Spain"
   }
  ],
- "updatedAt": "2026-12-06T14:40:49.619Z"
+ "updatedAt": "2026-12-06T20:57:49.790Z"
 }

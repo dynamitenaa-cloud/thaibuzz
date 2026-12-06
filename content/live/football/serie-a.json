@@ -5,14 +5,14 @@
   {
    "rank": 1,
    "team": "Lazio",
-   "p": 13,
+   "p": 14,
    "w": 11,
-   "d": 2,
+   "d": 3,
    "l": 0,
-   "gf": 30,
-   "ga": 10,
+   "gf": 32,
+   "ga": 12,
    "gd": 20,
-   "pts": 35
+   "pts": 36
   },
   {
    "rank": 2,
@@ -76,6 +76,18 @@
   },
   {
    "rank": 7,
+   "team": "Juventus",
+   "p": 14,
+   "w": 7,
+   "d": 3,
+   "l": 4,
+   "gf": 23,
+   "ga": 15,
+   "gd": 8,
+   "pts": 24
+  },
+  {
+   "rank": 8,
    "team": "Bologna",
    "p": 14,
    "w": 6,
@@ -85,18 +97,6 @@
    "ga": 15,
    "gd": 3,
    "pts": 22
-  },
-  {
-   "rank": 8,
-   "team": "Juventus",
-   "p": 13,
-   "w": 6,
-   "d": 3,
-   "l": 4,
-   "gf": 19,
-   "ga": 15,
-   "gd": 4,
-   "pts": 21
   },
   {
    "rank": 9,
@@ -113,14 +113,14 @@
   {
    "rank": 10,
    "team": "Atalanta",
-   "p": 13,
+   "p": 14,
    "w": 5,
-   "d": 3,
+   "d": 4,
    "l": 5,
-   "gf": 23,
-   "ga": 25,
+   "gf": 25,
+   "ga": 27,
    "gd": -2,
-   "pts": 18
+   "pts": 19
   },
   {
    "rank": 11,
@@ -196,18 +196,6 @@
   },
   {
    "rank": 17,
-   "team": "Udinese",
-   "p": 13,
-   "w": 2,
-   "d": 3,
-   "l": 8,
-   "gf": 14,
-   "ga": 26,
-   "gd": -12,
-   "pts": 9
-  },
-  {
-   "rank": 18,
    "team": "Sassuolo",
    "p": 13,
    "w": 2,
@@ -216,6 +204,18 @@
    "gf": 16,
    "ga": 31,
    "gd": -15,
+   "pts": 9
+  },
+  {
+   "rank": 18,
+   "team": "Udinese",
+   "p": 14,
+   "w": 2,
+   "d": 3,
+   "l": 9,
+   "gf": 14,
+   "ga": 30,
+   "gd": -16,
    "pts": 9
   },
   {
@@ -757,17 +757,15 @@
      "sh": "15"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401875029",
    "date": "2026-12-06T14:00Z",
-   "status": "in",
-   "detail": "39'",
+   "status": "post",
+   "detail": "FT",
    "home": "Lazio",
    "away": "Atalanta",
-   "hs": "1",
+   "hs": "2",
    "as": "2",
    "venue": "Olimpico",
    "city": "Roma",
@@ -790,50 +788,123 @@
      "side": "h",
      "type": "goal",
      "player": "Romano Floriani"
+    },
+    {
+     "min": "46'",
+     "side": "h",
+     "type": "goal",
+     "player": "Mattia Zaccagni"
+    },
+    {
+     "min": "74'",
+     "side": "h",
+     "type": "red",
+     "player": "Fisayo Dele-Bashiru"
     }
    ],
    "stats": {
     "h": {
-     "foul": "4",
-     "cor": "3",
-     "pos": "61.2",
-     "sot": "2",
-     "sh": "7"
+     "foul": "9",
+     "cor": "8",
+     "pos": "57",
+     "sot": "5",
+     "sh": "15"
     },
     "a": {
-     "foul": "6",
-     "cor": "1",
-     "pos": "38.8",
-     "sot": "5",
-     "sh": "8"
+     "foul": "13",
+     "cor": "3",
+     "pos": "43",
+     "sot": "8",
+     "sh": "14"
     }
    }
   },
   {
    "id": "401875006",
    "date": "2026-12-06T17:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Juventus",
    "away": "Udinese",
-   "hs": "0",
+   "hs": "4",
    "as": "0",
    "venue": "Allianz Stadium",
    "city": "Torino",
-   "country": "Italy"
-  },
+   "country": "Italy",
+   "events": [
+    {
+     "min": "17'",
+     "side": "h",
+     "type": "og",
+     "player": "Christian Kabasele"
+    },
+    {
+     "min": "51'",
+     "side": "h",
+     "type": "goal",
+     "player": "Nick Woltemade"
+    },
+    {
+     "min": "77'",
+     "side": "h",
+     "type": "goal",
+     "player": "Kerim Alajbegovic"
+    },
+    {
+     "min": "80'",
+     "side": "h",
+     "type": "goal",
+     "player": "Jérémie Boga"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "11",
+     "cor": "10",
+     "pos": "51.3",
+     "sot": "6",
+     "sh": "16"
+    },
+    "a": {
+     "foul": "5",
+     "cor": "0",
+     "pos": "48.7",
+     "sot": "0",
+     "sh": "4"
+    }
+   }
+  }
+ ],
+ "fixtures": [
   {
    "id": "401874995",
    "date": "2026-12-06T19:45Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "55'",
    "home": "AC Milan",
    "away": "Parma",
    "hs": "0",
    "as": "0",
    "venue": "San Siro",
    "city": "Milano",
-   "country": "Italy"
+   "country": "Italy",
+   "events": [],
+   "stats": {
+    "h": {
+     "foul": "4",
+     "cor": "6",
+     "pos": "66.9",
+     "sot": "1",
+     "sh": "6"
+    },
+    "a": {
+     "foul": "7",
+     "cor": "0",
+     "pos": "33.1",
+     "sot": "0",
+     "sh": "3"
+    }
+   }
   },
   {
    "id": "401875011",
@@ -966,5 +1037,5 @@
    "country": "Italy"
   }
  ],
- "updatedAt": "2026-12-06T14:40:49.732Z"
+ "updatedAt": "2026-12-06T20:57:50.367Z"
 }
