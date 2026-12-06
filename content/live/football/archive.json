@@ -7376,6 +7376,104 @@
     },
     "league": "laliga"
   },
+  "401882784": {
+    "id": "401882784",
+    "date": "2026-12-06T20:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Atlético Madrid",
+    "away": "Real Betis",
+    "hs": "5",
+    "as": "6",
+    "venue": "Riyadh Air Metropolitano",
+    "city": "Madrid",
+    "country": "Spain",
+    "events": [
+      {
+        "min": "6'",
+        "side": "h",
+        "type": "goal",
+        "player": "Marc Pubill"
+      },
+      {
+        "min": "31'",
+        "side": "h",
+        "type": "goal",
+        "player": "Giuliano Simeone"
+      },
+      {
+        "min": "39'",
+        "side": "a",
+        "type": "goal",
+        "player": "Isco"
+      },
+      {
+        "min": "46'",
+        "side": "a",
+        "type": "goal",
+        "player": "Abde Ezzalzouli"
+      },
+      {
+        "min": "51'",
+        "side": "a",
+        "type": "goal",
+        "player": "Cucho Hernández"
+      },
+      {
+        "min": "55'",
+        "side": "a",
+        "type": "goal",
+        "player": "Nelson Deossa"
+      },
+      {
+        "min": "64'",
+        "side": "h",
+        "type": "goal",
+        "player": "Álex Baena"
+      },
+      {
+        "min": "67'",
+        "side": "h",
+        "type": "goal",
+        "player": "Jonathan David"
+      },
+      {
+        "min": "81'",
+        "side": "h",
+        "type": "pen",
+        "player": "Alejandro Grimaldo"
+      },
+      {
+        "min": "86'",
+        "side": "a",
+        "type": "goal",
+        "player": "Troy Parrott"
+      },
+      {
+        "min": "90'+9'",
+        "side": "a",
+        "type": "goal",
+        "player": "Abde Ezzalzouli"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "12",
+        "cor": "8",
+        "pos": "60.6",
+        "sot": "7",
+        "sh": "15"
+      },
+      "a": {
+        "foul": "6",
+        "cor": "3",
+        "pos": "39.4",
+        "sot": "9",
+        "sh": "13"
+      }
+    },
+    "league": "laliga"
+  },
   "401882785": {
     "id": "401882785",
     "date": "2026-12-06T15:15Z",
