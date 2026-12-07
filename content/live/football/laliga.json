@@ -245,232 +245,6 @@
  ],
  "results": [
   {
-   "id": "401882787",
-   "date": "2026-11-29T13:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Valencia",
-   "away": "Osasuna",
-   "hs": "1",
-   "as": "1",
-   "venue": "Mestalla Stadium",
-   "city": "Manises",
-   "country": "Spain",
-   "events": [
-    {
-     "min": "63'",
-     "side": "a",
-     "type": "goal",
-     "player": "Rubén García"
-    },
-    {
-     "min": "74'",
-     "side": "h",
-     "type": "goal",
-     "player": "Hugo Duro"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "11",
-     "cor": "6",
-     "pos": "54.6",
-     "sot": "3",
-     "sh": "13"
-    },
-    "a": {
-     "foul": "16",
-     "cor": "5",
-     "pos": "45.4",
-     "sot": "5",
-     "sh": "13"
-    }
-   }
-  },
-  {
-   "id": "401882794",
-   "date": "2026-11-29T15:15Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Deportivo",
-   "away": "Barcelona",
-   "hs": "1",
-   "as": "5",
-   "venue": "Riazor",
-   "city": "La Coruña",
-   "country": "Spain",
-   "events": [
-    {
-     "min": "2'",
-     "side": "a",
-     "type": "goal",
-     "player": "Lamine Yamal"
-    },
-    {
-     "min": "9'",
-     "side": "h",
-     "type": "goal",
-     "player": "Pierre-Emerick Aubameyang"
-    },
-    {
-     "min": "20'",
-     "side": "a",
-     "type": "goal",
-     "player": "Dani Olmo"
-    },
-    {
-     "min": "50'",
-     "side": "a",
-     "type": "goal",
-     "player": "Raphinha"
-    },
-    {
-     "min": "83'",
-     "side": "a",
-     "type": "goal",
-     "player": "Raphinha"
-    },
-    {
-     "min": "90'+1'",
-     "side": "a",
-     "type": "goal",
-     "player": "Raphinha"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "15",
-     "cor": "4",
-     "pos": "26",
-     "sot": "5",
-     "sh": "7"
-    },
-    "a": {
-     "foul": "8",
-     "cor": "8",
-     "pos": "74",
-     "sot": "12",
-     "sh": "23"
-    }
-   }
-  },
-  {
-   "id": "401882795",
-   "date": "2026-11-29T17:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Celta Vigo",
-   "away": "Villarreal",
-   "hs": "1",
-   "as": "2",
-   "venue": "Balaidos",
-   "city": "Vigo",
-   "country": "Spain",
-   "events": [
-    {
-     "min": "3'",
-     "side": "a",
-     "type": "pen",
-     "player": "Georges Mikautadze"
-    },
-    {
-     "min": "30'",
-     "side": "h",
-     "type": "goal",
-     "player": "Ferran Jutglà"
-    },
-    {
-     "min": "54'",
-     "side": "a",
-     "type": "goal",
-     "player": "Georges Mikautadze"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "14",
-     "cor": "3",
-     "pos": "59",
-     "sot": "3",
-     "sh": "11"
-    },
-    "a": {
-     "foul": "15",
-     "cor": "2",
-     "pos": "41",
-     "sot": "2",
-     "sh": "5"
-    }
-   }
-  },
-  {
-   "id": "401882788",
-   "date": "2026-11-29T20:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Real Sociedad",
-   "away": "Sevilla",
-   "hs": "2",
-   "as": "4",
-   "venue": "Reale Arena",
-   "city": "San Sebastian",
-   "country": "Spain",
-   "events": [
-    {
-     "min": "2'",
-     "side": "a",
-     "type": "goal",
-     "player": "Felix Correia"
-    },
-    {
-     "min": "37'",
-     "side": "a",
-     "type": "goal",
-     "player": "Rubén Vargas"
-    },
-    {
-     "min": "49'",
-     "side": "h",
-     "type": "goal",
-     "player": "Luka Sucic"
-    },
-    {
-     "min": "84'",
-     "side": "a",
-     "type": "goal",
-     "player": "Youssouf Fofana"
-    },
-    {
-     "min": "90'",
-     "side": "h",
-     "type": "goal",
-     "player": "Daniel Díaz"
-    },
-    {
-     "min": "90'+6'",
-     "side": "a",
-     "type": "goal",
-     "player": "Isaac Romero"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "7",
-     "cor": "2",
-     "pos": "69.3",
-     "sot": "9",
-     "sh": "20"
-    },
-    "a": {
-     "foul": "14",
-     "cor": "3",
-     "pos": "30.7",
-     "sot": "7",
-     "sh": "9"
-    }
-   }
-  },
-  {
    "id": "401882792",
    "date": "2026-11-30T20:00Z",
    "status": "post",
@@ -1267,7 +1041,20 @@
    "venue": "Santiago Bernabéu",
    "city": "Madrid",
    "country": "Spain"
+  },
+  {
+   "id": "401882772",
+   "date": "2026-12-14T20:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Espanyol",
+   "away": "Celta Vigo",
+   "hs": "0",
+   "as": "0",
+   "venue": "RCDE Stadium",
+   "city": "Barcelona",
+   "country": "Spain"
   }
  ],
- "updatedAt": "2026-12-06T23:46:01.223Z"
+ "updatedAt": "2026-12-07T03:25:41.967Z"
 }

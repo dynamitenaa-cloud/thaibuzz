@@ -245,183 +245,6 @@
  ],
  "results": [
   {
-   "id": "401875031",
-   "date": "2026-11-29T11:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Udinese",
-   "away": "Fiorentina",
-   "hs": "1",
-   "as": "0",
-   "venue": "Stadio Friuli",
-   "city": "Udine",
-   "country": "Italy",
-   "events": [
-    {
-     "min": "8'",
-     "side": "h",
-     "type": "goal",
-     "player": "Sandi Lovric"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "12",
-     "cor": "3",
-     "pos": "46.6",
-     "sot": "4",
-     "sh": "14"
-    },
-    "a": {
-     "foul": "11",
-     "cor": "4",
-     "pos": "53.4",
-     "sot": "3",
-     "sh": "7"
-    }
-   }
-  },
-  {
-   "id": "401874992",
-   "date": "2026-11-29T14:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Sassuolo",
-   "away": "Napoli",
-   "hs": "0",
-   "as": "0",
-   "venue": "Mapei Stadium",
-   "city": "Reggio Emilia",
-   "country": "Italy",
-   "events": [],
-   "stats": {
-    "h": {
-     "foul": "9",
-     "cor": "1",
-     "pos": "39.5",
-     "sot": "1",
-     "sh": "11"
-    },
-    "a": {
-     "foul": "8",
-     "cor": "10",
-     "pos": "60.5",
-     "sot": "8",
-     "sh": "21"
-    }
-   }
-  },
-  {
-   "id": "401874769",
-   "date": "2026-11-29T17:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "AS Roma",
-   "away": "Monza",
-   "hs": "4",
-   "as": "0",
-   "venue": "Olimpico",
-   "city": "Roma",
-   "country": "Italy",
-   "events": [
-    {
-     "min": "12'",
-     "side": "h",
-     "type": "goal",
-     "player": "Donyell Malen"
-    },
-    {
-     "min": "24'",
-     "side": "h",
-     "type": "goal",
-     "player": "Matìas Soulè"
-    },
-    {
-     "min": "36'",
-     "side": "h",
-     "type": "goal",
-     "player": "Matìas Soulè"
-    },
-    {
-     "min": "90'+1'",
-     "side": "h",
-     "type": "goal",
-     "player": "Santiago Castro"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "9",
-     "cor": "3",
-     "pos": "59.2",
-     "sot": "8",
-     "sh": "19"
-    },
-    "a": {
-     "foul": "8",
-     "cor": "4",
-     "pos": "40.8",
-     "sot": "3",
-     "sh": "15"
-    }
-   }
-  },
-  {
-   "id": "401874994",
-   "date": "2026-11-29T19:45Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Como",
-   "away": "Juventus",
-   "hs": "3",
-   "as": "0",
-   "venue": "Giuseppe Sinigaglia",
-   "city": "Como",
-   "country": "Italy",
-   "events": [
-    {
-     "min": "5'",
-     "side": "a",
-     "type": "red",
-     "player": "Randal Kolo Muani"
-    },
-    {
-     "min": "45'+1'",
-     "side": "h",
-     "type": "goal",
-     "player": "Nico Paz"
-    },
-    {
-     "min": "63'",
-     "side": "h",
-     "type": "goal",
-     "player": "Tasos Douvikas"
-    },
-    {
-     "min": "80'",
-     "side": "h",
-     "type": "goal",
-     "player": "Tasos Douvikas"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "8",
-     "cor": "11",
-     "pos": "74.8",
-     "sot": "8",
-     "sh": "18"
-    },
-    "a": {
-     "foul": "6",
-     "cor": "3",
-     "pos": "25.2",
-     "sot": "1",
-     "sh": "6"
-    }
-   }
-  },
-  {
    "id": "401875095",
    "date": "2026-11-30T17:30Z",
    "status": "post",
@@ -1048,7 +871,33 @@
    "venue": "Stadio Diego Armando Maradona",
    "city": "Napoli",
    "country": "Italy"
+  },
+  {
+   "id": "401875032",
+   "date": "2026-12-14T17:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Atalanta",
+   "away": "Genoa",
+   "hs": "0",
+   "as": "0",
+   "venue": "New Balance Arena",
+   "city": "Bergamo",
+   "country": "Italy"
+  },
+  {
+   "id": "401874783",
+   "date": "2026-12-14T19:45Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Juventus",
+   "away": "Monza",
+   "hs": "0",
+   "as": "0",
+   "venue": "Allianz Stadium",
+   "city": "Torino",
+   "country": "Italy"
   }
  ],
- "updatedAt": "2026-12-06T21:48:34.550Z"
+ "updatedAt": "2026-12-07T03:25:42.238Z"
 }
