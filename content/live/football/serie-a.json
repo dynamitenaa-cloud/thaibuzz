@@ -745,15 +745,39 @@
   {
    "id": "401875011",
    "date": "2026-12-07T17:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "17'",
    "home": "Venezia",
    "away": "Sassuolo",
    "hs": "0",
-   "as": "0",
+   "as": "1",
    "venue": "Stadio Pier Luigi Penzo",
    "city": "Venezia",
-   "country": "Italy"
+   "country": "Italy",
+   "events": [
+    {
+     "min": "11'",
+     "side": "a",
+     "type": "goal",
+     "player": "Kieron Bowie"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "2",
+     "cor": "0",
+     "pos": "54.3",
+     "sot": "1",
+     "sh": "1"
+    },
+    "a": {
+     "foul": "4",
+     "cor": "2",
+     "pos": "45.7",
+     "sot": "1",
+     "sh": "3"
+    }
+   }
   },
   {
    "id": "401875107",
@@ -899,5 +923,5 @@
    "country": "Italy"
   }
  ],
- "updatedAt": "2026-12-07T03:25:42.238Z"
+ "updatedAt": "2026-12-07T17:48:12.939Z"
 }
