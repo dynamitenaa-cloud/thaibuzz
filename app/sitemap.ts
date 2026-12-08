@@ -32,6 +32,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...CATEGORIES.filter((c) => (INDEX_ALL || c.slug === 'korea') && categoryIndexable(posts.filter((p) => p.category === c.name).length)).map((c) => ({ url: `${SITE.url}/category/${c.slug}/`, lastModified: posts.find((p) => p.category === c.name)?.createdAt, changeFrequency: 'hourly' as const, priority: 0.8 })),
     ...posts.filter(isIndexable).map((p) => ({ url: `${SITE.url}${postUrl(p)}`, lastModified: p.updatedAt ?? p.createdAt, priority: 0.7, ...(p.thumb ? { images: [`${SITE.url}${p.thumb}`] } : {}) })),
     ...[...getTags()].filter(([s, t]) => t.count >= MIN_HUB_INDEX && (INDEX_ALL || fs.existsSync(path.join(process.cwd(), 'content', 'hubs', `${s}.json`)))).map(([s]) => ({ url: `${SITE.url}/tag/${s}/`, priority: 0.4 })),
+    { url: `${SITE.url}/holidays/2570/`, lastModified: '2026-12-08', priority: 0.8 },
     { url: `${SITE.url}/hub/`, changeFrequency: 'daily' as const, priority: 0.6 },
     { url: `${SITE.url}${editorUrl()}`, lastModified: latest, priority: 0.5 },
     ...['about', 'ask', 'editorial-policy', 'privacy', 'terms', 'contact'].map((s) => ({ url: `${SITE.url}/${s}/`, priority: 0.2 })),
