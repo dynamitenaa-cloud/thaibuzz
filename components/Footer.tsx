@@ -41,6 +41,7 @@ export default function Footer() {
               <li><a href="/ask/">ถามบรรณาธิการชาวเกาหลี</a></li>
               <li><a href={editorUrl()}>บรรณาธิการ: {EDITOR.name}</a></li>
               <li><a href="/lottery/schedule-2570/">หวยออกวันไหน</a></li>
+              <li><a href="/lottery/foreigners/" lang="en">Thai lottery for foreigners</a></li>
               <li><a href="/holidays/2570/">วันหยุดธนาคาร 2570</a></li>
               <li><a href="/editorial-policy/">นโยบายกองบรรณาธิการ</a></li>
               <li><a href="/privacy/">นโยบายความเป็นส่วนตัว</a></li>
