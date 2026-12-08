@@ -2946,6 +2946,62 @@
       }
     }
   },
+  "401875011": {
+    "id": "401875011",
+    "date": "2026-12-07T17:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Venezia",
+    "away": "Sassuolo",
+    "hs": "2",
+    "as": "1",
+    "venue": "Stadio Pier Luigi Penzo",
+    "city": "Venezia",
+    "country": "Italy",
+    "events": [
+      {
+        "min": "11'",
+        "side": "a",
+        "type": "goal",
+        "player": "Kieron Bowie"
+      },
+      {
+        "min": "18'",
+        "side": "a",
+        "type": "red",
+        "player": "Kieron Bowie"
+      },
+      {
+        "min": "48'",
+        "side": "h",
+        "type": "goal",
+        "player": "Andrea Adorante"
+      },
+      {
+        "min": "73'",
+        "side": "h",
+        "type": "goal",
+        "player": "Andrea Adorante"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "15",
+        "cor": "8",
+        "pos": "65.5",
+        "sot": "8",
+        "sh": "30"
+      },
+      "a": {
+        "foul": "10",
+        "cor": "3",
+        "pos": "34.5",
+        "sot": "3",
+        "sh": "10"
+      }
+    },
+    "league": "serie-a"
+  },
   "401875017": {
     "id": "401875017",
     "date": "2026-12-06T11:30Z",
@@ -3542,6 +3598,68 @@
         "pos": "58.7",
         "sot": "4",
         "sh": "8"
+      }
+    },
+    "league": "serie-a"
+  },
+  "401875107": {
+    "id": "401875107",
+    "date": "2026-12-07T19:45Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Fiorentina",
+    "away": "Cagliari",
+    "hs": "3",
+    "as": "1",
+    "venue": "Stadio Artemio Franchi",
+    "city": "Firenze",
+    "country": "Italy",
+    "events": [
+      {
+        "min": "14'",
+        "side": "a",
+        "type": "goal",
+        "player": "Michel Adopo"
+      },
+      {
+        "min": "39'",
+        "side": "h",
+        "type": "goal",
+        "player": "Mateo Pellegrino"
+      },
+      {
+        "min": "44'",
+        "side": "h",
+        "type": "goal",
+        "player": "Mateo Pellegrino"
+      },
+      {
+        "min": "87'",
+        "side": "a",
+        "type": "red",
+        "player": "Paul Mendy"
+      },
+      {
+        "min": "90'+2'",
+        "side": "h",
+        "type": "goal",
+        "player": "Christ Inao Oulaï"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "13",
+        "cor": "8",
+        "pos": "56.4",
+        "sot": "11",
+        "sh": "27"
+      },
+      "a": {
+        "foul": "11",
+        "cor": "3",
+        "pos": "43.6",
+        "sot": "3",
+        "sh": "5"
       }
     },
     "league": "serie-a"
@@ -7114,6 +7232,80 @@
     },
     "league": "laliga"
   },
+  "401882778": {
+    "id": "401882778",
+    "date": "2026-12-07T20:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Sevilla",
+    "away": "Málaga",
+    "hs": "6",
+    "as": "1",
+    "venue": "Ramón Sánchez Pizjuán Stadium",
+    "city": "Sevilla",
+    "country": "Spain",
+    "events": [
+      {
+        "min": "8'",
+        "side": "h",
+        "type": "goal",
+        "player": "Rubén Vargas"
+      },
+      {
+        "min": "13'",
+        "side": "a",
+        "type": "og",
+        "player": "Enrique Salas"
+      },
+      {
+        "min": "30'",
+        "side": "h",
+        "type": "goal",
+        "player": "Gabriel Suazo"
+      },
+      {
+        "min": "50'",
+        "side": "h",
+        "type": "goal",
+        "player": "Youssouf Fofana"
+      },
+      {
+        "min": "68'",
+        "side": "h",
+        "type": "goal",
+        "player": "Rubén Vargas"
+      },
+      {
+        "min": "81'",
+        "side": "h",
+        "type": "goal",
+        "player": "Peque"
+      },
+      {
+        "min": "85'",
+        "side": "h",
+        "type": "goal",
+        "player": "Isaac Romero"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "18",
+        "cor": "5",
+        "pos": "50.9",
+        "sot": "9",
+        "sh": "17"
+      },
+      "a": {
+        "foul": "11",
+        "cor": "4",
+        "pos": "49.1",
+        "sot": "1",
+        "sh": "9"
+      }
+    },
+    "league": "laliga"
+  },
   "401882779": {
     "id": "401882779",
     "date": "2026-12-05T15:15Z",
@@ -10186,7 +10378,7 @@
         "min": "20'",
         "side": "h",
         "type": "goal",
-        "player": "Andrej Ilić"
+        "player": "Andrej Ilic"
       },
       {
         "min": "90'+2'",

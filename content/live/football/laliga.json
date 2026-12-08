@@ -53,14 +53,14 @@
   {
    "rank": 5,
    "team": "Sevilla",
-   "p": 14,
-   "w": 6,
+   "p": 15,
+   "w": 7,
    "d": 4,
    "l": 4,
-   "gf": 22,
-   "ga": 22,
-   "gd": 0,
-   "pts": 22
+   "gf": 28,
+   "ga": 23,
+   "gd": 5,
+   "pts": 25
   },
   {
    "rank": 6,
@@ -233,47 +233,17 @@
   {
    "rank": 20,
    "team": "Málaga",
-   "p": 14,
+   "p": 15,
    "w": 0,
    "d": 5,
-   "l": 9,
-   "gf": 12,
-   "ga": 28,
-   "gd": -16,
+   "l": 10,
+   "gf": 13,
+   "ga": 34,
+   "gd": -21,
    "pts": 5
   }
  ],
  "results": [
-  {
-   "id": "401882792",
-   "date": "2026-11-30T20:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Espanyol",
-   "away": "Getafe",
-   "hs": "0",
-   "as": "0",
-   "venue": "RCDE Stadium",
-   "city": "Barcelona",
-   "country": "Spain",
-   "events": [],
-   "stats": {
-    "h": {
-     "foul": "12",
-     "cor": "4",
-     "pos": "70.1",
-     "sot": "3",
-     "sh": "12"
-    },
-    "a": {
-     "foul": "20",
-     "cor": "3",
-     "pos": "29.9",
-     "sot": "3",
-     "sh": "11"
-    }
-   }
-  },
   {
    "id": "401882698",
    "date": "2026-12-02T18:00Z",
@@ -896,22 +866,82 @@
      "sh": "13"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401882778",
    "date": "2026-12-07T20:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Sevilla",
    "away": "Málaga",
-   "hs": "0",
-   "as": "0",
+   "hs": "6",
+   "as": "1",
    "venue": "Ramón Sánchez Pizjuán Stadium",
    "city": "Sevilla",
-   "country": "Spain"
-  },
+   "country": "Spain",
+   "events": [
+    {
+     "min": "8'",
+     "side": "h",
+     "type": "goal",
+     "player": "Rubén Vargas"
+    },
+    {
+     "min": "13'",
+     "side": "a",
+     "type": "og",
+     "player": "Enrique Salas"
+    },
+    {
+     "min": "30'",
+     "side": "h",
+     "type": "goal",
+     "player": "Gabriel Suazo"
+    },
+    {
+     "min": "50'",
+     "side": "h",
+     "type": "goal",
+     "player": "Youssouf Fofana"
+    },
+    {
+     "min": "68'",
+     "side": "h",
+     "type": "goal",
+     "player": "Rubén Vargas"
+    },
+    {
+     "min": "81'",
+     "side": "h",
+     "type": "goal",
+     "player": "Peque"
+    },
+    {
+     "min": "85'",
+     "side": "h",
+     "type": "goal",
+     "player": "Isaac Romero"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "18",
+     "cor": "5",
+     "pos": "50.9",
+     "sot": "9",
+     "sh": "17"
+    },
+    "a": {
+     "foul": "11",
+     "cor": "4",
+     "pos": "49.1",
+     "sot": "1",
+     "sh": "9"
+    }
+   }
+  }
+ ],
+ "fixtures": [
   {
    "id": "401882849",
    "date": "2026-12-09T19:00Z",
@@ -1056,5 +1086,5 @@
    "country": "Spain"
   }
  ],
- "updatedAt": "2026-12-07T03:25:41.967Z"
+ "updatedAt": "2026-12-08T04:18:10.069Z"
 }
