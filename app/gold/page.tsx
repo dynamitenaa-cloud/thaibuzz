@@ -9,7 +9,7 @@ export const dynamic = 'force-static';
 export function generateMetadata(): Metadata {
   const { items } = getGold();
   const t = items.at(-1);
-  const title = t ? `ราคาทองวันนี้ ${thaiShort(t.date)} ทองแท่งขายออก ${baht(t.bar.sell)} บาท` : 'ราคาทองวันนี้';
+  const title = t ? `ราคาทองวันนี้ ${thaiShort(t.date)} ทองแท่ง ${baht(t.bar.sell)} ทองรูปพรรณ ${baht(t.orn.sell)}` : 'ราคาทองวันนี้';
   const description = t
     ? `ราคาทองคำวันนี้ ${thaiLong(t.date)} ตามประกาศสมาคมค้าทองคำ ทองคำแท่ง 96.5% รับซื้อ ${baht(t.bar.buy)} ขายออก ${baht(t.bar.sell)} บาท ทองรูปพรรณ รับซื้อ ${baht(t.orn.buy)} ขายออก ${baht(t.orn.sell)} บาท อัปเดตล่าสุด ${t.time} น.`
     : 'ราคาทองคำแท่งและทองรูปพรรณวันนี้ ตามประกาศสมาคมค้าทองคำ อัปเดตทุกชั่วโมง';

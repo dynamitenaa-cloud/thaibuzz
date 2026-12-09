@@ -9,7 +9,7 @@ export const dynamic = 'force-static';
 
 export function generateMetadata(): Metadata {
   const d = getDraws()[0];
-  const title = d ? `ตรวจหวย ผลสลากกินแบ่งรัฐบาล งวด ${thaiShort(d.date)}` : 'ตรวจหวย ผลสลากกินแบ่งรัฐบาล งวดล่าสุด';
+  const title = d ? `ตรวจหวย ${thaiShort(d.date)} รางวัลที่ 1 ${d.prizes.first.numbers[0]} เลขท้าย 2 ตัว ${d.prizes.last2?.numbers[0] ?? '-'}` : 'ตรวจหวย ผลสลากกินแบ่งรัฐบาล งวดล่าสุด';
   const description = d
     ? `ผลสลากกินแบ่งรัฐบาลงวดวันที่ ${thaiLong(d.date)} รางวัลที่ 1 ${d.prizes.first.numbers[0]} เลขท้าย 2 ตัว ${d.prizes.last2?.numbers[0] ?? '-'} เลขหน้า 3 ตัว ${d.prizes.last3f?.numbers.join(' ') ?? '-'} เลขท้าย 3 ตัว ${d.prizes.last3b?.numbers.join(' ') ?? '-'} พร้อมตรวจหวยด้วยเลข 6 หลัก`
     : 'ผลสลากกินแบ่งรัฐบาลงวดล่าสุด ครบทุกรางวัล พร้อมเครื่องมือตรวจหวย';
