@@ -4,6 +4,18 @@
  "table": [
   {
    "rank": 1,
+   "team": "Barcelona",
+   "p": 6,
+   "w": 5,
+   "d": 0,
+   "l": 1,
+   "gf": 20,
+   "ga": 8,
+   "gd": 12,
+   "pts": 15
+  },
+  {
+   "rank": 2,
    "team": "Real Madrid",
    "p": 5,
    "w": 5,
@@ -15,19 +27,19 @@
    "pts": 15
   },
   {
-   "rank": 2,
+   "rank": 3,
    "team": "Paris Saint-Germain",
-   "p": 5,
+   "p": 6,
    "w": 4,
-   "d": 1,
+   "d": 2,
    "l": 0,
-   "gf": 22,
-   "ga": 7,
+   "gf": 23,
+   "ga": 8,
    "gd": 15,
-   "pts": 13
+   "pts": 14
   },
   {
-   "rank": 3,
+   "rank": 4,
    "team": "Como",
    "p": 5,
    "w": 4,
@@ -36,18 +48,6 @@
    "gf": 20,
    "ga": 6,
    "gd": 14,
-   "pts": 12
-  },
-  {
-   "rank": 4,
-   "team": "Barcelona",
-   "p": 5,
-   "w": 4,
-   "d": 0,
-   "l": 1,
-   "gf": 18,
-   "ga": 7,
-   "gd": 11,
    "pts": 12
   },
   {
@@ -88,30 +88,42 @@
   },
   {
    "rank": 8,
-   "team": "Manchester City",
-   "p": 5,
-   "w": 3,
-   "d": 1,
-   "l": 1,
-   "gf": 14,
-   "ga": 9,
-   "gd": 5,
-   "pts": 10
-  },
-  {
-   "rank": 9,
    "team": "Sporting CP",
-   "p": 5,
+   "p": 6,
    "w": 3,
-   "d": 1,
+   "d": 2,
    "l": 1,
    "gf": 10,
    "ga": 6,
    "gd": 4,
+   "pts": 11
+  },
+  {
+   "rank": 9,
+   "team": "Aston Villa",
+   "p": 6,
+   "w": 3,
+   "d": 1,
+   "l": 2,
+   "gf": 13,
+   "ga": 8,
+   "gd": 5,
    "pts": 10
   },
   {
    "rank": 10,
+   "team": "Manchester City",
+   "p": 6,
+   "w": 3,
+   "d": 1,
+   "l": 2,
+   "gf": 15,
+   "ga": 11,
+   "gd": 4,
+   "pts": 10
+  },
+  {
+   "rank": 11,
    "team": "Borussia Dortmund",
    "p": 5,
    "w": 3,
@@ -123,19 +135,19 @@
    "pts": 10
   },
   {
-   "rank": 11,
-   "team": "Aston Villa",
-   "p": 5,
+   "rank": 12,
+   "team": "Galatasaray",
+   "p": 6,
    "w": 3,
-   "d": 0,
+   "d": 1,
    "l": 2,
    "gf": 12,
-   "ga": 7,
-   "gd": 5,
-   "pts": 9
+   "ga": 12,
+   "gd": 0,
+   "pts": 10
   },
   {
-   "rank": 12,
+   "rank": 13,
    "team": "Internazionale",
    "p": 5,
    "w": 3,
@@ -147,43 +159,55 @@
    "pts": 9
   },
   {
-   "rank": 13,
-   "team": "Club Brugge",
-   "p": 5,
-   "w": 3,
-   "d": 0,
-   "l": 2,
-   "gf": 11,
-   "ga": 10,
-   "gd": 1,
-   "pts": 9
-  },
-  {
    "rank": 14,
-   "team": "Galatasaray",
-   "p": 5,
+   "team": "Club Brugge",
+   "p": 6,
    "w": 3,
    "d": 0,
-   "l": 2,
-   "gf": 9,
-   "ga": 9,
+   "l": 3,
+   "gf": 12,
+   "ga": 12,
    "gd": 0,
    "pts": 9
   },
   {
    "rank": 15,
-   "team": "Bayern Munich",
-   "p": 5,
-   "w": 2,
-   "d": 2,
-   "l": 1,
+   "team": "Villarreal",
+   "p": 6,
+   "w": 3,
+   "d": 0,
+   "l": 3,
    "gf": 13,
-   "ga": 7,
-   "gd": 6,
-   "pts": 8
+   "ga": 16,
+   "gd": -3,
+   "pts": 9
   },
   {
    "rank": 16,
+   "team": "Bayern Munich",
+   "p": 6,
+   "w": 2,
+   "d": 2,
+   "l": 2,
+   "gf": 16,
+   "ga": 12,
+   "gd": 4,
+   "pts": 8
+  },
+  {
+   "rank": 17,
+   "team": "Manchester United",
+   "p": 6,
+   "w": 2,
+   "d": 2,
+   "l": 2,
+   "gf": 11,
+   "ga": 11,
+   "gd": 0,
+   "pts": 8
+  },
+  {
+   "rank": 18,
    "team": "Fenerbahce",
    "p": 5,
    "w": 2,
@@ -195,7 +219,7 @@
    "pts": 8
   },
   {
-   "rank": 17,
+   "rank": 19,
    "team": "VfB Stuttgart",
    "p": 5,
    "w": 2,
@@ -207,7 +231,7 @@
    "pts": 7
   },
   {
-   "rank": 18,
+   "rank": 20,
    "team": "Atlético Madrid",
    "p": 5,
    "w": 2,
@@ -219,19 +243,43 @@
    "pts": 7
   },
   {
-   "rank": 19,
-   "team": "Manchester United",
-   "p": 5,
+   "rank": 21,
+   "team": "Viking FK",
+   "p": 6,
    "w": 2,
    "d": 1,
-   "l": 2,
-   "gf": 10,
-   "ga": 10,
-   "gd": 0,
+   "l": 3,
+   "gf": 12,
+   "ga": 14,
+   "gd": -2,
    "pts": 7
   },
   {
-   "rank": 20,
+   "rank": 22,
+   "team": "Napoli",
+   "p": 6,
+   "w": 2,
+   "d": 1,
+   "l": 3,
+   "gf": 10,
+   "ga": 14,
+   "gd": -4,
+   "pts": 7
+  },
+  {
+   "rank": 23,
+   "team": "RB Leipzig",
+   "p": 6,
+   "w": 2,
+   "d": 1,
+   "l": 3,
+   "gf": 9,
+   "ga": 13,
+   "gd": -4,
+   "pts": 7
+  },
+  {
+   "rank": 24,
    "team": "Bodo/Glimt",
    "p": 5,
    "w": 2,
@@ -243,7 +291,19 @@
    "pts": 7
   },
   {
-   "rank": 21,
+   "rank": 25,
+   "team": "AS Roma",
+   "p": 6,
+   "w": 1,
+   "d": 3,
+   "l": 2,
+   "gf": 12,
+   "ga": 10,
+   "gd": 2,
+   "pts": 6
+  },
+  {
+   "rank": 26,
    "team": "LASK Linz",
    "p": 5,
    "w": 2,
@@ -255,7 +315,7 @@
    "pts": 6
   },
   {
-   "rank": 22,
+   "rank": 27,
    "team": "FC Porto",
    "p": 5,
    "w": 2,
@@ -267,43 +327,7 @@
    "pts": 6
   },
   {
-   "rank": 23,
-   "team": "RB Leipzig",
-   "p": 5,
-   "w": 2,
-   "d": 0,
-   "l": 3,
-   "gf": 8,
-   "ga": 12,
-   "gd": -4,
-   "pts": 6
-  },
-  {
-   "rank": 24,
-   "team": "Villarreal",
-   "p": 5,
-   "w": 2,
-   "d": 0,
-   "l": 3,
-   "gf": 9,
-   "ga": 14,
-   "gd": -5,
-   "pts": 6
-  },
-  {
-   "rank": 25,
-   "team": "AS Roma",
-   "p": 5,
-   "w": 1,
-   "d": 2,
-   "l": 2,
-   "gf": 12,
-   "ga": 10,
-   "gd": 2,
-   "pts": 5
-  },
-  {
-   "rank": 26,
+   "rank": 28,
    "team": "Shakhtar Donetsk",
    "p": 5,
    "w": 1,
@@ -315,31 +339,19 @@
    "pts": 4
   },
   {
-   "rank": 27,
-   "team": "Viking FK",
-   "p": 5,
+   "rank": 29,
+   "team": "Slavia Prague",
+   "p": 6,
    "w": 1,
    "d": 1,
-   "l": 3,
-   "gf": 9,
-   "ga": 12,
+   "l": 4,
+   "gf": 10,
+   "ga": 13,
    "gd": -3,
    "pts": 4
   },
   {
-   "rank": 28,
-   "team": "Napoli",
-   "p": 5,
-   "w": 1,
-   "d": 1,
-   "l": 3,
-   "gf": 8,
-   "ga": 13,
-   "gd": -5,
-   "pts": 4
-  },
-  {
-   "rank": 29,
+   "rank": 30,
    "team": "Lille",
    "p": 5,
    "w": 1,
@@ -351,7 +363,7 @@
    "pts": 4
   },
   {
-   "rank": 30,
+   "rank": 31,
    "team": "PSV Eindhoven",
    "p": 5,
    "w": 1,
@@ -363,43 +375,43 @@
    "pts": 4
   },
   {
-   "rank": 31,
-   "team": "AEK Athens",
-   "p": 5,
-   "w": 1,
-   "d": 0,
-   "l": 4,
-   "gf": 5,
-   "ga": 12,
-   "gd": -7,
-   "pts": 3
-  },
-  {
    "rank": 32,
-   "team": "Feyenoord Rotterdam",
-   "p": 5,
+   "team": "AEK Athens",
+   "p": 6,
    "w": 1,
-   "d": 0,
+   "d": 1,
    "l": 4,
-   "gf": 4,
-   "ga": 12,
-   "gd": -8,
-   "pts": 3
+   "gf": 8,
+   "ga": 15,
+   "gd": -7,
+   "pts": 4
   },
   {
    "rank": 33,
-   "team": "Sabah FK",
-   "p": 5,
+   "team": "Feyenoord Rotterdam",
+   "p": 6,
    "w": 1,
    "d": 0,
-   "l": 4,
-   "gf": 5,
-   "ga": 14,
+   "l": 5,
+   "gf": 6,
+   "ga": 15,
    "gd": -9,
    "pts": 3
   },
   {
    "rank": 34,
+   "team": "Sabah FK",
+   "p": 6,
+   "w": 1,
+   "d": 0,
+   "l": 5,
+   "gf": 7,
+   "ga": 18,
+   "gd": -11,
+   "pts": 3
+  },
+  {
+   "rank": 35,
    "team": "Lens",
    "p": 5,
    "w": 1,
@@ -409,18 +421,6 @@
    "ga": 19,
    "gd": -14,
    "pts": 3
-  },
-  {
-   "rank": 35,
-   "team": "Slavia Prague",
-   "p": 5,
-   "w": 0,
-   "d": 1,
-   "l": 4,
-   "gf": 5,
-   "ga": 10,
-   "gd": -5,
-   "pts": 1
   },
   {
    "rank": 36,
@@ -435,125 +435,521 @@
    "pts": 0
   }
  ],
- "results": [],
- "fixtures": [
+ "results": [
   {
    "id": "401915290",
    "date": "2026-12-08T17:45Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Viking FK",
    "away": "Feyenoord Rotterdam",
-   "hs": "0",
-   "as": "0",
+   "hs": "3",
+   "as": "2",
    "venue": "Viking Stadion",
    "city": "Stavanger",
-   "country": "Norway"
+   "country": "Norway",
+   "events": [
+    {
+     "min": "13'",
+     "side": "h",
+     "type": "goal",
+     "player": "Kristoffer Askildsen"
+    },
+    {
+     "min": "19'",
+     "side": "h",
+     "type": "goal",
+     "player": "Peter Christiansen"
+    },
+    {
+     "min": "25'",
+     "side": "a",
+     "type": "goal",
+     "player": "Givairo Read"
+    },
+    {
+     "min": "77'",
+     "side": "h",
+     "type": "goal",
+     "player": "Gianni Stensness"
+    },
+    {
+     "min": "87'",
+     "side": "a",
+     "type": "goal",
+     "player": "Luciano Valente"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "15",
+     "cor": "4",
+     "pos": "42.3",
+     "sot": "8",
+     "sh": "22"
+    },
+    "a": {
+     "foul": "14",
+     "cor": "5",
+     "pos": "57.7",
+     "sot": "6",
+     "sh": "21"
+    }
+   }
   },
   {
    "id": "401915372",
    "date": "2026-12-08T17:45Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Villarreal",
    "away": "Sabah FK",
-   "hs": "0",
-   "as": "0",
+   "hs": "4",
+   "as": "2",
    "venue": "Estadio de la Cerámica",
    "city": "Villarreal",
-   "country": "Spain"
+   "country": "Spain",
+   "events": [
+    {
+     "min": "10'",
+     "side": "h",
+     "type": "goal",
+     "player": "Ayoze Pérez"
+    },
+    {
+     "min": "12'",
+     "side": "h",
+     "type": "goal",
+     "player": "Ayoze Pérez"
+    },
+    {
+     "min": "27'",
+     "side": "a",
+     "type": "goal",
+     "player": "Veljko Simic"
+    },
+    {
+     "min": "65'",
+     "side": "a",
+     "type": "goal",
+     "player": "Steve Solvet"
+    },
+    {
+     "min": "71'",
+     "side": "h",
+     "type": "goal",
+     "player": "Pape Gueye"
+    },
+    {
+     "min": "87'",
+     "side": "h",
+     "type": "red",
+     "player": "Carlos Romero"
+    },
+    {
+     "min": "90'+5'",
+     "side": "a",
+     "type": "red",
+     "player": "Júnior Almeida"
+    },
+    {
+     "min": "90'+5'",
+     "side": "h",
+     "type": "goal",
+     "player": "Georges Mikautadze"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "12",
+     "cor": "7",
+     "pos": "60.3",
+     "sot": "10",
+     "sh": "25"
+    },
+    "a": {
+     "foul": "11",
+     "cor": "3",
+     "pos": "39.7",
+     "sot": "6",
+     "sh": "14"
+    }
+   }
   },
   {
    "id": "401915289",
    "date": "2026-12-08T20:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "AEK Athens",
    "away": "Galatasaray",
-   "hs": "0",
-   "as": "0",
+   "hs": "3",
+   "as": "3",
    "venue": "OPAP Arena",
    "city": "Athens",
-   "country": "Greece"
+   "country": "Greece",
+   "events": [
+    {
+     "min": "25'",
+     "side": "h",
+     "type": "pen",
+     "player": "Luka Jovic"
+    },
+    {
+     "min": "41'",
+     "side": "a",
+     "type": "goal",
+     "player": "Lucas Torreira"
+    },
+    {
+     "min": "49'",
+     "side": "a",
+     "type": "goal",
+     "player": "Baris Alper Yilmaz"
+    },
+    {
+     "min": "66'",
+     "side": "h",
+     "type": "goal",
+     "player": "Zini"
+    },
+    {
+     "min": "69'",
+     "side": "a",
+     "type": "goal",
+     "player": "Baris Alper Yilmaz"
+    },
+    {
+     "min": "90'+2'",
+     "side": "h",
+     "type": "goal",
+     "player": "Zini"
+    },
+    {
+     "min": "90'+8'",
+     "side": "h",
+     "type": "red",
+     "player": "Lazaros Rota"
+    },
+    {
+     "min": "90'+8'",
+     "side": "a",
+     "type": "red",
+     "player": "Baris Alper Yilmaz"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "9",
+     "cor": "5",
+     "pos": "48.4",
+     "sot": "5",
+     "sh": "14"
+    },
+    "a": {
+     "foul": "14",
+     "cor": "5",
+     "pos": "51.6",
+     "sot": "6",
+     "sh": "23"
+    }
+   }
   },
   {
    "id": "401915288",
    "date": "2026-12-08T20:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "AS Roma",
    "away": "Sporting CP",
    "hs": "0",
    "as": "0",
    "venue": "Olimpico",
    "city": "Roma",
-   "country": "Italy"
+   "country": "Italy",
+   "events": [],
+   "stats": {
+    "h": {
+     "foul": "21",
+     "cor": "6",
+     "pos": "57.2",
+     "sot": "3",
+     "sh": "13"
+    },
+    "a": {
+     "foul": "15",
+     "cor": "4",
+     "pos": "42.8",
+     "sot": "4",
+     "sh": "13"
+    }
+   }
   },
   {
    "id": "401915286",
    "date": "2026-12-08T20:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Aston Villa",
    "away": "Paris Saint-Germain",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "1",
    "venue": "Villa Park",
    "city": "Birmingham",
-   "country": "England"
+   "country": "England",
+   "events": [
+    {
+     "min": "35'",
+     "side": "h",
+     "type": "goal",
+     "player": "Leon Goretzka"
+    },
+    {
+     "min": "88'",
+     "side": "a",
+     "type": "goal",
+     "player": "Willian Pacho"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "10",
+     "cor": "7",
+     "pos": "36.8",
+     "sot": "7",
+     "sh": "20"
+    },
+    "a": {
+     "foul": "10",
+     "cor": "5",
+     "pos": "63.2",
+     "sot": "1",
+     "sh": "13"
+    }
+   }
   },
   {
    "id": "401915285",
    "date": "2026-12-08T20:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Barcelona",
    "away": "Manchester City",
-   "hs": "0",
-   "as": "0",
+   "hs": "2",
+   "as": "1",
    "venue": "Spotify Camp Nou",
    "city": "Barcelona",
-   "country": "Spain"
+   "country": "Spain",
+   "events": [
+    {
+     "min": "34'",
+     "side": "h",
+     "type": "goal",
+     "player": "Fermín López"
+    },
+    {
+     "min": "73'",
+     "side": "a",
+     "type": "goal",
+     "player": "Erling Haaland"
+    },
+    {
+     "min": "78'",
+     "side": "h",
+     "type": "goal",
+     "player": "Raphinha"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "14",
+     "cor": "5",
+     "pos": "57.5",
+     "sot": "6",
+     "sh": "16"
+    },
+    "a": {
+     "foul": "18",
+     "cor": "4",
+     "pos": "42.5",
+     "sot": "6",
+     "sh": "8"
+    }
+   }
   },
   {
    "id": "401915284",
    "date": "2026-12-08T20:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Bayern Munich",
    "away": "Slavia Prague",
-   "hs": "0",
-   "as": "0",
+   "hs": "3",
+   "as": "5",
    "venue": "Allianz Arena",
    "city": "München",
-   "country": "Germany"
+   "country": "Germany",
+   "events": [
+    {
+     "min": "5'",
+     "side": "h",
+     "type": "goal",
+     "player": "Hiroki Ito"
+    },
+    {
+     "min": "19'",
+     "side": "a",
+     "type": "goal",
+     "player": "David Jurásek"
+    },
+    {
+     "min": "40'",
+     "side": "a",
+     "type": "goal",
+     "player": "Oskar Kubiak"
+    },
+    {
+     "min": "45'+1'",
+     "side": "a",
+     "type": "goal",
+     "player": "David Jurásek"
+    },
+    {
+     "min": "49'",
+     "side": "h",
+     "type": "goal",
+     "player": "Lennart Karl"
+    },
+    {
+     "min": "64'",
+     "side": "a",
+     "type": "goal",
+     "player": "Oskar Kubiak"
+    },
+    {
+     "min": "76'",
+     "side": "h",
+     "type": "goal",
+     "player": "Michael Olise"
+    },
+    {
+     "min": "78'",
+     "side": "a",
+     "type": "goal",
+     "player": "Mubarak Suleiman"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "6",
+     "cor": "13",
+     "pos": "71.4",
+     "sot": "9",
+     "sh": "23"
+    },
+    "a": {
+     "foul": "2",
+     "cor": "1",
+     "pos": "28.6",
+     "sot": "5",
+     "sh": "7"
+    }
+   }
   },
   {
    "id": "401915371",
    "date": "2026-12-08T20:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Manchester United",
    "away": "RB Leipzig",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "1",
    "venue": "Old Trafford",
    "city": "Manchester",
-   "country": "England"
+   "country": "England",
+   "events": [
+    {
+     "min": "33'",
+     "side": "h",
+     "type": "goal",
+     "player": "Mason Mount"
+    },
+    {
+     "min": "63'",
+     "side": "a",
+     "type": "goal",
+     "player": "Ridle Baku"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "17",
+     "cor": "2",
+     "pos": "51.4",
+     "sot": "5",
+     "sh": "8"
+    },
+    "a": {
+     "foul": "16",
+     "cor": "5",
+     "pos": "48.6",
+     "sot": "7",
+     "sh": "28"
+    }
+   }
   },
   {
    "id": "401915287",
    "date": "2026-12-08T20:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Napoli",
    "away": "Club Brugge",
-   "hs": "0",
-   "as": "0",
+   "hs": "2",
+   "as": "1",
    "venue": "Stadio Diego Armando Maradona",
    "city": "Napoli",
-   "country": "Italy"
-  },
+   "country": "Italy",
+   "events": [
+    {
+     "min": "10'",
+     "side": "h",
+     "type": "goal",
+     "player": "Rasmus Højlund"
+    },
+    {
+     "min": "36'",
+     "side": "a",
+     "type": "goal",
+     "player": "Nicolo Tresoldi"
+    },
+    {
+     "min": "81'",
+     "side": "h",
+     "type": "pen",
+     "player": "Kevin De Bruyne"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "9",
+     "cor": "4",
+     "pos": "42.9",
+     "sot": "7",
+     "sh": "18"
+    },
+    "a": {
+     "foul": "7",
+     "cor": "6",
+     "pos": "57.1",
+     "sot": "7",
+     "sh": "19"
+    }
+   }
+  }
+ ],
+ "fixtures": [
   {
    "id": "401915283",
    "date": "2026-12-09T17:45Z",
@@ -672,5 +1068,5 @@
    "country": "Germany"
   }
  ],
- "updatedAt": "2026-12-03T20:22:17.103Z"
+ "updatedAt": "2026-12-09T02:38:12.365Z"
 }

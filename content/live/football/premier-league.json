@@ -245,49 +245,6 @@
  ],
  "results": [
   {
-   "id": "401879221",
-   "date": "2026-12-01T20:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Coventry City",
-   "away": "Ipswich Town",
-   "hs": "2",
-   "as": "0",
-   "venue": "Coventry Building Society Arena",
-   "city": "Coventry",
-   "country": "England",
-   "events": [
-    {
-     "min": "42'",
-     "side": "h",
-     "type": "goal",
-     "player": "Brandon Thomas-Asante"
-    },
-    {
-     "min": "88'",
-     "side": "h",
-     "type": "goal",
-     "player": "Brandon Thomas-Asante"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "8",
-     "cor": "4",
-     "pos": "46.2",
-     "sot": "8",
-     "sh": "21"
-    },
-    "a": {
-     "foul": "13",
-     "cor": "7",
-     "pos": "53.8",
-     "sot": "2",
-     "sh": "13"
-    }
-   }
-  },
-  {
    "id": "401879222",
    "date": "2026-12-02T19:30Z",
    "status": "post",
@@ -1301,5 +1258,5 @@
    "country": "England"
   }
  ],
- "updatedAt": "2026-12-07T03:25:41.724Z"
+ "updatedAt": "2026-12-09T02:38:11.435Z"
 }
