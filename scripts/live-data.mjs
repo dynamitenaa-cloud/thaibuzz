@@ -129,7 +129,7 @@ async function football() {
 // ── 날씨: Open-Meteo (무료, 키 없음). 10개 도시 현재 + 7일 + PM2.5 → content/live/weather.json ──
 //  현재 기온은 매시간 바뀌므로, 7일 예보가 그대로면 3시간마다만 저장 (불필요한 커밋·배포 줄이기)
 const CITIES = [['bangkok', 13.7563, 100.5018], ['chiang-mai', 18.7883, 98.9853], ['phuket', 7.8804, 98.3923], ['pattaya', 12.9236, 100.8825], ['khon-kaen', 16.4322, 102.8236],
-  ['korat', 14.9799, 102.0977], ['udon-thani', 17.4138, 102.787], ['chiang-rai', 19.9105, 99.8406], ['hat-yai', 7.0084, 100.4747], ['hua-hin', 12.5684, 99.9577]];
+  ['korat', 14.9799, 102.0977], ['udon-thani', 17.4138, 102.787], ['chiang-rai', 19.9105, 99.8406], ['hat-yai', 7.0084, 100.4747], ['hua-hin', 12.5684, 99.9577], ['nonthaburi', 13.8621, 100.5144]];
 const WX = path.join(LIVE, 'weather.json');
 async function weather() {
   const lat = CITIES.map((c) => c[1]).join(','), lon = CITIES.map((c) => c[2]).join(',');

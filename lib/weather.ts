@@ -15,6 +15,7 @@ export const CITIES = [
   { slug: 'chiang-rai', name: 'เชียงราย', full: 'เชียงราย' },
   { slug: 'hat-yai', name: 'หาดใหญ่', full: 'หาดใหญ่ สงขลา' },
   { slug: 'hua-hin', name: 'หัวหิน', full: 'หัวหิน ประจวบคีรีขันธ์' },
+  { slug: 'nonthaburi', name: 'นนทบุรี', full: 'นนทบุรี' },
 ] as const;
 export type City = (typeof CITIES)[number];
 
