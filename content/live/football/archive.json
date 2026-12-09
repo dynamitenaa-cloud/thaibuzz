@@ -10243,6 +10243,37 @@
       }
     }
   },
+  "401882849": {
+    "id": "401882849",
+    "date": "2026-12-09T19:00Z",
+    "status": "post",
+    "detail": "Susp",
+    "home": "Rayo Vallecano",
+    "away": "Athletic Club",
+    "hs": "0",
+    "as": "0",
+    "venue": "Estadio de Vallecas",
+    "city": "Madrid",
+    "country": "Spain",
+    "events": [],
+    "stats": {
+      "h": {
+        "foul": "2",
+        "cor": "1",
+        "pos": "55.1",
+        "sot": "1",
+        "sh": "1"
+      },
+      "a": {
+        "foul": "0",
+        "cor": "2",
+        "pos": "44.9",
+        "sot": "0",
+        "sh": "1"
+      }
+    },
+    "league": "laliga"
+  },
   "401884710": {
     "id": "401884710",
     "date": "2026-12-06T16:30Z",
