@@ -52,7 +52,7 @@ export default function Page() {
             <ul className="fb-news">{news.map((p) => <li key={p.slug}><a href={postUrl(p)}>{p.title}</a></li>)}</ul>
           </section>
         )}
-        <p className="disc">ข้อมูลพยากรณ์จาก Open-Meteo (แบบจำลองสภาพอากาศ) อัปเดตอัตโนมัติ ใช้เพื่อการอ้างอิง ประกาศเตือนภัยอย่างเป็นทางการโปรดติดตามกรมอุตุนิยมวิทยา</p>
+        <p className="disc">ข้อมูลพยากรณ์อากาศจาก <a href="https://open-meteo.com/" rel="noopener" target="_blank">Open-Meteo.com</a> (CC BY 4.0) · ค่าฝุ่น PM2.5 เป็นค่าประมาณจากแบบจำลอง Copernicus Atmosphere Monitoring Service (CAMS) ไม่ใช่ค่าจากสถานีตรวจวัด อัปเดตอัตโนมัติ ใช้เพื่อการอ้างอิง ประกาศเตือนภัยอย่างเป็นทางการโปรดติดตามกรมอุตุนิยมวิทยา</p>
       </div>
     </>
   );
