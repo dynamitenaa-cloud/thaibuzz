@@ -10247,29 +10247,60 @@
     "id": "401882849",
     "date": "2026-12-09T19:00Z",
     "status": "post",
-    "detail": "Susp",
+    "detail": "FT",
     "home": "Rayo Vallecano",
     "away": "Athletic Club",
     "hs": "0",
-    "as": "0",
+    "as": "5",
     "venue": "Estadio de Vallecas",
     "city": "Madrid",
     "country": "Spain",
-    "events": [],
+    "events": [
+      {
+        "min": "37'",
+        "side": "a",
+        "type": "goal",
+        "player": "Beñat Gerenabarrena"
+      },
+      {
+        "min": "45'+2'",
+        "side": "a",
+        "type": "goal",
+        "player": "Oihan Sancet"
+      },
+      {
+        "min": "64'",
+        "side": "a",
+        "type": "goal",
+        "player": "Iñigo Ruiz de Galarreta"
+      },
+      {
+        "min": "73'",
+        "side": "a",
+        "type": "goal",
+        "player": "Aymeric Laporte"
+      },
+      {
+        "min": "90'+2'",
+        "side": "a",
+        "type": "goal",
+        "player": "Álex Berenguer"
+      }
+    ],
     "stats": {
       "h": {
-        "foul": "2",
-        "cor": "1",
-        "pos": "55.1",
-        "sot": "1",
-        "sh": "1"
+        "foul": "8",
+        "cor": "3",
+        "pos": "49.9",
+        "sot": "6",
+        "sh": "15"
       },
       "a": {
-        "foul": "0",
-        "cor": "2",
-        "pos": "44.9",
-        "sot": "0",
-        "sh": "1"
+        "foul": "18",
+        "cor": "7",
+        "pos": "50.1",
+        "sot": "6",
+        "sh": "9"
       }
     },
     "league": "laliga"
@@ -13085,6 +13116,143 @@
       }
     }
   },
+  "401915281": {
+    "id": "401915281",
+    "date": "2026-12-09T20:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "LASK Linz",
+    "away": "Fenerbahce",
+    "hs": "2",
+    "as": "2",
+    "venue": "Raiffeisen Arena (Linz)",
+    "city": "Linz",
+    "country": "Austria",
+    "events": [
+      {
+        "min": "26'",
+        "side": "a",
+        "type": "goal",
+        "player": "Matteo Guendouzi"
+      },
+      {
+        "min": "58'",
+        "side": "h",
+        "type": "goal",
+        "player": "Samuel Adeniran"
+      },
+      {
+        "min": "76'",
+        "side": "a",
+        "type": "goal",
+        "player": "Mason Greenwood"
+      },
+      {
+        "min": "83'",
+        "side": "h",
+        "type": "goal",
+        "player": "Christoph Lang"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "15",
+        "cor": "2",
+        "pos": "45.1",
+        "sot": "6",
+        "sh": "16"
+      },
+      "a": {
+        "foul": "8",
+        "cor": "6",
+        "pos": "54.9",
+        "sot": "5",
+        "sh": "23"
+      }
+    },
+    "league": "ucl"
+  },
+  "401915282": {
+    "id": "401915282",
+    "date": "2026-12-09T17:45Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Slovan Bratislava",
+    "away": "Shakhtar Donetsk",
+    "hs": "0",
+    "as": "3",
+    "venue": "Národny Futbalovy Stadión",
+    "city": "Bratislava",
+    "country": "Slovakia",
+    "events": [
+      {
+        "min": "4'",
+        "side": "a",
+        "type": "goal",
+        "player": "Alisson Santana"
+      },
+      {
+        "min": "55'",
+        "side": "a",
+        "type": "goal",
+        "player": "Marlon Gomes"
+      },
+      {
+        "min": "59'",
+        "side": "a",
+        "type": "goal",
+        "player": "Luca Meirelles"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "9",
+        "cor": "3",
+        "pos": "30.6",
+        "sot": "1",
+        "sh": "8"
+      },
+      "a": {
+        "foul": "11",
+        "cor": "4",
+        "pos": "69.4",
+        "sot": "7",
+        "sh": "20"
+      }
+    },
+    "league": "ucl"
+  },
+  "401915283": {
+    "id": "401915283",
+    "date": "2026-12-09T17:45Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Real Betis",
+    "away": "Como",
+    "hs": "0",
+    "as": "0",
+    "venue": "Estadio La Cartuja",
+    "city": "Sevilla",
+    "country": "Spain",
+    "events": [],
+    "stats": {
+      "h": {
+        "foul": "14",
+        "cor": "6",
+        "pos": "43.5",
+        "sot": "0",
+        "sh": "10"
+      },
+      "a": {
+        "foul": "19",
+        "cor": "5",
+        "pos": "56.5",
+        "sot": "3",
+        "sh": "14"
+      }
+    },
+    "league": "ucl"
+  },
   "401915284": {
     "id": "401915284",
     "date": "2026-12-08T20:00Z",
@@ -14603,6 +14771,312 @@
         "sh": "13"
       }
     }
+  },
+  "401915365": {
+    "id": "401915365",
+    "date": "2026-12-09T20:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "VfB Stuttgart",
+    "away": "Lille",
+    "hs": "0",
+    "as": "1",
+    "venue": "MHPArena",
+    "city": "Stuttgart",
+    "country": "Germany",
+    "events": [
+      {
+        "min": "3'",
+        "side": "a",
+        "type": "goal",
+        "player": "Ayase Ueda"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "17",
+        "cor": "9",
+        "pos": "56.1",
+        "sot": "0",
+        "sh": "12"
+      },
+      "a": {
+        "foul": "11",
+        "cor": "3",
+        "pos": "43.9",
+        "sot": "5",
+        "sh": "13"
+      }
+    },
+    "league": "ucl"
+  },
+  "401915366": {
+    "id": "401915366",
+    "date": "2026-12-09T20:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "PSV Eindhoven",
+    "away": "Atlético Madrid",
+    "hs": "1",
+    "as": "1",
+    "venue": "Philips Stadion",
+    "city": "Eindhoven",
+    "country": "Netherlands",
+    "events": [
+      {
+        "min": "20'",
+        "side": "a",
+        "type": "pen",
+        "player": "Alejandro Grimaldo"
+      },
+      {
+        "min": "85'",
+        "side": "h",
+        "type": "goal",
+        "player": "Ricardo Pepi"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "16",
+        "cor": "3",
+        "pos": "53.2",
+        "sot": "2",
+        "sh": "9"
+      },
+      "a": {
+        "foul": "12",
+        "cor": "4",
+        "pos": "46.8",
+        "sot": "5",
+        "sh": "15"
+      }
+    },
+    "league": "ucl"
+  },
+  "401915367": {
+    "id": "401915367",
+    "date": "2026-12-09T20:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Arsenal",
+    "away": "Real Madrid",
+    "hs": "2",
+    "as": "4",
+    "venue": "Emirates Stadium",
+    "city": "London",
+    "country": "England",
+    "events": [
+      {
+        "min": "2'",
+        "side": "a",
+        "type": "goal",
+        "player": "Kylian Mbappé"
+      },
+      {
+        "min": "4'",
+        "side": "a",
+        "type": "goal",
+        "player": "Yan Diomande"
+      },
+      {
+        "min": "13'",
+        "side": "h",
+        "type": "goal",
+        "player": "Martin Ødegaard"
+      },
+      {
+        "min": "19'",
+        "side": "a",
+        "type": "goal",
+        "player": "Kylian Mbappé"
+      },
+      {
+        "min": "38'",
+        "side": "h",
+        "type": "goal",
+        "player": "Viktor Gyökeres"
+      },
+      {
+        "min": "45'+3'",
+        "side": "a",
+        "type": "goal",
+        "player": "Jude Bellingham"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "14",
+        "cor": "9",
+        "pos": "50.1",
+        "sot": "3",
+        "sh": "17"
+      },
+      "a": {
+        "foul": "4",
+        "cor": "4",
+        "pos": "49.9",
+        "sot": "6",
+        "sh": "11"
+      }
+    },
+    "league": "ucl"
+  },
+  "401915368": {
+    "id": "401915368",
+    "date": "2026-12-09T20:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Borussia Dortmund",
+    "away": "Internazionale",
+    "hs": "2",
+    "as": "1",
+    "venue": "Signal Iduna Park",
+    "city": "Aue",
+    "country": "Germany",
+    "events": [
+      {
+        "min": "44'",
+        "side": "a",
+        "type": "goal",
+        "player": "Federico Dimarco"
+      },
+      {
+        "min": "63'",
+        "side": "h",
+        "type": "pen",
+        "player": "Serhou Guirassy"
+      },
+      {
+        "min": "90'+5'",
+        "side": "h",
+        "type": "goal",
+        "player": "Maximilian Beier"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "11",
+        "cor": "4",
+        "pos": "57.4",
+        "sot": "5",
+        "sh": "9"
+      },
+      "a": {
+        "foul": "9",
+        "cor": "6",
+        "pos": "42.6",
+        "sot": "4",
+        "sh": "11"
+      }
+    },
+    "league": "ucl"
+  },
+  "401915369": {
+    "id": "401915369",
+    "date": "2026-12-09T20:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Liverpool",
+    "away": "FC Porto",
+    "hs": "1",
+    "as": "2",
+    "venue": "Anfield",
+    "city": "Liverpool",
+    "country": "England",
+    "events": [
+      {
+        "min": "60'",
+        "side": "h",
+        "type": "goal",
+        "player": "Florian Wirtz"
+      },
+      {
+        "min": "80'",
+        "side": "a",
+        "type": "goal",
+        "player": "Pepê"
+      },
+      {
+        "min": "89'",
+        "side": "a",
+        "type": "goal",
+        "player": "Borja Sainz"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "16",
+        "cor": "8",
+        "pos": "58.8",
+        "sot": "7",
+        "sh": "21"
+      },
+      "a": {
+        "foul": "9",
+        "cor": "3",
+        "pos": "41.2",
+        "sot": "3",
+        "sh": "14"
+      }
+    },
+    "league": "ucl"
+  },
+  "401915370": {
+    "id": "401915370",
+    "date": "2026-12-09T20:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Lens",
+    "away": "Bodo/Glimt",
+    "hs": "4",
+    "as": "0",
+    "venue": "Stade Bollaert-Delelis",
+    "city": "Lens",
+    "country": "France",
+    "events": [
+      {
+        "min": "20'",
+        "side": "h",
+        "type": "goal",
+        "player": "Florian Thauvin"
+      },
+      {
+        "min": "34'",
+        "side": "h",
+        "type": "goal",
+        "player": "Franjo Ivanovic"
+      },
+      {
+        "min": "61'",
+        "side": "h",
+        "type": "goal",
+        "player": "Andrija Bulatovic"
+      },
+      {
+        "min": "68'",
+        "side": "h",
+        "type": "goal",
+        "player": "Florian Thauvin"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "9",
+        "cor": "3",
+        "pos": "50",
+        "sot": "7",
+        "sh": "14"
+      },
+      "a": {
+        "foul": "13",
+        "cor": "6",
+        "pos": "50",
+        "sot": "2",
+        "sh": "12"
+      }
+    },
+    "league": "ucl"
   },
   "401915371": {
     "id": "401915371",
