@@ -35,6 +35,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE.url}/holidays/2570/`, lastModified: '2026-12-08', priority: 0.8 },
     { url: `${SITE.url}/lottery/schedule-2570/`, lastModified: '2026-12-09', priority: 0.8 },
     { url: `${SITE.url}/lottery/foreigners/`, lastModified: '2026-12-09', priority: 0.7 },
+    { url: `${SITE.url}/pm25-guide/`, lastModified: '2026-12-10', priority: 0.7 },
     { url: `${SITE.url}/hub/`, changeFrequency: 'daily' as const, priority: 0.6 },
     { url: `${SITE.url}${editorUrl()}`, lastModified: latest, priority: 0.5 },
     ...['about', 'ask', 'editorial-policy', 'privacy', 'terms', 'contact'].map((s) => ({ url: `${SITE.url}/${s}/`, priority: 0.2 })),
