@@ -1,0 +1,108 @@
+{
+  "slug": "20261211-fc1d5dca",
+  "title": "ค่าเงินผันผวนหนักจริงไหม ทำไมหลายประเทศต้องขยับตัว?",
+  "excerpt": "กระแสความเคลื่อนไหวของค่าเงินทั่วโลกกำลังร้อนระอุ หลังญี่ปุ่นส่งสัญญาณเตือนเรื่องความผันผวน พร้อมข่าวรัฐเท็กซัสทุ่มเงินก้อนโตซื้อทองคำแท่งตุนไว้",
+  "summary": [
+    "ญี่ปุ่นเตือนความเคลื่อนไหวค่าเงินที่มากเกินไปจะได้รับการแก้ไข",
+    "รัฐเท็กซัสทุ่ม 500 ล้านดอลลาร์ซื้อทองคำแท่ง",
+    "ตลาดจับตาการประชุม Fed นัดสุดท้ายของปี"
+  ],
+  "sections": [
+    {
+      "heading": "ความเคลื่อนไหวของค่าเงินในตลาดโลก",
+      "paragraphs": [
+        "สถานการณ์ความเคลื่อนไหวของค่าเงินทั่วโลกในตอนนี้กำลังเป็นที่จับตาอย่างใกล้ชิด Bloomberg รายงานว่า Mimura จากญี่ปุ่น ออกมาเตือนว่าความเคลื่อนไหวของค่าเงินที่มากเกินไปจะได้รับการแก้ไขอย่างแน่นอน ขณะที่เยนญี่ปุ่นกำลังเผชิญบททดสอบครั้งสำคัญ",
+        "นอกจากนี้ยังมีรายงานจาก LINE TODAY ว่า รัฐเท็กซัส ได้ทุ่มเงิน 500 ล้านดอลลาร์เพื่อซื้อทองคำแท่งเก็บไว้ เนื่องจากมีความกังวลเรื่องค่าเงินดอลลาร์ที่อาจเสื่อมค่าลงในอนาคต"
+      ]
+    },
+    {
+      "heading": "จับตาธนาคารกลางสหรัฐฯ และทิศทางดอกเบี้ย",
+      "paragraphs": [
+        "ทางด้านกรุงเทพธุรกิจรายงานการเกาะติดการประชุม Fed นัดสุดท้ายของปี ซึ่งตลาดคาดการณ์ว่าจะมีการขึ้นดอกเบี้ยอีก 0.25% สู่ระดับ 4.00-4.25% พร้อมทั้งต้องลุ้นผล Dot Plot เพื่อดูทิศทางดอกเบี้ยในปีหน้า"
+      ]
+    }
+  ],
+  "timeline": [],
+  "faq": [
+    {
+      "q": "currency แปลว่าอะไร?",
+      "a": "คำว่า currency แปลว่า เงินตรา หรือสกุลเงินที่ใช้หมุนเวียนในแต่ละประเทศ"
+    },
+    {
+      "q": "currency คืออะไร?",
+      "a": "currency คือระบบเงินตราหรือสื่อกลางในการแลกเปลี่ยนสินค้าและบริการที่ออกโดยรัฐบาลหรือธนาคารกลางของแต่ละประเทศ"
+    },
+    {
+      "q": "สถานการณ์ค่าเงินเยนตอนนี้เป็นอย่างไร?",
+      "a": "ตามรายงานระบุว่าค่าเงินเยนกำลังเผชิญกับการอ่อนค่า และทางการญี่ปุ่นพร้อมที่จะเข้ามาดูแลหากมีความเคลื่อนไหวที่ผิดปกติมากเกินไป"
+    }
+  ],
+  "tags": [
+    "Fed",
+    "รัฐเท็กซัส",
+    "currency",
+    "ดอกเบี้ยสหรัฐ",
+    "หุ้นไทย"
+  ],
+  "entities": [
+    {
+      "name": "Fed",
+      "type": "other"
+    },
+    {
+      "name": "รัฐเท็กซัส",
+      "type": "other"
+    }
+  ],
+  "category": "ข่าวทั่วไป",
+  "thumb": "/thumbs/20261211-fc1d5dca.jpg",
+  "thumbSm": "/thumbs/20261211-fc1d5dca-sm.webp",
+  "thumbClean": "",
+  "thumbLg": "/thumbs/20261211-fc1d5dca-lg.webp",
+  "imageAlt": "กราฟแสดงความเคลื่อนไหวของค่าเงินและตลาดการเงินโลก",
+  "imageCredit": "",
+  "createdAt": "2026-12-11T12:19:05.986Z",
+  "traffic": 1000,
+  "keyword": "currency",
+  "format": "qa",
+  "hook": "เกาะติดความเคลื่อนไหวค่าเงินโลกและดอกเบี้ยเฟด",
+  "question": "คิดว่าทิศทางค่าเงินช่วงนี้จะผันผวนต่อไหม?",
+  "poll": [
+    "ผันผวนต่อแน่นอน",
+    "เริ่มนิ่งขึ้นแล้ว",
+    "ยังไม่แน่ใจ"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "sources": [
+    {
+      "title": "Japan’s Mimura Warns Excessive Currency Moves Will Be Corrected",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/japan-s-mimura-warns-excessive-currency-moves-will-be-corrected",
+      "source": "Bloomberg"
+    },
+    {
+      "title": "Yen's quiet unraveling set to test Tokyo's nerve",
+      "url": "https://www.reuters.com/business/yens-quiet-unraveling-set-test-tokyos-nerve-2026-12-09/",
+      "source": "Reuters"
+    },
+    {
+      "title": "Katayama: The United States and Japan agree that the yen is undervalued. We will not hesitate to take action",
+      "url": "https://www.forexfactory.com/news/1441818-katayama-the-united-states-and-japan-agree-that",
+      "source": "Forex Factory"
+    },
+    {
+      "title": "US Dollar: Fed decisions amplify currency moves - BNY",
+      "url": "https://www.tmgm.com/th/analysis/market-news/article/us-dollar-fed-decisions-amplify-currency-moves-bny-202612110853",
+      "source": "tmgm.com"
+    },
+    {
+      "title": "“รัฐเท็กซัส” ทุ่ม 500 ล้านดอลลาร์ ซื้อทองคำแท่ง หวั่นเงินดอลลาร์เสื่อมค่า | การเงินธนาคาร",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YLURzX2RSSVFtRGtwNDA3dU5OaFhHbjJFempiTUpHY1pkQU1tNVhoanJ4TXlXU2gxRWdUMmtxVjVPY0lyWUlXV2RfNUw5Um83QjFvdGx3?oc=5",
+      "source": "LINE TODAY"
+    },
+    {
+      "title": "กรุงเทพธุรกิจ. . จัดพอร์ตหุ้นสู้ Fed 'ดอกเบี้ยขาขึ้น' ยังไม่จบ | SET Afternoon | 9-12-69\n.\n🟡 เกาะติดประชุม Fed นัดสุดท้ายของปีชี้ชะตาสินทรัพย์โลก ตลาดฟันธงขึ้นดอกเบี้ยอีก 0.25% สู่ 4.00-4.25% แต่ต้องรอดู Dot Plot ว่าเจ้าหน้าที่เฟดจะส่งสัญญาณต่อทิศทางดอกเบี้ยในปีหน้าเป็นอย่างไรบ้าง โดยกูรูมองน่าจะเป็นโทน Neutral Rate Hike ที่จะขึ้นดอกเบี้ยต่ออีก 2 ครั้ง ในไตรมาส 1 และ 2 ของปี 2027\n.\n💰 อัปเดต \"ข่าวร้อน-ประเด็นฮอต หุ้นรายตัว\"\n.\n📈 พร้อมกลยุทธ์ลงทุนช่วงบ่าย กับ กรภัทร วรเชษฐ์ ผู้ช่วยกรรมการผู้จัดการใหญ่ หัวหน้าสายงานวิจัย บริษัทหลักทรัพย์ กรุงศรี จำกัด   \n.\n.\nดำเนินรายการโดย : อาชวินท์ สุกสี \n.\nออกอากาศวันจันทร์-ศุกร์ เวลา 13.30 น. ในทุกแพลตฟอร์มออนไลน์ของกรุงเทพธุรกิจ\n\n#กรุงเทพธุรกิจ #SETAfternoon #stockTH #Fed #ดอกเบี้ยสหรัฐ",
+      "url": "https://news.google.com/rss/articles/CBMi1ARBVV95cUxQdGMyQUx4OW9qMmp6bE93Q29Wem84R3c3aHRGMFlqUHhtV3Z6aTlqTmd4dGVmcUp3WFdJTEZ5Zm1Hb1JaZTZWOWl4b3NkRl9JWTQtYVU5aDRPbnU4NUZSNWd4RDdEWkVCMlltZ0t0RWZpMEdrMWdsbTZrbkhobjFoRE41d1paZDB5UWhiNmNQSm5JZFhLa0dsV3hqaVFWUHQ4RjdycHl2dHYyd0hXVVVpZHRDWVpVbXZQTUNfdi1tX1ozZlMtdmlwemJuQTBuR3pjUEJRTEF6ak5OalMxTFNKU1J3bmlzTzcxWDh0aGJDcUR6TW9MMFF3d1NlTEhCN3BvemlEMkxqbnBPeE5FMHdXNTQ2THlqVVB1SVFOQXNKbFBDX01YUWVIZjlBOGRQUk5GX090clY2X3dEYXNveTRLVGxTTE9CNnRiWFBEWTdleW1wZGpoQmdEWW5PNUFnQWtoWUotVU1sTVBpOUJZeGVZTVMxTklDX3dKa0pTN3p2VHE3UEI5SWRLajdiU2dOTXZZV2o5bkR0T1N0TmV4X1RXOVVhdFpqVUNXM3FkN3RpRkNISEZVYVhrZmxzSGhRMDNWVUlkOUVOeU9nTlA3OHQ0X0xyTTVJOUJWMWhraEVJUUNkWG1VY2ZQOGlFQkQ1eExoa0hTeHVZZGpGQWJHSVBfTFZWeGZoRHFraG1scWRiQ2N0QXY3dmtYRHZDeVFyYlN3bmNNLTVWZ19qRFg4MUdpREtmekpqUEtVWnpuSVJFUGpsN3dpRXYzVndHcGJZdXdHNHREWg?oc=5",
+      "source": "Facebook"
+    }
+  ]
+}
