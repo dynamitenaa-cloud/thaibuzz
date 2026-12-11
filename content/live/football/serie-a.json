@@ -901,7 +901,33 @@
    "venue": "Allianz Stadium",
    "city": "Torino",
    "country": "Italy"
+  },
+  {
+   "id": "401875016",
+   "date": "2026-12-18T17:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Frosinone",
+   "away": "Lazio",
+   "hs": "0",
+   "as": "0",
+   "venue": "Stadio Benito Stirpe",
+   "city": "Frosinone",
+   "country": "Italy"
+  },
+  {
+   "id": "401874996",
+   "date": "2026-12-18T19:45Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Lecce",
+   "away": "Internazionale",
+   "hs": "0",
+   "as": "0",
+   "venue": "Via Del Mare",
+   "city": "Lecce",
+   "country": "Italy"
   }
  ],
- "updatedAt": "2026-12-08T04:18:10.354Z"
+ "updatedAt": "2026-12-11T00:00:50.901Z"
 }

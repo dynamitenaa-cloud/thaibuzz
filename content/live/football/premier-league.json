@@ -245,49 +245,6 @@
  ],
  "results": [
   {
-   "id": "401878749",
-   "date": "2026-12-03T20:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Tottenham Hotspur",
-   "away": "Fulham",
-   "hs": "1",
-   "as": "1",
-   "venue": "Tottenham Hotspur Stadium",
-   "city": "London",
-   "country": "England",
-   "events": [
-    {
-     "min": "21'",
-     "side": "a",
-     "type": "goal",
-     "player": "Rodrigo Muniz"
-    },
-    {
-     "min": "60'",
-     "side": "h",
-     "type": "goal",
-     "player": "Lucas Bergvall"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "15",
-     "cor": "5",
-     "pos": "56.6",
-     "sot": "1",
-     "sh": "12"
-    },
-    "a": {
-     "foul": "8",
-     "cor": "1",
-     "pos": "43.4",
-     "sot": "4",
-     "sh": "9"
-    }
-   }
-  },
-  {
    "id": "401879213",
    "date": "2026-12-05T12:30Z",
    "status": "post",
@@ -903,5 +860,5 @@
    "country": "England"
   }
  ],
- "updatedAt": "2026-12-10T01:54:06.220Z"
+ "updatedAt": "2026-12-11T00:00:50.268Z"
 }
