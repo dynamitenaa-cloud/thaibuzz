@@ -1,0 +1,107 @@
+{
+  "slug": "20261212-edba859e",
+  "title": "เมญ่า ซันซัน คว้าคะแนนสูงบนเวที MGI All Stars จริงไหม?",
+  "excerpt": "เพราะต้องการสู้กับกำแพงความงามในสังคม เมญ่า ซันซัน จึงตัดสินใจก้าวขึ้นเวที MGI All Stars ซีซัน 2 พร้อมโชว์ความมั่นใจในรอบหน้าสดจนกลายเป็นไวรัล",
+  "summary": [
+    "เมญ่า ซันซัน โชว์ความมั่นใจในรอบหน้าสดบนเวที MGI All Stars ซีซัน 2",
+    "เธอเป็นโรคสังข์ทอง โรคหายากทางพันธุกรรมที่ส่งผลต่อผิว ผม และเล็บ",
+    "เจ้าตัวเคยมีผลงานในวงการบันเทิงตั้งแต่วัยเด็กทั้งร้องเพลงและแสดง"
+  ],
+  "sections": [
+    {
+      "heading": "ความมั่นใจที่ชนะใจกรรมการ",
+      "paragraphs": [
+        "โลกโซเชียลกำลังพูดถึงสาวงามตัวแทนประเทศไทยอย่าง เมญ่า ซันซัน หรือ โกศล แสงวิเชียร กันอย่างล้นหลาม หลังเจ้าตัวสร้างความฮือฮาด้วยการถอดวิกผมและไม่แต่งหน้าเดินสตรีทวอล์กบนเวที MGI All Stars ซีซัน 2",
+        "การปรากฏตัวครั้งนี้ทำให้เธอคว้าคะแนนสูงถึง 9.19 จากกรรมการ และเสียงปรบมือสนั่นฮอลล์"
+      ]
+    },
+    {
+      "heading": "เปิดใจตัวตนและเส้นทางชีวิต",
+      "paragraphs": [
+        "เบื้องหลังความสำเร็จบนเวทีระดับโลก เธอต้องเผชิญกับโรคสังข์ทอง Ectodermal Dysplasia ซึ่งเป็นความผิดปกติทางพันธุกรรม",
+        "แต่เจ้าตัวไม่เคยมองว่าเป็นปมด้อย พร้อมย้ำจุดยืนเรื่องการรักตัวเองและมองว่าอินเนอร์สำคัญกว่ารูปลักษณ์ภายนอก"
+      ]
+    }
+  ],
+  "timeline": [],
+  "faq": [
+    {
+      "q": "เมญ่า ซันซัน คือใคร?",
+      "a": "เธอคือ โกศล แสงวิเชียร นักแสดง อินฟลูเอนเซอร์ และนางงามวัย 27 ปีจากจังหวัดนครศรีธรรมราช"
+    },
+    {
+      "q": "โรคสังข์ทองคืออะไร?",
+      "a": "โรคสังข์ทองหรือ Ectodermal Dysplasia เป็นโรคหายากทางพันธุกรรมที่ส่งผลต่อพัฒนาการของผิว ผม ฟัน เล็บ และต่อมเหงื่อ"
+    },
+    {
+      "q": "เมญ่าเคยมีผลงานอะไรในวัยเด็ก?",
+      "a": "เธอเคยเป็นนักร้องเด็กชื่อ น้องล้าน เด็กหล่อ เจ้าของเพลง เด็กแนวสะตอ และเล่นมิวสิกวิดีโอ"
+    }
+  ],
+  "tags": [
+    "เมญ่า ซันซัน",
+    "MGI All Stars",
+    "โรคสังข์ทอง"
+  ],
+  "entities": [
+    {
+      "name": "เมญ่า ซันซัน",
+      "type": "person"
+    },
+    {
+      "name": "MGI All Stars",
+      "type": "other"
+    }
+  ],
+  "category": "บันเทิง",
+  "thumb": "/thumbs/20261212-edba859e.jpg",
+  "thumbSm": "/thumbs/20261212-edba859e-sm.webp",
+  "thumbClean": "/thumbs/20261212-edba859e-clean.webp",
+  "thumbLg": "/thumbs/20261212-edba859e-clean.webp",
+  "imageAlt": "เมญ่า ซันซัน บนเวทีประกวดนางงาม",
+  "imageCredit": "BBC",
+  "createdAt": "2026-12-12T08:57:28.852Z",
+  "traffic": 0,
+  "keyword": "โรคสังข์ทองไม่ใช่อุปสรรค เมญ่า ซันซัน เดินหน้าท้าท้ายมาตรฐานความงาม",
+  "format": "qa",
+  "hook": "เมญ่า ซันซัน คว้าคะแนนสูงในรอบหน้าสดเวที MGI All Stars",
+  "question": "ประทับใจอะไรในตัวเมญ่า ซันซันมากที่สุด?",
+  "poll": [
+    "ความมั่นใจเต็มร้อย",
+    "ทัศนคติที่ดีมาก",
+    "ความสามารถรอบตัว"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "sources": [
+    {
+      "title": "โรคสังข์ทองไม่ใช่อุปสรรค เมญ่า ซันซัน เดินหน้าท้าท้ายมาตรฐานความงาม",
+      "url": "https://www.bbc.com/thai/articles/cqwy0ljw2dpko",
+      "source": "BBC"
+    },
+    {
+      "title": "เมญ่า ซันซัน โรคทางพันธุกรรมหายากไม่ใช่อุปสรรคการรักตัวเองกับการท้าทายมาตรฐานความงาม",
+      "url": "https://www.bbc.com/thai/articles/cqr7gxx2mle3o",
+      "source": "BBC"
+    },
+    {
+      "title": "เปิดประวัติ \"เมญ่า ซันซัน\" อดีตนักร้องเด็กสู้ชีวิต สู่นางงามเวทีระดับโลก",
+      "url": "https://www.sanook.com/news/9914918/",
+      "source": "Sanook"
+    },
+    {
+      "title": "ดาวเด่น MGI ALL STARS 2 ลุ้นไทยแลนด์ “กชเบล-เมญ่า” จับมือเข้าคู่!? | daradaily",
+      "url": "https://today.line.me/th/v3/article/3NXzYkk",
+      "source": "LINE TODAY"
+    },
+    {
+      "title": "MGI ALL STARS #2nd จัดเต็มรอบ Preliminary Competition Round 1 สุดเข้มข้น!",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93NkVfdTBGUXVUUUFXbWVVTHhvRU9vaDgtTnB5N3ZOT0pXYUlMWFRCbC1aa0ViVG9QNy1aNkp2Sk1kR0ZZRE1nYUhvbEFua3AwYVZQbVhwd2FGMlllSTl6cmNxeGFWakQtSHNv?oc=5",
+      "source": "newswit"
+    },
+    {
+      "title": "เมญ่า ซันซัน โรคทางพันธุกรรมหายากไม่ใช่อุปสรรคการรักตัวเองกับการท้าทายมาตรฐานความงามบนเวที MGI All Stars ซีซัน 2",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jcHRHTHVlendkVkN0UEtzNnBQOE9EeXZ6TlIyMU52VFVXMWFRNm90X0tLTnQ1anY2NFV1cjl5OHlNeUtmNUkzSV9abWxPenJUQ0dQTl82dEVTME3SAWBBVV95cUxQd3U1Z0MteXFoT3h4aEMtQkF1d3Z2SElYWTY0dnZrWXdwU2MyUU05djBvZ2lzMmpGYS1qZHpwQ2VXanhQeEtqOFFhQUprc3d4R3o0aDRqdzdsa0I0UVFHclE?oc=5",
+      "source": "BBC"
+    }
+  ]
+}
