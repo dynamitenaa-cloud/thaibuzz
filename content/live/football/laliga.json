@@ -53,14 +53,14 @@
   {
    "rank": 5,
    "team": "Sevilla",
-   "p": 15,
+   "p": 16,
    "w": 7,
-   "d": 4,
+   "d": 5,
    "l": 4,
    "gf": 28,
    "ga": 23,
    "gd": 5,
-   "pts": 25
+   "pts": 26
   },
   {
    "rank": 6,
@@ -221,14 +221,14 @@
   {
    "rank": 19,
    "team": "Elche",
-   "p": 15,
+   "p": 16,
    "w": 2,
-   "d": 5,
+   "d": 6,
    "l": 8,
    "gf": 17,
    "ga": 26,
    "gd": -9,
-   "pts": 11
+   "pts": 12
   },
   {
    "rank": 20,
@@ -244,67 +244,6 @@
   }
  ],
  "results": [
-  {
-   "id": "401882786",
-   "date": "2026-12-04T20:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Alavés",
-   "away": "Espanyol",
-   "hs": "2",
-   "as": "2",
-   "venue": "Mendizorrotza",
-   "city": "Vitoria-Gasteiz",
-   "country": "Spain",
-   "events": [
-    {
-     "min": "11'",
-     "side": "h",
-     "type": "pen",
-     "player": "Lucas Boyé"
-    },
-    {
-     "min": "43'",
-     "side": "a",
-     "type": "goal",
-     "player": "Clemens Riedel"
-    },
-    {
-     "min": "76'",
-     "side": "a",
-     "type": "goal",
-     "player": "Roberto Fernández"
-    },
-    {
-     "min": "90'+3'",
-     "side": "a",
-     "type": "red",
-     "player": "Omar El Hilali"
-    },
-    {
-     "min": "90'+4'",
-     "side": "h",
-     "type": "pen",
-     "player": "Toni Martínez"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "15",
-     "cor": "9",
-     "pos": "44",
-     "sot": "5",
-     "sh": "19"
-    },
-    "a": {
-     "foul": "12",
-     "cor": "7",
-     "pos": "56",
-     "sot": "4",
-     "sh": "15"
-    }
-   }
-  },
   {
    "id": "401882780",
    "date": "2026-12-05T13:00Z",
@@ -896,22 +835,39 @@
      "sh": "9"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401882773",
    "date": "2026-12-11T20:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Elche",
    "away": "Sevilla",
    "hs": "0",
    "as": "0",
    "venue": "Estadio Martínez Valero",
    "city": "Elche",
-   "country": "Spain"
-  },
+   "country": "Spain",
+   "events": [],
+   "stats": {
+    "h": {
+     "foul": "16",
+     "cor": "6",
+     "pos": "61.1",
+     "sot": "2",
+     "sh": "14"
+    },
+    "a": {
+     "foul": "13",
+     "cor": "1",
+     "pos": "38.9",
+     "sot": "3",
+     "sh": "9"
+    }
+   }
+  }
+ ],
+ "fixtures": [
   {
    "id": "401882771",
    "date": "2026-12-12T13:00Z",
@@ -1028,7 +984,59 @@
    "venue": "RCDE Stadium",
    "city": "Barcelona",
    "country": "Spain"
+  },
+  {
+   "id": "401882758",
+   "date": "2026-12-19T13:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Sevilla",
+   "away": "Racing Santander",
+   "hs": "0",
+   "as": "0",
+   "venue": "Ramón Sánchez Pizjuán Stadium",
+   "city": "Sevilla",
+   "country": "Spain"
+  },
+  {
+   "id": "401882757",
+   "date": "2026-12-19T15:15Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Valencia",
+   "away": "Espanyol",
+   "hs": "0",
+   "as": "0",
+   "venue": "Mestalla Stadium",
+   "city": "Manises",
+   "country": "Spain"
+  },
+  {
+   "id": "401882760",
+   "date": "2026-12-19T17:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Osasuna",
+   "away": "Villarreal",
+   "hs": "0",
+   "as": "0",
+   "venue": "El Sadar",
+   "city": "Pamplona",
+   "country": "Spain"
+  },
+  {
+   "id": "401882762",
+   "date": "2026-12-19T20:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Barcelona",
+   "away": "Real Sociedad",
+   "hs": "0",
+   "as": "0",
+   "venue": "Spotify Camp Nou",
+   "city": "Barcelona",
+   "country": "Spain"
   }
  ],
- "updatedAt": "2026-12-10T01:54:06.473Z"
+ "updatedAt": "2026-12-12T07:38:05.382Z"
 }

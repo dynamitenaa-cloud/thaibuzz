@@ -858,7 +858,72 @@
    "venue": "The MKM Stadium",
    "city": "Hull",
    "country": "England"
+  },
+  {
+   "id": "401879203",
+   "date": "2026-12-19T12:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Brentford",
+   "away": "Newcastle United",
+   "hs": "0",
+   "as": "0",
+   "venue": "Gtech Community Stadium",
+   "city": "Brentford",
+   "country": "England"
+  },
+  {
+   "id": "401878740",
+   "date": "2026-12-19T15:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "AFC Bournemouth",
+   "away": "Coventry City",
+   "hs": "0",
+   "as": "0",
+   "venue": "Vitality Stadium",
+   "city": "Bournemouth",
+   "country": "England"
+  },
+  {
+   "id": "401879201",
+   "date": "2026-12-19T15:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Leeds United",
+   "away": "Fulham",
+   "hs": "0",
+   "as": "0",
+   "venue": "Elland Road",
+   "city": "Leeds",
+   "country": "England"
+  },
+  {
+   "id": "401879199",
+   "date": "2026-12-19T15:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Manchester City",
+   "away": "Hull City",
+   "hs": "0",
+   "as": "0",
+   "venue": "Etihad Stadium",
+   "city": "Manchester",
+   "country": "England"
+  },
+  {
+   "id": "401879200",
+   "date": "2026-12-19T17:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Liverpool",
+   "away": "Tottenham Hotspur",
+   "hs": "0",
+   "as": "0",
+   "venue": "Anfield",
+   "city": "Liverpool",
+   "country": "England"
   }
  ],
- "updatedAt": "2026-12-11T00:00:50.268Z"
+ "updatedAt": "2026-12-12T07:38:04.938Z"
 }

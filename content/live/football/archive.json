@@ -149,6 +149,68 @@
       }
     }
   },
+  "401874775": {
+    "id": "401874775",
+    "date": "2026-12-11T19:45Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Udinese",
+    "away": "Frosinone",
+    "hs": "2",
+    "as": "3",
+    "venue": "Stadio Friuli",
+    "city": "Udine",
+    "country": "Italy",
+    "events": [
+      {
+        "min": "3'",
+        "side": "a",
+        "type": "goal",
+        "player": "Farès Ghedjemis"
+      },
+      {
+        "min": "10'",
+        "side": "a",
+        "type": "goal",
+        "player": "Romano Schmid"
+      },
+      {
+        "min": "32'",
+        "side": "h",
+        "type": "goal",
+        "player": "James Abankwah"
+      },
+      {
+        "min": "75'",
+        "side": "h",
+        "type": "goal",
+        "player": "Nicolò Zaniolo"
+      },
+      {
+        "min": "90'+3'",
+        "side": "a",
+        "type": "goal",
+        "player": "Ilario Monterisi"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "11",
+        "cor": "6",
+        "pos": "53.2",
+        "sot": "5",
+        "sh": "19"
+      },
+      "a": {
+        "foul": "18",
+        "cor": "6",
+        "pos": "46.8",
+        "sot": "11",
+        "sh": "19"
+      }
+    },
+    "league": "serie-a"
+  },
   "401874779": {
     "id": "401874779",
     "date": "2026-10-25T19:45Z",
@@ -7176,6 +7238,37 @@
     },
     "league": "laliga"
   },
+  "401882773": {
+    "id": "401882773",
+    "date": "2026-12-11T20:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Elche",
+    "away": "Sevilla",
+    "hs": "0",
+    "as": "0",
+    "venue": "Estadio Martínez Valero",
+    "city": "Elche",
+    "country": "Spain",
+    "events": [],
+    "stats": {
+      "h": {
+        "foul": "16",
+        "cor": "6",
+        "pos": "61.1",
+        "sot": "2",
+        "sh": "14"
+      },
+      "a": {
+        "foul": "13",
+        "cor": "1",
+        "pos": "38.9",
+        "sot": "3",
+        "sh": "9"
+      }
+    },
+    "league": "laliga"
+  },
   "401882777": {
     "id": "401882777",
     "date": "2026-12-05T17:30Z",
@@ -10304,6 +10397,62 @@
       }
     },
     "league": "laliga"
+  },
+  "401884704": {
+    "id": "401884704",
+    "date": "2026-12-11T19:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Hamburg SV",
+    "away": "Schalke 04",
+    "hs": "1",
+    "as": "3",
+    "venue": "Volksparkstadion",
+    "city": "Hamburg Norderstedt",
+    "country": "Germany",
+    "events": [
+      {
+        "min": "10'",
+        "side": "a",
+        "type": "goal",
+        "player": "Kenan Karaman"
+      },
+      {
+        "min": "11'",
+        "side": "a",
+        "type": "goal",
+        "player": "Moussa Sylla"
+      },
+      {
+        "min": "45'+4'",
+        "side": "a",
+        "type": "goal",
+        "player": "Hwang Hee-Chan"
+      },
+      {
+        "min": "83'",
+        "side": "h",
+        "type": "goal",
+        "player": "Sebastiaan Bornauw"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "10",
+        "cor": "7",
+        "pos": "64.8",
+        "sot": "7",
+        "sh": "15"
+      },
+      "a": {
+        "foul": "21",
+        "cor": "1",
+        "pos": "35.2",
+        "sot": "3",
+        "sh": "8"
+      }
+    },
+    "league": "bundesliga"
   },
   "401884710": {
     "id": "401884710",

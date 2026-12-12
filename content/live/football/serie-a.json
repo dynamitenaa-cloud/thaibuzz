@@ -65,14 +65,14 @@
   {
    "rank": 6,
    "team": "Frosinone",
-   "p": 14,
-   "w": 7,
+   "p": 15,
+   "w": 8,
    "d": 3,
    "l": 4,
-   "gf": 32,
-   "ga": 24,
-   "gd": 8,
-   "pts": 24
+   "gf": 35,
+   "ga": 26,
+   "gd": 9,
+   "pts": 27
   },
   {
    "rank": 7,
@@ -221,13 +221,13 @@
   {
    "rank": 19,
    "team": "Udinese",
-   "p": 14,
+   "p": 15,
    "w": 2,
    "d": 3,
-   "l": 9,
-   "gf": 14,
-   "ga": 30,
-   "gd": -16,
+   "l": 10,
+   "gf": 16,
+   "ga": 33,
+   "gd": -17,
    "pts": 9
   },
   {
@@ -244,43 +244,6 @@
   }
  ],
  "results": [
-  {
-   "id": "401874984",
-   "date": "2026-12-04T19:45Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Bologna",
-   "away": "AS Roma",
-   "hs": "1",
-   "as": "0",
-   "venue": "Renato Dall'Ara",
-   "city": "Bologna",
-   "country": "Italy",
-   "events": [
-    {
-     "min": "44'",
-     "side": "h",
-     "type": "goal",
-     "player": "Tommaso Pobega"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "14",
-     "cor": "3",
-     "pos": "34.6",
-     "sot": "7",
-     "sh": "13"
-    },
-    "a": {
-     "foul": "19",
-     "cor": "10",
-     "pos": "65.4",
-     "sot": "4",
-     "sh": "21"
-    }
-   }
-  },
   {
    "id": "401874975",
    "date": "2026-12-05T14:00Z",
@@ -769,22 +732,70 @@
      "sh": "5"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401874775",
    "date": "2026-12-11T19:45Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Udinese",
    "away": "Frosinone",
-   "hs": "0",
-   "as": "0",
+   "hs": "2",
+   "as": "3",
    "venue": "Stadio Friuli",
    "city": "Udine",
-   "country": "Italy"
-  },
+   "country": "Italy",
+   "events": [
+    {
+     "min": "3'",
+     "side": "a",
+     "type": "goal",
+     "player": "Farès Ghedjemis"
+    },
+    {
+     "min": "10'",
+     "side": "a",
+     "type": "goal",
+     "player": "Romano Schmid"
+    },
+    {
+     "min": "32'",
+     "side": "h",
+     "type": "goal",
+     "player": "James Abankwah"
+    },
+    {
+     "min": "75'",
+     "side": "h",
+     "type": "goal",
+     "player": "Nicolò Zaniolo"
+    },
+    {
+     "min": "90'+3'",
+     "side": "a",
+     "type": "goal",
+     "player": "Ilario Monterisi"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "11",
+     "cor": "6",
+     "pos": "53.2",
+     "sot": "5",
+     "sh": "19"
+    },
+    "a": {
+     "foul": "18",
+     "cor": "6",
+     "pos": "46.8",
+     "sot": "11",
+     "sh": "19"
+    }
+   }
+  }
+ ],
+ "fixtures": [
   {
    "id": "401874820",
    "date": "2026-12-12T14:00Z",
@@ -927,7 +938,46 @@
    "venue": "Via Del Mare",
    "city": "Lecce",
    "country": "Italy"
+  },
+  {
+   "id": "401874973",
+   "date": "2026-12-19T14:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Sassuolo",
+   "away": "Parma",
+   "hs": "0",
+   "as": "0",
+   "venue": "Mapei Stadium",
+   "city": "Reggio Emilia",
+   "country": "Italy"
+  },
+  {
+   "id": "401875044",
+   "date": "2026-12-19T17:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "AC Milan",
+   "away": "Como",
+   "hs": "0",
+   "as": "0",
+   "venue": "San Siro",
+   "city": "Milano",
+   "country": "Italy"
+  },
+  {
+   "id": "401874813",
+   "date": "2026-12-19T19:45Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "AS Roma",
+   "away": "Juventus",
+   "hs": "0",
+   "as": "0",
+   "venue": "Olimpico",
+   "city": "Roma",
+   "country": "Italy"
   }
  ],
- "updatedAt": "2026-12-11T00:00:50.901Z"
+ "updatedAt": "2026-12-12T07:38:05.782Z"
 }
