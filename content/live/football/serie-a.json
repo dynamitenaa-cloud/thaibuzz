@@ -53,14 +53,14 @@
   {
    "rank": 5,
    "team": "Como",
-   "p": 14,
-   "w": 9,
+   "p": 15,
+   "w": 10,
    "d": 2,
    "l": 3,
-   "gf": 23,
-   "ga": 12,
-   "gd": 11,
-   "pts": 29
+   "gf": 25,
+   "ga": 13,
+   "gd": 12,
+   "pts": 32
   },
   {
    "rank": 6,
@@ -89,13 +89,13 @@
   {
    "rank": 8,
    "team": "Bologna",
-   "p": 14,
+   "p": 15,
    "w": 6,
    "d": 4,
-   "l": 4,
-   "gf": 18,
-   "ga": 15,
-   "gd": 3,
+   "l": 5,
+   "gf": 19,
+   "ga": 17,
+   "gd": 2,
    "pts": 22
   },
   {
@@ -137,14 +137,14 @@
   {
    "rank": 12,
    "team": "Cagliari",
-   "p": 14,
+   "p": 15,
    "w": 5,
-   "d": 1,
+   "d": 2,
    "l": 8,
    "gf": 11,
    "ga": 21,
    "gd": -10,
-   "pts": 16
+   "pts": 17
   },
   {
    "rank": 13,
@@ -173,13 +173,13 @@
   {
    "rank": 15,
    "team": "Lecce",
-   "p": 14,
+   "p": 15,
    "w": 4,
    "d": 1,
-   "l": 9,
+   "l": 10,
    "gf": 14,
-   "ga": 27,
-   "gd": -13,
+   "ga": 28,
+   "gd": -14,
    "pts": 13
   },
   {
@@ -196,27 +196,27 @@
   },
   {
    "rank": 17,
-   "team": "Venezia",
-   "p": 14,
+   "team": "Sassuolo",
+   "p": 15,
    "w": 3,
-   "d": 1,
+   "d": 3,
+   "l": 9,
+   "gf": 18,
+   "ga": 33,
+   "gd": -15,
+   "pts": 12
+  },
+  {
+   "rank": 18,
+   "team": "Venezia",
+   "p": 15,
+   "w": 3,
+   "d": 2,
    "l": 10,
    "gf": 10,
    "ga": 26,
    "gd": -16,
-   "pts": 10
-  },
-  {
-   "rank": 18,
-   "team": "Sassuolo",
-   "p": 14,
-   "w": 2,
-   "d": 3,
-   "l": 9,
-   "gf": 17,
-   "ga": 33,
-   "gd": -16,
-   "pts": 9
+   "pts": 11
   },
   {
    "rank": 19,
@@ -793,48 +793,125 @@
      "sh": "19"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401874820",
    "date": "2026-12-12T14:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Cagliari",
    "away": "Venezia",
    "hs": "0",
    "as": "0",
    "venue": "Unipol Domus",
    "city": "Cagliari",
-   "country": "Italy"
+   "country": "Italy",
+   "events": [],
+   "stats": {
+    "h": {
+     "foul": "13",
+     "cor": "6",
+     "pos": "54.1",
+     "sot": "4",
+     "sh": "16"
+    },
+    "a": {
+     "foul": "10",
+     "cor": "6",
+     "pos": "45.9",
+     "sot": "1",
+     "sh": "11"
+    }
+   }
   },
   {
    "id": "401874982",
    "date": "2026-12-12T17:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Lecce",
    "away": "Sassuolo",
    "hs": "0",
-   "as": "0",
+   "as": "1",
    "venue": "Via Del Mare",
    "city": "Lecce",
-   "country": "Italy"
+   "country": "Italy",
+   "events": [
+    {
+     "min": "34'",
+     "side": "a",
+     "type": "goal",
+     "player": "Kristian Thorstvedt"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "17",
+     "cor": "5",
+     "pos": "41.6",
+     "sot": "3",
+     "sh": "15"
+    },
+    "a": {
+     "foul": "12",
+     "cor": "4",
+     "pos": "58.4",
+     "sot": "2",
+     "sh": "11"
+    }
+   }
   },
   {
    "id": "401874821",
    "date": "2026-12-12T19:45Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Como",
    "away": "Bologna",
-   "hs": "0",
-   "as": "0",
+   "hs": "2",
+   "as": "1",
    "venue": "Giuseppe Sinigaglia",
    "city": "Como",
-   "country": "Italy"
-  },
+   "country": "Italy",
+   "events": [
+    {
+     "min": "31'",
+     "side": "a",
+     "type": "goal",
+     "player": "Lewis Ferguson"
+    },
+    {
+     "min": "70'",
+     "side": "h",
+     "type": "goal",
+     "player": "Jacobo Ramón"
+    },
+    {
+     "min": "76'",
+     "side": "h",
+     "type": "goal",
+     "player": "Álex Valle"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "14",
+     "cor": "7",
+     "pos": "67.9",
+     "sot": "5",
+     "sh": "15"
+    },
+    "a": {
+     "foul": "16",
+     "cor": "3",
+     "pos": "32.1",
+     "sot": "3",
+     "sh": "12"
+    }
+   }
+  }
+ ],
+ "fixtures": [
   {
    "id": "401875007",
    "date": "2026-12-13T11:30Z",
@@ -979,5 +1056,5 @@
    "country": "Italy"
   }
  ],
- "updatedAt": "2026-12-12T07:38:05.782Z"
+ "updatedAt": "2026-12-12T23:59:23.827Z"
 }

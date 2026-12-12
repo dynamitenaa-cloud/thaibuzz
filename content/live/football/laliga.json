@@ -5,14 +5,14 @@
   {
    "rank": 1,
    "team": "Barcelona",
-   "p": 16,
-   "w": 15,
+   "p": 17,
+   "w": 16,
    "d": 0,
    "l": 1,
-   "gf": 62,
+   "gf": 68,
    "ga": 18,
-   "gd": 44,
-   "pts": 45
+   "gd": 50,
+   "pts": 48
   },
   {
    "rank": 2,
@@ -41,14 +41,14 @@
   {
    "rank": 4,
    "team": "Real Betis",
-   "p": 15,
+   "p": 16,
    "w": 9,
-   "d": 3,
+   "d": 4,
    "l": 3,
-   "gf": 27,
-   "ga": 22,
+   "gf": 28,
+   "ga": 23,
    "gd": 5,
-   "pts": 30
+   "pts": 31
   },
   {
    "rank": 5,
@@ -64,6 +64,18 @@
   },
   {
    "rank": 6,
+   "team": "Villarreal",
+   "p": 16,
+   "w": 7,
+   "d": 3,
+   "l": 6,
+   "gf": 26,
+   "ga": 20,
+   "gd": 6,
+   "pts": 24
+  },
+  {
+   "rank": 7,
    "team": "Athletic Club",
    "p": 15,
    "w": 6,
@@ -75,7 +87,7 @@
    "pts": 23
   },
   {
-   "rank": 7,
+   "rank": 8,
    "team": "Real Sociedad",
    "p": 16,
    "w": 7,
@@ -87,40 +99,28 @@
    "pts": 22
   },
   {
-   "rank": 8,
-   "team": "Villarreal",
-   "p": 15,
-   "w": 6,
-   "d": 3,
-   "l": 6,
-   "gf": 24,
-   "ga": 20,
-   "gd": 4,
-   "pts": 21
-  },
-  {
    "rank": 9,
    "team": "Alavés",
-   "p": 15,
+   "p": 16,
    "w": 5,
-   "d": 5,
+   "d": 6,
    "l": 5,
-   "gf": 22,
-   "ga": 21,
+   "gf": 25,
+   "ga": 24,
    "gd": 1,
-   "pts": 20
+   "pts": 21
   },
   {
    "rank": 10,
    "team": "Racing Santander",
-   "p": 15,
+   "p": 16,
    "w": 6,
-   "d": 2,
+   "d": 3,
    "l": 7,
-   "gf": 24,
-   "ga": 35,
+   "gf": 25,
+   "ga": 36,
    "gd": -11,
-   "pts": 20
+   "pts": 21
   },
   {
    "rank": 11,
@@ -149,13 +149,13 @@
   {
    "rank": 13,
    "team": "Rayo Vallecano",
-   "p": 15,
+   "p": 16,
    "w": 5,
    "d": 3,
-   "l": 7,
+   "l": 8,
    "gf": 18,
-   "ga": 28,
-   "gd": -10,
+   "ga": 30,
+   "gd": -12,
    "pts": 18
   },
   {
@@ -196,6 +196,18 @@
   },
   {
    "rank": 17,
+   "team": "Levante",
+   "p": 16,
+   "w": 2,
+   "d": 7,
+   "l": 7,
+   "gf": 22,
+   "ga": 30,
+   "gd": -8,
+   "pts": 13
+  },
+  {
+   "rank": 18,
    "team": "Getafe",
    "p": 15,
    "w": 3,
@@ -205,18 +217,6 @@
    "ga": 24,
    "gd": -16,
    "pts": 13
-  },
-  {
-   "rank": 18,
-   "team": "Levante",
-   "p": 15,
-   "w": 2,
-   "d": 6,
-   "l": 7,
-   "gf": 19,
-   "ga": 27,
-   "gd": -8,
-   "pts": 12
   },
   {
    "rank": 19,
@@ -233,13 +233,13 @@
   {
    "rank": 20,
    "team": "Málaga",
-   "p": 15,
+   "p": 16,
    "w": 0,
    "d": 5,
-   "l": 10,
+   "l": 11,
    "gf": 13,
-   "ga": 34,
-   "gd": -21,
+   "ga": 40,
+   "gd": -27,
    "pts": 5
   }
  ],
@@ -865,61 +865,241 @@
      "sh": "9"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401882771",
    "date": "2026-12-12T13:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Levante",
    "away": "Alavés",
-   "hs": "0",
-   "as": "0",
+   "hs": "3",
+   "as": "3",
    "venue": "Estadi Ciutat de València",
    "city": "Manises",
-   "country": "Spain"
+   "country": "Spain",
+   "events": [
+    {
+     "min": "5'",
+     "side": "h",
+     "type": "goal",
+     "player": "Petar Ratkov"
+    },
+    {
+     "min": "18'",
+     "side": "h",
+     "type": "goal",
+     "player": "Petar Ratkov"
+    },
+    {
+     "min": "51'",
+     "side": "h",
+     "type": "goal",
+     "player": "Petar Ratkov"
+    },
+    {
+     "min": "56'",
+     "side": "a",
+     "type": "goal",
+     "player": "Toni Martínez"
+    },
+    {
+     "min": "64'",
+     "side": "a",
+     "type": "pen",
+     "player": "Toni Martínez"
+    },
+    {
+     "min": "90'+3'",
+     "side": "a",
+     "type": "red",
+     "player": "Antonio Sivera"
+    },
+    {
+     "min": "90'+12'",
+     "side": "a",
+     "type": "pen",
+     "player": "Toni Martínez"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "14",
+     "cor": "2",
+     "pos": "43.1",
+     "sot": "5",
+     "sh": "15"
+    },
+    "a": {
+     "foul": "20",
+     "cor": "2",
+     "pos": "56.9",
+     "sot": "4",
+     "sh": "9"
+    }
+   }
   },
   {
    "id": "401882767",
    "date": "2026-12-12T15:15Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Villarreal",
    "away": "Rayo Vallecano",
-   "hs": "0",
+   "hs": "2",
    "as": "0",
    "venue": "Estadio de la Cerámica",
    "city": "Villarreal",
-   "country": "Spain"
+   "country": "Spain",
+   "events": [
+    {
+     "min": "18'",
+     "side": "h",
+     "type": "goal",
+     "player": "Nicolas Pépé"
+    },
+    {
+     "min": "81'",
+     "side": "a",
+     "type": "red",
+     "player": "Pedro Díaz"
+    },
+    {
+     "min": "90'+1'",
+     "side": "h",
+     "type": "goal",
+     "player": "Pape Gueye"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "13",
+     "cor": "9",
+     "pos": "65.9",
+     "sot": "7",
+     "sh": "23"
+    },
+    "a": {
+     "foul": "15",
+     "cor": "5",
+     "pos": "34.1",
+     "sot": "2",
+     "sh": "13"
+    }
+   }
   },
   {
    "id": "401882770",
    "date": "2026-12-12T17:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Málaga",
    "away": "Barcelona",
    "hs": "0",
-   "as": "0",
+   "as": "6",
    "venue": "La Rosaleda",
    "city": "Malaga",
-   "country": "Spain"
+   "country": "Spain",
+   "events": [
+    {
+     "min": "15'",
+     "side": "a",
+     "type": "goal",
+     "player": "Fermín López"
+    },
+    {
+     "min": "33'",
+     "side": "a",
+     "type": "goal",
+     "player": "Fermín López"
+    },
+    {
+     "min": "45'+4'",
+     "side": "a",
+     "type": "pen",
+     "player": "Raphinha"
+    },
+    {
+     "min": "76'",
+     "side": "a",
+     "type": "goal",
+     "player": "Gabriel Jesus"
+    },
+    {
+     "min": "80'",
+     "side": "a",
+     "type": "goal",
+     "player": "Gabriel Jesus"
+    },
+    {
+     "min": "85'",
+     "side": "a",
+     "type": "goal",
+     "player": "Karim Adeyemi"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "15",
+     "cor": "2",
+     "pos": "19.8",
+     "sot": "2",
+     "sh": "7"
+    },
+    "a": {
+     "foul": "6",
+     "cor": "5",
+     "pos": "80.2",
+     "sot": "12",
+     "sh": "21"
+    }
+   }
   },
   {
    "id": "401882775",
    "date": "2026-12-12T20:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Real Betis",
    "away": "Racing Santander",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "1",
    "venue": "Estadio La Cartuja",
    "city": "Sevilla",
-   "country": "Spain"
-  },
+   "country": "Spain",
+   "events": [
+    {
+     "min": "30'",
+     "side": "a",
+     "type": "goal",
+     "player": "Yassir Zabiri"
+    },
+    {
+     "min": "66'",
+     "side": "h",
+     "type": "goal",
+     "player": "Isco"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "6",
+     "cor": "7",
+     "pos": "59.5",
+     "sot": "6",
+     "sh": "23"
+    },
+    "a": {
+     "foul": "5",
+     "cor": "2",
+     "pos": "40.5",
+     "sot": "4",
+     "sh": "8"
+    }
+   }
+  }
+ ],
+ "fixtures": [
   {
    "id": "401882776",
    "date": "2026-12-13T13:00Z",
@@ -1038,5 +1218,5 @@
    "country": "Spain"
   }
  ],
- "updatedAt": "2026-12-12T07:38:05.382Z"
+ "updatedAt": "2026-12-12T23:59:23.410Z"
 }
