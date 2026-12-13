@@ -5,41 +5,29 @@
   {
    "rank": 1,
    "team": "Lazio",
-   "p": 14,
-   "w": 11,
+   "p": 15,
+   "w": 12,
    "d": 3,
    "l": 0,
-   "gf": 32,
-   "ga": 12,
-   "gd": 20,
-   "pts": 36
+   "gf": 34,
+   "ga": 13,
+   "gd": 21,
+   "pts": 39
   },
   {
    "rank": 2,
-   "team": "AS Roma",
-   "p": 14,
+   "team": "Internazionale",
+   "p": 15,
    "w": 10,
-   "d": 3,
+   "d": 4,
    "l": 1,
-   "gf": 40,
-   "ga": 12,
-   "gd": 28,
-   "pts": 33
+   "gf": 43,
+   "ga": 24,
+   "gd": 19,
+   "pts": 34
   },
   {
    "rank": 3,
-   "team": "Internazionale",
-   "p": 14,
-   "w": 10,
-   "d": 3,
-   "l": 1,
-   "gf": 40,
-   "ga": 21,
-   "gd": 19,
-   "pts": 33
-  },
-  {
-   "rank": 4,
    "team": "AC Milan",
    "p": 14,
    "w": 10,
@@ -48,6 +36,18 @@
    "gf": 30,
    "ga": 14,
    "gd": 16,
+   "pts": 33
+  },
+  {
+   "rank": 4,
+   "team": "AS Roma",
+   "p": 15,
+   "w": 10,
+   "d": 3,
+   "l": 2,
+   "gf": 41,
+   "ga": 14,
+   "gd": 27,
    "pts": 33
   },
   {
@@ -149,14 +149,14 @@
   {
    "rank": 13,
    "team": "Torino",
-   "p": 14,
+   "p": 15,
    "w": 4,
-   "d": 3,
+   "d": 4,
    "l": 7,
-   "gf": 18,
-   "ga": 22,
+   "gf": 21,
+   "ga": 25,
    "gd": -4,
-   "pts": 15
+   "pts": 16
   },
   {
    "rank": 14,
@@ -185,13 +185,13 @@
   {
    "rank": 16,
    "team": "Fiorentina",
-   "p": 14,
+   "p": 15,
    "w": 3,
    "d": 3,
-   "l": 8,
+   "l": 9,
    "gf": 20,
-   "ga": 30,
-   "gd": -10,
+   "ga": 31,
+   "gd": -11,
    "pts": 12
   },
   {
@@ -208,6 +208,18 @@
   },
   {
    "rank": 18,
+   "team": "Parma",
+   "p": 15,
+   "w": 3,
+   "d": 2,
+   "l": 10,
+   "gf": 11,
+   "ga": 26,
+   "gd": -15,
+   "pts": 11
+  },
+  {
+   "rank": 19,
    "team": "Venezia",
    "p": 15,
    "w": 3,
@@ -219,7 +231,7 @@
    "pts": 11
   },
   {
-   "rank": 19,
+   "rank": 20,
    "team": "Udinese",
    "p": 15,
    "w": 2,
@@ -229,18 +241,6 @@
    "ga": 33,
    "gd": -17,
    "pts": 9
-  },
-  {
-   "rank": 20,
-   "team": "Parma",
-   "p": 14,
-   "w": 2,
-   "d": 2,
-   "l": 10,
-   "gf": 10,
-   "ga": 26,
-   "gd": -16,
-   "pts": 8
   }
  ],
  "results": [
@@ -750,14 +750,12 @@
      "sh": "12"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401875007",
    "date": "2026-12-13T11:30Z",
-   "status": "in",
-   "detail": "77'",
+   "status": "post",
+   "detail": "FT",
    "home": "Lazio",
    "away": "AS Roma",
    "hs": "2",
@@ -793,59 +791,162 @@
    ],
    "stats": {
     "h": {
-     "foul": "10",
+     "foul": "14",
      "cor": "2",
-     "pos": "48.3",
+     "pos": "46.3",
      "sot": "2",
      "sh": "6"
     },
     "a": {
-     "foul": "15",
-     "cor": "7",
-     "pos": "51.7",
+     "foul": "19",
+     "cor": "13",
+     "pos": "53.7",
      "sot": "2",
-     "sh": "15"
+     "sh": "18"
     }
    }
   },
   {
    "id": "401874766",
    "date": "2026-12-13T14:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Internazionale",
    "away": "Torino",
-   "hs": "0",
-   "as": "0",
+   "hs": "3",
+   "as": "3",
    "venue": "San Siro",
    "city": "Milano",
-   "country": "Italy"
+   "country": "Italy",
+   "events": [
+    {
+     "min": "8'",
+     "side": "a",
+     "type": "goal",
+     "player": "Ché Adams"
+    },
+    {
+     "min": "14'",
+     "side": "h",
+     "type": "goal",
+     "player": "Nicolò Barella"
+    },
+    {
+     "min": "29'",
+     "side": "a",
+     "type": "goal",
+     "player": "Rolando Mandragora"
+    },
+    {
+     "min": "50'",
+     "side": "h",
+     "type": "goal",
+     "player": "Lautaro Martínez"
+    },
+    {
+     "min": "60'",
+     "side": "a",
+     "type": "goal",
+     "player": "Giovanni Simeone"
+    },
+    {
+     "min": "84'",
+     "side": "a",
+     "type": "red",
+     "player": "Pietro Comuzzo"
+    },
+    {
+     "min": "89'",
+     "side": "h",
+     "type": "goal",
+     "player": "Lautaro Martínez"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "10",
+     "cor": "9",
+     "pos": "66.8",
+     "sot": "7",
+     "sh": "24"
+    },
+    "a": {
+     "foul": "12",
+     "cor": "6",
+     "pos": "33.2",
+     "sot": "5",
+     "sh": "12"
+    }
+   }
   },
   {
    "id": "401874761",
    "date": "2026-12-13T17:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Parma",
    "away": "Fiorentina",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
    "venue": "Ennio Tardini",
    "city": "Parma",
-   "country": "Italy"
-  },
+   "country": "Italy",
+   "events": [
+    {
+     "min": "38'",
+     "side": "h",
+     "type": "goal",
+     "player": "Nesta Elphege"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "19",
+     "cor": "4",
+     "pos": "44.5",
+     "sot": "2",
+     "sh": "13"
+    },
+    "a": {
+     "foul": "17",
+     "cor": "3",
+     "pos": "55.5",
+     "sot": "3",
+     "sh": "21"
+    }
+   }
+  }
+ ],
+ "fixtures": [
   {
    "id": "401875028",
    "date": "2026-12-13T19:45Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "35'",
    "home": "Napoli",
    "away": "AC Milan",
    "hs": "0",
    "as": "0",
    "venue": "Stadio Diego Armando Maradona",
    "city": "Napoli",
-   "country": "Italy"
+   "country": "Italy",
+   "events": [],
+   "stats": {
+    "h": {
+     "foul": "4",
+     "cor": "3",
+     "pos": "53",
+     "sot": "2",
+     "sh": "6"
+    },
+    "a": {
+     "foul": "0",
+     "cor": "1",
+     "pos": "47",
+     "sot": "2",
+     "sh": "2"
+    }
+   }
   },
   {
    "id": "401875032",
@@ -1004,5 +1105,5 @@
    "country": "Italy"
   }
  ],
- "updatedAt": "2026-12-13T13:11:25.116Z"
+ "updatedAt": "2026-12-13T20:21:03.710Z"
 }

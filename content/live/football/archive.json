@@ -1,4 +1,116 @@
 {
+  "401874761": {
+    "id": "401874761",
+    "date": "2026-12-13T17:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Parma",
+    "away": "Fiorentina",
+    "hs": "1",
+    "as": "0",
+    "venue": "Ennio Tardini",
+    "city": "Parma",
+    "country": "Italy",
+    "events": [
+      {
+        "min": "38'",
+        "side": "h",
+        "type": "goal",
+        "player": "Nesta Elphege"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "19",
+        "cor": "4",
+        "pos": "44.5",
+        "sot": "2",
+        "sh": "13"
+      },
+      "a": {
+        "foul": "17",
+        "cor": "3",
+        "pos": "55.5",
+        "sot": "3",
+        "sh": "21"
+      }
+    },
+    "league": "serie-a"
+  },
+  "401874766": {
+    "id": "401874766",
+    "date": "2026-12-13T14:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Internazionale",
+    "away": "Torino",
+    "hs": "3",
+    "as": "3",
+    "venue": "San Siro",
+    "city": "Milano",
+    "country": "Italy",
+    "events": [
+      {
+        "min": "8'",
+        "side": "a",
+        "type": "goal",
+        "player": "Ché Adams"
+      },
+      {
+        "min": "14'",
+        "side": "h",
+        "type": "goal",
+        "player": "Nicolò Barella"
+      },
+      {
+        "min": "29'",
+        "side": "a",
+        "type": "goal",
+        "player": "Rolando Mandragora"
+      },
+      {
+        "min": "50'",
+        "side": "h",
+        "type": "goal",
+        "player": "Lautaro Martínez"
+      },
+      {
+        "min": "60'",
+        "side": "a",
+        "type": "goal",
+        "player": "Giovanni Simeone"
+      },
+      {
+        "min": "84'",
+        "side": "a",
+        "type": "red",
+        "player": "Pietro Comuzzo"
+      },
+      {
+        "min": "89'",
+        "side": "h",
+        "type": "goal",
+        "player": "Lautaro Martínez"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "10",
+        "cor": "9",
+        "pos": "66.8",
+        "sot": "7",
+        "sh": "24"
+      },
+      "a": {
+        "foul": "12",
+        "cor": "6",
+        "pos": "33.2",
+        "sot": "5",
+        "sh": "12"
+      }
+    },
+    "league": "serie-a"
+  },
   "401874769": {
     "id": "401874769",
     "date": "2026-11-29T17:00Z",
@@ -3021,6 +3133,62 @@
     },
     "league": "serie-a"
   },
+  "401875007": {
+    "id": "401875007",
+    "date": "2026-12-13T11:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Lazio",
+    "away": "AS Roma",
+    "hs": "2",
+    "as": "1",
+    "venue": "Olimpico",
+    "city": "Roma",
+    "country": "Italy",
+    "events": [
+      {
+        "min": "4'",
+        "side": "h",
+        "type": "goal",
+        "player": "Tijjani Noslin"
+      },
+      {
+        "min": "31'",
+        "side": "a",
+        "type": "goal",
+        "player": "Donyell Malen"
+      },
+      {
+        "min": "45'+4'",
+        "side": "a",
+        "type": "red",
+        "player": ""
+      },
+      {
+        "min": "73'",
+        "side": "h",
+        "type": "pen",
+        "player": "Mattia Zaccagni"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "14",
+        "cor": "2",
+        "pos": "46.3",
+        "sot": "2",
+        "sh": "6"
+      },
+      "a": {
+        "foul": "19",
+        "cor": "13",
+        "pos": "53.7",
+        "sot": "2",
+        "sh": "18"
+      }
+    },
+    "league": "serie-a"
+  },
   "401875008": {
     "id": "401875008",
     "date": "2026-11-22T11:30Z",
@@ -3845,6 +4013,62 @@
     },
     "league": "serie-a"
   },
+  "401878741": {
+    "id": "401878741",
+    "date": "2026-12-13T14:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Sunderland",
+    "away": "Nottingham Forest",
+    "hs": "2",
+    "as": "2",
+    "venue": "Stadium of Light",
+    "city": "Sunderland",
+    "country": "England",
+    "events": [
+      {
+        "min": "4'",
+        "side": "h",
+        "type": "goal",
+        "player": "Wilson Isidor"
+      },
+      {
+        "min": "45'+2'",
+        "side": "a",
+        "type": "goal",
+        "player": "Dan Ndoye"
+      },
+      {
+        "min": "52'",
+        "side": "a",
+        "type": "goal",
+        "player": "Liam Delap"
+      },
+      {
+        "min": "61'",
+        "side": "h",
+        "type": "goal",
+        "player": "Luke O'Nien"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "12",
+        "cor": "3",
+        "pos": "43.3",
+        "sot": "3",
+        "sh": "13"
+      },
+      "a": {
+        "foul": "19",
+        "cor": "2",
+        "pos": "56.7",
+        "sot": "5",
+        "sh": "13"
+      }
+    },
+    "league": "premier-league"
+  },
   "401878742": {
     "id": "401878742",
     "date": "2026-12-12T17:30Z",
@@ -3990,6 +4214,118 @@
         "pos": "51",
         "sot": "3",
         "sh": "12"
+      }
+    },
+    "league": "premier-league"
+  },
+  "401878745": {
+    "id": "401878745",
+    "date": "2026-12-13T14:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Brighton & Hove Albion",
+    "away": "Everton",
+    "hs": "2",
+    "as": "1",
+    "venue": "American Express Stadium",
+    "city": "Falmer",
+    "country": "England",
+    "events": [
+      {
+        "min": "21'",
+        "side": "h",
+        "type": "goal",
+        "player": "Pascal Gross"
+      },
+      {
+        "min": "61'",
+        "side": "h",
+        "type": "goal",
+        "player": "Charalambos Kostoulas"
+      },
+      {
+        "min": "72'",
+        "side": "a",
+        "type": "goal",
+        "player": "Tyler Dibling"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "12",
+        "cor": "1",
+        "pos": "45.7",
+        "sot": "6",
+        "sh": "18"
+      },
+      "a": {
+        "foul": "9",
+        "cor": "6",
+        "pos": "54.3",
+        "sot": "3",
+        "sh": "13"
+      }
+    },
+    "league": "premier-league"
+  },
+  "401878746": {
+    "id": "401878746",
+    "date": "2026-12-13T14:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Arsenal",
+    "away": "AFC Bournemouth",
+    "hs": "4",
+    "as": "1",
+    "venue": "Emirates Stadium",
+    "city": "London",
+    "country": "England",
+    "events": [
+      {
+        "min": "9'",
+        "side": "h",
+        "type": "pen",
+        "player": "Kai Havertz"
+      },
+      {
+        "min": "32'",
+        "side": "a",
+        "type": "goal",
+        "player": "James Hill"
+      },
+      {
+        "min": "52'",
+        "side": "h",
+        "type": "pen",
+        "player": "Martin Ødegaard"
+      },
+      {
+        "min": "56'",
+        "side": "h",
+        "type": "goal",
+        "player": "Bruno Guimarães"
+      },
+      {
+        "min": "75'",
+        "side": "h",
+        "type": "goal",
+        "player": "Martin Ødegaard"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "6",
+        "cor": "5",
+        "pos": "53.9",
+        "sot": "8",
+        "sh": "13"
+      },
+      "a": {
+        "foul": "12",
+        "cor": "6",
+        "pos": "46.1",
+        "sot": "3",
+        "sh": "18"
       }
     },
     "league": "premier-league"
@@ -5041,6 +5377,74 @@
         "pos": "47.5",
         "sot": "4",
         "sh": "13"
+      }
+    },
+    "league": "premier-league"
+  },
+  "401879208": {
+    "id": "401879208",
+    "date": "2026-12-13T16:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Coventry City",
+    "away": "Aston Villa",
+    "hs": "0",
+    "as": "6",
+    "venue": "Coventry Building Society Arena",
+    "city": "Coventry",
+    "country": "England",
+    "events": [
+      {
+        "min": "13'",
+        "side": "a",
+        "type": "goal",
+        "player": "Nicolas Jackson"
+      },
+      {
+        "min": "18'",
+        "side": "a",
+        "type": "goal",
+        "player": "Johan Manzambi"
+      },
+      {
+        "min": "49'",
+        "side": "a",
+        "type": "goal",
+        "player": "Nicolas Jackson"
+      },
+      {
+        "min": "78'",
+        "side": "a",
+        "type": "goal",
+        "player": "Alysson"
+      },
+      {
+        "min": "80'",
+        "side": "a",
+        "type": "goal",
+        "player": "Alysson"
+      },
+      {
+        "min": "89'",
+        "side": "a",
+        "type": "goal",
+        "player": "Nicolas Jackson"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "11",
+        "cor": "4",
+        "pos": "53.8",
+        "sot": "0",
+        "sh": "14"
+      },
+      "a": {
+        "foul": "10",
+        "cor": "6",
+        "pos": "46.2",
+        "sot": "8",
+        "sh": "17"
       }
     },
     "league": "premier-league"
@@ -7600,6 +8004,56 @@
     },
     "league": "laliga"
   },
+  "401882768": {
+    "id": "401882768",
+    "date": "2026-12-13T17:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Real Sociedad",
+    "away": "Getafe",
+    "hs": "2",
+    "as": "0",
+    "venue": "Reale Arena",
+    "city": "San Sebastian",
+    "country": "Spain",
+    "events": [
+      {
+        "min": "36'",
+        "side": "h",
+        "type": "goal",
+        "player": "Carlos Soler"
+      },
+      {
+        "min": "63'",
+        "side": "h",
+        "type": "pen",
+        "player": "Mikel Oyarzabal"
+      },
+      {
+        "min": "88'",
+        "side": "a",
+        "type": "red",
+        "player": "Davinchi"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "11",
+        "cor": "10",
+        "pos": "71.5",
+        "sot": "5",
+        "sh": "13"
+      },
+      "a": {
+        "foul": "18",
+        "cor": "3",
+        "pos": "28.5",
+        "sot": "3",
+        "sh": "12"
+      }
+    },
+    "league": "laliga"
+  },
   "401882770": {
     "id": "401882770",
     "date": "2026-12-12T17:30Z",
@@ -7773,6 +8227,50 @@
     },
     "league": "laliga"
   },
+  "401882774": {
+    "id": "401882774",
+    "date": "2026-12-13T15:15Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Deportivo",
+    "away": "Athletic Club",
+    "hs": "1",
+    "as": "1",
+    "venue": "Riazor",
+    "city": "La Coruña",
+    "country": "Spain",
+    "events": [
+      {
+        "min": "19'",
+        "side": "h",
+        "type": "goal",
+        "player": "Bil Nsongo"
+      },
+      {
+        "min": "85'",
+        "side": "a",
+        "type": "og",
+        "player": "Diego Villares"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "6",
+        "cor": "2",
+        "pos": "29.4",
+        "sot": "1",
+        "sh": "4"
+      },
+      "a": {
+        "foul": "14",
+        "cor": "8",
+        "pos": "70.6",
+        "sot": "4",
+        "sh": "25"
+      }
+    },
+    "league": "laliga"
+  },
   "401882775": {
     "id": "401882775",
     "date": "2026-12-12T20:00Z",
@@ -7813,6 +8311,68 @@
         "pos": "40.5",
         "sot": "4",
         "sh": "8"
+      }
+    },
+    "league": "laliga"
+  },
+  "401882776": {
+    "id": "401882776",
+    "date": "2026-12-13T13:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Atlético Madrid",
+    "away": "Valencia",
+    "hs": "2",
+    "as": "2",
+    "venue": "Riyadh Air Metropolitano",
+    "city": "Madrid",
+    "country": "Spain",
+    "events": [
+      {
+        "min": "18'",
+        "side": "h",
+        "type": "og",
+        "player": "Copete"
+      },
+      {
+        "min": "29'",
+        "side": "a",
+        "type": "goal",
+        "player": "Umar Sadiq"
+      },
+      {
+        "min": "34'",
+        "side": "h",
+        "type": "goal",
+        "player": "Alejandro Grimaldo"
+      },
+      {
+        "min": "44'",
+        "side": "a",
+        "type": "goal",
+        "player": "Arnaut Danjuma"
+      },
+      {
+        "min": "87'",
+        "side": "a",
+        "type": "red",
+        "player": "Hugo Duro"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "14",
+        "cor": "3",
+        "pos": "63.3",
+        "sot": "2",
+        "sh": "12"
+      },
+      "a": {
+        "foul": "13",
+        "cor": "2",
+        "pos": "36.7",
+        "sot": "3",
+        "sh": "4"
       }
     },
     "league": "laliga"
@@ -11178,6 +11738,124 @@
         "pos": "69.6",
         "sot": "7",
         "sh": "23"
+      }
+    },
+    "league": "bundesliga"
+  },
+  "401884706": {
+    "id": "401884706",
+    "date": "2026-12-13T14:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Mainz",
+    "away": "SC Freiburg",
+    "hs": "1",
+    "as": "4",
+    "venue": "MEWA ARENA",
+    "city": "Mainz",
+    "country": "Germany",
+    "events": [
+      {
+        "min": "1'",
+        "side": "h",
+        "type": "goal",
+        "player": "Ransford-Yeboah Königsdörffer"
+      },
+      {
+        "min": "8'",
+        "side": "a",
+        "type": "goal",
+        "player": "Igor Matanovic"
+      },
+      {
+        "min": "35'",
+        "side": "a",
+        "type": "goal",
+        "player": "Igor Matanovic"
+      },
+      {
+        "min": "79'",
+        "side": "a",
+        "type": "goal",
+        "player": "Niklas Beste"
+      },
+      {
+        "min": "86'",
+        "side": "a",
+        "type": "goal",
+        "player": "Yuito Suzuki"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "15",
+        "cor": "6",
+        "pos": "44.8",
+        "sot": "6",
+        "sh": "11"
+      },
+      "a": {
+        "foul": "3",
+        "cor": "3",
+        "pos": "55.2",
+        "sot": "9",
+        "sh": "13"
+      }
+    },
+    "league": "bundesliga"
+  },
+  "401884707": {
+    "id": "401884707",
+    "date": "2026-12-13T16:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "TSG Hoffenheim",
+    "away": "Bayern Munich",
+    "hs": "3",
+    "as": "1",
+    "venue": "PreZero Arena",
+    "city": "Sinsheim",
+    "country": "Germany",
+    "events": [
+      {
+        "min": "19'",
+        "side": "h",
+        "type": "pen",
+        "player": "Adam Hlozek"
+      },
+      {
+        "min": "29'",
+        "side": "a",
+        "type": "goal",
+        "player": "Nathaniel Brown"
+      },
+      {
+        "min": "65'",
+        "side": "h",
+        "type": "goal",
+        "player": "Adam Hlozek"
+      },
+      {
+        "min": "85'",
+        "side": "h",
+        "type": "goal",
+        "player": "Fisnik Asllani"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "9",
+        "cor": "4",
+        "pos": "38.4",
+        "sot": "9",
+        "sh": "19"
+      },
+      "a": {
+        "foul": "7",
+        "cor": "3",
+        "pos": "61.6",
+        "sot": "2",
+        "sh": "8"
       }
     },
     "league": "bundesliga"
