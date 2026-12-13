@@ -245,348 +245,6 @@
  ],
  "results": [
   {
-   "id": "401879213",
-   "date": "2026-12-05T12:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Chelsea",
-   "away": "Liverpool",
-   "hs": "3",
-   "as": "0",
-   "venue": "Stamford Bridge",
-   "city": "London",
-   "country": "England",
-   "events": [
-    {
-     "min": "17'",
-     "side": "h",
-     "type": "goal",
-     "player": "Moisés Caicedo"
-    },
-    {
-     "min": "60'",
-     "side": "a",
-     "type": "red",
-     "player": "Bradley Barcola"
-    },
-    {
-     "min": "82'",
-     "side": "h",
-     "type": "goal",
-     "player": "Emmanuel Emegha"
-    },
-    {
-     "min": "87'",
-     "side": "h",
-     "type": "goal",
-     "player": "Estêvão"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "13",
-     "cor": "7",
-     "pos": "53.9",
-     "sot": "10",
-     "sh": "23"
-    },
-    "a": {
-     "foul": "13",
-     "cor": "3",
-     "pos": "46.1",
-     "sot": "2",
-     "sh": "9"
-    }
-   }
-  },
-  {
-   "id": "401879216",
-   "date": "2026-12-05T15:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "AFC Bournemouth",
-   "away": "Hull City",
-   "hs": "0",
-   "as": "2",
-   "venue": "Vitality Stadium",
-   "city": "Bournemouth",
-   "country": "England",
-   "events": [
-    {
-     "min": "29'",
-     "side": "a",
-     "type": "goal",
-     "player": "Lucas Gourna-Douath"
-    },
-    {
-     "min": "67'",
-     "side": "a",
-     "type": "goal",
-     "player": "Mohamed Belloumi"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "10",
-     "cor": "13",
-     "pos": "72.8",
-     "sot": "8",
-     "sh": "24"
-    },
-    "a": {
-     "foul": "8",
-     "cor": "2",
-     "pos": "27.2",
-     "sot": "4",
-     "sh": "6"
-    }
-   }
-  },
-  {
-   "id": "401879215",
-   "date": "2026-12-05T15:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Aston Villa",
-   "away": "Crystal Palace",
-   "hs": "3",
-   "as": "3",
-   "venue": "Villa Park",
-   "city": "Birmingham",
-   "country": "England",
-   "events": [
-    {
-     "min": "13'",
-     "side": "a",
-     "type": "goal",
-     "player": "Jean-Philippe Mateta"
-    },
-    {
-     "min": "35'",
-     "side": "a",
-     "type": "goal",
-     "player": "Yéremy Pino"
-    },
-    {
-     "min": "42'",
-     "side": "a",
-     "type": "goal",
-     "player": "Jean-Philippe Mateta"
-    },
-    {
-     "min": "79'",
-     "side": "h",
-     "type": "goal",
-     "player": "Alysson"
-    },
-    {
-     "min": "84'",
-     "side": "h",
-     "type": "goal",
-     "player": "Brian Madjo"
-    },
-    {
-     "min": "90'+5'",
-     "side": "h",
-     "type": "goal",
-     "player": "Ibrahim Mbaye"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "9",
-     "cor": "12",
-     "pos": "67.7",
-     "sot": "7",
-     "sh": "22"
-    },
-    "a": {
-     "foul": "12",
-     "cor": "0",
-     "pos": "32.3",
-     "sot": "4",
-     "sh": "5"
-    }
-   }
-  },
-  {
-   "id": "401879211",
-   "date": "2026-12-05T15:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Leeds United",
-   "away": "Ipswich Town",
-   "hs": "2",
-   "as": "1",
-   "venue": "Elland Road",
-   "city": "Leeds",
-   "country": "England",
-   "events": [
-    {
-     "min": "4'",
-     "side": "h",
-     "type": "goal",
-     "player": "Dominic Calvert-Lewin"
-    },
-    {
-     "min": "68'",
-     "side": "a",
-     "type": "goal",
-     "player": "Florentino"
-    },
-    {
-     "min": "90'+1'",
-     "side": "h",
-     "type": "goal",
-     "player": "Dominic Calvert-Lewin"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "14",
-     "cor": "3",
-     "pos": "57.8",
-     "sot": "3",
-     "sh": "10"
-    },
-    "a": {
-     "foul": "12",
-     "cor": "2",
-     "pos": "42.2",
-     "sot": "1",
-     "sh": "6"
-    }
-   }
-  },
-  {
-   "id": "401879210",
-   "date": "2026-12-05T16:35Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Manchester United",
-   "away": "Coventry City",
-   "hs": "3",
-   "as": "1",
-   "venue": "Old Trafford",
-   "city": "Manchester",
-   "country": "England",
-   "events": [
-    {
-     "min": "8'",
-     "side": "h",
-     "type": "goal",
-     "player": "Matheus Cunha"
-    },
-    {
-     "min": "10'",
-     "side": "h",
-     "type": "goal",
-     "player": "Matheus Cunha"
-    },
-    {
-     "min": "30'",
-     "side": "h",
-     "type": "goal",
-     "player": "Bruno Fernandes"
-    },
-    {
-     "min": "53'",
-     "side": "a",
-     "type": "pen",
-     "player": "Jack Rudoni"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "14",
-     "cor": "4",
-     "pos": "56.5",
-     "sot": "10",
-     "sh": "24"
-    },
-    "a": {
-     "foul": "10",
-     "cor": "5",
-     "pos": "43.5",
-     "sot": "6",
-     "sh": "10"
-    }
-   }
-  },
-  {
-   "id": "401878747",
-   "date": "2026-12-05T17:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Nottingham Forest",
-   "away": "Brighton & Hove Albion",
-   "hs": "0",
-   "as": "0",
-   "venue": "The City Ground",
-   "city": "Nottingham",
-   "country": "England",
-   "events": [],
-   "stats": {
-    "h": {
-     "foul": "9",
-     "cor": "5",
-     "pos": "36.3",
-     "sot": "2",
-     "sh": "14"
-    },
-    "a": {
-     "foul": "10",
-     "cor": "4",
-     "pos": "63.7",
-     "sot": "1",
-     "sh": "16"
-    }
-   }
-  },
-  {
-   "id": "401879214",
-   "date": "2026-12-05T20:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Brentford",
-   "away": "Manchester City",
-   "hs": "1",
-   "as": "1",
-   "venue": "Gtech Community Stadium",
-   "city": "Brentford",
-   "country": "England",
-   "events": [
-    {
-     "min": "45'",
-     "side": "a",
-     "type": "pen",
-     "player": "Erling Haaland"
-    },
-    {
-     "min": "88'",
-     "side": "h",
-     "type": "goal",
-     "player": "Igor Thiago"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "19",
-     "cor": "7",
-     "pos": "54.1",
-     "sot": "4",
-     "sh": "14"
-    },
-    "a": {
-     "foul": "15",
-     "cor": "4",
-     "pos": "45.9",
-     "sot": "7",
-     "sh": "17"
-    }
-   }
-  },
-  {
    "id": "401879212",
    "date": "2026-12-06T14:00Z",
    "status": "post",
@@ -1060,7 +718,59 @@
    "venue": "Anfield",
    "city": "Liverpool",
    "country": "England"
+  },
+  {
+   "id": "401878739",
+   "date": "2026-12-20T14:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Brighton & Hove Albion",
+   "away": "Ipswich Town",
+   "hs": "0",
+   "as": "0",
+   "venue": "American Express Stadium",
+   "city": "Falmer",
+   "country": "England"
+  },
+  {
+   "id": "401879198",
+   "date": "2026-12-20T14:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Nottingham Forest",
+   "away": "Everton",
+   "hs": "0",
+   "as": "0",
+   "venue": "The City Ground",
+   "city": "Nottingham",
+   "country": "England"
+  },
+  {
+   "id": "401878738",
+   "date": "2026-12-20T14:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Sunderland",
+   "away": "Crystal Palace",
+   "hs": "0",
+   "as": "0",
+   "venue": "Stadium of Light",
+   "city": "Sunderland",
+   "country": "England"
+  },
+  {
+   "id": "401879204",
+   "date": "2026-12-20T16:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Arsenal",
+   "away": "Manchester United",
+   "hs": "0",
+   "as": "0",
+   "venue": "Emirates Stadium",
+   "city": "London",
+   "country": "England"
   }
  ],
- "updatedAt": "2026-12-12T23:59:23.121Z"
+ "updatedAt": "2026-12-13T03:18:11.979Z"
 }

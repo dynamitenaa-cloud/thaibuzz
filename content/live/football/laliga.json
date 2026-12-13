@@ -245,220 +245,6 @@
  ],
  "results": [
   {
-   "id": "401882780",
-   "date": "2026-12-05T13:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Racing Santander",
-   "away": "Deportivo",
-   "hs": "1",
-   "as": "2",
-   "venue": "El Sardineros",
-   "city": "Santander",
-   "country": "Spain",
-   "events": [
-    {
-     "min": "26'",
-     "side": "h",
-     "type": "goal",
-     "player": "Sergio Canales"
-    },
-    {
-     "min": "38'",
-     "side": "a",
-     "type": "goal",
-     "player": "Giacomo Quagliata"
-    },
-    {
-     "min": "47'",
-     "side": "a",
-     "type": "goal",
-     "player": "Pierre-Emerick Aubameyang"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "10",
-     "cor": "7",
-     "pos": "55.6",
-     "sot": "6",
-     "sh": "21"
-    },
-    "a": {
-     "foul": "10",
-     "cor": "11",
-     "pos": "44.4",
-     "sot": "5",
-     "sh": "13"
-    }
-   }
-  },
-  {
-   "id": "401882779",
-   "date": "2026-12-05T15:15Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Rayo Vallecano",
-   "away": "Levante",
-   "hs": "2",
-   "as": "1",
-   "venue": "Estadio de Vallecas",
-   "city": "Madrid",
-   "country": "Spain",
-   "events": [
-    {
-     "min": "24'",
-     "side": "h",
-     "type": "goal",
-     "player": "Jorge de Frutos"
-    },
-    {
-     "min": "57'",
-     "side": "h",
-     "type": "goal",
-     "player": "Álvaro García"
-    },
-    {
-     "min": "79'",
-     "side": "a",
-     "type": "goal",
-     "player": "Etta Eyong"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "13",
-     "cor": "10",
-     "pos": "44.8",
-     "sot": "7",
-     "sh": "24"
-    },
-    "a": {
-     "foul": "13",
-     "cor": "6",
-     "pos": "55.2",
-     "sot": "4",
-     "sh": "14"
-    }
-   }
-  },
-  {
-   "id": "401882777",
-   "date": "2026-12-05T17:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Villarreal",
-   "away": "Real Sociedad",
-   "hs": "3",
-   "as": "1",
-   "venue": "Estadio de la Cerámica",
-   "city": "Villarreal",
-   "country": "Spain",
-   "events": [
-    {
-     "min": "57'",
-     "side": "h",
-     "type": "goal",
-     "player": "Carlos Romero"
-    },
-    {
-     "min": "67'",
-     "side": "h",
-     "type": "goal",
-     "player": "Georges Mikautadze"
-    },
-    {
-     "min": "78'",
-     "side": "a",
-     "type": "goal",
-     "player": "Luka Sucic"
-    },
-    {
-     "min": "89'",
-     "side": "h",
-     "type": "goal",
-     "player": "Ayoze Pérez"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "6",
-     "cor": "8",
-     "pos": "51.1",
-     "sot": "7",
-     "sh": "19"
-    },
-    "a": {
-     "foul": "9",
-     "cor": "6",
-     "pos": "48.9",
-     "sot": "2",
-     "sh": "12"
-    }
-   }
-  },
-  {
-   "id": "401882783",
-   "date": "2026-12-05T20:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Barcelona",
-   "away": "Celta Vigo",
-   "hs": "4",
-   "as": "1",
-   "venue": "Spotify Camp Nou",
-   "city": "Barcelona",
-   "country": "Spain",
-   "events": [
-    {
-     "min": "42'",
-     "side": "h",
-     "type": "goal",
-     "player": "Gavi"
-    },
-    {
-     "min": "57'",
-     "side": "h",
-     "type": "goal",
-     "player": "Anthony Gordon"
-    },
-    {
-     "min": "68'",
-     "side": "h",
-     "type": "goal",
-     "player": "Raphinha"
-    },
-    {
-     "min": "81'",
-     "side": "h",
-     "type": "goal",
-     "player": "Raphinha"
-    },
-    {
-     "min": "89'",
-     "side": "a",
-     "type": "goal",
-     "player": "Williot Swedberg"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "14",
-     "cor": "2",
-     "pos": "63.9",
-     "sot": "6",
-     "sh": "21"
-    },
-    "a": {
-     "foul": "14",
-     "cor": "3",
-     "pos": "36.1",
-     "sot": "5",
-     "sh": "8"
-    }
-   }
-  },
-  {
    "id": "401882781",
    "date": "2026-12-06T13:00Z",
    "status": "post",
@@ -1216,7 +1002,72 @@
    "venue": "Spotify Camp Nou",
    "city": "Barcelona",
    "country": "Spain"
+  },
+  {
+   "id": "401882759",
+   "date": "2026-12-20T13:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Rayo Vallecano",
+   "away": "Málaga",
+   "hs": "0",
+   "as": "0",
+   "venue": "Estadio de Vallecas",
+   "city": "Madrid",
+   "country": "Spain"
+  },
+  {
+   "id": "401882764",
+   "date": "2026-12-20T15:15Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Celta Vigo",
+   "away": "Atlético Madrid",
+   "hs": "0",
+   "as": "0",
+   "venue": "Balaidos",
+   "city": "Vigo",
+   "country": "Spain"
+  },
+  {
+   "id": "401882766",
+   "date": "2026-12-20T17:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Alavés",
+   "away": "Elche",
+   "hs": "0",
+   "as": "0",
+   "venue": "Mendizorrotza",
+   "city": "Vitoria-Gasteiz",
+   "country": "Spain"
+  },
+  {
+   "id": "401882761",
+   "date": "2026-12-20T17:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Getafe",
+   "away": "Levante",
+   "hs": "0",
+   "as": "0",
+   "venue": "Estadio Coliseum",
+   "city": "Getafe",
+   "country": "Spain"
+  },
+  {
+   "id": "401882763",
+   "date": "2026-12-20T20:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Deportivo",
+   "away": "Real Madrid",
+   "hs": "0",
+   "as": "0",
+   "venue": "Riazor",
+   "city": "La Coruña",
+   "country": "Spain"
   }
  ],
- "updatedAt": "2026-12-12T23:59:23.410Z"
+ "updatedAt": "2026-12-13T03:18:12.072Z"
 }

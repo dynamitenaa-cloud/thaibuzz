@@ -245,165 +245,6 @@
  ],
  "results": [
   {
-   "id": "401874975",
-   "date": "2026-12-05T14:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Monza",
-   "away": "Como",
-   "hs": "2",
-   "as": "0",
-   "venue": "U-Power Stadium",
-   "city": "Monza",
-   "country": "Italy",
-   "events": [
-    {
-     "min": "29'",
-     "side": "h",
-     "type": "goal",
-     "player": "Gustavo Varela"
-    },
-    {
-     "min": "56'",
-     "side": "h",
-     "type": "goal",
-     "player": "Ricardo Mangas"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "13",
-     "cor": "1",
-     "pos": "32.7",
-     "sot": "4",
-     "sh": "11"
-    },
-    "a": {
-     "foul": "9",
-     "cor": "5",
-     "pos": "67.3",
-     "sot": "3",
-     "sh": "14"
-    }
-   }
-  },
-  {
-   "id": "401875023",
-   "date": "2026-12-05T17:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Frosinone",
-   "away": "Internazionale",
-   "hs": "4",
-   "as": "4",
-   "venue": "Stadio Benito Stirpe",
-   "city": "Frosinone",
-   "country": "Italy",
-   "events": [
-    {
-     "min": "2'",
-     "side": "h",
-     "type": "goal",
-     "player": "Farès Ghedjemis"
-    },
-    {
-     "min": "9'",
-     "side": "a",
-     "type": "goal",
-     "player": "Marcus Thuram"
-    },
-    {
-     "min": "23'",
-     "side": "h",
-     "type": "goal",
-     "player": "Anthony Oyono"
-    },
-    {
-     "min": "30'",
-     "side": "h",
-     "type": "goal",
-     "player": "Tomas Bobcek"
-    },
-    {
-     "min": "45'+2'",
-     "side": "h",
-     "type": "goal",
-     "player": "Alessio Zerbin"
-    },
-    {
-     "min": "73'",
-     "side": "a",
-     "type": "goal",
-     "player": "Pio Esposito"
-    },
-    {
-     "min": "90'",
-     "side": "a",
-     "type": "goal",
-     "player": "Luis Henrique"
-    },
-    {
-     "min": "90'+1'",
-     "side": "a",
-     "type": "goal",
-     "player": "Pio Esposito"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "20",
-     "cor": "5",
-     "pos": "30.4",
-     "sot": "9",
-     "sh": "19"
-    },
-    "a": {
-     "foul": "11",
-     "cor": "7",
-     "pos": "69.6",
-     "sot": "11",
-     "sh": "30"
-    }
-   }
-  },
-  {
-   "id": "401874788",
-   "date": "2026-12-05T19:45Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Napoli",
-   "away": "Lecce",
-   "hs": "0",
-   "as": "1",
-   "venue": "Stadio Diego Armando Maradona",
-   "city": "Napoli",
-   "country": "Italy",
-   "events": [
-    {
-     "min": "10'",
-     "side": "a",
-     "type": "goal",
-     "player": "Willem Geubbels"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "10",
-     "cor": "12",
-     "pos": "68.6",
-     "sot": "4",
-     "sh": "24"
-    },
-    "a": {
-     "foul": "8",
-     "cor": "3",
-     "pos": "31.4",
-     "sot": "3",
-     "sh": "5"
-    }
-   }
-  },
-  {
    "id": "401875017",
    "date": "2026-12-06T11:30Z",
    "status": "post",
@@ -1054,7 +895,72 @@
    "venue": "Olimpico",
    "city": "Roma",
    "country": "Italy"
+  },
+  {
+   "id": "401874836",
+   "date": "2026-12-20T11:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Fiorentina",
+   "away": "Bologna",
+   "hs": "0",
+   "as": "0",
+   "venue": "Stadio Artemio Franchi",
+   "city": "Firenze",
+   "country": "Italy"
+  },
+  {
+   "id": "401874785",
+   "date": "2026-12-20T14:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Torino",
+   "away": "Cagliari",
+   "hs": "0",
+   "as": "0",
+   "venue": "Stadio Olimpico Grande Torino",
+   "city": "Torino",
+   "country": "Italy"
+  },
+  {
+   "id": "401875118",
+   "date": "2026-12-20T14:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Venezia",
+   "away": "Monza",
+   "hs": "0",
+   "as": "0",
+   "venue": "Stadio Pier Luigi Penzo",
+   "city": "Venezia",
+   "country": "Italy"
+  },
+  {
+   "id": "401875045",
+   "date": "2026-12-20T17:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Genoa",
+   "away": "Udinese",
+   "hs": "0",
+   "as": "0",
+   "venue": "Stadio Luigi Ferraris",
+   "city": "Genova",
+   "country": "Italy"
+  },
+  {
+   "id": "401874777",
+   "date": "2026-12-20T19:45Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Atalanta",
+   "away": "Napoli",
+   "hs": "0",
+   "as": "0",
+   "venue": "New Balance Arena",
+   "city": "Bergamo",
+   "country": "Italy"
   }
  ],
- "updatedAt": "2026-12-12T23:59:23.827Z"
+ "updatedAt": "2026-12-13T03:18:12.186Z"
 }
