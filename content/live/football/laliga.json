@@ -889,15 +889,32 @@
   {
    "id": "401882776",
    "date": "2026-12-13T13:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "9'",
    "home": "Atlético Madrid",
    "away": "Valencia",
    "hs": "0",
    "as": "0",
    "venue": "Riyadh Air Metropolitano",
    "city": "Madrid",
-   "country": "Spain"
+   "country": "Spain",
+   "events": [],
+   "stats": {
+    "h": {
+     "foul": "0",
+     "cor": "0",
+     "pos": "60.2",
+     "sot": "0",
+     "sh": "0"
+    },
+    "a": {
+     "foul": "1",
+     "cor": "0",
+     "pos": "39.8",
+     "sot": "0",
+     "sh": "0"
+    }
+   }
   },
   {
    "id": "401882774",
@@ -1069,5 +1086,5 @@
    "country": "Spain"
   }
  ],
- "updatedAt": "2026-12-13T03:18:12.072Z"
+ "updatedAt": "2026-12-13T13:11:25.041Z"
 }

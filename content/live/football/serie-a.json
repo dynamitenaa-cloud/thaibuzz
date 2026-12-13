@@ -756,15 +756,57 @@
   {
    "id": "401875007",
    "date": "2026-12-13T11:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "77'",
    "home": "Lazio",
    "away": "AS Roma",
-   "hs": "0",
-   "as": "0",
+   "hs": "2",
+   "as": "1",
    "venue": "Olimpico",
    "city": "Roma",
-   "country": "Italy"
+   "country": "Italy",
+   "events": [
+    {
+     "min": "4'",
+     "side": "h",
+     "type": "goal",
+     "player": "Tijjani Noslin"
+    },
+    {
+     "min": "31'",
+     "side": "a",
+     "type": "goal",
+     "player": "Donyell Malen"
+    },
+    {
+     "min": "45'+4'",
+     "side": "a",
+     "type": "red",
+     "player": ""
+    },
+    {
+     "min": "73'",
+     "side": "h",
+     "type": "pen",
+     "player": "Mattia Zaccagni"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "10",
+     "cor": "2",
+     "pos": "48.3",
+     "sot": "2",
+     "sh": "6"
+    },
+    "a": {
+     "foul": "15",
+     "cor": "7",
+     "pos": "51.7",
+     "sot": "2",
+     "sh": "15"
+    }
+   }
   },
   {
    "id": "401874766",
@@ -962,5 +1004,5 @@
    "country": "Italy"
   }
  ],
- "updatedAt": "2026-12-13T03:18:12.186Z"
+ "updatedAt": "2026-12-13T13:11:25.116Z"
 }
