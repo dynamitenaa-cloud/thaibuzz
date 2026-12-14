@@ -7,7 +7,7 @@ import JsonLd from '@/components/JsonLd';
 export const dynamic = 'force-static';
 
 const URL_PATH = '/lottery/foreigners/';
-const TITLE = 'Can foreigners play the Thai lottery? How it works and how to claim';
+const TITLE = 'Can Foreigners Buy Thai Lottery Tickets? Draw Days, Claiming & Stamp Duty';
 const DESC = 'Foreigners can buy Thai Government Lottery tickets in Thailand. Draw days, prize amounts, the two-year claim deadline, stamp duty and documents.';
 const EN: Record<string, string> = {
   first: '1st prize (6 digits)', near1: 'Numbers next to 1st prize', second: '2nd prize', third: '3rd prize', fourth: '4th prize', fifth: '5th prize',

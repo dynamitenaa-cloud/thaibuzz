@@ -6,8 +6,8 @@ import JsonLd from '@/components/JsonLd';
 export const dynamic = 'force-static';
 
 const URL_PATH = '/khon-la-khrueng/';
-const TITLE = 'คนละครึ่ง หมดเดือนไหน? ไทยช่วยไทยพลัส เฟส 2 สิ้นสุด 30 พ.ย. 2569';
-const DESC = 'ไทยช่วยไทยพลัส (60/40) เฟส 2 ใช้สิทธิได้ 1 ตุลาคม - 30 พฤศจิกายน 2569 และสถานะเฟส 3 ตามข้อมูลที่ตรวจสอบเมื่อ 10 ธันวาคม 2569';
+const TITLE = 'คนละครึ่งยังมีไหม? ไทยช่วยไทยพลัส เฟส 2 สิ้นสุด 30 พ.ย. 2569';
+const DESC = 'คนละครึ่งยังมีไหม? ไทยช่วยไทยพลัส (60/40) เฟส 2 ใช้สิทธิได้ 1 ตุลาคม - 30 พฤศจิกายน 2569 และสถานะเฟส 3 ตามข้อมูลที่ตรวจสอบเมื่อ 10 ธันวาคม 2569';
 const PBS = 'https://www.thaipbs.or.th/news/content/558326';
 const NO_EXTEND = 'https://thethaiger.com/th/news/1633718/';
 const PHASE3 = 'https://www.sanook.com/money/961915/';

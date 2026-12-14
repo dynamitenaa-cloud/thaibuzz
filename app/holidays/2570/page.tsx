@@ -6,7 +6,7 @@ import JsonLd from '@/components/JsonLd';
 export const dynamic = 'force-static';
 
 const URL_PATH = '/holidays/2570/';
-const TITLE = 'วันหยุดธนาคาร 2570 ครบทั้ง 18 วัน (Thailand Bank Holidays 2027)';
+const TITLE = 'วันหยุดธนาคาร 2570 ครบ 18 วัน พร้อมวันหยุดชดเชย (Thailand Bank Holidays 2027)';
 const DESC = 'ปฏิทินวันหยุดธนาคาร ปี 2570 ครบ 18 วันตามประกาศธนาคารแห่งประเทศไทย พร้อมวันหยุดชดเชย และตาราง Thailand bank holidays 2027';
 
 // ประกาศ ธปท. ที่ 37/2569 (ลงราชกิจจานุเบกษา 25 ส.ค. 2569)
