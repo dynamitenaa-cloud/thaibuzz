@@ -148,6 +148,18 @@
   },
   {
    "rank": 13,
+   "team": "Espanyol",
+   "p": 16,
+   "w": 4,
+   "d": 6,
+   "l": 6,
+   "gf": 17,
+   "ga": 17,
+   "gd": 0,
+   "pts": 18
+  },
+  {
+   "rank": 14,
    "team": "Rayo Vallecano",
    "p": 16,
    "w": 5,
@@ -157,18 +169,6 @@
    "ga": 30,
    "gd": -12,
    "pts": 18
-  },
-  {
-   "rank": 14,
-   "team": "Espanyol",
-   "p": 15,
-   "w": 4,
-   "d": 5,
-   "l": 6,
-   "gf": 16,
-   "ga": 16,
-   "gd": 0,
-   "pts": 17
   },
   {
    "rank": 15,
@@ -185,14 +185,14 @@
   {
    "rank": 16,
    "team": "Celta Vigo",
-   "p": 15,
+   "p": 16,
    "w": 2,
-   "d": 7,
+   "d": 8,
    "l": 6,
-   "gf": 13,
-   "ga": 18,
+   "gf": 14,
+   "ga": 19,
    "gd": -5,
-   "pts": 13
+   "pts": 14
   },
   {
    "rank": 17,
@@ -853,22 +853,58 @@
      "sh": "7"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401882772",
    "date": "2026-12-14T20:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Espanyol",
    "away": "Celta Vigo",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "1",
    "venue": "RCDE Stadium",
    "city": "Barcelona",
-   "country": "Spain"
-  },
+   "country": "Spain",
+   "events": [
+    {
+     "min": "16'",
+     "side": "h",
+     "type": "goal",
+     "player": "Javi Hernandez"
+    },
+    {
+     "min": "84'",
+     "side": "a",
+     "type": "goal",
+     "player": "Ilaix Moriba"
+    },
+    {
+     "min": "90'+4'",
+     "side": "a",
+     "type": "red",
+     "player": "Aleix Febas"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "18",
+     "cor": "11",
+     "pos": "52.8",
+     "sot": "6",
+     "sh": "21"
+    },
+    "a": {
+     "foul": "13",
+     "cor": "7",
+     "pos": "47.2",
+     "sot": "4",
+     "sh": "13"
+    }
+   }
+  }
+ ],
+ "fixtures": [
   {
    "id": "401882758",
    "date": "2026-12-19T13:00Z",
@@ -1000,5 +1036,5 @@
    "country": "Spain"
   }
  ],
- "updatedAt": "2026-12-14T04:58:56.231Z"
+ "updatedAt": "2026-12-14T22:18:48.544Z"
 }

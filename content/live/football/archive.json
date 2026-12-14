@@ -479,6 +479,56 @@
       }
     }
   },
+  "401874783": {
+    "id": "401874783",
+    "date": "2026-12-14T19:45Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Juventus",
+    "away": "Monza",
+    "hs": "1",
+    "as": "2",
+    "venue": "Allianz Stadium",
+    "city": "Torino",
+    "country": "Italy",
+    "events": [
+      {
+        "min": "35'",
+        "side": "h",
+        "type": "goal",
+        "player": "Nick Woltemade"
+      },
+      {
+        "min": "77'",
+        "side": "a",
+        "type": "goal",
+        "player": "Idrissa Touré"
+      },
+      {
+        "min": "87'",
+        "side": "a",
+        "type": "og",
+        "player": "Federico Gatti"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "7",
+        "cor": "3",
+        "pos": "55.2",
+        "sot": "3",
+        "sh": "13"
+      },
+      "a": {
+        "foul": "9",
+        "cor": "2",
+        "pos": "44.8",
+        "sot": "2",
+        "sh": "5"
+      }
+    },
+    "league": "serie-a"
+  },
   "401874786": {
     "id": "401874786",
     "date": "2026-10-27T19:45Z",
@@ -3719,6 +3769,56 @@
     },
     "league": "serie-a"
   },
+  "401875032": {
+    "id": "401875032",
+    "date": "2026-12-14T17:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Atalanta",
+    "away": "Genoa",
+    "hs": "3",
+    "as": "0",
+    "venue": "New Balance Arena",
+    "city": "Bergamo",
+    "country": "Italy",
+    "events": [
+      {
+        "min": "28'",
+        "side": "h",
+        "type": "goal",
+        "player": "Eljif Elmas"
+      },
+      {
+        "min": "56'",
+        "side": "h",
+        "type": "goal",
+        "player": "Nikola Krstovic"
+      },
+      {
+        "min": "90'+1'",
+        "side": "h",
+        "type": "goal",
+        "player": "Gianluca Scamacca"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "10",
+        "cor": "5",
+        "pos": "49.4",
+        "sot": "8",
+        "sh": "20"
+      },
+      "a": {
+        "foul": "11",
+        "cor": "3",
+        "pos": "50.6",
+        "sot": "3",
+        "sh": "12"
+      }
+    },
+    "league": "serie-a"
+  },
   "401875036": {
     "id": "401875036",
     "date": "2026-10-25T11:30Z",
@@ -5380,6 +5480,50 @@
         "sh": "8"
       }
     }
+  },
+  "401879205": {
+    "id": "401879205",
+    "date": "2026-12-14T20:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Hull City",
+    "away": "Tottenham Hotspur",
+    "hs": "2",
+    "as": "0",
+    "venue": "The MKM Stadium",
+    "city": "Hull",
+    "country": "England",
+    "events": [
+      {
+        "min": "10'",
+        "side": "h",
+        "type": "og",
+        "player": "Antonín Kinsky"
+      },
+      {
+        "min": "21'",
+        "side": "h",
+        "type": "pen",
+        "player": "Oliver McBurnie"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "14",
+        "cor": "5",
+        "pos": "20.4",
+        "sot": "5",
+        "sh": "11"
+      },
+      "a": {
+        "foul": "9",
+        "cor": "12",
+        "pos": "79.6",
+        "sot": "6",
+        "sh": "21"
+      }
+    },
+    "league": "premier-league"
   },
   "401879206": {
     "id": "401879206",
@@ -8348,6 +8492,56 @@
         "pos": "56.9",
         "sot": "4",
         "sh": "9"
+      }
+    },
+    "league": "laliga"
+  },
+  "401882772": {
+    "id": "401882772",
+    "date": "2026-12-14T20:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Espanyol",
+    "away": "Celta Vigo",
+    "hs": "1",
+    "as": "1",
+    "venue": "RCDE Stadium",
+    "city": "Barcelona",
+    "country": "Spain",
+    "events": [
+      {
+        "min": "16'",
+        "side": "h",
+        "type": "goal",
+        "player": "Javi Hernandez"
+      },
+      {
+        "min": "84'",
+        "side": "a",
+        "type": "goal",
+        "player": "Ilaix Moriba"
+      },
+      {
+        "min": "90'+4'",
+        "side": "a",
+        "type": "red",
+        "player": "Aleix Febas"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "18",
+        "cor": "11",
+        "pos": "52.8",
+        "sot": "6",
+        "sh": "21"
+      },
+      "a": {
+        "foul": "13",
+        "cor": "7",
+        "pos": "47.2",
+        "sot": "4",
+        "sh": "13"
       }
     },
     "league": "laliga"

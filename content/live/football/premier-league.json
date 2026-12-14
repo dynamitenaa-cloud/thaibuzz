@@ -64,6 +64,18 @@
   },
   {
    "rank": 6,
+   "team": "Hull City",
+   "p": 15,
+   "w": 6,
+   "d": 6,
+   "l": 3,
+   "gf": 21,
+   "ga": 14,
+   "gd": 7,
+   "pts": 24
+  },
+  {
+   "rank": 7,
    "team": "Leeds United",
    "p": 15,
    "w": 6,
@@ -75,7 +87,7 @@
    "pts": 24
   },
   {
-   "rank": 7,
+   "rank": 8,
    "team": "Chelsea",
    "p": 15,
    "w": 7,
@@ -87,7 +99,7 @@
    "pts": 23
   },
   {
-   "rank": 8,
+   "rank": 9,
    "team": "Aston Villa",
    "p": 15,
    "w": 5,
@@ -99,7 +111,7 @@
    "pts": 22
   },
   {
-   "rank": 9,
+   "rank": 10,
    "team": "Newcastle United",
    "p": 15,
    "w": 6,
@@ -111,7 +123,7 @@
    "pts": 22
   },
   {
-   "rank": 10,
+   "rank": 11,
    "team": "AFC Bournemouth",
    "p": 15,
    "w": 6,
@@ -123,27 +135,15 @@
    "pts": 22
   },
   {
-   "rank": 11,
-   "team": "Hull City",
-   "p": 14,
-   "w": 5,
-   "d": 6,
-   "l": 3,
-   "gf": 19,
-   "ga": 14,
-   "gd": 5,
-   "pts": 21
-  },
-  {
    "rank": 12,
    "team": "Tottenham Hotspur",
-   "p": 14,
+   "p": 15,
    "w": 5,
    "d": 5,
-   "l": 4,
+   "l": 5,
    "gf": 16,
-   "ga": 13,
-   "gd": 3,
+   "ga": 15,
+   "gd": 1,
    "pts": 20
   },
   {
@@ -713,22 +713,52 @@
      "sh": "25"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401879205",
    "date": "2026-12-14T20:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Hull City",
    "away": "Tottenham Hotspur",
-   "hs": "0",
+   "hs": "2",
    "as": "0",
    "venue": "The MKM Stadium",
    "city": "Hull",
-   "country": "England"
-  },
+   "country": "England",
+   "events": [
+    {
+     "min": "10'",
+     "side": "h",
+     "type": "og",
+     "player": "Antonín Kinsky"
+    },
+    {
+     "min": "21'",
+     "side": "h",
+     "type": "pen",
+     "player": "Oliver McBurnie"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "14",
+     "cor": "5",
+     "pos": "20.4",
+     "sot": "5",
+     "sh": "11"
+    },
+    "a": {
+     "foul": "9",
+     "cor": "12",
+     "pos": "79.6",
+     "sot": "6",
+     "sh": "21"
+    }
+   }
+  }
+ ],
+ "fixtures": [
   {
    "id": "401879203",
    "date": "2026-12-19T12:30Z",
@@ -860,5 +890,5 @@
    "country": "England"
   }
  ],
- "updatedAt": "2026-12-14T04:58:56.055Z"
+ "updatedAt": "2026-12-14T22:18:48.410Z"
 }

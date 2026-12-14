@@ -1,0 +1,109 @@
+{
+  "slug": "20261214-29023df9",
+  "title": "สเปอร์ส บุกพ่าย ฮัลล์ ซิตี้ 0-2 จริงไหม?",
+  "excerpt": "“ฮัลล์แกร่งจริงเปิดรังทุบไก่ขยับยึดอันดับ 6” เดลินิวส์รายงานผลการแข่งขันศึกพรีเมียร์ลีก นัดมันเดย์ไนท์ ที่ท็อตแน่ม ฮอตสเปอร์ บุกไปพ่าย ฮัลล์ ซิตี้ 2-0",
+  "summary": [
+    "ฮัลล์ ซิตี้ เปิดบ้านเอาชนะ สเปอร์ส ไปได้ 2-0 ในศึกพรีเมียร์ลีก",
+    "ผลงานนัดนี้ทำให้ ฮัลล์ ซิตี้ ขยับขึ้นมารั้งอันดับ 6 ของตารางคะแนน",
+    "สเปอร์ส ภายใต้การคุมทีมของ โรแบร์โต้ เด แซร์บี้ ต้องพบกับความพ่ายแพ้ในเกมนี้"
+  ],
+  "sections": [
+    {
+      "heading": "ฟอร์มแรงของฮัลล์ ซิตี้",
+      "paragraphs": [
+        "เกมพรีเมียร์ลีก นัดมันเดย์ไนท์ ฮัลล์ ซิตี้ เปิดสนามรับมือ สเปอร์ส โดยก่อนหน้านี้เจ้าถิ่นเพิ่งโชว์ฟอร์มเยี่ยมด้วยการบุกชนะบอร์นมัธมา 2-0",
+        "ความแข็งแกร่งในบ้านของฮัลล์ ซิตี้ ทำให้พวกเขาทำผลงานได้อย่างยอดเยี่ยมต่อเนื่อง และสามารถเก็บสามคะแนนเต็มในบ้านได้สำเร็จ"
+      ]
+    },
+    {
+      "heading": "ความเคลื่อนไหวขุมกำลังสเปอร์ส",
+      "paragraphs": [
+        "ท็อตแน่ม ฮอตสเปอร์ ภายใต้การคุมทัพของ โรแบร์โต้ เด แซร์บี้ มีการปรับทัพและจัดการภาระร่างกายของผู้เล่นบางรายก่อนลงสนาม",
+        "อย่างไรก็ตาม ทีมเยือนไม่สามารถต้านทานความแข็งแกร่งของเจ้าถิ่นได้ จนต้องพ่ายแพ้กลับออกไปในที่สุด"
+      ]
+    }
+  ],
+  "timeline": [],
+  "faq": [
+    {
+      "q": "ผลบอลระหว่าง ฮัลล์ พบ สเปอร์ส เป็นอย่างไร?",
+      "a": "ฮัลล์ ซิตี้ เปิดบ้านชนะ สเปอร์ส ไปด้วยสกอร์ 2-0"
+    },
+    {
+      "q": "อันดับในตารางคะแนนล่าสุดของ ฮัลล์ ซิตี้ คือเท่าไหร่?",
+      "a": "หลังจากเกมนัดนี้ ฮัลล์ ซิตี้ ขยับขึ้นมาอยู่อันดับ 6 ของตารางพรีเมียร์ลีก"
+    },
+    {
+      "q": "ใครคือผู้จัดการทีมสเปอร์สในเกมนี้?",
+      "a": "โรแบร์โต้ เด แซร์บี้ เป็นผู้จัดการทีมสเปอร์ส"
+    }
+  ],
+  "tags": [
+    "สเปอร์ส",
+    "ฮัลล์ ซิตี้",
+    "พรีเมียร์ลีก",
+    "ผลบอลพรีเมียร์ลีก",
+    "ข่าวฟุตบอล"
+  ],
+  "entities": [
+    {
+      "name": "สเปอร์ส",
+      "type": "group"
+    },
+    {
+      "name": "ฮัลล์ ซิตี้",
+      "type": "group"
+    }
+  ],
+  "category": "กีฬา",
+  "thumb": "/thumbs/20261214-29023df9.jpg",
+  "thumbSm": "/thumbs/20261214-29023df9-sm.webp",
+  "thumbClean": "/thumbs/20261214-29023df9-clean.webp",
+  "thumbLg": "/thumbs/20261214-29023df9-clean.webp",
+  "imageAlt": "นักเตะสเปอร์สลงสนามแข่งในศึกพรีเมียร์ลีก",
+  "imageCredit": "เดลินิวส์",
+  "createdAt": "2026-12-14T22:18:17.193Z",
+  "traffic": 1000,
+  "keyword": "สเปอร์ส",
+  "format": "qa",
+  "hook": "สเปอร์ส บุกพ่าย ฮัลล์ ซิตี้ ร่วงเกมพรีเมียร์ลีก",
+  "question": "คิดว่าปัญหาหลักของสเปอร์สตอนนี้คืออะไร?",
+  "poll": [
+    "เกมรุก",
+    "เกมรับ",
+    "อาการบาดเจ็บ"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "sources": [
+    {
+      "title": "\"ฮัลล์\" แกร่งจริงเปิดรังทุบ \"ไก่\" ขยับยึดอันดับ 6",
+      "url": "https://www.dailynews.co.th/news/6438868/",
+      "source": "เดลินิวส์"
+    },
+    {
+      "title": "วิเคราะห์บอล ฮัลล์ พบ สเปอร์ส 14 ธ.ค. 69 ไก่เดือยทองบุกล่าชัย",
+      "url": "https://www.siamsport.co.th/football-international/premierleague/113294/",
+      "source": "Siamsport"
+    },
+    {
+      "title": "เด แซร์บี เผย ฟาน เฮคเก้ ป่วย โตนาลี เจ็บ แต่ทีมมีตัวเลือกพอ",
+      "url": "https://twaslnews1.twaslnews.com/9564491/",
+      "source": "شبكة تواصل الإخبارية"
+    },
+    {
+      "title": "อูโก โยริส ประกาศแขวนถุงมือในวัย 39 ปี ปิดฉาก 11 ปีกับสเปอร์ส พร้อมสถิติรับใช้ทีมชาติฝรั่งเศสมากที่สุด",
+      "url": "https://thestandard.co/hugo-lloris-retires-football-age-39/",
+      "source": "thestandard.co"
+    },
+    {
+      "title": "“ผีแดง” ช้ำในพ่ายทีมบ๊วย “ปราสาทแก้ว” ซูเปอร์คอมฯ ชี้โอกาสร่วงแชมเปียนชิป : Sport fevers\n\n‎ \n#แมนยู #แมนเชสเตอร์ยูไนเต็ด #ปีศาจแดง #แมนยูแพ้ #แฟนผี #ManUtd #คริสตัลพาเลซ #CrystalPalace #พรีเมียร์ลีก #PremierLeague #ผลบอลพรีเมียร์ลีก #ข่าวฟุตบอล #ผีแดง #หนีตกชั้น #แชมเปียนชิป #ซูเปอร์คอมพิวเตอร์ #วิเคราะห์บอล  #ข่าวกีฬา #INNNEWS\n\n‎ \n‎อย่าลืม! กดถูกใจ กดติดตาม กดติดดาว เพจด้วยนะ จะได้ไม่พลาดโพสต์ของสำนักข่าว ไอ.เอ็น.เอ็น.",
+      "url": "https://news.google.com/rss/articles/CBMikAdBVV95cUxPR2xBVHNQekI4T1lmODhKR1lEeWJ4elVpaVJDNFVkUzU3N0p2bWdtcGJpeWI4MXE1cndYdTB0WXRQRDFlVEFMVGJ3T0dMWXI5LWhUNERfWmJDN3dwcEtETC0xUTd2TTdJSlE1QkJFeEpJbXVXQTkxektpU0Yzd0xZOGZja1d4cWhOckF4VWttLXRaOGtUcm5PaVBLVmhMVU0zSlFyeGg4YU1zYVo3WTBNVHU0aDNOcEl5WWk1SGRuUTlNNjFBX1QzNUdDT2xSVFMxby1hRk9waDRTV05fMEtBY3BTRVZ5QVY2UTRIVFFvMXppYVY1dWxrWDN3U3JtdGFEQW1XMDd5eXIwdVhDdHUtT1o2cEFxQWZmNzFyNlpEVmFTMXUyNlhDQnhNTE1HbTkxazJLV3dNWTB3TG9VUl9MLUhxRnJ1TF9jQW9ObUtfSjVBTmpTVnRLU25DRVloWVZVQkN4QVZkdlRwNWRjeThYNDFHdUZkcVdTZ0IzeWc5MERKX0ZyUzV1RXNhaUxyYy1tRnFobzZkX1JDWWZmVDFWQ1dlSFBRUmc0V211b1Y3NzdDTVRwWWsyVXlqQktHMEJiYXpXM24zMm01Q1NRWmE3ZXMtSVh2akZJei1vTFdiNDBuMmFkYU9iT01mVC13eXhJa2VMVjlEdmVvTnFhU0swQm0xUmVuYlVjUW5MSko0UFpDSENWUU1JeWpIakJQTWx3ak9lVGJmMHRiUG9sZDRaRlRVUXBMTGh1Ymh6clcwREFfZGxKeHZfajhHWUswZlNVZDRHRk92XzR6Zk45OWxVVjl2TVhJWWZydFhMVTJEWHI2SUNOdE12aUtOQ1kxRHZ3RnZjNWN5QW0wQ0FWcDFPRmszRE5VXzQxZ0RJUG5XUlcwQi1BaVdIeGlGdHNlQWxYTWZvcDE0UWg5dzY0d0d1ZndOcEx2UDVrX0hMVDRrOTlJZnVkOTVmTEp4SmVRM29hRWg1MFc5UDVaclV0SFBVMWJSdlhXaF9oZkY2MGRVYl9XaTRFQlNXQlNaVmVSems3ZXIwNF9IdFlBN0MzYU42aW5DUUlzUHN5N2xHWkYzSERJM2J2UndJSWlZQUdzZTFYdUFkT3F1VXlJWUJXTjl6R2RkSlRGbVpyWkd3bmpyRFhLN3ctNWwtTVZCRlFGdHY4MGt2VHVWWTF6ZjlpWWJnV3pfUGFXMFZndG1sOWNTX0g?oc=5",
+      "source": "Facebook"
+    },
+    {
+      "title": "ท็อตแน่ม ฮอตสเปอร์ พบกับ ฮัลล์ ซิตี้: โอกาสที่จะลดช่องว่างกับทีมในกลุ่มท็อป 5",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZRlZpUVlfY3liVG1XRlM4eEtMQ0VXS1dLSllvZGZJcmx1LXE1d2ZSMjM5UzNlNVdJTjg1M1d0UHdrUFFJR21VXzdRdnpjQUxDUElxenlURDRCb2pRMkF3aEJTRFBEV1U5b2I4em9QbE5qUDg?oc=5",
+      "source": "Vietnam.vn"
+    }
+  ]
+}
