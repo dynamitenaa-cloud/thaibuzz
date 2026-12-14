@@ -29,14 +29,14 @@
   {
    "rank": 3,
    "team": "AC Milan",
-   "p": 14,
+   "p": 15,
    "w": 10,
-   "d": 3,
+   "d": 4,
    "l": 1,
-   "gf": 30,
-   "ga": 14,
+   "gf": 31,
+   "ga": 15,
    "gd": 16,
-   "pts": 33
+   "pts": 34
   },
   {
    "rank": 4,
@@ -101,14 +101,14 @@
   {
    "rank": 9,
    "team": "Napoli",
-   "p": 14,
+   "p": 15,
    "w": 5,
-   "d": 4,
+   "d": 5,
    "l": 5,
-   "gf": 19,
-   "ga": 15,
+   "gf": 20,
+   "ga": 16,
    "gd": 4,
-   "pts": 19
+   "pts": 20
   },
   {
    "rank": 10,
@@ -244,220 +244,6 @@
   }
  ],
  "results": [
-  {
-   "id": "401875017",
-   "date": "2026-12-06T11:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Genoa",
-   "away": "Torino",
-   "hs": "2",
-   "as": "2",
-   "venue": "Stadio Luigi Ferraris",
-   "city": "Genova",
-   "country": "Italy",
-   "events": [
-    {
-     "min": "13'",
-     "side": "a",
-     "type": "goal",
-     "player": "Cesare Casadei"
-    },
-    {
-     "min": "35'",
-     "side": "h",
-     "type": "goal",
-     "player": "Hamed Traoré"
-    },
-    {
-     "min": "61'",
-     "side": "h",
-     "type": "goal",
-     "player": "Junior Messias"
-    },
-    {
-     "min": "89'",
-     "side": "a",
-     "type": "goal",
-     "player": "Pietro Pellegri"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "13",
-     "cor": "5",
-     "pos": "53.2",
-     "sot": "3",
-     "sh": "12"
-    },
-    "a": {
-     "foul": "12",
-     "cor": "2",
-     "pos": "46.8",
-     "sot": "4",
-     "sh": "15"
-    }
-   }
-  },
-  {
-   "id": "401875029",
-   "date": "2026-12-06T14:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Lazio",
-   "away": "Atalanta",
-   "hs": "2",
-   "as": "2",
-   "venue": "Olimpico",
-   "city": "Roma",
-   "country": "Italy",
-   "events": [
-    {
-     "min": "20'",
-     "side": "a",
-     "type": "pen",
-     "player": "Franck Kessié"
-    },
-    {
-     "min": "27'",
-     "side": "a",
-     "type": "goal",
-     "player": "Nikola Krstovic"
-    },
-    {
-     "min": "35'",
-     "side": "h",
-     "type": "goal",
-     "player": "Romano Floriani"
-    },
-    {
-     "min": "46'",
-     "side": "h",
-     "type": "goal",
-     "player": "Mattia Zaccagni"
-    },
-    {
-     "min": "74'",
-     "side": "h",
-     "type": "red",
-     "player": "Fisayo Dele-Bashiru"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "9",
-     "cor": "8",
-     "pos": "57",
-     "sot": "5",
-     "sh": "15"
-    },
-    "a": {
-     "foul": "13",
-     "cor": "3",
-     "pos": "43",
-     "sot": "8",
-     "sh": "14"
-    }
-   }
-  },
-  {
-   "id": "401875006",
-   "date": "2026-12-06T17:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Juventus",
-   "away": "Udinese",
-   "hs": "4",
-   "as": "0",
-   "venue": "Allianz Stadium",
-   "city": "Torino",
-   "country": "Italy",
-   "events": [
-    {
-     "min": "17'",
-     "side": "h",
-     "type": "og",
-     "player": "Christian Kabasele"
-    },
-    {
-     "min": "51'",
-     "side": "h",
-     "type": "goal",
-     "player": "Nick Woltemade"
-    },
-    {
-     "min": "77'",
-     "side": "h",
-     "type": "goal",
-     "player": "Kerim Alajbegovic"
-    },
-    {
-     "min": "80'",
-     "side": "h",
-     "type": "goal",
-     "player": "Jérémie Boga"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "11",
-     "cor": "10",
-     "pos": "51.3",
-     "sot": "6",
-     "sh": "16"
-    },
-    "a": {
-     "foul": "5",
-     "cor": "0",
-     "pos": "48.7",
-     "sot": "0",
-     "sh": "4"
-    }
-   }
-  },
-  {
-   "id": "401874995",
-   "date": "2026-12-06T19:45Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "AC Milan",
-   "away": "Parma",
-   "hs": "1",
-   "as": "0",
-   "venue": "San Siro",
-   "city": "Milano",
-   "country": "Italy",
-   "events": [
-    {
-     "min": "83'",
-     "side": "h",
-     "type": "goal",
-     "player": "Ardon Jashari"
-    },
-    {
-     "min": "90'+5'",
-     "side": "a",
-     "type": "red",
-     "player": "Giovanni Fabbian"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "9",
-     "cor": "11",
-     "pos": "64.7",
-     "sot": "4",
-     "sh": "19"
-    },
-    "a": {
-     "foul": "11",
-     "cor": "0",
-     "pos": "35.3",
-     "sot": "0",
-     "sh": "4"
-    }
-   }
-  },
   {
    "id": "401875011",
    "date": "2026-12-07T17:30Z",
@@ -915,39 +701,52 @@
      "sh": "21"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401875028",
    "date": "2026-12-13T19:45Z",
-   "status": "in",
-   "detail": "35'",
+   "status": "post",
+   "detail": "FT",
    "home": "Napoli",
    "away": "AC Milan",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "1",
    "venue": "Stadio Diego Armando Maradona",
    "city": "Napoli",
    "country": "Italy",
-   "events": [],
+   "events": [
+    {
+     "min": "46'",
+     "side": "a",
+     "type": "goal",
+     "player": "Christian Pulisic"
+    },
+    {
+     "min": "52'",
+     "side": "h",
+     "type": "goal",
+     "player": "Scott McTominay"
+    }
+   ],
    "stats": {
     "h": {
-     "foul": "4",
+     "foul": "8",
      "cor": "3",
-     "pos": "53",
-     "sot": "2",
-     "sh": "6"
+     "pos": "52.4",
+     "sot": "8",
+     "sh": "13"
     },
     "a": {
-     "foul": "0",
-     "cor": "1",
-     "pos": "47",
-     "sot": "2",
-     "sh": "2"
+     "foul": "6",
+     "cor": "5",
+     "pos": "47.6",
+     "sot": "7",
+     "sh": "13"
     }
    }
-  },
+  }
+ ],
+ "fixtures": [
   {
    "id": "401875032",
    "date": "2026-12-14T17:30Z",
@@ -1105,5 +904,5 @@
    "country": "Italy"
   }
  ],
- "updatedAt": "2026-12-13T20:21:03.710Z"
+ "updatedAt": "2026-12-14T04:58:56.306Z"
 }

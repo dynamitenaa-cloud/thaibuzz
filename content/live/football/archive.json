@@ -3575,6 +3575,50 @@
     },
     "league": "serie-a"
   },
+  "401875028": {
+    "id": "401875028",
+    "date": "2026-12-13T19:45Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Napoli",
+    "away": "AC Milan",
+    "hs": "1",
+    "as": "1",
+    "venue": "Stadio Diego Armando Maradona",
+    "city": "Napoli",
+    "country": "Italy",
+    "events": [
+      {
+        "min": "46'",
+        "side": "a",
+        "type": "goal",
+        "player": "Christian Pulisic"
+      },
+      {
+        "min": "52'",
+        "side": "h",
+        "type": "goal",
+        "player": "Scott McTominay"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "8",
+        "cor": "3",
+        "pos": "52.4",
+        "sot": "8",
+        "sh": "13"
+      },
+      "a": {
+        "foul": "6",
+        "cor": "5",
+        "pos": "47.6",
+        "sot": "7",
+        "sh": "13"
+      }
+    },
+    "league": "serie-a"
+  },
   "401875029": {
     "id": "401875029",
     "date": "2026-12-06T14:00Z",
@@ -5377,6 +5421,56 @@
         "pos": "47.5",
         "sot": "4",
         "sh": "13"
+      }
+    },
+    "league": "premier-league"
+  },
+  "401879207": {
+    "id": "401879207",
+    "date": "2026-12-13T19:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Crystal Palace",
+    "away": "Manchester United",
+    "hs": "2",
+    "as": "1",
+    "venue": "Selhurst Park",
+    "city": "London",
+    "country": "England",
+    "events": [
+      {
+        "min": "35'",
+        "side": "h",
+        "type": "goal",
+        "player": "Jean-Philippe Mateta"
+      },
+      {
+        "min": "59'",
+        "side": "h",
+        "type": "goal",
+        "player": "Jean-Philippe Mateta"
+      },
+      {
+        "min": "81'",
+        "side": "a",
+        "type": "goal",
+        "player": "Bryan Mbeumo"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "10",
+        "cor": "0",
+        "pos": "36",
+        "sot": "4",
+        "sh": "9"
+      },
+      "a": {
+        "foul": "11",
+        "cor": "10",
+        "pos": "64",
+        "sot": "8",
+        "sh": "25"
       }
     },
     "league": "premier-league"
@@ -8050,6 +8144,68 @@
         "pos": "28.5",
         "sot": "3",
         "sh": "12"
+      }
+    },
+    "league": "laliga"
+  },
+  "401882769": {
+    "id": "401882769",
+    "date": "2026-12-13T20:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Real Madrid",
+    "away": "Osasuna",
+    "hs": "5",
+    "as": "0",
+    "venue": "Santiago Bernabéu",
+    "city": "Madrid",
+    "country": "Spain",
+    "events": [
+      {
+        "min": "23'",
+        "side": "h",
+        "type": "pen",
+        "player": "Kylian Mbappé"
+      },
+      {
+        "min": "51'",
+        "side": "h",
+        "type": "goal",
+        "player": "Bernardo Silva"
+      },
+      {
+        "min": "69'",
+        "side": "h",
+        "type": "goal",
+        "player": "Arda Güler"
+      },
+      {
+        "min": "77'",
+        "side": "h",
+        "type": "goal",
+        "player": "Vinícius Júnior"
+      },
+      {
+        "min": "87'",
+        "side": "h",
+        "type": "goal",
+        "player": "Carlos Espí"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "13",
+        "cor": "10",
+        "pos": "63.7",
+        "sot": "10",
+        "sh": "29"
+      },
+      "a": {
+        "foul": "17",
+        "cor": "0",
+        "pos": "36.3",
+        "sot": "0",
+        "sh": "7"
       }
     },
     "league": "laliga"
@@ -11564,6 +11720,62 @@
         "pos": "39.8",
         "sot": "9",
         "sh": "19"
+      }
+    },
+    "league": "bundesliga"
+  },
+  "401884702": {
+    "id": "401884702",
+    "date": "2026-12-13T18:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Werder Bremen",
+    "away": "Bayer Leverkusen",
+    "hs": "0",
+    "as": "3",
+    "venue": "Weserstadion",
+    "city": "Bremen",
+    "country": "Germany",
+    "events": [
+      {
+        "min": "26'",
+        "side": "a",
+        "type": "goal",
+        "player": "Christian Kofane"
+      },
+      {
+        "min": "51'",
+        "side": "a",
+        "type": "goal",
+        "player": "Afonso Moreira"
+      },
+      {
+        "min": "74'",
+        "side": "h",
+        "type": "red",
+        "player": "Marco Friedl"
+      },
+      {
+        "min": "88'",
+        "side": "a",
+        "type": "goal",
+        "player": "Malik Tillman"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "9",
+        "cor": "3",
+        "pos": "39.4",
+        "sot": "3",
+        "sh": "10"
+      },
+      "a": {
+        "foul": "8",
+        "cor": "6",
+        "pos": "60.6",
+        "sot": "5",
+        "sh": "18"
       }
     },
     "league": "bundesliga"

@@ -17,14 +17,14 @@
   {
    "rank": 2,
    "team": "Real Madrid",
-   "p": 16,
-   "w": 12,
+   "p": 17,
+   "w": 13,
    "d": 1,
    "l": 3,
-   "gf": 39,
+   "gf": 44,
    "ga": 14,
-   "gd": 25,
-   "pts": 37
+   "gd": 30,
+   "pts": 40
   },
   {
    "rank": 3,
@@ -137,13 +137,13 @@
   {
    "rank": 12,
    "team": "Osasuna",
-   "p": 15,
+   "p": 16,
    "w": 5,
    "d": 4,
-   "l": 6,
+   "l": 7,
    "gf": 16,
-   "ga": 24,
-   "gd": -8,
+   "ga": 29,
+   "gd": -13,
    "pts": 19
   },
   {
@@ -244,250 +244,6 @@
   }
  ],
  "results": [
-  {
-   "id": "401882781",
-   "date": "2026-12-06T13:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Osasuna",
-   "away": "Elche",
-   "hs": "2",
-   "as": "0",
-   "venue": "El Sadar",
-   "city": "Pamplona",
-   "country": "Spain",
-   "events": [
-    {
-     "min": "3'",
-     "side": "h",
-     "type": "goal",
-     "player": "Aimar Oroz"
-    },
-    {
-     "min": "50'",
-     "side": "h",
-     "type": "pen",
-     "player": "Ante Budimir"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "15",
-     "cor": "1",
-     "pos": "28.6",
-     "sot": "4",
-     "sh": "11"
-    },
-    "a": {
-     "foul": "12",
-     "cor": "11",
-     "pos": "71.4",
-     "sot": "4",
-     "sh": "15"
-    }
-   }
-  },
-  {
-   "id": "401882785",
-   "date": "2026-12-06T15:15Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Athletic Club",
-   "away": "Real Madrid",
-   "hs": "1",
-   "as": "1",
-   "venue": "San Mamés",
-   "city": "Bilbao",
-   "country": "Spain",
-   "events": [
-    {
-     "min": "33'",
-     "side": "a",
-     "type": "red",
-     "player": "Aurélien Tchouaméni"
-    },
-    {
-     "min": "51'",
-     "side": "h",
-     "type": "goal",
-     "player": "Aymeric Laporte"
-    },
-    {
-     "min": "56'",
-     "side": "a",
-     "type": "goal",
-     "player": "Dean Huijsen"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "27",
-     "cor": "8",
-     "pos": "59.3",
-     "sot": "5",
-     "sh": "18"
-    },
-    "a": {
-     "foul": "8",
-     "cor": "4",
-     "pos": "40.7",
-     "sot": "3",
-     "sh": "9"
-    }
-   }
-  },
-  {
-   "id": "401882782",
-   "date": "2026-12-06T17:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Getafe",
-   "away": "Valencia",
-   "hs": "0",
-   "as": "3",
-   "venue": "Estadio Coliseum",
-   "city": "Getafe",
-   "country": "Spain",
-   "events": [
-    {
-     "min": "65'",
-     "side": "a",
-     "type": "pen",
-     "player": "Pepelu"
-    },
-    {
-     "min": "68'",
-     "side": "a",
-     "type": "goal",
-     "player": "Arnaut Danjuma"
-    },
-    {
-     "min": "78'",
-     "side": "a",
-     "type": "goal",
-     "player": "Arnaut Danjuma"
-    },
-    {
-     "min": "90'+2'",
-     "side": "h",
-     "type": "red",
-     "player": "Sebastián Boselli"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "14",
-     "cor": "6",
-     "pos": "59.5",
-     "sot": "4",
-     "sh": "19"
-    },
-    "a": {
-     "foul": "15",
-     "cor": "1",
-     "pos": "40.5",
-     "sot": "3",
-     "sh": "5"
-    }
-   }
-  },
-  {
-   "id": "401882784",
-   "date": "2026-12-06T20:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Atlético Madrid",
-   "away": "Real Betis",
-   "hs": "5",
-   "as": "6",
-   "venue": "Riyadh Air Metropolitano",
-   "city": "Madrid",
-   "country": "Spain",
-   "events": [
-    {
-     "min": "6'",
-     "side": "h",
-     "type": "goal",
-     "player": "Marc Pubill"
-    },
-    {
-     "min": "31'",
-     "side": "h",
-     "type": "goal",
-     "player": "Giuliano Simeone"
-    },
-    {
-     "min": "39'",
-     "side": "a",
-     "type": "goal",
-     "player": "Isco"
-    },
-    {
-     "min": "46'",
-     "side": "a",
-     "type": "goal",
-     "player": "Abde Ezzalzouli"
-    },
-    {
-     "min": "51'",
-     "side": "a",
-     "type": "goal",
-     "player": "Cucho Hernández"
-    },
-    {
-     "min": "55'",
-     "side": "a",
-     "type": "goal",
-     "player": "Nelson Deossa"
-    },
-    {
-     "min": "64'",
-     "side": "h",
-     "type": "goal",
-     "player": "Álex Baena"
-    },
-    {
-     "min": "67'",
-     "side": "h",
-     "type": "goal",
-     "player": "Jonathan David"
-    },
-    {
-     "min": "81'",
-     "side": "h",
-     "type": "pen",
-     "player": "Alejandro Grimaldo"
-    },
-    {
-     "min": "86'",
-     "side": "a",
-     "type": "goal",
-     "player": "Troy Parrott"
-    },
-    {
-     "min": "90'+9'",
-     "side": "a",
-     "type": "goal",
-     "player": "Abde Ezzalzouli"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "12",
-     "cor": "8",
-     "pos": "60.6",
-     "sot": "7",
-     "sh": "15"
-    },
-    "a": {
-     "foul": "6",
-     "cor": "3",
-     "pos": "39.4",
-     "sot": "9",
-     "sh": "13"
-    }
-   }
-  },
   {
    "id": "401882778",
    "date": "2026-12-07T20:00Z",
@@ -1036,39 +792,70 @@
      "sh": "12"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401882769",
    "date": "2026-12-13T20:00Z",
-   "status": "in",
-   "detail": "19'",
+   "status": "post",
+   "detail": "FT",
    "home": "Real Madrid",
    "away": "Osasuna",
-   "hs": "0",
+   "hs": "5",
    "as": "0",
    "venue": "Santiago Bernabéu",
    "city": "Madrid",
    "country": "Spain",
-   "events": [],
+   "events": [
+    {
+     "min": "23'",
+     "side": "h",
+     "type": "pen",
+     "player": "Kylian Mbappé"
+    },
+    {
+     "min": "51'",
+     "side": "h",
+     "type": "goal",
+     "player": "Bernardo Silva"
+    },
+    {
+     "min": "69'",
+     "side": "h",
+     "type": "goal",
+     "player": "Arda Güler"
+    },
+    {
+     "min": "77'",
+     "side": "h",
+     "type": "goal",
+     "player": "Vinícius Júnior"
+    },
+    {
+     "min": "87'",
+     "side": "h",
+     "type": "goal",
+     "player": "Carlos Espí"
+    }
+   ],
    "stats": {
     "h": {
-     "foul": "1",
-     "cor": "4",
-     "pos": "64.2",
-     "sot": "2",
-     "sh": "5"
+     "foul": "13",
+     "cor": "10",
+     "pos": "63.7",
+     "sot": "10",
+     "sh": "29"
     },
     "a": {
-     "foul": "3",
+     "foul": "17",
      "cor": "0",
-     "pos": "35.8",
+     "pos": "36.3",
      "sot": "0",
-     "sh": "1"
+     "sh": "7"
     }
    }
-  },
+  }
+ ],
+ "fixtures": [
   {
    "id": "401882772",
    "date": "2026-12-14T20:00Z",
@@ -1198,7 +985,20 @@
    "venue": "Riazor",
    "city": "La Coruña",
    "country": "Spain"
+  },
+  {
+   "id": "401882765",
+   "date": "2026-12-21T20:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Athletic Club",
+   "away": "Real Betis",
+   "hs": "0",
+   "as": "0",
+   "venue": "San Mamés",
+   "city": "Bilbao",
+   "country": "Spain"
   }
  ],
- "updatedAt": "2026-12-13T20:21:03.233Z"
+ "updatedAt": "2026-12-14T04:58:56.231Z"
 }
