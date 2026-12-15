@@ -1,0 +1,98 @@
+{
+  "slug": "20261215-38787ed9",
+  "title": "มัดรวมคุ้ม Apple TV และ Apple Arcade ฟรีใน iCloud+ เริ่มต้น 35 บาท",
+  "excerpt": "ข่าวใหญ่สายไอทีสะเทือนวงการ เมื่อ Apple ประกาศปรับแพ็กเกจ iCloud+ ครั้งใหญ่ มัดรวมความบันเทิงทั้ง Apple TV และ Apple Arcade ให้ใช้งานได้แบบไม่ต้องจ่ายเพิ่ม เริ่มต้นเพียง 35 บาทต่อเดือนเท่านั้น",
+  "summary": [
+    "Apple ปรับแพ็กเกจ iCloud+ ครั้งใหญ่ในประเทศไทย",
+    "เพิ่มความคุ้มค่าด้วยการมัดรวม Apple TV, Apple Arcade และ Apple Music Select"
+  ],
+  "sections": [
+    {
+      "heading": "ปรับใหญ่ iCloud+",
+      "paragraphs": [
+        "“Apple เดินเกมโหด มัดรวม Apple TV-Arcade-Music ใน iCloud+ เริ่ม 35 บาทต่อเดือน” รายงานจากสื่อไทยระบุถึงการเปลี่ยนแปลงครั้งใหญ่ที่ทำเอาสายสตรีมมิ่งต้องเฮลั่น เพราะตอนนี้ผู้ใช้งานในไทยสามารถเข้าถึงความบันเทิงแบบจัดเต็มได้ในราคาประหยัดสุด ๆ",
+        "การอัปเดตครั้งนี้ทำให้บริการเสริมยอดฮิตถูกรวบมาไว้ในที่เดียว ช่วยให้ประหยัดค่าใช้จ่ายรายเดือนไปได้เยอะมาก ใครที่เคยลังเลเรื่องค่าบริการบอกเลยว่าตอนนี้คุ้มค่ากว่าเดิมหลายเท่าตัว"
+      ]
+    },
+    {
+      "heading": "ความคุ้มค่า",
+      "paragraphs": [
+        "นอกจากเรื่องราคาเริ่มต้นเบา ๆ แล้ว ฟีเจอร์ใหม่ ๆ อย่าง tvOS 27.3 บน Apple TV 4K ก็ทยอยปล่อยออกมาเสริมทัพความสนุก ทั้งการรองรับภาษาเพิ่มเติมของ Siri AI วิดีโอพอดแคสต์ และโปรแกรมออกกำลังกายใหม่เอาใจสายเฮลตี้ ทำให้การใช้งานอุปกรณ์ใน ecosystem ของ Apple สนุกและครบเครื่องยิ่งขึ้นกว่าเดิมแบบก้าวกระโดด"
+      ]
+    }
+  ],
+  "timeline": [],
+  "faq": [
+    {
+      "q": "Apple TV ใน iCloud+ ราคาเท่าไหร่?",
+      "a": "เริ่มต้น 35 บาทต่อเดือน"
+    }
+  ],
+  "tags": [
+    "Apple TV",
+    "iCloud+",
+    "Apple Arcade",
+    "Apple Music"
+  ],
+  "entities": [
+    {
+      "name": "Apple TV",
+      "type": "work"
+    },
+    {
+      "name": "iCloud+",
+      "type": "other"
+    }
+  ],
+  "category": "ไลฟ์สไตล์",
+  "thumb": "/thumbs/20261215-38787ed9.jpg",
+  "thumbSm": "/thumbs/20261215-38787ed9-sm.webp",
+  "thumbClean": "/thumbs/20261215-38787ed9-clean.webp",
+  "thumbLg": "/thumbs/20261215-38787ed9-clean.webp",
+  "imageAlt": "หน้าจอ Apple TV และอุปกรณ์ Apple",
+  "imageCredit": "MacRumors",
+  "createdAt": "2026-12-15T08:58:13.578Z",
+  "traffic": 1000,
+  "keyword": "apple tv",
+  "format": "brief",
+  "hook": "จ่ายแค่ 35 บาทแต่ได้ดู Apple TV คุ้มมาก",
+  "question": "ใครจะสมัคร iCloud+ แพ็กเกจใหม่นี้บ้าง?",
+  "poll": [
+    "สมัครแน่นอน คุ้มมาก",
+    "ขอรอดูรีวิวก่อน",
+    "ยังไม่สนใจ"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "sources": [
+    {
+      "title": "Apple Releases visionOS 27.3",
+      "url": "https://www.macrumors.com/2026/12/14/apple-releases-visionos-27-3/",
+      "source": "MacRumors"
+    },
+    {
+      "title": "3 Changes Available On Your Apple TV 4K With tvOS 27.3",
+      "url": "https://www.bgr.com/2345613/apple-tv-4k-big-changes-tvos-27-3/",
+      "source": "BGR"
+    },
+    {
+      "title": "Apple Releases watchOS 27.3 for Apple Watch: What’s New",
+      "url": "https://www.macobserver.com/news/apple-releases-watchos-27-3-for-apple-watch-whats-new/",
+      "source": "The Mac Observer"
+    },
+    {
+      "title": "iCloud+ ราคาเท่าไหร่? ล่าสุดรวม Apple TV และ Apple Arcade โดยไม่ต้องจ่ายเพิ่ม",
+      "url": "https://it24hrs.com/2026/icloud-plus-apple-tv-arcade-thailand/",
+      "source": "iT24Hrs by ปานระพี"
+    },
+    {
+      "title": "Apple เดินเกมโหด มัดรวม Apple TV-Arcade-Music ใน iCloud+ เริ่ม 35 บาทต่อเดือน",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yV2lGRTQ1OEdwaTEzaThqc2NEamhTSXMtTWxWWlhRNnFRSEs3REF6Zmo1Sm83Uy1peFJoeXlMaEg0ZHFZai1zd1J6enNKR2tFd3Q0TDZ0ZWpxdw?oc=5",
+      "source": "Thansettakij"
+    },
+    {
+      "title": "Apple ขยาย iCloud+ ให้ครอบคลุม Apple TV, Apple Arcade และ Apple Music Select ในประเทศไทย",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTjlLb1JBb0dkZFkzZHhCZ24tbG0zWHhlZVlqcnFZSmJPVDgwUjZMa1ZzM1hEZ1BvQUxtWW1pSWpRN1B6MGdvdE1yR3diczRKc2lSMEhicDMtWGR2Ukx0bWhqdkl3MjhrTnJMOVlkMk9wMW1RTHJuXzZ5VzdkV2lfY3lYS0t6eHlDa0dLSFNFYkU4Zms?oc=5",
+      "source": "Specphone"
+    }
+  ]
+}

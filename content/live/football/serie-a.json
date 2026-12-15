@@ -245,122 +245,6 @@
  ],
  "results": [
   {
-   "id": "401875011",
-   "date": "2026-12-07T17:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Venezia",
-   "away": "Sassuolo",
-   "hs": "2",
-   "as": "1",
-   "venue": "Stadio Pier Luigi Penzo",
-   "city": "Venezia",
-   "country": "Italy",
-   "events": [
-    {
-     "min": "11'",
-     "side": "a",
-     "type": "goal",
-     "player": "Kieron Bowie"
-    },
-    {
-     "min": "18'",
-     "side": "a",
-     "type": "red",
-     "player": "Kieron Bowie"
-    },
-    {
-     "min": "48'",
-     "side": "h",
-     "type": "goal",
-     "player": "Andrea Adorante"
-    },
-    {
-     "min": "73'",
-     "side": "h",
-     "type": "goal",
-     "player": "Andrea Adorante"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "15",
-     "cor": "8",
-     "pos": "65.5",
-     "sot": "8",
-     "sh": "30"
-    },
-    "a": {
-     "foul": "10",
-     "cor": "3",
-     "pos": "34.5",
-     "sot": "3",
-     "sh": "10"
-    }
-   }
-  },
-  {
-   "id": "401875107",
-   "date": "2026-12-07T19:45Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Fiorentina",
-   "away": "Cagliari",
-   "hs": "3",
-   "as": "1",
-   "venue": "Stadio Artemio Franchi",
-   "city": "Firenze",
-   "country": "Italy",
-   "events": [
-    {
-     "min": "14'",
-     "side": "a",
-     "type": "goal",
-     "player": "Michel Adopo"
-    },
-    {
-     "min": "39'",
-     "side": "h",
-     "type": "goal",
-     "player": "Mateo Pellegrino"
-    },
-    {
-     "min": "44'",
-     "side": "h",
-     "type": "goal",
-     "player": "Mateo Pellegrino"
-    },
-    {
-     "min": "87'",
-     "side": "a",
-     "type": "red",
-     "player": "Paul Mendy"
-    },
-    {
-     "min": "90'+2'",
-     "side": "h",
-     "type": "goal",
-     "player": "Christ Inao Oulaï"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "13",
-     "cor": "8",
-     "pos": "56.4",
-     "sot": "11",
-     "sh": "27"
-    },
-    "a": {
-     "foul": "11",
-     "cor": "3",
-     "pos": "43.6",
-     "sot": "3",
-     "sh": "5"
-    }
-   }
-  },
-  {
    "id": "401874775",
    "date": "2026-12-11T19:45Z",
    "status": "post",
@@ -976,5 +860,5 @@
    "country": "Italy"
   }
  ],
- "updatedAt": "2026-12-14T22:18:48.632Z"
+ "updatedAt": "2026-12-15T09:00:06.354Z"
 }

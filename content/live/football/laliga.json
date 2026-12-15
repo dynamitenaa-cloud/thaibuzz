@@ -245,79 +245,6 @@
  ],
  "results": [
   {
-   "id": "401882778",
-   "date": "2026-12-07T20:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Sevilla",
-   "away": "Málaga",
-   "hs": "6",
-   "as": "1",
-   "venue": "Ramón Sánchez Pizjuán Stadium",
-   "city": "Sevilla",
-   "country": "Spain",
-   "events": [
-    {
-     "min": "8'",
-     "side": "h",
-     "type": "goal",
-     "player": "Rubén Vargas"
-    },
-    {
-     "min": "13'",
-     "side": "a",
-     "type": "og",
-     "player": "Enrique Salas"
-    },
-    {
-     "min": "30'",
-     "side": "h",
-     "type": "goal",
-     "player": "Gabriel Suazo"
-    },
-    {
-     "min": "50'",
-     "side": "h",
-     "type": "goal",
-     "player": "Youssouf Fofana"
-    },
-    {
-     "min": "68'",
-     "side": "h",
-     "type": "goal",
-     "player": "Rubén Vargas"
-    },
-    {
-     "min": "81'",
-     "side": "h",
-     "type": "goal",
-     "player": "Peque"
-    },
-    {
-     "min": "85'",
-     "side": "h",
-     "type": "goal",
-     "player": "Isaac Romero"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "18",
-     "cor": "5",
-     "pos": "50.9",
-     "sot": "9",
-     "sh": "17"
-    },
-    "a": {
-     "foul": "11",
-     "cor": "4",
-     "pos": "49.1",
-     "sot": "1",
-     "sh": "9"
-    }
-   }
-  },
-  {
    "id": "401882849",
    "date": "2026-12-09T19:00Z",
    "status": "post",
@@ -1036,5 +963,5 @@
    "country": "Spain"
   }
  ],
- "updatedAt": "2026-12-14T22:18:48.544Z"
+ "updatedAt": "2026-12-15T09:00:06.267Z"
 }
