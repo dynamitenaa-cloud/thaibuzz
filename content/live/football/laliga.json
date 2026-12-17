@@ -245,67 +245,6 @@
  ],
  "results": [
   {
-   "id": "401882849",
-   "date": "2026-12-09T19:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Rayo Vallecano",
-   "away": "Athletic Club",
-   "hs": "0",
-   "as": "5",
-   "venue": "Estadio de Vallecas",
-   "city": "Madrid",
-   "country": "Spain",
-   "events": [
-    {
-     "min": "37'",
-     "side": "a",
-     "type": "goal",
-     "player": "Beñat Gerenabarrena"
-    },
-    {
-     "min": "45'+2'",
-     "side": "a",
-     "type": "goal",
-     "player": "Oihan Sancet"
-    },
-    {
-     "min": "64'",
-     "side": "a",
-     "type": "goal",
-     "player": "Iñigo Ruiz de Galarreta"
-    },
-    {
-     "min": "73'",
-     "side": "a",
-     "type": "goal",
-     "player": "Aymeric Laporte"
-    },
-    {
-     "min": "90'+2'",
-     "side": "a",
-     "type": "goal",
-     "player": "Álex Berenguer"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "8",
-     "cor": "3",
-     "pos": "49.9",
-     "sot": "6",
-     "sh": "15"
-    },
-    "a": {
-     "foul": "18",
-     "cor": "7",
-     "pos": "50.1",
-     "sot": "6",
-     "sh": "9"
-    }
-   }
-  },
-  {
    "id": "401882773",
    "date": "2026-12-11T20:00Z",
    "status": "post",
@@ -963,5 +902,5 @@
    "country": "Spain"
   }
  ],
- "updatedAt": "2026-12-15T09:00:06.267Z"
+ "updatedAt": "2026-12-17T00:53:00.158Z"
 }
