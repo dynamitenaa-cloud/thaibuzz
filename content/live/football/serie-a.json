@@ -17,14 +17,14 @@
   {
    "rank": 2,
    "team": "Internazionale",
-   "p": 15,
-   "w": 10,
+   "p": 16,
+   "w": 11,
    "d": 4,
    "l": 1,
-   "gf": 43,
-   "ga": 24,
-   "gd": 19,
-   "pts": 34
+   "gf": 48,
+   "ga": 25,
+   "gd": 23,
+   "pts": 37
   },
   {
    "rank": 3,
@@ -173,13 +173,13 @@
   {
    "rank": 15,
    "team": "Lecce",
-   "p": 15,
+   "p": 16,
    "w": 4,
    "d": 1,
-   "l": 10,
-   "gf": 14,
-   "ga": 28,
-   "gd": -14,
+   "l": 11,
+   "gf": 15,
+   "ga": 33,
+   "gd": -18,
    "pts": 13
   },
   {
@@ -805,18 +805,16 @@
      "sh": "17"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401874996",
    "date": "2026-12-18T19:45Z",
-   "status": "in",
-   "detail": "75'",
+   "status": "post",
+   "detail": "FT",
    "home": "Lecce",
    "away": "Internazionale",
    "hs": "1",
-   "as": "4",
+   "as": "5",
    "venue": "Via Del Mare",
    "city": "Lecce",
    "country": "Italy",
@@ -850,25 +848,33 @@
      "side": "a",
      "type": "goal",
      "player": "Marcus Thuram"
+    },
+    {
+     "min": "83'",
+     "side": "a",
+     "type": "goal",
+     "player": "Ange-Yoan Bonny"
     }
    ],
    "stats": {
     "h": {
-     "foul": "12",
-     "cor": "5",
-     "pos": "29.5",
-     "sot": "5",
-     "sh": "12"
+     "foul": "14",
+     "cor": "8",
+     "pos": "31.9",
+     "sot": "8",
+     "sh": "18"
     },
     "a": {
-     "foul": "7",
+     "foul": "8",
      "cor": "1",
-     "pos": "70.5",
-     "sot": "6",
-     "sh": "7"
+     "pos": "68.1",
+     "sot": "7",
+     "sh": "8"
     }
    }
-  },
+  }
+ ],
+ "fixtures": [
   {
    "id": "401874973",
    "date": "2026-12-19T14:00Z",
@@ -974,5 +980,5 @@
    "country": "Italy"
   }
  ],
- "updatedAt": "2026-12-18T21:20:21.047Z"
+ "updatedAt": "2026-12-18T21:57:41.487Z"
 }

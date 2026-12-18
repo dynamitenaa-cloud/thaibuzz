@@ -16,6 +16,18 @@
   },
   {
    "rank": 2,
+   "team": "Bayern Munich",
+   "p": 14,
+   "w": 8,
+   "d": 5,
+   "l": 1,
+   "gf": 34,
+   "ga": 13,
+   "gd": 21,
+   "pts": 29
+  },
+  {
+   "rank": 3,
    "team": "Bayer Leverkusen",
    "p": 13,
    "w": 9,
@@ -27,7 +39,7 @@
    "pts": 28
   },
   {
-   "rank": 3,
+   "rank": 4,
    "team": "SC Freiburg",
    "p": 13,
    "w": 8,
@@ -37,18 +49,6 @@
    "ga": 14,
    "gd": 14,
    "pts": 27
-  },
-  {
-   "rank": 4,
-   "team": "Bayern Munich",
-   "p": 13,
-   "w": 7,
-   "d": 5,
-   "l": 1,
-   "gf": 32,
-   "ga": 13,
-   "gd": 19,
-   "pts": 26
   },
   {
    "rank": 5,
@@ -77,13 +77,13 @@
   {
    "rank": 7,
    "team": "Werder Bremen",
-   "p": 13,
+   "p": 14,
    "w": 5,
    "d": 4,
-   "l": 4,
+   "l": 5,
    "gf": 25,
-   "ga": 23,
-   "gd": 2,
+   "ga": 25,
+   "gd": 0,
    "pts": 19
   },
   {
@@ -744,14 +744,12 @@
      "sh": "18"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401884700",
    "date": "2026-12-18T19:30Z",
-   "status": "in",
-   "detail": "90'",
+   "status": "post",
+   "detail": "FT",
    "home": "Bayern Munich",
    "away": "Werder Bremen",
    "hs": "2",
@@ -777,19 +775,21 @@
     "h": {
      "foul": "3",
      "cor": "8",
-     "pos": "64.4",
+     "pos": "63.6",
      "sot": "9",
      "sh": "19"
     },
     "a": {
      "foul": "4",
      "cor": "1",
-     "pos": "35.6",
+     "pos": "36.4",
      "sot": "4",
      "sh": "7"
     }
    }
-  },
+  }
+ ],
+ "fixtures": [
   {
    "id": "401884698",
    "date": "2026-12-19T14:30Z",
@@ -895,5 +895,5 @@
    "country": "Germany"
   }
  ],
- "updatedAt": "2026-12-18T21:20:21.382Z"
+ "updatedAt": "2026-12-18T21:57:41.805Z"
 }
