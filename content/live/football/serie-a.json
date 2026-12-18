@@ -732,15 +732,32 @@
   {
    "id": "401875016",
    "date": "2026-12-18T17:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "9'",
    "home": "Frosinone",
    "away": "Lazio",
    "hs": "0",
    "as": "0",
    "venue": "Stadio Benito Stirpe",
    "city": "Frosinone",
-   "country": "Italy"
+   "country": "Italy",
+   "events": [],
+   "stats": {
+    "h": {
+     "foul": "1",
+     "cor": "0",
+     "pos": "51.7",
+     "sot": "1",
+     "sh": "2"
+    },
+    "a": {
+     "foul": "0",
+     "cor": "1",
+     "pos": "48.3",
+     "sot": "1",
+     "sh": "1"
+    }
+   }
   },
   {
    "id": "401874996",
@@ -860,5 +877,5 @@
    "country": "Italy"
   }
  ],
- "updatedAt": "2026-12-15T09:00:06.354Z"
+ "updatedAt": "2026-12-18T17:40:40.115Z"
 }
