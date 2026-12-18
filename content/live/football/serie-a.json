@@ -5,14 +5,14 @@
   {
    "rank": 1,
    "team": "Lazio",
-   "p": 15,
-   "w": 12,
+   "p": 16,
+   "w": 13,
    "d": 3,
    "l": 0,
-   "gf": 34,
-   "ga": 13,
-   "gd": 21,
-   "pts": 39
+   "gf": 40,
+   "ga": 15,
+   "gd": 25,
+   "pts": 42
   },
   {
    "rank": 2,
@@ -65,13 +65,13 @@
   {
    "rank": 6,
    "team": "Frosinone",
-   "p": 15,
+   "p": 16,
    "w": 8,
    "d": 3,
-   "l": 4,
-   "gf": 35,
-   "ga": 26,
-   "gd": 9,
+   "l": 5,
+   "gf": 37,
+   "ga": 32,
+   "gd": 5,
    "pts": 27
   },
   {
@@ -726,51 +726,148 @@
      "sh": "5"
     }
    }
+  },
+  {
+   "id": "401875016",
+   "date": "2026-12-18T17:30Z",
+   "status": "post",
+   "detail": "FT",
+   "home": "Frosinone",
+   "away": "Lazio",
+   "hs": "2",
+   "as": "6",
+   "venue": "Stadio Benito Stirpe",
+   "city": "Frosinone",
+   "country": "Italy",
+   "events": [
+    {
+     "min": "29'",
+     "side": "a",
+     "type": "goal",
+     "player": "Fisayo Dele-Bashiru"
+    },
+    {
+     "min": "44'",
+     "side": "a",
+     "type": "goal",
+     "player": "Gustav Isaksen"
+    },
+    {
+     "min": "46'",
+     "side": "a",
+     "type": "goal",
+     "player": "Nicolò Rovella"
+    },
+    {
+     "min": "55'",
+     "side": "a",
+     "type": "goal",
+     "player": "Nicolò Rovella"
+    },
+    {
+     "min": "63'",
+     "side": "a",
+     "type": "goal",
+     "player": "Mattia Zaccagni"
+    },
+    {
+     "min": "64'",
+     "side": "a",
+     "type": "goal",
+     "player": "Davide Frattesi"
+    },
+    {
+     "min": "82'",
+     "side": "h",
+     "type": "pen",
+     "player": "Antonio Raimondo"
+    },
+    {
+     "min": "86'",
+     "side": "h",
+     "type": "goal",
+     "player": "Romano Schmid"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "13",
+     "cor": "5",
+     "pos": "48.9",
+     "sot": "8",
+     "sh": "21"
+    },
+    "a": {
+     "foul": "10",
+     "cor": "4",
+     "pos": "51.1",
+     "sot": "10",
+     "sh": "17"
+    }
+   }
   }
  ],
  "fixtures": [
   {
-   "id": "401875016",
-   "date": "2026-12-18T17:30Z",
-   "status": "in",
-   "detail": "9'",
-   "home": "Frosinone",
-   "away": "Lazio",
-   "hs": "0",
-   "as": "0",
-   "venue": "Stadio Benito Stirpe",
-   "city": "Frosinone",
-   "country": "Italy",
-   "events": [],
-   "stats": {
-    "h": {
-     "foul": "1",
-     "cor": "0",
-     "pos": "51.7",
-     "sot": "1",
-     "sh": "2"
-    },
-    "a": {
-     "foul": "0",
-     "cor": "1",
-     "pos": "48.3",
-     "sot": "1",
-     "sh": "1"
-    }
-   }
-  },
-  {
    "id": "401874996",
    "date": "2026-12-18T19:45Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "75'",
    "home": "Lecce",
    "away": "Internazionale",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "4",
    "venue": "Via Del Mare",
    "city": "Lecce",
-   "country": "Italy"
+   "country": "Italy",
+   "events": [
+    {
+     "min": "15'",
+     "side": "a",
+     "type": "goal",
+     "player": "Pio Esposito"
+    },
+    {
+     "min": "17'",
+     "side": "a",
+     "type": "goal",
+     "player": "Nicolò Barella"
+    },
+    {
+     "min": "43'",
+     "side": "a",
+     "type": "goal",
+     "player": "Nicolò Barella"
+    },
+    {
+     "min": "55'",
+     "side": "h",
+     "type": "goal",
+     "player": "Willem Geubbels"
+    },
+    {
+     "min": "64'",
+     "side": "a",
+     "type": "goal",
+     "player": "Marcus Thuram"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "12",
+     "cor": "5",
+     "pos": "29.5",
+     "sot": "5",
+     "sh": "12"
+    },
+    "a": {
+     "foul": "7",
+     "cor": "1",
+     "pos": "70.5",
+     "sot": "6",
+     "sh": "7"
+    }
+   }
   },
   {
    "id": "401874973",
@@ -877,5 +974,5 @@
    "country": "Italy"
   }
  ],
- "updatedAt": "2026-12-18T17:40:40.115Z"
+ "updatedAt": "2026-12-18T21:20:21.047Z"
 }

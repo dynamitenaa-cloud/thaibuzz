@@ -3401,6 +3401,86 @@
     },
     "league": "serie-a"
   },
+  "401875016": {
+    "id": "401875016",
+    "date": "2026-12-18T17:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Frosinone",
+    "away": "Lazio",
+    "hs": "2",
+    "as": "6",
+    "venue": "Stadio Benito Stirpe",
+    "city": "Frosinone",
+    "country": "Italy",
+    "events": [
+      {
+        "min": "29'",
+        "side": "a",
+        "type": "goal",
+        "player": "Fisayo Dele-Bashiru"
+      },
+      {
+        "min": "44'",
+        "side": "a",
+        "type": "goal",
+        "player": "Gustav Isaksen"
+      },
+      {
+        "min": "46'",
+        "side": "a",
+        "type": "goal",
+        "player": "Nicolò Rovella"
+      },
+      {
+        "min": "55'",
+        "side": "a",
+        "type": "goal",
+        "player": "Nicolò Rovella"
+      },
+      {
+        "min": "63'",
+        "side": "a",
+        "type": "goal",
+        "player": "Mattia Zaccagni"
+      },
+      {
+        "min": "64'",
+        "side": "a",
+        "type": "goal",
+        "player": "Davide Frattesi"
+      },
+      {
+        "min": "82'",
+        "side": "h",
+        "type": "pen",
+        "player": "Antonio Raimondo"
+      },
+      {
+        "min": "86'",
+        "side": "h",
+        "type": "goal",
+        "player": "Romano Schmid"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "13",
+        "cor": "5",
+        "pos": "48.9",
+        "sot": "8",
+        "sh": "21"
+      },
+      "a": {
+        "foul": "10",
+        "cor": "4",
+        "pos": "51.1",
+        "sot": "10",
+        "sh": "17"
+      }
+    },
+    "league": "serie-a"
+  },
   "401875017": {
     "id": "401875017",
     "date": "2026-12-06T11:30Z",
