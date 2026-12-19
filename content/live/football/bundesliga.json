@@ -221,61 +221,6 @@
  ],
  "results": [
   {
-   "id": "401884704",
-   "date": "2026-12-11T19:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Hamburg SV",
-   "away": "Schalke 04",
-   "hs": "1",
-   "as": "3",
-   "venue": "Volksparkstadion",
-   "city": "Hamburg Norderstedt",
-   "country": "Germany",
-   "events": [
-    {
-     "min": "10'",
-     "side": "a",
-     "type": "goal",
-     "player": "Kenan Karaman"
-    },
-    {
-     "min": "11'",
-     "side": "a",
-     "type": "goal",
-     "player": "Moussa Sylla"
-    },
-    {
-     "min": "45'+4'",
-     "side": "a",
-     "type": "goal",
-     "player": "Hwang Hee-Chan"
-    },
-    {
-     "min": "83'",
-     "side": "h",
-     "type": "goal",
-     "player": "Sebastiaan Bornauw"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "10",
-     "cor": "7",
-     "pos": "64.8",
-     "sot": "7",
-     "sh": "15"
-    },
-    "a": {
-     "foul": "21",
-     "cor": "1",
-     "pos": "35.2",
-     "sot": "3",
-     "sh": "8"
-    }
-   }
-  },
-  {
    "id": "401884709",
    "date": "2026-12-12T14:30Z",
    "status": "post",
@@ -895,5 +840,5 @@
    "country": "Germany"
   }
  ],
- "updatedAt": "2026-12-18T21:57:41.805Z"
+ "updatedAt": "2026-12-19T01:12:37.511Z"
 }

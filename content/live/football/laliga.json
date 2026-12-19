@@ -245,36 +245,6 @@
  ],
  "results": [
   {
-   "id": "401882773",
-   "date": "2026-12-11T20:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Elche",
-   "away": "Sevilla",
-   "hs": "0",
-   "as": "0",
-   "venue": "Estadio Martínez Valero",
-   "city": "Elche",
-   "country": "Spain",
-   "events": [],
-   "stats": {
-    "h": {
-     "foul": "16",
-     "cor": "6",
-     "pos": "61.1",
-     "sot": "2",
-     "sh": "14"
-    },
-    "a": {
-     "foul": "13",
-     "cor": "1",
-     "pos": "38.9",
-     "sot": "3",
-     "sh": "9"
-    }
-   }
-  },
-  {
    "id": "401882771",
    "date": "2026-12-12T13:00Z",
    "status": "post",
@@ -902,5 +872,5 @@
    "country": "Spain"
   }
  ],
- "updatedAt": "2026-12-17T00:53:00.158Z"
+ "updatedAt": "2026-12-19T01:12:36.784Z"
 }

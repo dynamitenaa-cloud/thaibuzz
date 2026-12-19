@@ -888,7 +888,98 @@
    "venue": "Stamford Bridge",
    "city": "London",
    "country": "England"
+  },
+  {
+   "id": "401878737",
+   "date": "2026-12-26T12:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Aston Villa",
+   "away": "Leeds United",
+   "hs": "0",
+   "as": "0",
+   "venue": "Villa Park",
+   "city": "Birmingham",
+   "country": "England"
+  },
+  {
+   "id": "401879197",
+   "date": "2026-12-26T15:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Everton",
+   "away": "Sunderland",
+   "hs": "0",
+   "as": "0",
+   "venue": "Hill Dickinson Stadium",
+   "city": "Liverpool",
+   "country": "England"
+  },
+  {
+   "id": "401878734",
+   "date": "2026-12-26T15:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Fulham",
+   "away": "Brighton & Hove Albion",
+   "hs": "0",
+   "as": "0",
+   "venue": "Craven Cottage",
+   "city": "London",
+   "country": "England"
+  },
+  {
+   "id": "401879196",
+   "date": "2026-12-26T15:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Ipswich Town",
+   "away": "Brentford",
+   "hs": "0",
+   "as": "0",
+   "venue": "Portman Road",
+   "city": "Ipswich",
+   "country": "England"
+  },
+  {
+   "id": "401878731",
+   "date": "2026-12-26T15:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Tottenham Hotspur",
+   "away": "AFC Bournemouth",
+   "hs": "0",
+   "as": "0",
+   "venue": "Tottenham Hotspur Stadium",
+   "city": "London",
+   "country": "England"
+  },
+  {
+   "id": "401878733",
+   "date": "2026-12-26T17:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Hull City",
+   "away": "Liverpool",
+   "hs": "0",
+   "as": "0",
+   "venue": "The MKM Stadium",
+   "city": "Hull",
+   "country": "England"
+  },
+  {
+   "id": "401878732",
+   "date": "2026-12-26T20:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Newcastle United",
+   "away": "Manchester City",
+   "hs": "0",
+   "as": "0",
+   "venue": "St. James' Park",
+   "city": "Newcastle-upon-Tyne",
+   "country": "England"
   }
  ],
- "updatedAt": "2026-12-14T22:18:48.410Z"
+ "updatedAt": "2026-12-19T01:12:36.526Z"
 }

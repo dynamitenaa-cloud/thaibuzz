@@ -245,67 +245,6 @@
  ],
  "results": [
   {
-   "id": "401874775",
-   "date": "2026-12-11T19:45Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Udinese",
-   "away": "Frosinone",
-   "hs": "2",
-   "as": "3",
-   "venue": "Stadio Friuli",
-   "city": "Udine",
-   "country": "Italy",
-   "events": [
-    {
-     "min": "3'",
-     "side": "a",
-     "type": "goal",
-     "player": "Farès Ghedjemis"
-    },
-    {
-     "min": "10'",
-     "side": "a",
-     "type": "goal",
-     "player": "Romano Schmid"
-    },
-    {
-     "min": "32'",
-     "side": "h",
-     "type": "goal",
-     "player": "James Abankwah"
-    },
-    {
-     "min": "75'",
-     "side": "h",
-     "type": "goal",
-     "player": "Nicolò Zaniolo"
-    },
-    {
-     "min": "90'+3'",
-     "side": "a",
-     "type": "goal",
-     "player": "Ilario Monterisi"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "11",
-     "cor": "6",
-     "pos": "53.2",
-     "sot": "5",
-     "sh": "19"
-    },
-    "a": {
-     "foul": "18",
-     "cor": "6",
-     "pos": "46.8",
-     "sot": "11",
-     "sh": "19"
-    }
-   }
-  },
-  {
    "id": "401874820",
    "date": "2026-12-12T14:00Z",
    "status": "post",
@@ -980,5 +919,5 @@
    "country": "Italy"
   }
  ],
- "updatedAt": "2026-12-18T21:57:41.487Z"
+ "updatedAt": "2026-12-19T01:12:37.248Z"
 }
