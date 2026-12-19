@@ -4367,6 +4367,50 @@
     },
     "league": "serie-a"
   },
+  "401878740": {
+    "id": "401878740",
+    "date": "2026-12-19T15:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "AFC Bournemouth",
+    "away": "Coventry City",
+    "hs": "1",
+    "as": "1",
+    "venue": "Vitality Stadium",
+    "city": "Bournemouth",
+    "country": "England",
+    "events": [
+      {
+        "min": "45'+1'",
+        "side": "h",
+        "type": "goal",
+        "player": "António Silva"
+      },
+      {
+        "min": "89'",
+        "side": "a",
+        "type": "goal",
+        "player": "Tatsuhiro Sakamoto"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "8",
+        "cor": "14",
+        "pos": "71.2",
+        "sot": "8",
+        "sh": "22"
+      },
+      "a": {
+        "foul": "7",
+        "cor": "3",
+        "pos": "28.8",
+        "sot": "3",
+        "sh": "7"
+      }
+    },
+    "league": "premier-league"
+  },
   "401878741": {
     "id": "401878741",
     "date": "2026-12-13T14:00Z",
@@ -5690,6 +5734,112 @@
         "sh": "8"
       }
     }
+  },
+  "401879199": {
+    "id": "401879199",
+    "date": "2026-12-19T15:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Manchester City",
+    "away": "Hull City",
+    "hs": "2",
+    "as": "1",
+    "venue": "Etihad Stadium",
+    "city": "Manchester",
+    "country": "England",
+    "events": [
+      {
+        "min": "42'",
+        "side": "h",
+        "type": "goal",
+        "player": "Erling Haaland"
+      },
+      {
+        "min": "76'",
+        "side": "h",
+        "type": "goal",
+        "player": "Erling Haaland"
+      },
+      {
+        "min": "86'",
+        "side": "a",
+        "type": "goal",
+        "player": "Ilyas Ansah"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "11",
+        "cor": "5",
+        "pos": "78.3",
+        "sot": "5",
+        "sh": "25"
+      },
+      "a": {
+        "foul": "8",
+        "cor": "4",
+        "pos": "21.7",
+        "sot": "4",
+        "sh": "6"
+      }
+    },
+    "league": "premier-league"
+  },
+  "401879201": {
+    "id": "401879201",
+    "date": "2026-12-19T15:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Leeds United",
+    "away": "Fulham",
+    "hs": "3",
+    "as": "0",
+    "venue": "Elland Road",
+    "city": "Leeds",
+    "country": "England",
+    "events": [
+      {
+        "min": "45'+3'",
+        "side": "a",
+        "type": "red",
+        "player": "Antonee Robinson"
+      },
+      {
+        "min": "78'",
+        "side": "h",
+        "type": "goal",
+        "player": "Dominic Calvert-Lewin"
+      },
+      {
+        "min": "86'",
+        "side": "h",
+        "type": "goal",
+        "player": "Daniel James"
+      },
+      {
+        "min": "90'+2'",
+        "side": "h",
+        "type": "goal",
+        "player": "Dominic Calvert-Lewin"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "8",
+        "cor": "5",
+        "pos": "54.2",
+        "sot": "7",
+        "sh": "15"
+      },
+      "a": {
+        "foul": "11",
+        "cor": "1",
+        "pos": "45.8",
+        "sot": "2",
+        "sh": "5"
+      }
+    },
+    "league": "premier-league"
   },
   "401879203": {
     "id": "401879203",
@@ -8466,6 +8616,50 @@
         "pos": "43.1",
         "sot": "5",
         "sh": "10"
+      }
+    },
+    "league": "laliga"
+  },
+  "401882757": {
+    "id": "401882757",
+    "date": "2026-12-19T15:15Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Valencia",
+    "away": "Espanyol",
+    "hs": "0",
+    "as": "2",
+    "venue": "Mestalla Stadium",
+    "city": "Manises",
+    "country": "Spain",
+    "events": [
+      {
+        "min": "9'",
+        "side": "a",
+        "type": "goal",
+        "player": "Roberto Fernández"
+      },
+      {
+        "min": "45'+1'",
+        "side": "a",
+        "type": "og",
+        "player": "Copete"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "19",
+        "cor": "7",
+        "pos": "50.8",
+        "sot": "4",
+        "sh": "14"
+      },
+      "a": {
+        "foul": "10",
+        "cor": "7",
+        "pos": "49.2",
+        "sot": "6",
+        "sh": "13"
       }
     },
     "league": "laliga"
@@ -12189,6 +12383,242 @@
       }
     },
     "league": "laliga"
+  },
+  "401884692": {
+    "id": "401884692",
+    "date": "2026-12-19T14:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "SV Elversberg",
+    "away": "Hamburg SV",
+    "hs": "1",
+    "as": "1",
+    "venue": "URSAPHARM-Arena an der Kaiserlinde",
+    "city": "Spiesen-Elversberg",
+    "country": "Germany",
+    "events": [
+      {
+        "min": "49'",
+        "side": "a",
+        "type": "goal",
+        "player": "Albert Grønbaek"
+      },
+      {
+        "min": "52'",
+        "side": "h",
+        "type": "goal",
+        "player": "Francis-Ikechukwu Onyeka"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "7",
+        "cor": "7",
+        "pos": "62.9",
+        "sot": "7",
+        "sh": "19"
+      },
+      "a": {
+        "foul": "17",
+        "cor": "5",
+        "pos": "37.1",
+        "sot": "3",
+        "sh": "5"
+      }
+    },
+    "league": "bundesliga"
+  },
+  "401884695": {
+    "id": "401884695",
+    "date": "2026-12-19T14:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Mainz",
+    "away": "FC Cologne",
+    "hs": "2",
+    "as": "2",
+    "venue": "MEWA ARENA",
+    "city": "Mainz",
+    "country": "Germany",
+    "events": [
+      {
+        "min": "4'",
+        "side": "h",
+        "type": "goal",
+        "player": "Phillip Tietz"
+      },
+      {
+        "min": "11'",
+        "side": "h",
+        "type": "goal",
+        "player": "Stefan Posch"
+      },
+      {
+        "min": "21'",
+        "side": "a",
+        "type": "goal",
+        "player": "Said El Mala"
+      },
+      {
+        "min": "65'",
+        "side": "a",
+        "type": "goal",
+        "player": "Sebastian Sebulonsen"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "11",
+        "cor": "10",
+        "pos": "49",
+        "sot": "6",
+        "sh": "19"
+      },
+      "a": {
+        "foul": "7",
+        "cor": "4",
+        "pos": "51",
+        "sot": "4",
+        "sh": "10"
+      }
+    },
+    "league": "bundesliga"
+  },
+  "401884696": {
+    "id": "401884696",
+    "date": "2026-12-19T14:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "FC Augsburg",
+    "away": "SC Paderborn 07",
+    "hs": "3",
+    "as": "2",
+    "venue": "WWK Arena",
+    "city": "Augsburg",
+    "country": "Germany",
+    "events": [
+      {
+        "min": "20'",
+        "side": "a",
+        "type": "goal",
+        "player": "Steffen Tigges"
+      },
+      {
+        "min": "62'",
+        "side": "h",
+        "type": "goal",
+        "player": "Michael Gregoritsch"
+      },
+      {
+        "min": "71'",
+        "side": "h",
+        "type": "og",
+        "player": "Jano Ter Horst"
+      },
+      {
+        "min": "75'",
+        "side": "h",
+        "type": "goal",
+        "player": "Alexis Claude-Maurice"
+      },
+      {
+        "min": "82'",
+        "side": "a",
+        "type": "goal",
+        "player": "Marvin Pieringer"
+      },
+      {
+        "min": "85'",
+        "side": "a",
+        "type": "red",
+        "player": "Stefano Marino"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "4",
+        "cor": "6",
+        "pos": "47.9",
+        "sot": "6",
+        "sh": "17"
+      },
+      "a": {
+        "foul": "13",
+        "cor": "0",
+        "pos": "52.1",
+        "sot": "7",
+        "sh": "9"
+      }
+    },
+    "league": "bundesliga"
+  },
+  "401884698": {
+    "id": "401884698",
+    "date": "2026-12-19T14:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Bayer Leverkusen",
+    "away": "Eintracht Frankfurt",
+    "hs": "4",
+    "as": "1",
+    "venue": "BayArena",
+    "city": "Leverkusen",
+    "country": "Germany",
+    "events": [
+      {
+        "min": "11'",
+        "side": "h",
+        "type": "goal",
+        "player": "Afonso Moreira"
+      },
+      {
+        "min": "63'",
+        "side": "a",
+        "type": "red",
+        "player": "Elias Baum"
+      },
+      {
+        "min": "83'",
+        "side": "h",
+        "type": "pen",
+        "player": "Patrik Schick"
+      },
+      {
+        "min": "88'",
+        "side": "h",
+        "type": "goal",
+        "player": "Afonso Moreira"
+      },
+      {
+        "min": "90'",
+        "side": "a",
+        "type": "goal",
+        "player": "Malik Pimpong"
+      },
+      {
+        "min": "90'+2'",
+        "side": "h",
+        "type": "goal",
+        "player": "Nathan Tella"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "5",
+        "cor": "7",
+        "pos": "49.5",
+        "sot": "7",
+        "sh": "15"
+      },
+      "a": {
+        "foul": "10",
+        "cor": "5",
+        "pos": "50.5",
+        "sot": "3",
+        "sh": "16"
+      }
+    },
+    "league": "bundesliga"
   },
   "401884700": {
     "id": "401884700",

@@ -100,6 +100,18 @@
   },
   {
    "rank": 9,
+   "team": "Espanyol",
+   "p": 17,
+   "w": 5,
+   "d": 6,
+   "l": 6,
+   "gf": 19,
+   "ga": 17,
+   "gd": 2,
+   "pts": 21
+  },
+  {
+   "rank": 10,
    "team": "Alavés",
    "p": 16,
    "w": 5,
@@ -111,7 +123,7 @@
    "pts": 21
   },
   {
-   "rank": 10,
+   "rank": 11,
    "team": "Racing Santander",
    "p": 17,
    "w": 6,
@@ -123,7 +135,7 @@
    "pts": 21
   },
   {
-   "rank": 11,
+   "rank": 12,
    "team": "Deportivo",
    "p": 16,
    "w": 4,
@@ -135,7 +147,7 @@
    "pts": 19
   },
   {
-   "rank": 12,
+   "rank": 13,
    "team": "Osasuna",
    "p": 16,
    "w": 5,
@@ -145,18 +157,6 @@
    "ga": 29,
    "gd": -13,
    "pts": 19
-  },
-  {
-   "rank": 13,
-   "team": "Espanyol",
-   "p": 16,
-   "w": 4,
-   "d": 6,
-   "l": 6,
-   "gf": 17,
-   "ga": 17,
-   "gd": 0,
-   "pts": 18
   },
   {
    "rank": 14,
@@ -173,13 +173,13 @@
   {
    "rank": 15,
    "team": "Valencia",
-   "p": 16,
+   "p": 17,
    "w": 4,
    "d": 5,
-   "l": 7,
+   "l": 8,
    "gf": 15,
-   "ga": 23,
-   "gd": -8,
+   "ga": 25,
+   "gd": -10,
    "pts": 17
   },
   {
@@ -793,18 +793,16 @@
      "sh": "11"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401882757",
    "date": "2026-12-19T15:15Z",
-   "status": "in",
-   "detail": "44'",
+   "status": "post",
+   "detail": "FT",
    "home": "Valencia",
    "away": "Espanyol",
    "hs": "0",
-   "as": "1",
+   "as": "2",
    "venue": "Mestalla Stadium",
    "city": "Manises",
    "country": "Spain",
@@ -814,37 +812,87 @@
      "side": "a",
      "type": "goal",
      "player": "Roberto Fernández"
+    },
+    {
+     "min": "45'+1'",
+     "side": "a",
+     "type": "og",
+     "player": "Copete"
     }
    ],
    "stats": {
     "h": {
-     "foul": "9",
-     "cor": "0",
-     "pos": "47.8",
-     "sot": "2",
-     "sh": "3"
+     "foul": "19",
+     "cor": "7",
+     "pos": "50.8",
+     "sot": "4",
+     "sh": "14"
+    },
+    "a": {
+     "foul": "10",
+     "cor": "7",
+     "pos": "49.2",
+     "sot": "6",
+     "sh": "13"
+    }
+   }
+  }
+ ],
+ "fixtures": [
+  {
+   "id": "401882760",
+   "date": "2026-12-19T17:30Z",
+   "status": "in",
+   "detail": "45'+2'",
+   "home": "Osasuna",
+   "away": "Villarreal",
+   "hs": "1",
+   "as": "3",
+   "venue": "El Sadar",
+   "city": "Pamplona",
+   "country": "Spain",
+   "events": [
+    {
+     "min": "5'",
+     "side": "h",
+     "type": "goal",
+     "player": "Aimar Oroz"
+    },
+    {
+     "min": "8'",
+     "side": "a",
+     "type": "goal",
+     "player": "Carlos Romero"
+    },
+    {
+     "min": "31'",
+     "side": "a",
+     "type": "goal",
+     "player": "Georges Mikautadze"
+    },
+    {
+     "min": "35'",
+     "side": "a",
+     "type": "goal",
+     "player": "Georges Mikautadze"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "6",
+     "cor": "2",
+     "pos": "43.4",
+     "sot": "3",
+     "sh": "8"
     },
     "a": {
      "foul": "5",
      "cor": "4",
-     "pos": "52.2",
+     "pos": "56.6",
      "sot": "3",
-     "sh": "8"
+     "sh": "6"
     }
    }
-  },
-  {
-   "id": "401882760",
-   "date": "2026-12-19T17:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
-   "home": "Osasuna",
-   "away": "Villarreal",
-   "hs": "0",
-   "as": "0",
-   "venue": "El Sadar",
-   "city": "Pamplona",
-   "country": "Spain"
   },
   {
    "id": "401882762",
@@ -938,5 +986,5 @@
    "country": "Spain"
   }
  ],
- "updatedAt": "2026-12-19T16:02:45.801Z"
+ "updatedAt": "2026-12-19T18:17:57.577Z"
 }

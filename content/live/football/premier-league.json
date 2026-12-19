@@ -17,14 +17,14 @@
   {
    "rank": 2,
    "team": "Manchester City",
-   "p": 15,
-   "w": 8,
+   "p": 16,
+   "w": 9,
    "d": 4,
    "l": 3,
-   "gf": 30,
-   "ga": 20,
-   "gd": 10,
-   "pts": 28
+   "gf": 32,
+   "ga": 21,
+   "gd": 11,
+   "pts": 31
   },
   {
    "rank": 3,
@@ -40,6 +40,18 @@
   },
   {
    "rank": 4,
+   "team": "Leeds United",
+   "p": 16,
+   "w": 7,
+   "d": 6,
+   "l": 3,
+   "gf": 22,
+   "ga": 12,
+   "gd": 10,
+   "pts": 27
+  },
+  {
+   "rank": 5,
    "team": "Liverpool",
    "p": 15,
    "w": 7,
@@ -51,7 +63,7 @@
    "pts": 26
   },
   {
-   "rank": 5,
+   "rank": 6,
    "team": "Brentford",
    "p": 16,
    "w": 6,
@@ -63,7 +75,7 @@
    "pts": 25
   },
   {
-   "rank": 6,
+   "rank": 7,
    "team": "Newcastle United",
    "p": 16,
    "w": 7,
@@ -75,27 +87,15 @@
    "pts": 25
   },
   {
-   "rank": 7,
-   "team": "Hull City",
-   "p": 15,
-   "w": 6,
-   "d": 6,
-   "l": 3,
-   "gf": 21,
-   "ga": 14,
-   "gd": 7,
-   "pts": 24
-  },
-  {
    "rank": 8,
-   "team": "Leeds United",
-   "p": 15,
+   "team": "Hull City",
+   "p": 16,
    "w": 6,
    "d": 6,
-   "l": 3,
-   "gf": 19,
-   "ga": 12,
-   "gd": 7,
+   "l": 4,
+   "gf": 22,
+   "ga": 16,
+   "gd": 6,
    "pts": 24
   },
   {
@@ -112,6 +112,18 @@
   },
   {
    "rank": 10,
+   "team": "AFC Bournemouth",
+   "p": 16,
+   "w": 6,
+   "d": 5,
+   "l": 5,
+   "gf": 22,
+   "ga": 22,
+   "gd": 0,
+   "pts": 23
+  },
+  {
+   "rank": 11,
    "team": "Aston Villa",
    "p": 15,
    "w": 5,
@@ -120,18 +132,6 @@
    "gf": 27,
    "ga": 23,
    "gd": 4,
-   "pts": 22
-  },
-  {
-   "rank": 11,
-   "team": "AFC Bournemouth",
-   "p": 15,
-   "w": 6,
-   "d": 4,
-   "l": 5,
-   "gf": 21,
-   "ga": 21,
-   "gd": 0,
    "pts": 22
   },
   {
@@ -160,6 +160,18 @@
   },
   {
    "rank": 14,
+   "team": "Coventry City",
+   "p": 16,
+   "w": 5,
+   "d": 1,
+   "l": 10,
+   "gf": 17,
+   "ga": 34,
+   "gd": -17,
+   "pts": 16
+  },
+  {
+   "rank": 15,
    "team": "Nottingham Forest",
    "p": 15,
    "w": 3,
@@ -171,27 +183,15 @@
    "pts": 15
   },
   {
-   "rank": 15,
-   "team": "Coventry City",
-   "p": 15,
-   "w": 5,
-   "d": 0,
-   "l": 10,
-   "gf": 16,
-   "ga": 33,
-   "gd": -17,
-   "pts": 15
-  },
-  {
    "rank": 16,
    "team": "Fulham",
-   "p": 15,
+   "p": 16,
    "w": 2,
    "d": 7,
-   "l": 6,
+   "l": 7,
    "gf": 15,
-   "ga": 20,
-   "gd": -5,
+   "ga": 23,
+   "gd": -8,
    "pts": 13
   },
   {
@@ -823,18 +823,16 @@
      "sh": "19"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401878740",
    "date": "2026-12-19T15:00Z",
-   "status": "in",
-   "detail": "HT",
+   "status": "post",
+   "detail": "FT",
    "home": "AFC Bournemouth",
    "away": "Coventry City",
    "hs": "1",
-   "as": "0",
+   "as": "1",
    "venue": "Vitality Stadium",
    "city": "Bournemouth",
    "country": "England",
@@ -844,33 +842,39 @@
      "side": "h",
      "type": "goal",
      "player": "António Silva"
+    },
+    {
+     "min": "89'",
+     "side": "a",
+     "type": "goal",
+     "player": "Tatsuhiro Sakamoto"
     }
    ],
    "stats": {
     "h": {
-     "foul": "4",
-     "cor": "6",
-     "pos": "79.1",
-     "sot": "4",
-     "sh": "9"
+     "foul": "8",
+     "cor": "14",
+     "pos": "71.2",
+     "sot": "8",
+     "sh": "22"
     },
     "a": {
-     "foul": "2",
-     "cor": "0",
-     "pos": "20.9",
-     "sot": "1",
-     "sh": "1"
+     "foul": "7",
+     "cor": "3",
+     "pos": "28.8",
+     "sot": "3",
+     "sh": "7"
     }
    }
   },
   {
    "id": "401879201",
    "date": "2026-12-19T15:00Z",
-   "status": "in",
-   "detail": "HT",
+   "status": "post",
+   "detail": "FT",
    "home": "Leeds United",
    "away": "Fulham",
-   "hs": "0",
+   "hs": "3",
    "as": "0",
    "venue": "Elland Road",
    "city": "Leeds",
@@ -881,34 +885,52 @@
      "side": "a",
      "type": "red",
      "player": "Antonee Robinson"
+    },
+    {
+     "min": "78'",
+     "side": "h",
+     "type": "goal",
+     "player": "Dominic Calvert-Lewin"
+    },
+    {
+     "min": "86'",
+     "side": "h",
+     "type": "goal",
+     "player": "Daniel James"
+    },
+    {
+     "min": "90'+2'",
+     "side": "h",
+     "type": "goal",
+     "player": "Dominic Calvert-Lewin"
     }
    ],
    "stats": {
     "h": {
-     "foul": "2",
-     "cor": "1",
-     "pos": "49.4",
-     "sot": "1",
-     "sh": "5"
+     "foul": "8",
+     "cor": "5",
+     "pos": "54.2",
+     "sot": "7",
+     "sh": "15"
     },
     "a": {
-     "foul": "9",
+     "foul": "11",
      "cor": "1",
-     "pos": "50.6",
-     "sot": "0",
-     "sh": "3"
+     "pos": "45.8",
+     "sot": "2",
+     "sh": "5"
     }
    }
   },
   {
    "id": "401879199",
    "date": "2026-12-19T15:00Z",
-   "status": "in",
-   "detail": "HT",
+   "status": "post",
+   "detail": "FT",
    "home": "Manchester City",
    "away": "Hull City",
-   "hs": "1",
-   "as": "0",
+   "hs": "2",
+   "as": "1",
    "venue": "Etihad Stadium",
    "city": "Manchester",
    "country": "England",
@@ -918,37 +940,75 @@
      "side": "h",
      "type": "goal",
      "player": "Erling Haaland"
+    },
+    {
+     "min": "76'",
+     "side": "h",
+     "type": "goal",
+     "player": "Erling Haaland"
+    },
+    {
+     "min": "86'",
+     "side": "a",
+     "type": "goal",
+     "player": "Ilyas Ansah"
     }
    ],
    "stats": {
     "h": {
-     "foul": "3",
-     "cor": "1",
-     "pos": "80.3",
-     "sot": "4",
-     "sh": "11"
+     "foul": "11",
+     "cor": "5",
+     "pos": "78.3",
+     "sot": "5",
+     "sh": "25"
     },
     "a": {
-     "foul": "4",
-     "cor": "3",
-     "pos": "19.7",
-     "sot": "1",
-     "sh": "2"
+     "foul": "8",
+     "cor": "4",
+     "pos": "21.7",
+     "sot": "4",
+     "sh": "6"
     }
    }
-  },
+  }
+ ],
+ "fixtures": [
   {
    "id": "401879200",
    "date": "2026-12-19T17:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "HT",
    "home": "Liverpool",
    "away": "Tottenham Hotspur",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
    "venue": "Anfield",
    "city": "Liverpool",
-   "country": "England"
+   "country": "England",
+   "events": [
+    {
+     "min": "37'",
+     "side": "h",
+     "type": "goal",
+     "player": "Cody Gakpo"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "8",
+     "cor": "2",
+     "pos": "47",
+     "sot": "4",
+     "sh": "10"
+    },
+    "a": {
+     "foul": "7",
+     "cor": "1",
+     "pos": "53",
+     "sot": "1",
+     "sh": "4"
+    }
+   }
   },
   {
    "id": "401878739",
@@ -1107,5 +1167,5 @@
    "country": "England"
   }
  ],
- "updatedAt": "2026-12-19T16:02:45.680Z"
+ "updatedAt": "2026-12-19T18:17:57.391Z"
 }
