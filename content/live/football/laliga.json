@@ -64,6 +64,18 @@
   },
   {
    "rank": 6,
+   "team": "Villarreal",
+   "p": 17,
+   "w": 8,
+   "d": 3,
+   "l": 6,
+   "gf": 29,
+   "ga": 21,
+   "gd": 8,
+   "pts": 27
+  },
+  {
+   "rank": 7,
    "team": "Real Sociedad",
    "p": 17,
    "w": 8,
@@ -75,7 +87,7 @@
    "pts": 25
   },
   {
-   "rank": 7,
+   "rank": 8,
    "team": "Athletic Club",
    "p": 16,
    "w": 6,
@@ -84,18 +96,6 @@
    "gf": 26,
    "ga": 17,
    "gd": 9,
-   "pts": 24
-  },
-  {
-   "rank": 8,
-   "team": "Villarreal",
-   "p": 16,
-   "w": 7,
-   "d": 3,
-   "l": 6,
-   "gf": 26,
-   "ga": 20,
-   "gd": 6,
    "pts": 24
   },
   {
@@ -149,13 +149,13 @@
   {
    "rank": 13,
    "team": "Osasuna",
-   "p": 16,
+   "p": 17,
    "w": 5,
    "d": 4,
-   "l": 7,
-   "gf": 16,
-   "ga": 29,
-   "gd": -13,
+   "l": 8,
+   "gf": 17,
+   "ga": 32,
+   "gd": -15,
    "pts": 19
   },
   {
@@ -836,14 +836,12 @@
      "sh": "13"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401882760",
    "date": "2026-12-19T17:30Z",
-   "status": "in",
-   "detail": "45'+2'",
+   "status": "post",
+   "detail": "FT",
    "home": "Osasuna",
    "away": "Villarreal",
    "hs": "1",
@@ -875,37 +873,75 @@
      "side": "a",
      "type": "goal",
      "player": "Georges Mikautadze"
+    },
+    {
+     "min": "45'+5'",
+     "side": "h",
+     "type": "red",
+     "player": "Enzo Boyomo"
     }
    ],
    "stats": {
     "h": {
-     "foul": "6",
-     "cor": "2",
-     "pos": "43.4",
-     "sot": "3",
-     "sh": "8"
+     "foul": "11",
+     "cor": "3",
+     "pos": "35.3",
+     "sot": "6",
+     "sh": "15"
     },
     "a": {
-     "foul": "5",
-     "cor": "4",
-     "pos": "56.6",
-     "sot": "3",
-     "sh": "6"
+     "foul": "17",
+     "cor": "5",
+     "pos": "64.7",
+     "sot": "6",
+     "sh": "15"
     }
    }
-  },
+  }
+ ],
+ "fixtures": [
   {
    "id": "401882762",
    "date": "2026-12-19T20:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "25'",
    "home": "Barcelona",
    "away": "Real Sociedad",
-   "hs": "0",
+   "hs": "2",
    "as": "0",
    "venue": "Spotify Camp Nou",
    "city": "Barcelona",
-   "country": "Spain"
+   "country": "Spain",
+   "events": [
+    {
+     "min": "1'",
+     "side": "h",
+     "type": "goal",
+     "player": "Raphinha"
+    },
+    {
+     "min": "5'",
+     "side": "h",
+     "type": "goal",
+     "player": "Raphinha"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "4",
+     "cor": "0",
+     "pos": "61.2",
+     "sot": "2",
+     "sh": "4"
+    },
+    "a": {
+     "foul": "3",
+     "cor": "0",
+     "pos": "38.8",
+     "sot": "1",
+     "sh": "4"
+    }
+   }
   },
   {
    "id": "401882759",
@@ -986,5 +1022,5 @@
    "country": "Spain"
   }
  ],
- "updatedAt": "2026-12-19T18:17:57.577Z"
+ "updatedAt": "2026-12-19T20:30:20.861Z"
 }

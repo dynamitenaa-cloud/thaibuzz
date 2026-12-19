@@ -4079,6 +4079,50 @@
       }
     }
   },
+  "401875044": {
+    "id": "401875044",
+    "date": "2026-12-19T17:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "AC Milan",
+    "away": "Como",
+    "hs": "1",
+    "as": "1",
+    "venue": "San Siro",
+    "city": "Milano",
+    "country": "Italy",
+    "events": [
+      {
+        "min": "40'",
+        "side": "h",
+        "type": "goal",
+        "player": "Christian Pulisic"
+      },
+      {
+        "min": "62'",
+        "side": "a",
+        "type": "goal",
+        "player": "Nico Paz"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "16",
+        "cor": "7",
+        "pos": "50.8",
+        "sot": "4",
+        "sh": "17"
+      },
+      "a": {
+        "foul": "11",
+        "cor": "5",
+        "pos": "49.2",
+        "sot": "3",
+        "sh": "13"
+      }
+    },
+    "league": "serie-a"
+  },
   "401875047": {
     "id": "401875047",
     "date": "2026-11-22T14:00Z",
@@ -5781,6 +5825,56 @@
         "pos": "21.7",
         "sot": "4",
         "sh": "6"
+      }
+    },
+    "league": "premier-league"
+  },
+  "401879200": {
+    "id": "401879200",
+    "date": "2026-12-19T17:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Liverpool",
+    "away": "Tottenham Hotspur",
+    "hs": "2",
+    "as": "1",
+    "venue": "Anfield",
+    "city": "Liverpool",
+    "country": "England",
+    "events": [
+      {
+        "min": "37'",
+        "side": "h",
+        "type": "goal",
+        "player": "Cody Gakpo"
+      },
+      {
+        "min": "55'",
+        "side": "a",
+        "type": "goal",
+        "player": "James Maddison"
+      },
+      {
+        "min": "83'",
+        "side": "h",
+        "type": "goal",
+        "player": "Cody Gakpo"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "13",
+        "cor": "7",
+        "pos": "47",
+        "sot": "7",
+        "sh": "21"
+      },
+      "a": {
+        "foul": "13",
+        "cor": "5",
+        "pos": "53",
+        "sot": "7",
+        "sh": "18"
       }
     },
     "league": "premier-league"
@@ -8716,6 +8810,68 @@
         "pos": "60.1",
         "sot": "3",
         "sh": "11"
+      }
+    },
+    "league": "laliga"
+  },
+  "401882760": {
+    "id": "401882760",
+    "date": "2026-12-19T17:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Osasuna",
+    "away": "Villarreal",
+    "hs": "1",
+    "as": "3",
+    "venue": "El Sadar",
+    "city": "Pamplona",
+    "country": "Spain",
+    "events": [
+      {
+        "min": "5'",
+        "side": "h",
+        "type": "goal",
+        "player": "Aimar Oroz"
+      },
+      {
+        "min": "8'",
+        "side": "a",
+        "type": "goal",
+        "player": "Carlos Romero"
+      },
+      {
+        "min": "31'",
+        "side": "a",
+        "type": "goal",
+        "player": "Georges Mikautadze"
+      },
+      {
+        "min": "35'",
+        "side": "a",
+        "type": "goal",
+        "player": "Georges Mikautadze"
+      },
+      {
+        "min": "45'+5'",
+        "side": "h",
+        "type": "red",
+        "player": "Enzo Boyomo"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "11",
+        "cor": "3",
+        "pos": "35.3",
+        "sot": "6",
+        "sh": "15"
+      },
+      "a": {
+        "foul": "17",
+        "cor": "5",
+        "pos": "64.7",
+        "sot": "6",
+        "sh": "15"
       }
     },
     "league": "laliga"
@@ -12616,6 +12772,62 @@
         "pos": "50.5",
         "sot": "3",
         "sh": "16"
+      }
+    },
+    "league": "bundesliga"
+  },
+  "401884699": {
+    "id": "401884699",
+    "date": "2026-12-19T17:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "RB Leipzig",
+    "away": "Borussia Dortmund",
+    "hs": "2",
+    "as": "0",
+    "venue": "Red Bull Arena",
+    "city": "Leipzig",
+    "country": "Germany",
+    "events": [
+      {
+        "min": "10'",
+        "side": "h",
+        "type": "goal",
+        "player": "Christopher Nkunku"
+      },
+      {
+        "min": "36'",
+        "side": "a",
+        "type": "red",
+        "player": "Waldemar Anton"
+      },
+      {
+        "min": "79'",
+        "side": "a",
+        "type": "red",
+        "player": "Julian Ryerson"
+      },
+      {
+        "min": "81'",
+        "side": "h",
+        "type": "goal",
+        "player": "Christopher Nkunku"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "10",
+        "cor": "7",
+        "pos": "65.3",
+        "sot": "8",
+        "sh": "25"
+      },
+      "a": {
+        "foul": "13",
+        "cor": "3",
+        "pos": "34.7",
+        "sot": "0",
+        "sh": "7"
       }
     },
     "league": "bundesliga"

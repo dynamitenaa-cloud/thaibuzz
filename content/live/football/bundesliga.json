@@ -17,13 +17,13 @@
   {
    "rank": 2,
    "team": "Borussia Dortmund",
-   "p": 13,
+   "p": 14,
    "w": 9,
    "d": 3,
-   "l": 1,
+   "l": 2,
    "gf": 23,
-   "ga": 11,
-   "gd": 12,
+   "ga": 13,
+   "gd": 10,
    "pts": 30
   },
   {
@@ -53,14 +53,14 @@
   {
    "rank": 5,
    "team": "RB Leipzig",
-   "p": 13,
-   "w": 7,
+   "p": 14,
+   "w": 8,
    "d": 1,
    "l": 5,
-   "gf": 36,
+   "gf": 38,
    "ga": 23,
-   "gd": 13,
-   "pts": 22
+   "gd": 15,
+   "pts": 25
   },
   {
    "rank": 6,
@@ -964,17 +964,15 @@
      "sh": "5"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401884699",
    "date": "2026-12-19T17:30Z",
-   "status": "in",
-   "detail": "45'+2'",
+   "status": "post",
+   "detail": "FT",
    "home": "RB Leipzig",
    "away": "Borussia Dortmund",
-   "hs": "1",
+   "hs": "2",
    "as": "0",
    "venue": "Red Bull Arena",
    "city": "Leipzig",
@@ -991,25 +989,39 @@
      "side": "a",
      "type": "red",
      "player": "Waldemar Anton"
+    },
+    {
+     "min": "79'",
+     "side": "a",
+     "type": "red",
+     "player": "Julian Ryerson"
+    },
+    {
+     "min": "81'",
+     "side": "h",
+     "type": "goal",
+     "player": "Christopher Nkunku"
     }
    ],
    "stats": {
     "h": {
-     "foul": "5",
-     "cor": "5",
-     "pos": "62.5",
-     "sot": "4",
-     "sh": "11"
+     "foul": "10",
+     "cor": "7",
+     "pos": "65.3",
+     "sot": "8",
+     "sh": "25"
     },
     "a": {
-     "foul": "7",
-     "cor": "2",
-     "pos": "37.5",
+     "foul": "13",
+     "cor": "3",
+     "pos": "34.7",
      "sot": "0",
-     "sh": "3"
+     "sh": "7"
     }
    }
-  },
+  }
+ ],
+ "fixtures": [
   {
    "id": "401884697",
    "date": "2026-12-20T14:30Z",
@@ -1050,5 +1062,5 @@
    "country": "Germany"
   }
  ],
- "updatedAt": "2026-12-19T18:17:57.915Z"
+ "updatedAt": "2026-12-19T20:30:21.126Z"
 }

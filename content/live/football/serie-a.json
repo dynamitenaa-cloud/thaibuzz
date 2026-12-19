@@ -29,14 +29,14 @@
   {
    "rank": 3,
    "team": "AC Milan",
-   "p": 15,
+   "p": 16,
    "w": 10,
-   "d": 4,
+   "d": 5,
    "l": 1,
-   "gf": 31,
-   "ga": 15,
+   "gf": 32,
+   "ga": 16,
    "gd": 16,
-   "pts": 34
+   "pts": 35
   },
   {
    "rank": 4,
@@ -53,14 +53,14 @@
   {
    "rank": 5,
    "team": "Como",
-   "p": 15,
+   "p": 16,
    "w": 10,
-   "d": 2,
+   "d": 3,
    "l": 3,
-   "gf": 25,
-   "ga": 13,
+   "gf": 26,
+   "ga": 14,
    "gd": 12,
-   "pts": 32
+   "pts": 33
   },
   {
    "rank": 6,
@@ -872,18 +872,16 @@
      "sh": "9"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401875044",
    "date": "2026-12-19T17:00Z",
-   "status": "in",
-   "detail": "55'",
+   "status": "post",
+   "detail": "FT",
    "home": "AC Milan",
    "away": "Como",
    "hs": "1",
-   "as": "0",
+   "as": "1",
    "venue": "San Siro",
    "city": "Milano",
    "country": "Italy",
@@ -893,37 +891,75 @@
      "side": "h",
      "type": "goal",
      "player": "Christian Pulisic"
+    },
+    {
+     "min": "62'",
+     "side": "a",
+     "type": "goal",
+     "player": "Nico Paz"
     }
    ],
    "stats": {
     "h": {
-     "foul": "13",
-     "cor": "4",
-     "pos": "48.3",
-     "sot": "3",
-     "sh": "6"
+     "foul": "16",
+     "cor": "7",
+     "pos": "50.8",
+     "sot": "4",
+     "sh": "17"
     },
     "a": {
-     "foul": "7",
-     "cor": "4",
-     "pos": "51.7",
-     "sot": "1",
-     "sh": "5"
+     "foul": "11",
+     "cor": "5",
+     "pos": "49.2",
+     "sot": "3",
+     "sh": "13"
     }
    }
-  },
+  }
+ ],
+ "fixtures": [
   {
    "id": "401874813",
    "date": "2026-12-19T19:45Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "45'",
    "home": "AS Roma",
    "away": "Juventus",
    "hs": "0",
-   "as": "0",
+   "as": "2",
    "venue": "Olimpico",
    "city": "Roma",
-   "country": "Italy"
+   "country": "Italy",
+   "events": [
+    {
+     "min": "18'",
+     "side": "a",
+     "type": "goal",
+     "player": "Randal Kolo Muani"
+    },
+    {
+     "min": "42'",
+     "side": "a",
+     "type": "pen",
+     "player": "Nick Woltemade"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "6",
+     "cor": "2",
+     "pos": "56.3",
+     "sot": "0",
+     "sh": "1"
+    },
+    "a": {
+     "foul": "3",
+     "cor": "1",
+     "pos": "43.7",
+     "sot": "5",
+     "sh": "9"
+    }
+   }
   },
   {
    "id": "401874836",
@@ -991,5 +1027,5 @@
    "country": "Italy"
   }
  ],
- "updatedAt": "2026-12-19T18:17:57.790Z"
+ "updatedAt": "2026-12-19T20:30:20.958Z"
 }
