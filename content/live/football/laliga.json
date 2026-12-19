@@ -5,14 +5,14 @@
   {
    "rank": 1,
    "team": "Barcelona",
-   "p": 17,
-   "w": 16,
+   "p": 18,
+   "w": 17,
    "d": 0,
    "l": 1,
-   "gf": 68,
+   "gf": 71,
    "ga": 18,
-   "gd": 50,
-   "pts": 48
+   "gd": 53,
+   "pts": 51
   },
   {
    "rank": 2,
@@ -77,13 +77,13 @@
   {
    "rank": 7,
    "team": "Real Sociedad",
-   "p": 17,
+   "p": 18,
    "w": 8,
    "d": 1,
-   "l": 8,
+   "l": 9,
    "gf": 28,
-   "ga": 34,
-   "gd": -6,
+   "ga": 37,
+   "gd": -9,
    "pts": 25
   },
   {
@@ -897,17 +897,15 @@
      "sh": "15"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401882762",
    "date": "2026-12-19T20:00Z",
-   "status": "in",
-   "detail": "25'",
+   "status": "post",
+   "detail": "FT",
    "home": "Barcelona",
    "away": "Real Sociedad",
-   "hs": "2",
+   "hs": "3",
    "as": "0",
    "venue": "Spotify Camp Nou",
    "city": "Barcelona",
@@ -924,25 +922,39 @@
      "side": "h",
      "type": "goal",
      "player": "Raphinha"
+    },
+    {
+     "min": "38'",
+     "side": "h",
+     "type": "red",
+     "player": "Gerard Martín"
+    },
+    {
+     "min": "51'",
+     "side": "h",
+     "type": "goal",
+     "player": "João Cancelo"
     }
    ],
    "stats": {
     "h": {
-     "foul": "4",
-     "cor": "0",
-     "pos": "61.2",
-     "sot": "2",
-     "sh": "4"
+     "foul": "8",
+     "cor": "6",
+     "pos": "61.3",
+     "sot": "7",
+     "sh": "20"
     },
     "a": {
-     "foul": "3",
-     "cor": "0",
-     "pos": "38.8",
-     "sot": "1",
-     "sh": "4"
+     "foul": "12",
+     "cor": "4",
+     "pos": "38.7",
+     "sot": "4",
+     "sh": "11"
     }
    }
-  },
+  }
+ ],
+ "fixtures": [
   {
    "id": "401882759",
    "date": "2026-12-20T13:00Z",
@@ -1022,5 +1034,5 @@
    "country": "Spain"
   }
  ],
- "updatedAt": "2026-12-19T20:30:20.861Z"
+ "updatedAt": "2026-12-19T22:05:56.301Z"
 }

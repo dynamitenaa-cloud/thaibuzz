@@ -1055,6 +1055,56 @@
       }
     }
   },
+  "401874813": {
+    "id": "401874813",
+    "date": "2026-12-19T19:45Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "AS Roma",
+    "away": "Juventus",
+    "hs": "0",
+    "as": "3",
+    "venue": "Olimpico",
+    "city": "Roma",
+    "country": "Italy",
+    "events": [
+      {
+        "min": "18'",
+        "side": "a",
+        "type": "goal",
+        "player": "Randal Kolo Muani"
+      },
+      {
+        "min": "42'",
+        "side": "a",
+        "type": "pen",
+        "player": "Nick Woltemade"
+      },
+      {
+        "min": "79'",
+        "side": "a",
+        "type": "goal",
+        "player": "Francisco Conceição"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "9",
+        "cor": "8",
+        "pos": "65.3",
+        "sot": "5",
+        "sh": "13"
+      },
+      "a": {
+        "foul": "12",
+        "cor": "3",
+        "pos": "34.7",
+        "sot": "10",
+        "sh": "16"
+      }
+    },
+    "league": "serie-a"
+  },
   "401874815": {
     "id": "401874815",
     "date": "2026-11-06T19:45Z",
@@ -8872,6 +8922,62 @@
         "pos": "64.7",
         "sot": "6",
         "sh": "15"
+      }
+    },
+    "league": "laliga"
+  },
+  "401882762": {
+    "id": "401882762",
+    "date": "2026-12-19T20:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Barcelona",
+    "away": "Real Sociedad",
+    "hs": "3",
+    "as": "0",
+    "venue": "Spotify Camp Nou",
+    "city": "Barcelona",
+    "country": "Spain",
+    "events": [
+      {
+        "min": "1'",
+        "side": "h",
+        "type": "goal",
+        "player": "Raphinha"
+      },
+      {
+        "min": "5'",
+        "side": "h",
+        "type": "goal",
+        "player": "Raphinha"
+      },
+      {
+        "min": "38'",
+        "side": "h",
+        "type": "red",
+        "player": "Gerard Martín"
+      },
+      {
+        "min": "51'",
+        "side": "h",
+        "type": "goal",
+        "player": "João Cancelo"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "8",
+        "cor": "6",
+        "pos": "61.3",
+        "sot": "7",
+        "sh": "20"
+      },
+      "a": {
+        "foul": "12",
+        "cor": "4",
+        "pos": "38.7",
+        "sot": "4",
+        "sh": "11"
       }
     },
     "league": "laliga"

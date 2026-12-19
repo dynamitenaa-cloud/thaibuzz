@@ -41,13 +41,13 @@
   {
    "rank": 4,
    "team": "AS Roma",
-   "p": 15,
+   "p": 16,
    "w": 10,
    "d": 3,
-   "l": 2,
+   "l": 3,
    "gf": 41,
-   "ga": 14,
-   "gd": 27,
+   "ga": 17,
+   "gd": 24,
    "pts": 33
   },
   {
@@ -64,6 +64,18 @@
   },
   {
    "rank": 6,
+   "team": "Juventus",
+   "p": 16,
+   "w": 8,
+   "d": 3,
+   "l": 5,
+   "gf": 27,
+   "ga": 17,
+   "gd": 10,
+   "pts": 27
+  },
+  {
+   "rank": 7,
    "team": "Frosinone",
    "p": 16,
    "w": 8,
@@ -73,18 +85,6 @@
    "ga": 32,
    "gd": 5,
    "pts": 27
-  },
-  {
-   "rank": 7,
-   "team": "Juventus",
-   "p": 15,
-   "w": 7,
-   "d": 3,
-   "l": 5,
-   "gf": 24,
-   "ga": 17,
-   "gd": 7,
-   "pts": 24
   },
   {
    "rank": 8,
@@ -915,18 +915,16 @@
      "sh": "13"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401874813",
    "date": "2026-12-19T19:45Z",
-   "status": "in",
-   "detail": "45'",
+   "status": "post",
+   "detail": "FT",
    "home": "AS Roma",
    "away": "Juventus",
    "hs": "0",
-   "as": "2",
+   "as": "3",
    "venue": "Olimpico",
    "city": "Roma",
    "country": "Italy",
@@ -942,25 +940,33 @@
      "side": "a",
      "type": "pen",
      "player": "Nick Woltemade"
+    },
+    {
+     "min": "79'",
+     "side": "a",
+     "type": "goal",
+     "player": "Francisco Conceição"
     }
    ],
    "stats": {
     "h": {
-     "foul": "6",
-     "cor": "2",
-     "pos": "56.3",
-     "sot": "0",
-     "sh": "1"
+     "foul": "9",
+     "cor": "8",
+     "pos": "65.3",
+     "sot": "5",
+     "sh": "13"
     },
     "a": {
-     "foul": "3",
-     "cor": "1",
-     "pos": "43.7",
-     "sot": "5",
-     "sh": "9"
+     "foul": "12",
+     "cor": "3",
+     "pos": "34.7",
+     "sot": "10",
+     "sh": "16"
     }
    }
-  },
+  }
+ ],
+ "fixtures": [
   {
    "id": "401874836",
    "date": "2026-12-20T11:30Z",
@@ -1027,5 +1033,5 @@
    "country": "Italy"
   }
  ],
- "updatedAt": "2026-12-19T20:30:20.958Z"
+ "updatedAt": "2026-12-19T22:05:57.052Z"
 }
