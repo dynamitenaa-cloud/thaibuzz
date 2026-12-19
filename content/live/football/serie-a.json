@@ -172,6 +172,18 @@
   },
   {
    "rank": 15,
+   "team": "Sassuolo",
+   "p": 16,
+   "w": 4,
+   "d": 3,
+   "l": 9,
+   "gf": 22,
+   "ga": 34,
+   "gd": -12,
+   "pts": 15
+  },
+  {
+   "rank": 16,
    "team": "Lecce",
    "p": 16,
    "w": 4,
@@ -183,7 +195,7 @@
    "pts": 13
   },
   {
-   "rank": 16,
+   "rank": 17,
    "team": "Fiorentina",
    "p": 15,
    "w": 3,
@@ -195,31 +207,7 @@
    "pts": 12
   },
   {
-   "rank": 17,
-   "team": "Sassuolo",
-   "p": 15,
-   "w": 3,
-   "d": 3,
-   "l": 9,
-   "gf": 18,
-   "ga": 33,
-   "gd": -15,
-   "pts": 12
-  },
-  {
    "rank": 18,
-   "team": "Parma",
-   "p": 15,
-   "w": 3,
-   "d": 2,
-   "l": 10,
-   "gf": 11,
-   "ga": 26,
-   "gd": -15,
-   "pts": 11
-  },
-  {
-   "rank": 19,
    "team": "Venezia",
    "p": 15,
    "w": 3,
@@ -228,6 +216,18 @@
    "gf": 10,
    "ga": 26,
    "gd": -16,
+   "pts": 11
+  },
+  {
+   "rank": 19,
+   "team": "Parma",
+   "p": 16,
+   "w": 3,
+   "d": 2,
+   "l": 11,
+   "gf": 12,
+   "ga": 30,
+   "gd": -18,
    "pts": 11
   },
   {
@@ -811,39 +811,70 @@
      "sh": "8"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401874973",
    "date": "2026-12-19T14:00Z",
-   "status": "in",
-   "detail": "1'",
+   "status": "post",
+   "detail": "FT",
    "home": "Sassuolo",
    "away": "Parma",
-   "hs": "0",
-   "as": "0",
+   "hs": "4",
+   "as": "1",
    "venue": "Mapei Stadium",
    "city": "Reggio Emilia",
    "country": "Italy",
-   "events": [],
+   "events": [
+    {
+     "min": "40'",
+     "side": "a",
+     "type": "goal",
+     "player": "Emanuele Valeri"
+    },
+    {
+     "min": "68'",
+     "side": "h",
+     "type": "pen",
+     "player": "Sebastiano Esposito"
+    },
+    {
+     "min": "89'",
+     "side": "h",
+     "type": "goal",
+     "player": "Kristian Thorstvedt"
+    },
+    {
+     "min": "90'+1'",
+     "side": "h",
+     "type": "og",
+     "player": "Emanuele Valeri"
+    },
+    {
+     "min": "90'+6'",
+     "side": "h",
+     "type": "goal",
+     "player": "Benjamín Domínguez"
+    }
+   ],
    "stats": {
     "h": {
-     "foul": "0",
-     "cor": "0",
-     "pos": "0",
-     "sot": "0",
-     "sh": "0"
+     "foul": "12",
+     "cor": "10",
+     "pos": "58",
+     "sot": "8",
+     "sh": "24"
     },
     "a": {
-     "foul": "0",
-     "cor": "0",
-     "pos": "0",
-     "sot": "0",
-     "sh": "0"
+     "foul": "14",
+     "cor": "3",
+     "pos": "42",
+     "sot": "2",
+     "sh": "9"
     }
    }
-  },
+  }
+ ],
+ "fixtures": [
   {
    "id": "401875044",
    "date": "2026-12-19T17:00Z",
@@ -936,5 +967,5 @@
    "country": "Italy"
   }
  ],
- "updatedAt": "2026-12-19T14:01:28.256Z"
+ "updatedAt": "2026-12-19T16:02:45.906Z"
 }

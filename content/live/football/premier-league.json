@@ -53,17 +53,29 @@
   {
    "rank": 5,
    "team": "Brentford",
-   "p": 15,
+   "p": 16,
    "w": 6,
    "d": 7,
-   "l": 2,
-   "gf": 28,
-   "ga": 13,
-   "gd": 15,
+   "l": 3,
+   "gf": 29,
+   "ga": 17,
+   "gd": 12,
    "pts": 25
   },
   {
    "rank": 6,
+   "team": "Newcastle United",
+   "p": 16,
+   "w": 7,
+   "d": 4,
+   "l": 5,
+   "gf": 25,
+   "ga": 21,
+   "gd": 4,
+   "pts": 25
+  },
+  {
+   "rank": 7,
    "team": "Hull City",
    "p": 15,
    "w": 6,
@@ -75,7 +87,7 @@
    "pts": 24
   },
   {
-   "rank": 7,
+   "rank": 8,
    "team": "Leeds United",
    "p": 15,
    "w": 6,
@@ -87,7 +99,7 @@
    "pts": 24
   },
   {
-   "rank": 8,
+   "rank": 9,
    "team": "Chelsea",
    "p": 15,
    "w": 7,
@@ -99,7 +111,7 @@
    "pts": 23
   },
   {
-   "rank": 9,
+   "rank": 10,
    "team": "Aston Villa",
    "p": 15,
    "w": 5,
@@ -108,18 +120,6 @@
    "gf": 27,
    "ga": 23,
    "gd": 4,
-   "pts": 22
-  },
-  {
-   "rank": 10,
-   "team": "Newcastle United",
-   "p": 15,
-   "w": 6,
-   "d": 4,
-   "l": 5,
-   "gf": 21,
-   "ga": 20,
-   "gd": 1,
    "pts": 22
   },
   {
@@ -756,14 +756,12 @@
      "sh": "21"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401879203",
    "date": "2026-12-19T12:30Z",
-   "status": "in",
-   "detail": "71'",
+   "status": "post",
+   "detail": "FT",
    "home": "Brentford",
    "away": "Newcastle United",
    "hs": "1",
@@ -813,57 +811,131 @@
     "h": {
      "foul": "8",
      "cor": "3",
-     "pos": "48",
-     "sot": "2",
-     "sh": "13"
+     "pos": "42.9",
+     "sot": "3",
+     "sh": "16"
     },
     "a": {
-     "foul": "6",
-     "cor": "5",
-     "pos": "52",
-     "sot": "6",
-     "sh": "11"
+     "foul": "7",
+     "cor": "8",
+     "pos": "57.1",
+     "sot": "10",
+     "sh": "19"
+    }
+   }
+  }
+ ],
+ "fixtures": [
+  {
+   "id": "401878740",
+   "date": "2026-12-19T15:00Z",
+   "status": "in",
+   "detail": "HT",
+   "home": "AFC Bournemouth",
+   "away": "Coventry City",
+   "hs": "1",
+   "as": "0",
+   "venue": "Vitality Stadium",
+   "city": "Bournemouth",
+   "country": "England",
+   "events": [
+    {
+     "min": "45'+1'",
+     "side": "h",
+     "type": "goal",
+     "player": "António Silva"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "4",
+     "cor": "6",
+     "pos": "79.1",
+     "sot": "4",
+     "sh": "9"
+    },
+    "a": {
+     "foul": "2",
+     "cor": "0",
+     "pos": "20.9",
+     "sot": "1",
+     "sh": "1"
     }
    }
   },
   {
-   "id": "401878740",
-   "date": "2026-12-19T15:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
-   "home": "AFC Bournemouth",
-   "away": "Coventry City",
-   "hs": "0",
-   "as": "0",
-   "venue": "Vitality Stadium",
-   "city": "Bournemouth",
-   "country": "England"
-  },
-  {
    "id": "401879201",
    "date": "2026-12-19T15:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "HT",
    "home": "Leeds United",
    "away": "Fulham",
    "hs": "0",
    "as": "0",
    "venue": "Elland Road",
    "city": "Leeds",
-   "country": "England"
+   "country": "England",
+   "events": [
+    {
+     "min": "45'+3'",
+     "side": "a",
+     "type": "red",
+     "player": "Antonee Robinson"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "2",
+     "cor": "1",
+     "pos": "49.4",
+     "sot": "1",
+     "sh": "5"
+    },
+    "a": {
+     "foul": "9",
+     "cor": "1",
+     "pos": "50.6",
+     "sot": "0",
+     "sh": "3"
+    }
+   }
   },
   {
    "id": "401879199",
    "date": "2026-12-19T15:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "HT",
    "home": "Manchester City",
    "away": "Hull City",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
    "venue": "Etihad Stadium",
    "city": "Manchester",
-   "country": "England"
+   "country": "England",
+   "events": [
+    {
+     "min": "42'",
+     "side": "h",
+     "type": "goal",
+     "player": "Erling Haaland"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "3",
+     "cor": "1",
+     "pos": "80.3",
+     "sot": "4",
+     "sh": "11"
+    },
+    "a": {
+     "foul": "4",
+     "cor": "3",
+     "pos": "19.7",
+     "sot": "1",
+     "sh": "2"
+    }
+   }
   },
   {
    "id": "401879200",
@@ -1035,5 +1107,5 @@
    "country": "England"
   }
  ],
- "updatedAt": "2026-12-19T14:01:27.840Z"
+ "updatedAt": "2026-12-19T16:02:45.680Z"
 }

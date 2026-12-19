@@ -738,54 +738,192 @@
   {
    "id": "401884698",
    "date": "2026-12-19T14:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "73'",
    "home": "Bayer Leverkusen",
    "away": "Eintracht Frankfurt",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
    "venue": "BayArena",
    "city": "Leverkusen",
-   "country": "Germany"
+   "country": "Germany",
+   "events": [
+    {
+     "min": "11'",
+     "side": "h",
+     "type": "goal",
+     "player": "Afonso Moreira"
+    },
+    {
+     "min": "63'",
+     "side": "a",
+     "type": "red",
+     "player": "Elias Baum"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "4",
+     "cor": "5",
+     "pos": "49.3",
+     "sot": "3",
+     "sh": "9"
+    },
+    "a": {
+     "foul": "7",
+     "cor": "4",
+     "pos": "50.7",
+     "sot": "2",
+     "sh": "12"
+    }
+   }
   },
   {
    "id": "401884696",
    "date": "2026-12-19T14:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "75'",
    "home": "FC Augsburg",
    "away": "SC Paderborn 07",
-   "hs": "0",
-   "as": "0",
+   "hs": "2",
+   "as": "1",
    "venue": "WWK Arena",
    "city": "Augsburg",
-   "country": "Germany"
+   "country": "Germany",
+   "events": [
+    {
+     "min": "20'",
+     "side": "a",
+     "type": "goal",
+     "player": "Steffen Tigges"
+    },
+    {
+     "min": "62'",
+     "side": "h",
+     "type": "goal",
+     "player": "Michael Gregoritsch"
+    },
+    {
+     "min": "71'",
+     "side": "h",
+     "type": "og",
+     "player": "Jano Horst"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "3",
+     "cor": "6",
+     "pos": "51.2",
+     "sot": "5",
+     "sh": "13"
+    },
+    "a": {
+     "foul": "12",
+     "cor": "0",
+     "pos": "48.8",
+     "sot": "5",
+     "sh": "7"
+    }
+   }
   },
   {
    "id": "401884695",
    "date": "2026-12-19T14:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "73'",
    "home": "Mainz",
    "away": "FC Cologne",
-   "hs": "0",
-   "as": "0",
+   "hs": "2",
+   "as": "2",
    "venue": "MEWA ARENA",
    "city": "Mainz",
-   "country": "Germany"
+   "country": "Germany",
+   "events": [
+    {
+     "min": "4'",
+     "side": "h",
+     "type": "goal",
+     "player": "Phillip Tietz"
+    },
+    {
+     "min": "11'",
+     "side": "h",
+     "type": "goal",
+     "player": "Stefan Posch"
+    },
+    {
+     "min": "21'",
+     "side": "a",
+     "type": "goal",
+     "player": "Said El Mala"
+    },
+    {
+     "min": "65'",
+     "side": "a",
+     "type": "goal",
+     "player": "Sebastian Sebulonsen"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "10",
+     "cor": "7",
+     "pos": "47.6",
+     "sot": "6",
+     "sh": "12"
+    },
+    "a": {
+     "foul": "5",
+     "cor": "3",
+     "pos": "52.4",
+     "sot": "4",
+     "sh": "7"
+    }
+   }
   },
   {
    "id": "401884692",
    "date": "2026-12-19T14:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "74'",
    "home": "SV Elversberg",
    "away": "Hamburg SV",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "1",
    "venue": "URSAPHARM-Arena an der Kaiserlinde",
    "city": "Spiesen-Elversberg",
-   "country": "Germany"
+   "country": "Germany",
+   "events": [
+    {
+     "min": "49'",
+     "side": "a",
+     "type": "goal",
+     "player": "Albert Grønbaek"
+    },
+    {
+     "min": "52'",
+     "side": "h",
+     "type": "goal",
+     "player": "Francis-Ikechukwu Onyeka"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "6",
+     "cor": "5",
+     "pos": "60.4",
+     "sot": "6",
+     "sh": "14"
+    },
+    "a": {
+     "foul": "10",
+     "cor": "5",
+     "pos": "39.6",
+     "sot": "3",
+     "sh": "5"
+    }
+   }
   },
   {
    "id": "401884699",
@@ -840,5 +978,5 @@
    "country": "Germany"
   }
  ],
- "updatedAt": "2026-12-19T01:12:37.511Z"
+ "updatedAt": "2026-12-19T16:02:46.029Z"
 }

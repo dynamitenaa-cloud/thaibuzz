@@ -2045,6 +2045,68 @@
       }
     }
   },
+  "401874973": {
+    "id": "401874973",
+    "date": "2026-12-19T14:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Sassuolo",
+    "away": "Parma",
+    "hs": "4",
+    "as": "1",
+    "venue": "Mapei Stadium",
+    "city": "Reggio Emilia",
+    "country": "Italy",
+    "events": [
+      {
+        "min": "40'",
+        "side": "a",
+        "type": "goal",
+        "player": "Emanuele Valeri"
+      },
+      {
+        "min": "68'",
+        "side": "h",
+        "type": "pen",
+        "player": "Sebastiano Esposito"
+      },
+      {
+        "min": "89'",
+        "side": "h",
+        "type": "goal",
+        "player": "Kristian Thorstvedt"
+      },
+      {
+        "min": "90'+1'",
+        "side": "h",
+        "type": "og",
+        "player": "Emanuele Valeri"
+      },
+      {
+        "min": "90'+6'",
+        "side": "h",
+        "type": "goal",
+        "player": "Benjamín Domínguez"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "12",
+        "cor": "10",
+        "pos": "58",
+        "sot": "8",
+        "sh": "24"
+      },
+      "a": {
+        "foul": "14",
+        "cor": "3",
+        "pos": "42",
+        "sot": "2",
+        "sh": "9"
+      }
+    },
+    "league": "serie-a"
+  },
   "401874974": {
     "id": "401874974",
     "date": "2026-11-07T17:00Z",
@@ -5629,6 +5691,74 @@
       }
     }
   },
+  "401879203": {
+    "id": "401879203",
+    "date": "2026-12-19T12:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Brentford",
+    "away": "Newcastle United",
+    "hs": "1",
+    "as": "4",
+    "venue": "Gtech Community Stadium",
+    "city": "Brentford",
+    "country": "England",
+    "events": [
+      {
+        "min": "4'",
+        "side": "h",
+        "type": "goal",
+        "player": "Dango Ouattara"
+      },
+      {
+        "min": "31'",
+        "side": "h",
+        "type": "red",
+        "player": "Caoimhín Kelleher"
+      },
+      {
+        "min": "34'",
+        "side": "a",
+        "type": "goal",
+        "player": "Harvey Barnes"
+      },
+      {
+        "min": "47'",
+        "side": "a",
+        "type": "goal",
+        "player": "Joelinton"
+      },
+      {
+        "min": "51'",
+        "side": "a",
+        "type": "goal",
+        "player": "Harvey Barnes"
+      },
+      {
+        "min": "57'",
+        "side": "a",
+        "type": "goal",
+        "player": "Matias Fernandez-Pardo"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "8",
+        "cor": "3",
+        "pos": "42.9",
+        "sot": "3",
+        "sh": "16"
+      },
+      "a": {
+        "foul": "7",
+        "cor": "8",
+        "pos": "57.1",
+        "sot": "10",
+        "sh": "19"
+      }
+    },
+    "league": "premier-league"
+  },
   "401879205": {
     "id": "401879205",
     "date": "2026-12-14T20:00Z",
@@ -8336,6 +8466,62 @@
         "pos": "43.1",
         "sot": "5",
         "sh": "10"
+      }
+    },
+    "league": "laliga"
+  },
+  "401882758": {
+    "id": "401882758",
+    "date": "2026-12-19T13:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Sevilla",
+    "away": "Racing Santander",
+    "hs": "4",
+    "as": "0",
+    "venue": "Ramón Sánchez Pizjuán Stadium",
+    "city": "Sevilla",
+    "country": "Spain",
+    "events": [
+      {
+        "min": "14'",
+        "side": "h",
+        "type": "goal",
+        "player": "Robbie Ure"
+      },
+      {
+        "min": "34'",
+        "side": "h",
+        "type": "goal",
+        "player": "Rubén Vargas"
+      },
+      {
+        "min": "83'",
+        "side": "h",
+        "type": "goal",
+        "player": "Giorgi Kochorashvili"
+      },
+      {
+        "min": "90'",
+        "side": "h",
+        "type": "goal",
+        "player": "Marc Scuri"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "19",
+        "cor": "6",
+        "pos": "39.9",
+        "sot": "10",
+        "sh": "23"
+      },
+      "a": {
+        "foul": "7",
+        "cor": "2",
+        "pos": "60.1",
+        "sot": "3",
+        "sh": "11"
       }
     },
     "league": "laliga"

@@ -53,14 +53,14 @@
   {
    "rank": 5,
    "team": "Sevilla",
-   "p": 16,
-   "w": 7,
+   "p": 17,
+   "w": 8,
    "d": 5,
    "l": 4,
-   "gf": 28,
+   "gf": 32,
    "ga": 23,
-   "gd": 5,
-   "pts": 26
+   "gd": 9,
+   "pts": 29
   },
   {
    "rank": 6,
@@ -113,13 +113,13 @@
   {
    "rank": 10,
    "team": "Racing Santander",
-   "p": 16,
+   "p": 17,
    "w": 6,
    "d": 3,
-   "l": 7,
+   "l": 8,
    "gf": 25,
-   "ga": 36,
-   "gd": -11,
+   "ga": 40,
+   "gd": -15,
    "pts": 21
   },
   {
@@ -738,17 +738,15 @@
      "sh": "13"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401882758",
    "date": "2026-12-19T13:00Z",
-   "status": "in",
-   "detail": "HT",
+   "status": "post",
+   "detail": "FT",
    "home": "Sevilla",
    "away": "Racing Santander",
-   "hs": "2",
+   "hs": "4",
    "as": "0",
    "venue": "Ramón Sánchez Pizjuán Stadium",
    "city": "Sevilla",
@@ -765,37 +763,75 @@
      "side": "h",
      "type": "goal",
      "player": "Rubén Vargas"
+    },
+    {
+     "min": "83'",
+     "side": "h",
+     "type": "goal",
+     "player": "Giorgi Kochorashvili"
+    },
+    {
+     "min": "90'",
+     "side": "h",
+     "type": "goal",
+     "player": "Marc Scuri"
     }
    ],
    "stats": {
     "h": {
-     "foul": "10",
-     "cor": "4",
-     "pos": "34.3",
-     "sot": "3",
-     "sh": "9"
+     "foul": "19",
+     "cor": "6",
+     "pos": "39.9",
+     "sot": "10",
+     "sh": "23"
     },
     "a": {
-     "foul": "4",
-     "cor": "0",
-     "pos": "65.7",
-     "sot": "2",
-     "sh": "7"
+     "foul": "7",
+     "cor": "2",
+     "pos": "60.1",
+     "sot": "3",
+     "sh": "11"
     }
    }
-  },
+  }
+ ],
+ "fixtures": [
   {
    "id": "401882757",
    "date": "2026-12-19T15:15Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "44'",
    "home": "Valencia",
    "away": "Espanyol",
    "hs": "0",
-   "as": "0",
+   "as": "1",
    "venue": "Mestalla Stadium",
    "city": "Manises",
-   "country": "Spain"
+   "country": "Spain",
+   "events": [
+    {
+     "min": "9'",
+     "side": "a",
+     "type": "goal",
+     "player": "Roberto Fernández"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "9",
+     "cor": "0",
+     "pos": "47.8",
+     "sot": "2",
+     "sh": "3"
+    },
+    "a": {
+     "foul": "5",
+     "cor": "4",
+     "pos": "52.2",
+     "sot": "3",
+     "sh": "8"
+    }
+   }
   },
   {
    "id": "401882760",
@@ -902,5 +938,5 @@
    "country": "Spain"
   }
  ],
- "updatedAt": "2026-12-19T14:01:27.977Z"
+ "updatedAt": "2026-12-19T16:02:45.801Z"
 }
