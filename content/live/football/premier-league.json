@@ -762,15 +762,69 @@
   {
    "id": "401879203",
    "date": "2026-12-19T12:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "71'",
    "home": "Brentford",
    "away": "Newcastle United",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "4",
    "venue": "Gtech Community Stadium",
    "city": "Brentford",
-   "country": "England"
+   "country": "England",
+   "events": [
+    {
+     "min": "4'",
+     "side": "h",
+     "type": "goal",
+     "player": "Dango Ouattara"
+    },
+    {
+     "min": "31'",
+     "side": "h",
+     "type": "red",
+     "player": "Caoimhín Kelleher"
+    },
+    {
+     "min": "34'",
+     "side": "a",
+     "type": "goal",
+     "player": "Harvey Barnes"
+    },
+    {
+     "min": "47'",
+     "side": "a",
+     "type": "goal",
+     "player": "Joelinton"
+    },
+    {
+     "min": "51'",
+     "side": "a",
+     "type": "goal",
+     "player": "Harvey Barnes"
+    },
+    {
+     "min": "57'",
+     "side": "a",
+     "type": "goal",
+     "player": "Matias Fernandez-Pardo"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "8",
+     "cor": "3",
+     "pos": "48",
+     "sot": "2",
+     "sh": "13"
+    },
+    "a": {
+     "foul": "6",
+     "cor": "5",
+     "pos": "52",
+     "sot": "6",
+     "sh": "11"
+    }
+   }
   },
   {
    "id": "401878740",
@@ -981,5 +1035,5 @@
    "country": "England"
   }
  ],
- "updatedAt": "2026-12-19T01:12:36.526Z"
+ "updatedAt": "2026-12-19T14:01:27.840Z"
 }

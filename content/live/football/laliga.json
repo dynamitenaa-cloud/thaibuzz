@@ -744,15 +744,45 @@
   {
    "id": "401882758",
    "date": "2026-12-19T13:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "HT",
    "home": "Sevilla",
    "away": "Racing Santander",
-   "hs": "0",
+   "hs": "2",
    "as": "0",
    "venue": "Ramón Sánchez Pizjuán Stadium",
    "city": "Sevilla",
-   "country": "Spain"
+   "country": "Spain",
+   "events": [
+    {
+     "min": "14'",
+     "side": "h",
+     "type": "goal",
+     "player": "Robbie Ure"
+    },
+    {
+     "min": "34'",
+     "side": "h",
+     "type": "goal",
+     "player": "Rubén Vargas"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "10",
+     "cor": "4",
+     "pos": "34.3",
+     "sot": "3",
+     "sh": "9"
+    },
+    "a": {
+     "foul": "4",
+     "cor": "0",
+     "pos": "65.7",
+     "sot": "2",
+     "sh": "7"
+    }
+   }
   },
   {
    "id": "401882757",
@@ -872,5 +902,5 @@
    "country": "Spain"
   }
  ],
- "updatedAt": "2026-12-19T01:12:36.784Z"
+ "updatedAt": "2026-12-19T14:01:27.977Z"
 }

@@ -817,15 +817,32 @@
   {
    "id": "401874973",
    "date": "2026-12-19T14:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "1'",
    "home": "Sassuolo",
    "away": "Parma",
    "hs": "0",
    "as": "0",
    "venue": "Mapei Stadium",
    "city": "Reggio Emilia",
-   "country": "Italy"
+   "country": "Italy",
+   "events": [],
+   "stats": {
+    "h": {
+     "foul": "0",
+     "cor": "0",
+     "pos": "0",
+     "sot": "0",
+     "sh": "0"
+    },
+    "a": {
+     "foul": "0",
+     "cor": "0",
+     "pos": "0",
+     "sot": "0",
+     "sh": "0"
+    }
+   }
   },
   {
    "id": "401875044",
@@ -919,5 +936,5 @@
    "country": "Italy"
   }
  ],
- "updatedAt": "2026-12-19T01:12:37.248Z"
+ "updatedAt": "2026-12-19T14:01:28.256Z"
 }
