@@ -726,15 +726,51 @@
   {
    "id": "401884697",
    "date": "2026-12-20T14:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "90'+2'",
    "home": "SC Freiburg",
    "away": "VfB Stuttgart",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "1",
    "venue": "Europa-Park Stadion",
    "city": "Freiburg im Breisgau",
-   "country": "Germany"
+   "country": "Germany",
+   "events": [
+    {
+     "min": "16'",
+     "side": "h",
+     "type": "goal",
+     "player": "Yuito Suzuki"
+    },
+    {
+     "min": "48'",
+     "side": "a",
+     "type": "goal",
+     "player": "Maximilian Mittelstädt"
+    },
+    {
+     "min": "89'",
+     "side": "a",
+     "type": "red",
+     "player": "Angelo Stiller"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "6",
+     "cor": "4",
+     "pos": "47.4",
+     "sot": "6",
+     "sh": "17"
+    },
+    "a": {
+     "foul": "4",
+     "cor": "9",
+     "pos": "52.6",
+     "sot": "5",
+     "sh": "14"
+    }
+   }
   },
   {
    "id": "401884694",
@@ -763,5 +799,5 @@
    "country": "Germany"
   }
  ],
- "updatedAt": "2026-12-20T00:47:24.443Z"
+ "updatedAt": "2026-12-20T16:22:21.483Z"
 }

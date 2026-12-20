@@ -124,6 +124,18 @@
   },
   {
    "rank": 11,
+   "team": "Rayo Vallecano",
+   "p": 17,
+   "w": 6,
+   "d": 3,
+   "l": 8,
+   "gf": 21,
+   "ga": 32,
+   "gd": -11,
+   "pts": 21
+  },
+  {
+   "rank": 12,
    "team": "Racing Santander",
    "p": 17,
    "w": 6,
@@ -135,7 +147,7 @@
    "pts": 21
   },
   {
-   "rank": 12,
+   "rank": 13,
    "team": "Deportivo",
    "p": 16,
    "w": 4,
@@ -147,7 +159,7 @@
    "pts": 19
   },
   {
-   "rank": 13,
+   "rank": 14,
    "team": "Osasuna",
    "p": 17,
    "w": 5,
@@ -157,18 +169,6 @@
    "ga": 32,
    "gd": -15,
    "pts": 19
-  },
-  {
-   "rank": 14,
-   "team": "Rayo Vallecano",
-   "p": 16,
-   "w": 5,
-   "d": 3,
-   "l": 8,
-   "gf": 18,
-   "ga": 30,
-   "gd": -12,
-   "pts": 18
   },
   {
    "rank": 15,
@@ -233,13 +233,13 @@
   {
    "rank": 20,
    "team": "Málaga",
-   "p": 16,
+   "p": 17,
    "w": 0,
    "d": 5,
-   "l": 11,
-   "gf": 13,
-   "ga": 40,
-   "gd": -27,
+   "l": 12,
+   "gf": 15,
+   "ga": 43,
+   "gd": -28,
    "pts": 5
   }
  ],
@@ -720,34 +720,106 @@
      "sh": "11"
     }
    }
+  },
+  {
+   "id": "401882759",
+   "date": "2026-12-20T13:00Z",
+   "status": "post",
+   "detail": "FT",
+   "home": "Rayo Vallecano",
+   "away": "Málaga",
+   "hs": "3",
+   "as": "2",
+   "venue": "Estadio de Vallecas",
+   "city": "Madrid",
+   "country": "Spain",
+   "events": [
+    {
+     "min": "3'",
+     "side": "a",
+     "type": "goal",
+     "player": "Adrián Niño"
+    },
+    {
+     "min": "23'",
+     "side": "h",
+     "type": "og",
+     "player": "Alfonso Herrero"
+    },
+    {
+     "min": "50'",
+     "side": "h",
+     "type": "goal",
+     "player": "Adrià Pedrosa"
+    },
+    {
+     "min": "52'",
+     "side": "h",
+     "type": "goal",
+     "player": "Jorge de Frutos"
+    },
+    {
+     "min": "82'",
+     "side": "a",
+     "type": "goal",
+     "player": "Adrián Niño"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "6",
+     "cor": "12",
+     "pos": "48.5",
+     "sot": "8",
+     "sh": "17"
+    },
+    "a": {
+     "foul": "7",
+     "cor": "7",
+     "pos": "51.5",
+     "sot": "4",
+     "sh": "17"
+    }
+   }
   }
  ],
  "fixtures": [
   {
-   "id": "401882759",
-   "date": "2026-12-20T13:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
-   "home": "Rayo Vallecano",
-   "away": "Málaga",
-   "hs": "0",
-   "as": "0",
-   "venue": "Estadio de Vallecas",
-   "city": "Madrid",
-   "country": "Spain"
-  },
-  {
    "id": "401882764",
    "date": "2026-12-20T15:15Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "48'",
    "home": "Celta Vigo",
    "away": "Atlético Madrid",
    "hs": "0",
-   "as": "0",
+   "as": "1",
    "venue": "Balaidos",
    "city": "Vigo",
-   "country": "Spain"
+   "country": "Spain",
+   "events": [
+    {
+     "min": "45'+2'",
+     "side": "a",
+     "type": "goal",
+     "player": "Marcos Llorente"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "6",
+     "cor": "2",
+     "pos": "39.7",
+     "sot": "2",
+     "sh": "4"
+    },
+    "a": {
+     "foul": "4",
+     "cor": "5",
+     "pos": "60.3",
+     "sot": "3",
+     "sh": "10"
+    }
+   }
   },
   {
    "id": "401882766",
@@ -802,5 +874,5 @@
    "country": "Spain"
   }
  ],
- "updatedAt": "2026-12-20T00:47:23.807Z"
+ "updatedAt": "2026-12-20T16:22:20.999Z"
 }

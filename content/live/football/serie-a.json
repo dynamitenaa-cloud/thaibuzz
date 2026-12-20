@@ -89,14 +89,14 @@
   {
    "rank": 8,
    "team": "Bologna",
-   "p": 15,
-   "w": 6,
+   "p": 16,
+   "w": 7,
    "d": 4,
    "l": 5,
-   "gf": 19,
-   "ga": 17,
-   "gd": 2,
-   "pts": 22
+   "gf": 22,
+   "ga": 18,
+   "gd": 4,
+   "pts": 25
   },
   {
    "rank": 9,
@@ -124,6 +124,30 @@
   },
   {
    "rank": 11,
+   "team": "Torino",
+   "p": 16,
+   "w": 5,
+   "d": 4,
+   "l": 7,
+   "gf": 22,
+   "ga": 25,
+   "gd": -3,
+   "pts": 19
+  },
+  {
+   "rank": 12,
+   "team": "Monza",
+   "p": 16,
+   "w": 6,
+   "d": 1,
+   "l": 9,
+   "gf": 26,
+   "ga": 31,
+   "gd": -5,
+   "pts": 19
+  },
+  {
+   "rank": 13,
    "team": "Genoa",
    "p": 15,
    "w": 5,
@@ -135,40 +159,16 @@
    "pts": 17
   },
   {
-   "rank": 12,
+   "rank": 14,
    "team": "Cagliari",
-   "p": 15,
+   "p": 16,
    "w": 5,
    "d": 2,
-   "l": 8,
-   "gf": 11,
-   "ga": 21,
-   "gd": -10,
-   "pts": 17
-  },
-  {
-   "rank": 13,
-   "team": "Torino",
-   "p": 15,
-   "w": 4,
-   "d": 4,
-   "l": 7,
-   "gf": 21,
-   "ga": 25,
-   "gd": -4,
-   "pts": 16
-  },
-  {
-   "rank": 14,
-   "team": "Monza",
-   "p": 15,
-   "w": 5,
-   "d": 1,
    "l": 9,
-   "gf": 24,
-   "ga": 30,
-   "gd": -6,
-   "pts": 16
+   "gf": 11,
+   "ga": 22,
+   "gd": -11,
+   "pts": 17
   },
   {
    "rank": 15,
@@ -197,25 +197,25 @@
   {
    "rank": 17,
    "team": "Fiorentina",
-   "p": 15,
+   "p": 16,
    "w": 3,
    "d": 3,
-   "l": 9,
-   "gf": 20,
-   "ga": 31,
-   "gd": -11,
+   "l": 10,
+   "gf": 21,
+   "ga": 34,
+   "gd": -13,
    "pts": 12
   },
   {
    "rank": 18,
    "team": "Venezia",
-   "p": 15,
+   "p": 16,
    "w": 3,
    "d": 2,
-   "l": 10,
-   "gf": 10,
-   "ga": 26,
-   "gd": -16,
+   "l": 11,
+   "gf": 11,
+   "ga": 28,
+   "gd": -17,
    "pts": 11
   },
   {
@@ -848,18 +848,16 @@
      "sh": "16"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401874836",
    "date": "2026-12-20T11:30Z",
-   "status": "in",
-   "detail": "28'",
+   "status": "post",
+   "detail": "FT",
    "home": "Fiorentina",
    "away": "Bologna",
    "hs": "1",
-   "as": "0",
+   "as": "3",
    "venue": "Stadio Artemio Franchi",
    "city": "Firenze",
    "country": "Italy",
@@ -869,51 +867,137 @@
      "side": "h",
      "type": "goal",
      "player": "Mateo Pellegrino"
+    },
+    {
+     "min": "51'",
+     "side": "a",
+     "type": "goal",
+     "player": "Matteo Darmian"
+    },
+    {
+     "min": "54'",
+     "side": "h",
+     "type": "red",
+     "player": "Christ Inao Oulaï"
+    },
+    {
+     "min": "66'",
+     "side": "a",
+     "type": "pen",
+     "player": "Roberto Piccoli"
+    },
+    {
+     "min": "87'",
+     "side": "a",
+     "type": "goal",
+     "player": "Jens Odgaard"
     }
    ],
    "stats": {
     "h": {
-     "foul": "5",
-     "cor": "0",
-     "pos": "51.3",
-     "sot": "5",
-     "sh": "6"
+     "foul": "13",
+     "cor": "5",
+     "pos": "47.5",
+     "sot": "7",
+     "sh": "13"
     },
     "a": {
-     "foul": "4",
-     "cor": "0",
-     "pos": "48.7",
-     "sot": "1",
-     "sh": "1"
+     "foul": "13",
+     "cor": "5",
+     "pos": "52.5",
+     "sot": "7",
+     "sh": "12"
     }
    }
   },
   {
    "id": "401874785",
    "date": "2026-12-20T14:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Torino",
    "away": "Cagliari",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
    "venue": "Stadio Olimpico Grande Torino",
    "city": "Torino",
-   "country": "Italy"
+   "country": "Italy",
+   "events": [
+    {
+     "min": "31'",
+     "side": "h",
+     "type": "pen",
+     "player": "Rolando Mandragora"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "14",
+     "cor": "6",
+     "pos": "51.6",
+     "sot": "5",
+     "sh": "13"
+    },
+    "a": {
+     "foul": "11",
+     "cor": "6",
+     "pos": "48.4",
+     "sot": "5",
+     "sh": "12"
+    }
+   }
   },
   {
    "id": "401875118",
    "date": "2026-12-20T14:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Venezia",
    "away": "Monza",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "2",
    "venue": "Stadio Pier Luigi Penzo",
    "city": "Venezia",
-   "country": "Italy"
-  },
+   "country": "Italy",
+   "events": [
+    {
+     "min": "21'",
+     "side": "h",
+     "type": "goal",
+     "player": "Akor Adams"
+    },
+    {
+     "min": "28'",
+     "side": "a",
+     "type": "goal",
+     "player": "Ebenezer Akinsanmiro"
+    },
+    {
+     "min": "63'",
+     "side": "a",
+     "type": "goal",
+     "player": "Gustavo Varela"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "4",
+     "cor": "2",
+     "pos": "52.8",
+     "sot": "3",
+     "sh": "6"
+    },
+    "a": {
+     "foul": "7",
+     "cor": "3",
+     "pos": "47.2",
+     "sot": "4",
+     "sh": "17"
+    }
+   }
+  }
+ ],
+ "fixtures": [
   {
    "id": "401875045",
    "date": "2026-12-20T17:00Z",
@@ -941,5 +1025,5 @@
    "country": "Italy"
   }
  ],
- "updatedAt": "2026-12-20T12:00:26.010Z"
+ "updatedAt": "2026-12-20T16:22:21.242Z"
 }
