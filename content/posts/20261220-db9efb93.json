@@ -1,0 +1,105 @@
+{
+  "slug": "20261220-db9efb93",
+  "title": "บาซ่าฟอร์มโหด! 10 คนถล่มโซเซียดัด 3-0 ทิ้งมาดริด 11 แต้ม",
+  "excerpt": "ฟอร์มแรงไม่มีตกสำหรับ บาร์เซโลน่า เปิดบ้านถล่ม เรอัล โซเซียดัด 3-0 แม้เหลือผู้เล่น 10 คน การันตีรั้งจ่าฝูงลาลีกาส่งท้ายปี",
+  "summary": [
+    "ราฟินญ่าเหมาสองประตูช่วยให้บาร์เซโลน่าออกนำตั้งแต่ครึ่งแรก",
+    "แม้เหลือ 10 คนแต่ยังได้ประตูย้ำชัยจากชูเอา คันเซโล่ ชนะ 3-0"
+  ],
+  "sections": [
+    {
+      "heading": "บาซ่าล่าสุด",
+      "paragraphs": [
+        "“บาร์เซโลน่า ส่งท้ายปีด้วยฟอร์มสุดร้อนแรงหลังเปิดบ้านเอาชนะ เรอัล โซเซียดัด 3-0 ในศึกลา ลีกา ฤดูกาล 2026–27” สยามสปอร์ตรายงานสรุปผลการแข่งขันล่าสุดที่สนามสปอติฟาย คัมป์ นู",
+        "เกมนี้เจ้าถิ่นเปิดฉากได้อย่างดุดันเมื่อราฟินญ่าซัดเบิกร่องตั้งแต่วินาทีที่ 33 ก่อนจะปั่นฟรีคิกสุดสวยหนีเป็น 2-0 อย่างรวดเร็ว แม้จะมีจังหวะดราม่าช่วงท้ายครึ่งแรกที่เคราร์ด มาร์ติน โดนใบแดงไล่อציออกจากสนาม แต่รูปเกมก็ยังคงเป็นฝั่งเจ้าบ้านที่เหนือกว่า",
+        "เข้าสู่ครึ่งหลังนาทีที่ 50 ชูเอา คันเซโล่ ตัวสำรองซัดประตูตอกย้ำชัยชนะให้ทีมเก็บคลีนชีตสำเร็จ"
+      ]
+    },
+    {
+      "heading": "บาซ่าบอล",
+      "paragraphs": [
+        "ชัยชนะนัดนี้ส่งผลให้ยอดทีมแห่งแคว้นกาตาลันยืดสถิติชนะรวดรวมทุกรายการเป็นนัดที่ 12 ติดต่อกัน มีเพิ่มเป็น 51 คะแนนจาก 17 นัด",
+        "สถานการณ์บนตารางคะแนนตอนนี้ทำให้บาร์ซ่าทิ้งห่างคู่ปรับอย่างเรอัล มาดริด รองจ่าฝูงไปไกลถึง 11 แต้ม แม้จะแข่งมากกว่าหนึ่งนัดก็ตาม"
+      ]
+    }
+  ],
+  "timeline": [],
+  "faq": [
+    {
+      "q": "ผลบอลบาร์เซโลน่าล่าสุดพบกับใครและสกอร์เท่าไร?",
+      "a": "บาร์เซโลน่าเปิดบ้านเอาชนะเรอัล โซเซียดัด 3-0 ในศึกลา ลีกา สเปน"
+    }
+  ],
+  "tags": [
+    "บาร์เซโลน่า",
+    "เรอัล โซเซียดัด",
+    "ราฟินญ่า",
+    "ลาลีกา สเปน",
+    "เรอัล มาดริด"
+  ],
+  "entities": [
+    {
+      "name": "บาร์เซโลน่า",
+      "type": "group"
+    },
+    {
+      "name": "เรอัล โซเซียดัด",
+      "type": "group"
+    },
+    {
+      "name": "ราฟินญ่า",
+      "type": "person"
+    }
+  ],
+  "category": "กีฬา",
+  "thumb": "/thumbs/20261220-db9efb93.jpg",
+  "thumbSm": "/thumbs/20261220-db9efb93-sm.webp",
+  "thumbClean": "/thumbs/20261220-db9efb93-clean.webp",
+  "thumbLg": "/thumbs/20261220-db9efb93-clean.webp",
+  "imageAlt": "นักเตะบาร์เซโลน่าฉลองชัยชนะในศึกลาลีกา",
+  "imageCredit": "pptvhd36",
+  "createdAt": "2026-12-20T02:20:34.254Z",
+  "traffic": 2000,
+  "keyword": "บาซ่า",
+  "format": "brief",
+  "hook": "บาซ่าฟอร์มโหดจัดทิ้งมาดริด 11 แต้ม",
+  "question": "คิดว่าปีนี้บาซ่าจะคว้าแชมป์ลาลีกาได้ไหม?",
+  "poll": [
+    "คว้าแชมป์แน่นอน",
+    "ยังวางใจไม่ได้",
+    "ลุ้นเหนื่อยแน่"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "sources": [
+    {
+      "title": "พรีวิวฟุตบอล ลา ลีกา สเปน 2026-27 : เดปอร์ติโบ อา กอรุนญ่า พบ เรอัล มาดริด",
+      "url": "https://www.tnnthailand.com/sports/255440/",
+      "source": "TNN"
+    },
+    {
+      "title": "โปรแกรมลาลีกา สเปน นัดที่ 17 \"มาดริด\" บุกเยือน \"อา กอรุนญ่า\"",
+      "url": "https://www.pptvhd36.com/sport/news/288947",
+      "source": "pptvhd36"
+    },
+    {
+      "title": "ผลบอล บาร์เซโลน่า 3-0 โซเซียดาด: ราฟินญ่าเบิ้ล! บาร์ซ่า10คนไล่ถลุง นำฝูงทิ้ง 11 แต้ม",
+      "url": "https://www.siamsport.co.th/football-international/laliga/113517/",
+      "source": "Siamsport"
+    },
+    {
+      "title": "บาร์เซโลน่า ฟอร์มโหดต่อเนื่อง ถล่ม โซเซียดาด – ยูเวนตุส บุกเชือด โรม่า",
+      "url": "https://www.matichon.co.th/sport/footballinter/news_6020072",
+      "source": "มติชนออนไลน์"
+    },
+    {
+      "title": "เซลต้าฟอร์มยังฝืดต่อเนื่อง จะโดนตราหมีบุกอัดถึงถิ่น",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1FNzd6TURGLS1tWnZZODJyZl95U0RiNThrSElPbE1JVjJIYnVCVlFPbUs2Z3prQ3U0dEhkUnU0QzI0WUZWa05IRk9qWTF0U2pl?oc=5",
+      "source": "TrueVisions"
+    },
+    {
+      "title": "[บาร์ซ่าฟอร์มแรงไม่มีตก จะเปิดรังเอาชนะโซเซียดาดสบายๆ]\n\nศึก ลา ลีกา สเปน 2026-27 บาร์เซโลน่า จะเล่นที่ สปอติฟาย คัมป์ นู รับการมาเยือนของ รับการมาเยือนของ เรอัล โซเซียดาด โดยเกมนี้เจ้าถิ่น บาร์เซโลน่า กำลังท็อปฟอร์มชนะรวดมา 11 นัดติด และหวังคว้า 3 แต้มเพื่อรักษาช่องว่างนำรองจ่าฝูง เรอัล มาดริด 8 แต้มต่อไป ขณะที่ทีมเยือน เรอัล โซเซียดาด กำลังอยู่ในฟอร์มที่ดี หลังชนะรวด 3 นัดจาก 3 รายการ และหวังบุกมาสร้างเซอร์ไพรส์ในเกมนี้\n\nพรีวิวฟุตบอล ลา ลีกา สเปน 2026-27\nบาร์เซโลน่า พบ เรอัล โซเซียดาด\nสนาม : สปอติฟาย คัมป์ นู\nเวลา : 03.00 น. อาทิตย์ที่ 20 ธันวาคม 2569 (แข่งคืนวันเสาร์)\nถ่ายทอดสดทาง : beIN Sports 1 (ช่อง 607)\nสกอร์ที่คาด : บาร์เซโลน่า ชนะ เรอัล โซเซียดาด 3-1\n\nบาร์เซโลน่า\nบาร์เซโลน่า ภายใต้การคุมทีมของ ฮันซี่ ฟลิค เดินหน้าคว้าชัยชนะมา 11 นัดติดต่อกันรวมทุกรายการ ล่าสุดบุกชนะ เรอัล ซาราโกซ่า 3 ประตูต่อ 0 ทะลุเข้ารอบ 16 ทีมสุดท้ายศึกโกปา เดล เรย์ ส่วนในเกม ลา ลีกา นัดก่อนก็บุกถล่ม มาลาก้า 6 ประตูต่อ 0 ทำให้ยิงไปแล้วถึง 68 ประตูจาก 17 นัด ทำผลงานชนะ 16 แพ้ 1 รั้งจ่าฝูงทิ้งห่าง เรอัล มาดริด",
+      "url": "https://news.google.com/rss/articles/CBMiowdBVV95cUxOMGZKeC1RZ2xfV3FxeWM5VGt5MXRzRW1NWFNGbVg5cDN5a2x0eHR0bkx6eGxGS2IxNm53TVlDZDFNTU1pa2ZXTjZzZ19rTE5pZWpyY2hYbEYtM3hNdW01SUFwQ2gzc3p0anM0WDc2ckdSeHpOMUFiUk1nREtyd0ZNSllQSXU1dVRMNS1pQ1ZucmlEZFFsSVpGRHlNeU4wd01rVHhZdldmcDNQWS1rMGp5MmFWXy0zOWlNbEM4SWtIc050ZzRtRUtXZmlobHVKRnI4YktJSmZmemVtTk5ZdnZsWXhnMzEwRHNDVTAzRDdYTlB2M09LODNZRG9DWkRsUTV6NjNxOU9JNUs5aUdLTS03RkpjMXNRU3piWmxyX1ZWdjdudHQ0UEtPQi1ha094bURrcXFaVGJMczVRb0lPOUpocG5sdEF6Zk9TLTc4MTFvOC1xeTFwaURwTWdyZzRsQnRwRGhqeEdYcnZjcFhMMk84aXFfTThVQmlOZ2J0a0dBeHFPVVJGUGtnMTdKa0NOLU1WeHA2UThuRFhIcFBaMW02OVFMTjNtQ0htZm9JSzYxSzhnbWNRRzhHTmtNcWxKeEI2dWVjYlEyejJZRkM1ZW84MThWVnExTkxEYlB1T2pCYk1MY0otSkRfaFBhYkRKZzUzX3ExZmpCTTZjQ1RLMFptRXlYLUZJMWFNb25nUXZvOHo3ZXMwY2RuaFBkQmt5Nmt3TW0zUU5EUWd4RkN6eFZhQ2l0SWw3QUU3OU9URzNRVUN2Zzlrd3VmQllnTWJtcTBVdDhlbkxVbmQxZ1ZKTlRhYUNfd2VmREc5ckN2d2pOTVNmYVNLZEhmeGtERVBmNTVfX2JMRXpDdkQ1Wk9zQlFBX3BlMEFoSUR2bDBTSmFzNWM2aFJkVWhiQVNxSVNNQUNrRV9pNnR4WTFwV0cxUWt1N0hMVENHTzZXQ0ZGS29yNmFWMThOX2tEWjdEUXRrVzlwN2hzdzlMbjBiWXVaNmpOeVRiR1ZlRHhNQjZxLWl3dU9iMHl2bW5hS0d6djVyeUhvWEdZU0ltUXF6ZDVwWjJUMTF2NjNVc005WUJZdUNKcWU5R0VhcEZEdWNYRi1veGtHWTZ4S3R4WHpucFlJOUU2SmhxeG0xZjlxdG9hNnRqMUdNRklJMGJqSVE2ekFob2hjT2EwSEtSeGJrV1VWTFpCNHQwTHNxQU4tY01YSndTMWdER29FTnNmd1dmMUJrTlRaQzJJ?oc=5",
+      "source": "Facebook"
+    }
+  ]
+}
