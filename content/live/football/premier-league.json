@@ -995,15 +995,45 @@
   {
    "id": "401879204",
    "date": "2026-12-20T16:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "41'",
    "home": "Arsenal",
    "away": "Manchester United",
-   "hs": "0",
+   "hs": "2",
    "as": "0",
    "venue": "Emirates Stadium",
    "city": "London",
-   "country": "England"
+   "country": "England",
+   "events": [
+    {
+     "min": "7'",
+     "side": "h",
+     "type": "goal",
+     "player": "Christos Tzolis"
+    },
+    {
+     "min": "32'",
+     "side": "h",
+     "type": "goal",
+     "player": "Piero Hincapié"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "2",
+     "cor": "2",
+     "pos": "50.2",
+     "sot": "4",
+     "sh": "7"
+    },
+    "a": {
+     "foul": "4",
+     "cor": "0",
+     "pos": "49.8",
+     "sot": "2",
+     "sh": "4"
+    }
+   }
   },
   {
    "id": "401879202",
@@ -1149,5 +1179,5 @@
    "country": "England"
   }
  ],
- "updatedAt": "2026-12-20T16:22:20.842Z"
+ "updatedAt": "2026-12-20T17:11:16.585Z"
 }

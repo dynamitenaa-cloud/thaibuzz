@@ -16,6 +16,18 @@
   },
   {
    "rank": 2,
+   "team": "SC Freiburg",
+   "p": 14,
+   "w": 9,
+   "d": 3,
+   "l": 2,
+   "gf": 30,
+   "ga": 15,
+   "gd": 15,
+   "pts": 30
+  },
+  {
+   "rank": 3,
    "team": "Borussia Dortmund",
    "p": 14,
    "w": 9,
@@ -27,7 +39,7 @@
    "pts": 30
   },
   {
-   "rank": 3,
+   "rank": 4,
    "team": "Bayern Munich",
    "p": 14,
    "w": 8,
@@ -37,18 +49,6 @@
    "ga": 13,
    "gd": 21,
    "pts": 29
-  },
-  {
-   "rank": 4,
-   "team": "SC Freiburg",
-   "p": 13,
-   "w": 8,
-   "d": 3,
-   "l": 2,
-   "gf": 28,
-   "ga": 14,
-   "gd": 14,
-   "pts": 27
   },
   {
    "rank": 5,
@@ -124,18 +124,6 @@
   },
   {
    "rank": 11,
-   "team": "VfB Stuttgart",
-   "p": 13,
-   "w": 5,
-   "d": 2,
-   "l": 6,
-   "gf": 21,
-   "ga": 23,
-   "gd": -2,
-   "pts": 17
-  },
-  {
-   "rank": 12,
    "team": "Mainz",
    "p": 14,
    "w": 5,
@@ -143,6 +131,18 @@
    "l": 7,
    "gf": 27,
    "ga": 30,
+   "gd": -3,
+   "pts": 17
+  },
+  {
+   "rank": 12,
+   "team": "VfB Stuttgart",
+   "p": 14,
+   "w": 5,
+   "d": 2,
+   "l": 7,
+   "gf": 22,
+   "ga": 25,
    "gd": -3,
    "pts": 17
   },
@@ -720,17 +720,15 @@
      "sh": "7"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401884697",
    "date": "2026-12-20T14:30Z",
-   "status": "in",
-   "detail": "90'+2'",
+   "status": "post",
+   "detail": "FT",
    "home": "SC Freiburg",
    "away": "VfB Stuttgart",
-   "hs": "1",
+   "hs": "2",
    "as": "1",
    "venue": "Europa-Park Stadion",
    "city": "Freiburg im Breisgau",
@@ -753,37 +751,75 @@
      "side": "a",
      "type": "red",
      "player": "Angelo Stiller"
+    },
+    {
+     "min": "90'+4'",
+     "side": "h",
+     "type": "goal",
+     "player": "Keisuke Goto"
     }
    ],
    "stats": {
     "h": {
      "foul": "6",
-     "cor": "4",
-     "pos": "47.4",
-     "sot": "6",
-     "sh": "17"
+     "cor": "5",
+     "pos": "48.5",
+     "sot": "8",
+     "sh": "20"
     },
     "a": {
-     "foul": "4",
+     "foul": "5",
      "cor": "9",
-     "pos": "52.6",
+     "pos": "51.5",
      "sot": "5",
      "sh": "14"
     }
    }
-  },
+  }
+ ],
+ "fixtures": [
   {
    "id": "401884694",
    "date": "2026-12-20T16:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "41'",
    "home": "1. FC Union Berlin",
    "away": "TSG Hoffenheim",
    "hs": "0",
-   "as": "0",
+   "as": "2",
    "venue": "Stadion An der Alten Försterei",
    "city": "Berlin",
-   "country": "Germany"
+   "country": "Germany",
+   "events": [
+    {
+     "min": "6'",
+     "side": "a",
+     "type": "goal",
+     "player": "Adam Daghim"
+    },
+    {
+     "min": "14'",
+     "side": "a",
+     "type": "goal",
+     "player": "Adam Hlozek"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "5",
+     "cor": "0",
+     "pos": "30.1",
+     "sot": "0",
+     "sh": "2"
+    },
+    "a": {
+     "foul": "1",
+     "cor": "1",
+     "pos": "69.9",
+     "sot": "4",
+     "sh": "7"
+    }
+   }
   },
   {
    "id": "401884693",
@@ -799,5 +835,5 @@
    "country": "Germany"
   }
  ],
- "updatedAt": "2026-12-20T16:22:21.483Z"
+ "updatedAt": "2026-12-20T17:11:16.948Z"
 }

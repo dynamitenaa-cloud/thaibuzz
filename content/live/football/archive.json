@@ -9356,6 +9356,50 @@
     },
     "league": "laliga"
   },
+  "401882764": {
+    "id": "401882764",
+    "date": "2026-12-20T15:15Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Celta Vigo",
+    "away": "Atlético Madrid",
+    "hs": "0",
+    "as": "2",
+    "venue": "Balaidos",
+    "city": "Vigo",
+    "country": "Spain",
+    "events": [
+      {
+        "min": "45'+2'",
+        "side": "a",
+        "type": "goal",
+        "player": "Marcos Llorente"
+      },
+      {
+        "min": "84'",
+        "side": "a",
+        "type": "goal",
+        "player": "Dávid Hancko"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "19",
+        "cor": "6",
+        "pos": "41.4",
+        "sot": "3",
+        "sh": "13"
+      },
+      "a": {
+        "foul": "9",
+        "cor": "8",
+        "pos": "58.6",
+        "sot": "6",
+        "sh": "17"
+      }
+    },
+    "league": "laliga"
+  },
   "401882767": {
     "id": "401882767",
     "date": "2026-12-12T15:15Z",
@@ -13184,6 +13228,62 @@
         "pos": "52.1",
         "sot": "7",
         "sh": "9"
+      }
+    },
+    "league": "bundesliga"
+  },
+  "401884697": {
+    "id": "401884697",
+    "date": "2026-12-20T14:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "SC Freiburg",
+    "away": "VfB Stuttgart",
+    "hs": "2",
+    "as": "1",
+    "venue": "Europa-Park Stadion",
+    "city": "Freiburg im Breisgau",
+    "country": "Germany",
+    "events": [
+      {
+        "min": "16'",
+        "side": "h",
+        "type": "goal",
+        "player": "Yuito Suzuki"
+      },
+      {
+        "min": "48'",
+        "side": "a",
+        "type": "goal",
+        "player": "Maximilian Mittelstädt"
+      },
+      {
+        "min": "89'",
+        "side": "a",
+        "type": "red",
+        "player": "Angelo Stiller"
+      },
+      {
+        "min": "90'+4'",
+        "side": "h",
+        "type": "goal",
+        "player": "Keisuke Goto"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "6",
+        "cor": "5",
+        "pos": "48.5",
+        "sot": "8",
+        "sh": "20"
+      },
+      "a": {
+        "foul": "5",
+        "cor": "9",
+        "pos": "51.5",
+        "sot": "5",
+        "sh": "14"
       }
     },
     "league": "bundesliga"

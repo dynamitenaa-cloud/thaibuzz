@@ -1001,15 +1001,32 @@
   {
    "id": "401875045",
    "date": "2026-12-20T17:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "11'",
    "home": "Genoa",
    "away": "Udinese",
    "hs": "0",
    "as": "0",
    "venue": "Stadio Luigi Ferraris",
    "city": "Genova",
-   "country": "Italy"
+   "country": "Italy",
+   "events": [],
+   "stats": {
+    "h": {
+     "foul": "3",
+     "cor": "0",
+     "pos": "37.2",
+     "sot": "0",
+     "sh": "1"
+    },
+    "a": {
+     "foul": "0",
+     "cor": "0",
+     "pos": "62.8",
+     "sot": "0",
+     "sh": "0"
+    }
+   }
   },
   {
    "id": "401874777",
@@ -1025,5 +1042,5 @@
    "country": "Italy"
   }
  ],
- "updatedAt": "2026-12-20T16:22:21.242Z"
+ "updatedAt": "2026-12-20T17:11:16.816Z"
 }

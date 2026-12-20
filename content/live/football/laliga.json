@@ -29,14 +29,14 @@
   {
    "rank": 3,
    "team": "Atlético Madrid",
-   "p": 17,
-   "w": 11,
+   "p": 18,
+   "w": 12,
    "d": 2,
    "l": 4,
-   "gf": 37,
+   "gf": 39,
    "ga": 22,
-   "gd": 15,
-   "pts": 35
+   "gd": 17,
+   "pts": 38
   },
   {
    "rank": 4,
@@ -185,13 +185,13 @@
   {
    "rank": 16,
    "team": "Celta Vigo",
-   "p": 16,
+   "p": 17,
    "w": 2,
    "d": 8,
-   "l": 6,
+   "l": 7,
    "gf": 14,
-   "ga": 19,
-   "gd": -5,
+   "ga": 21,
+   "gd": -7,
    "pts": 14
   },
   {
@@ -781,18 +781,16 @@
      "sh": "17"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401882764",
    "date": "2026-12-20T15:15Z",
-   "status": "in",
-   "detail": "48'",
+   "status": "post",
+   "detail": "FT",
    "home": "Celta Vigo",
    "away": "Atlético Madrid",
    "hs": "0",
-   "as": "1",
+   "as": "2",
    "venue": "Balaidos",
    "city": "Vigo",
    "country": "Spain",
@@ -802,25 +800,33 @@
      "side": "a",
      "type": "goal",
      "player": "Marcos Llorente"
+    },
+    {
+     "min": "84'",
+     "side": "a",
+     "type": "goal",
+     "player": "Dávid Hancko"
     }
    ],
    "stats": {
     "h": {
-     "foul": "6",
-     "cor": "2",
-     "pos": "39.7",
-     "sot": "2",
-     "sh": "4"
+     "foul": "19",
+     "cor": "6",
+     "pos": "41.4",
+     "sot": "3",
+     "sh": "13"
     },
     "a": {
-     "foul": "4",
-     "cor": "5",
-     "pos": "60.3",
-     "sot": "3",
-     "sh": "10"
+     "foul": "9",
+     "cor": "8",
+     "pos": "58.6",
+     "sot": "6",
+     "sh": "17"
     }
    }
-  },
+  }
+ ],
+ "fixtures": [
   {
    "id": "401882766",
    "date": "2026-12-20T17:30Z",
@@ -874,5 +880,5 @@
    "country": "Spain"
   }
  ],
- "updatedAt": "2026-12-20T16:22:20.999Z"
+ "updatedAt": "2026-12-20T17:11:16.706Z"
 }
