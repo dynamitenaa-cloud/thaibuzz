@@ -75,7 +75,7 @@ export function pendingSlugs(ledger, kinds, newSlugs = [], triesKey = kinds[0]) 
 // 사이트엔 하루 20편이 올라가도 SNS 에 그대로 다 올리면 새 계정은 스팸/자동화 계정으로 보여 도달이 깎임.
 // 최근 24시간 실제 게시 수(처음 만들 때 채워 넣은 기존 글은 2일 전으로 기록돼 안 셈)가 상한 이상이면 이번 실행은 건너뜀
 export const DAILY_MAX = {
-  photo: Number(process.env.FB_DAILY_MAX || 10),
+  photo: Number(process.env.FB_DAILY_MAX || 3), // 12/20 실험: FB 사진 글 조회 0~7 vs 릴 120~270 → 사진 10→3 (끄지 않고 줄임)
   reel: Number(process.env.REEL_DAILY_MAX || 5),
   ig: Number(process.env.IG_DAILY_MAX || 4),
   threads: Number(process.env.THREADS_DAILY_MAX || 10),
