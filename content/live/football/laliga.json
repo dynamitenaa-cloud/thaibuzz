@@ -917,11 +917,11 @@
    "id": "401882763",
    "date": "2026-12-20T20:00Z",
    "status": "in",
-   "detail": "44'",
+   "detail": "69'",
    "home": "Deportivo",
    "away": "Real Madrid",
    "hs": "0",
-   "as": "1",
+   "as": "2",
    "venue": "Riazor",
    "city": "La Coruña",
    "country": "Spain",
@@ -931,22 +931,28 @@
      "side": "a",
      "type": "pen",
      "player": "Kylian Mbappé"
+    },
+    {
+     "min": "65'",
+     "side": "a",
+     "type": "goal",
+     "player": "Kylian Mbappé"
     }
    ],
    "stats": {
     "h": {
-     "foul": "7",
-     "cor": "1",
-     "pos": "49.5",
-     "sot": "5",
-     "sh": "8"
+     "foul": "8",
+     "cor": "4",
+     "pos": "46.2",
+     "sot": "6",
+     "sh": "11"
     },
     "a": {
-     "foul": "3",
-     "cor": "3",
-     "pos": "50.5",
-     "sot": "2",
-     "sh": "5"
+     "foul": "8",
+     "cor": "5",
+     "pos": "53.8",
+     "sot": "4",
+     "sh": "11"
     }
    }
   },
@@ -964,5 +970,5 @@
    "country": "Spain"
   }
  ],
- "updatedAt": "2026-12-20T20:44:08.853Z"
+ "updatedAt": "2026-12-20T21:27:44.054Z"
 }

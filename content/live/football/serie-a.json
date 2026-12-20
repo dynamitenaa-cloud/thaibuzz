@@ -1045,10 +1045,10 @@
    "id": "401874777",
    "date": "2026-12-20T19:45Z",
    "status": "in",
-   "detail": "HT",
+   "detail": "82'",
    "home": "Atalanta",
    "away": "Napoli",
-   "hs": "1",
+   "hs": "2",
    "as": "2",
    "venue": "New Balance Arena",
    "city": "Bergamo",
@@ -1071,25 +1071,31 @@
      "side": "a",
      "type": "goal",
      "player": "Scott McTominay"
+    },
+    {
+     "min": "65'",
+     "side": "h",
+     "type": "goal",
+     "player": "Nikola Krstovic"
     }
    ],
    "stats": {
     "h": {
-     "foul": "4",
-     "cor": "0",
-     "pos": "54.8",
-     "sot": "3",
-     "sh": "7"
+     "foul": "6",
+     "cor": "1",
+     "pos": "54.7",
+     "sot": "4",
+     "sh": "9"
     },
     "a": {
-     "foul": "4",
-     "cor": "3",
-     "pos": "45.2",
-     "sot": "4",
-     "sh": "8"
+     "foul": "8",
+     "cor": "6",
+     "pos": "45.3",
+     "sot": "5",
+     "sh": "14"
     }
    }
   }
  ],
- "updatedAt": "2026-12-20T20:44:09.062Z"
+ "updatedAt": "2026-12-20T21:27:44.256Z"
 }
