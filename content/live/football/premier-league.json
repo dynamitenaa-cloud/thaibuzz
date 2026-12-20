@@ -5,14 +5,14 @@
   {
    "rank": 1,
    "team": "Arsenal",
-   "p": 15,
-   "w": 10,
+   "p": 16,
+   "w": 11,
    "d": 4,
    "l": 1,
-   "gf": 25,
-   "ga": 12,
-   "gd": 13,
-   "pts": 34
+   "gf": 28,
+   "ga": 14,
+   "gd": 14,
+   "pts": 37
   },
   {
    "rank": 2,
@@ -233,13 +233,13 @@
   {
    "rank": 20,
    "team": "Manchester United",
-   "p": 15,
+   "p": 16,
    "w": 2,
    "d": 5,
-   "l": 8,
-   "gf": 19,
-   "ga": 32,
-   "gd": -13,
+   "l": 9,
+   "gf": 21,
+   "ga": 35,
+   "gd": -14,
    "pts": 11
   }
  ],
@@ -989,18 +989,16 @@
      "sh": "7"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401879204",
    "date": "2026-12-20T16:30Z",
-   "status": "in",
-   "detail": "41'",
+   "status": "post",
+   "detail": "FT",
    "home": "Arsenal",
    "away": "Manchester United",
-   "hs": "2",
-   "as": "0",
+   "hs": "3",
+   "as": "2",
    "venue": "Emirates Stadium",
    "city": "London",
    "country": "England",
@@ -1016,25 +1014,45 @@
      "side": "h",
      "type": "goal",
      "player": "Piero Hincapié"
+    },
+    {
+     "min": "45'+4'",
+     "side": "a",
+     "type": "pen",
+     "player": "Bruno Fernandes"
+    },
+    {
+     "min": "49'",
+     "side": "h",
+     "type": "goal",
+     "player": "Kai Havertz"
+    },
+    {
+     "min": "52'",
+     "side": "a",
+     "type": "goal",
+     "player": "Bruno Fernandes"
     }
    ],
    "stats": {
     "h": {
-     "foul": "2",
-     "cor": "2",
-     "pos": "50.2",
-     "sot": "4",
-     "sh": "7"
+     "foul": "11",
+     "cor": "4",
+     "pos": "49.1",
+     "sot": "6",
+     "sh": "11"
     },
     "a": {
-     "foul": "4",
-     "cor": "0",
-     "pos": "49.8",
-     "sot": "2",
-     "sh": "4"
+     "foul": "12",
+     "cor": "6",
+     "pos": "50.9",
+     "sot": "6",
+     "sh": "16"
     }
    }
-  },
+  }
+ ],
+ "fixtures": [
   {
    "id": "401879202",
    "date": "2026-12-21T20:00Z",
@@ -1179,5 +1197,5 @@
    "country": "England"
   }
  ],
- "updatedAt": "2026-12-20T17:11:16.585Z"
+ "updatedAt": "2026-12-20T20:44:08.533Z"
 }

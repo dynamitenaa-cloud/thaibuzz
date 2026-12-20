@@ -100,6 +100,18 @@
   },
   {
    "rank": 9,
+   "team": "TSG Hoffenheim",
+   "p": 14,
+   "w": 6,
+   "d": 1,
+   "l": 7,
+   "gf": 25,
+   "ga": 25,
+   "gd": 0,
+   "pts": 19
+  },
+  {
+   "rank": 10,
    "team": "Werder Bremen",
    "p": 14,
    "w": 5,
@@ -111,7 +123,7 @@
    "pts": 19
   },
   {
-   "rank": 10,
+   "rank": 11,
    "team": "FC Cologne",
    "p": 14,
    "w": 4,
@@ -123,7 +135,7 @@
    "pts": 17
   },
   {
-   "rank": 11,
+   "rank": 12,
    "team": "Mainz",
    "p": 14,
    "w": 5,
@@ -135,7 +147,7 @@
    "pts": 17
   },
   {
-   "rank": 12,
+   "rank": 13,
    "team": "VfB Stuttgart",
    "p": 14,
    "w": 5,
@@ -147,7 +159,7 @@
    "pts": 17
   },
   {
-   "rank": 13,
+   "rank": 14,
    "team": "Hamburg SV",
    "p": 14,
    "w": 5,
@@ -157,18 +169,6 @@
    "ga": 29,
    "gd": -15,
    "pts": 17
-  },
-  {
-   "rank": 14,
-   "team": "TSG Hoffenheim",
-   "p": 13,
-   "w": 5,
-   "d": 1,
-   "l": 7,
-   "gf": 20,
-   "ga": 24,
-   "gd": -4,
-   "pts": 16
   },
   {
    "rank": 15,
@@ -185,37 +185,37 @@
   {
    "rank": 16,
    "team": "Schalke 04",
-   "p": 13,
-   "w": 2,
+   "p": 14,
+   "w": 3,
    "d": 4,
    "l": 7,
-   "gf": 9,
-   "ga": 21,
-   "gd": -12,
-   "pts": 10
+   "gf": 11,
+   "ga": 22,
+   "gd": -11,
+   "pts": 13
   },
   {
    "rank": 17,
    "team": "1. FC Union Berlin",
-   "p": 13,
+   "p": 14,
    "w": 1,
    "d": 4,
-   "l": 8,
-   "gf": 11,
-   "ga": 32,
-   "gd": -21,
+   "l": 9,
+   "gf": 12,
+   "ga": 37,
+   "gd": -25,
    "pts": 7
   },
   {
    "rank": 18,
    "team": "Borussia Mönchengladbach",
-   "p": 13,
+   "p": 14,
    "w": 1,
    "d": 3,
-   "l": 9,
-   "gf": 18,
-   "ga": 34,
-   "gd": -16,
+   "l": 10,
+   "gf": 19,
+   "ga": 36,
+   "gd": -17,
    "pts": 6
   }
  ],
@@ -775,18 +775,16 @@
      "sh": "14"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401884694",
    "date": "2026-12-20T16:30Z",
-   "status": "in",
-   "detail": "41'",
+   "status": "post",
+   "detail": "FT",
    "home": "1. FC Union Berlin",
    "away": "TSG Hoffenheim",
-   "hs": "0",
-   "as": "2",
+   "hs": "1",
+   "as": "5",
    "venue": "Stadion An der Alten Försterei",
    "city": "Berlin",
    "country": "Germany",
@@ -802,38 +800,99 @@
      "side": "a",
      "type": "goal",
      "player": "Adam Hlozek"
+    },
+    {
+     "min": "43'",
+     "side": "a",
+     "type": "goal",
+     "player": "Adam Daghim"
+    },
+    {
+     "min": "64'",
+     "side": "a",
+     "type": "goal",
+     "player": "Vladimír Coufal"
+    },
+    {
+     "min": "79'",
+     "side": "h",
+     "type": "goal",
+     "player": "Leopold Querfeld"
+    },
+    {
+     "min": "90'",
+     "side": "a",
+     "type": "goal",
+     "player": "Valentin Lässig"
     }
    ],
    "stats": {
     "h": {
-     "foul": "5",
-     "cor": "0",
-     "pos": "30.1",
-     "sot": "0",
-     "sh": "2"
+     "foul": "17",
+     "cor": "5",
+     "pos": "37.3",
+     "sot": "4",
+     "sh": "13"
     },
     "a": {
-     "foul": "1",
-     "cor": "1",
-     "pos": "69.9",
-     "sot": "4",
-     "sh": "7"
+     "foul": "6",
+     "cor": "4",
+     "pos": "62.7",
+     "sot": "11",
+     "sh": "19"
     }
    }
   },
   {
    "id": "401884693",
    "date": "2026-12-20T18:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Schalke 04",
    "away": "Borussia Mönchengladbach",
-   "hs": "0",
-   "as": "0",
+   "hs": "2",
+   "as": "1",
    "venue": "Veltins Arena",
    "city": "Gelsenkirchen",
-   "country": "Germany"
+   "country": "Germany",
+   "events": [
+    {
+     "min": "30'",
+     "side": "h",
+     "type": "goal",
+     "player": "Hwang Hee-Chan"
+    },
+    {
+     "min": "50'",
+     "side": "a",
+     "type": "goal",
+     "player": "Tim Kleindienst"
+    },
+    {
+     "min": "90'+4'",
+     "side": "h",
+     "type": "goal",
+     "player": "Mert Can Ayhan"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "11",
+     "cor": "6",
+     "pos": "44.4",
+     "sot": "4",
+     "sh": "12"
+    },
+    "a": {
+     "foul": "13",
+     "cor": "8",
+     "pos": "55.6",
+     "sot": "6",
+     "sh": "22"
+    }
+   }
   }
  ],
- "updatedAt": "2026-12-20T17:11:16.948Z"
+ "fixtures": [],
+ "updatedAt": "2026-12-20T20:44:09.211Z"
 }

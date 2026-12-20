@@ -4273,6 +4273,50 @@
     },
     "league": "serie-a"
   },
+  "401875045": {
+    "id": "401875045",
+    "date": "2026-12-20T17:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Genoa",
+    "away": "Udinese",
+    "hs": "0",
+    "as": "2",
+    "venue": "Stadio Luigi Ferraris",
+    "city": "Genova",
+    "country": "Italy",
+    "events": [
+      {
+        "min": "68'",
+        "side": "a",
+        "type": "goal",
+        "player": "Oier Zarraga"
+      },
+      {
+        "min": "77'",
+        "side": "a",
+        "type": "goal",
+        "player": "Idrissa Gueye"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "15",
+        "cor": "3",
+        "pos": "56.8",
+        "sot": "2",
+        "sh": "9"
+      },
+      "a": {
+        "foul": "12",
+        "cor": "4",
+        "pos": "43.2",
+        "sot": "8",
+        "sh": "13"
+      }
+    },
+    "league": "serie-a"
+  },
   "401875047": {
     "id": "401875047",
     "date": "2026-11-22T14:00Z",
@@ -6361,6 +6405,68 @@
         "pos": "57.1",
         "sot": "10",
         "sh": "19"
+      }
+    },
+    "league": "premier-league"
+  },
+  "401879204": {
+    "id": "401879204",
+    "date": "2026-12-20T16:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "hs": "3",
+    "as": "2",
+    "venue": "Emirates Stadium",
+    "city": "London",
+    "country": "England",
+    "events": [
+      {
+        "min": "7'",
+        "side": "h",
+        "type": "goal",
+        "player": "Christos Tzolis"
+      },
+      {
+        "min": "32'",
+        "side": "h",
+        "type": "goal",
+        "player": "Piero Hincapié"
+      },
+      {
+        "min": "45'+4'",
+        "side": "a",
+        "type": "pen",
+        "player": "Bruno Fernandes"
+      },
+      {
+        "min": "49'",
+        "side": "h",
+        "type": "goal",
+        "player": "Kai Havertz"
+      },
+      {
+        "min": "52'",
+        "side": "a",
+        "type": "goal",
+        "player": "Bruno Fernandes"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "11",
+        "cor": "4",
+        "pos": "49.1",
+        "sot": "6",
+        "sh": "11"
+      },
+      "a": {
+        "foul": "12",
+        "cor": "6",
+        "pos": "50.9",
+        "sot": "6",
+        "sh": "16"
       }
     },
     "league": "premier-league"
@@ -9300,6 +9406,50 @@
     },
     "league": "laliga"
   },
+  "401882761": {
+    "id": "401882761",
+    "date": "2026-12-20T17:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Getafe",
+    "away": "Levante",
+    "hs": "1",
+    "as": "0",
+    "venue": "Estadio Coliseum",
+    "city": "Getafe",
+    "country": "Spain",
+    "events": [
+      {
+        "min": "90'+1'",
+        "side": "h",
+        "type": "pen",
+        "player": "Enes Ünal"
+      },
+      {
+        "min": "90'+2'",
+        "side": "a",
+        "type": "red",
+        "player": "Nacho Pérez"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "15",
+        "cor": "4",
+        "pos": "47.8",
+        "sot": "2",
+        "sh": "16"
+      },
+      "a": {
+        "foul": "13",
+        "cor": "2",
+        "pos": "52.2",
+        "sot": "2",
+        "sh": "5"
+      }
+    },
+    "league": "laliga"
+  },
   "401882762": {
     "id": "401882762",
     "date": "2026-12-19T20:00Z",
@@ -9396,6 +9546,50 @@
         "pos": "58.6",
         "sot": "6",
         "sh": "17"
+      }
+    },
+    "league": "laliga"
+  },
+  "401882766": {
+    "id": "401882766",
+    "date": "2026-12-20T17:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Alavés",
+    "away": "Elche",
+    "hs": "2",
+    "as": "0",
+    "venue": "Mendizorrotza",
+    "city": "Vitoria-Gasteiz",
+    "country": "Spain",
+    "events": [
+      {
+        "min": "59'",
+        "side": "h",
+        "type": "goal",
+        "player": "Toni Martínez"
+      },
+      {
+        "min": "71'",
+        "side": "h",
+        "type": "goal",
+        "player": "Lucas Boyé"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "17",
+        "cor": "6",
+        "pos": "41.6",
+        "sot": "7",
+        "sh": "18"
+      },
+      "a": {
+        "foul": "13",
+        "cor": "1",
+        "pos": "58.4",
+        "sot": "2",
+        "sh": "7"
       }
     },
     "league": "laliga"
@@ -13104,6 +13298,124 @@
         "pos": "37.1",
         "sot": "3",
         "sh": "5"
+      }
+    },
+    "league": "bundesliga"
+  },
+  "401884693": {
+    "id": "401884693",
+    "date": "2026-12-20T18:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Schalke 04",
+    "away": "Borussia Mönchengladbach",
+    "hs": "2",
+    "as": "1",
+    "venue": "Veltins Arena",
+    "city": "Gelsenkirchen",
+    "country": "Germany",
+    "events": [
+      {
+        "min": "30'",
+        "side": "h",
+        "type": "goal",
+        "player": "Hwang Hee-Chan"
+      },
+      {
+        "min": "50'",
+        "side": "a",
+        "type": "goal",
+        "player": "Tim Kleindienst"
+      },
+      {
+        "min": "90'+4'",
+        "side": "h",
+        "type": "goal",
+        "player": "Mert Can Ayhan"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "11",
+        "cor": "6",
+        "pos": "44.4",
+        "sot": "4",
+        "sh": "12"
+      },
+      "a": {
+        "foul": "13",
+        "cor": "8",
+        "pos": "55.6",
+        "sot": "6",
+        "sh": "22"
+      }
+    },
+    "league": "bundesliga"
+  },
+  "401884694": {
+    "id": "401884694",
+    "date": "2026-12-20T16:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "1. FC Union Berlin",
+    "away": "TSG Hoffenheim",
+    "hs": "1",
+    "as": "5",
+    "venue": "Stadion An der Alten Försterei",
+    "city": "Berlin",
+    "country": "Germany",
+    "events": [
+      {
+        "min": "6'",
+        "side": "a",
+        "type": "goal",
+        "player": "Adam Daghim"
+      },
+      {
+        "min": "14'",
+        "side": "a",
+        "type": "goal",
+        "player": "Adam Hlozek"
+      },
+      {
+        "min": "43'",
+        "side": "a",
+        "type": "goal",
+        "player": "Adam Daghim"
+      },
+      {
+        "min": "64'",
+        "side": "a",
+        "type": "goal",
+        "player": "Vladimír Coufal"
+      },
+      {
+        "min": "79'",
+        "side": "h",
+        "type": "goal",
+        "player": "Leopold Querfeld"
+      },
+      {
+        "min": "90'",
+        "side": "a",
+        "type": "goal",
+        "player": "Valentin Lässig"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "17",
+        "cor": "5",
+        "pos": "37.3",
+        "sot": "4",
+        "sh": "13"
+      },
+      "a": {
+        "foul": "6",
+        "cor": "4",
+        "pos": "62.7",
+        "sot": "11",
+        "sh": "19"
       }
     },
     "league": "bundesliga"

@@ -100,6 +100,18 @@
   },
   {
    "rank": 9,
+   "team": "Alavés",
+   "p": 17,
+   "w": 6,
+   "d": 6,
+   "l": 5,
+   "gf": 27,
+   "ga": 24,
+   "gd": 3,
+   "pts": 24
+  },
+  {
+   "rank": 10,
    "team": "Espanyol",
    "p": 17,
    "w": 5,
@@ -108,18 +120,6 @@
    "gf": 19,
    "ga": 17,
    "gd": 2,
-   "pts": 21
-  },
-  {
-   "rank": 10,
-   "team": "Alavés",
-   "p": 16,
-   "w": 5,
-   "d": 6,
-   "l": 5,
-   "gf": 25,
-   "ga": 24,
-   "gd": 1,
    "pts": 21
   },
   {
@@ -184,6 +184,18 @@
   },
   {
    "rank": 16,
+   "team": "Getafe",
+   "p": 17,
+   "w": 4,
+   "d": 4,
+   "l": 9,
+   "gf": 9,
+   "ga": 26,
+   "gd": -17,
+   "pts": 16
+  },
+  {
+   "rank": 17,
    "team": "Celta Vigo",
    "p": 17,
    "w": 2,
@@ -195,39 +207,27 @@
    "pts": 14
   },
   {
-   "rank": 17,
+   "rank": 18,
    "team": "Levante",
-   "p": 16,
+   "p": 17,
    "w": 2,
    "d": 7,
-   "l": 7,
+   "l": 8,
    "gf": 22,
-   "ga": 30,
-   "gd": -8,
-   "pts": 13
-  },
-  {
-   "rank": 18,
-   "team": "Getafe",
-   "p": 16,
-   "w": 3,
-   "d": 4,
-   "l": 9,
-   "gf": 8,
-   "ga": 26,
-   "gd": -18,
+   "ga": 31,
+   "gd": -9,
    "pts": 13
   },
   {
    "rank": 19,
    "team": "Elche",
-   "p": 16,
+   "p": 17,
    "w": 2,
    "d": 6,
-   "l": 8,
+   "l": 9,
    "gf": 17,
-   "ga": 26,
-   "gd": -9,
+   "ga": 28,
+   "gd": -11,
    "pts": 12
   },
   {
@@ -824,47 +824,131 @@
      "sh": "17"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401882766",
    "date": "2026-12-20T17:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Alavés",
    "away": "Elche",
-   "hs": "0",
+   "hs": "2",
    "as": "0",
    "venue": "Mendizorrotza",
    "city": "Vitoria-Gasteiz",
-   "country": "Spain"
+   "country": "Spain",
+   "events": [
+    {
+     "min": "59'",
+     "side": "h",
+     "type": "goal",
+     "player": "Toni Martínez"
+    },
+    {
+     "min": "71'",
+     "side": "h",
+     "type": "goal",
+     "player": "Lucas Boyé"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "17",
+     "cor": "6",
+     "pos": "41.6",
+     "sot": "7",
+     "sh": "18"
+    },
+    "a": {
+     "foul": "13",
+     "cor": "1",
+     "pos": "58.4",
+     "sot": "2",
+     "sh": "7"
+    }
+   }
   },
   {
    "id": "401882761",
    "date": "2026-12-20T17:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Getafe",
    "away": "Levante",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
    "venue": "Estadio Coliseum",
    "city": "Getafe",
-   "country": "Spain"
-  },
+   "country": "Spain",
+   "events": [
+    {
+     "min": "90'+1'",
+     "side": "h",
+     "type": "pen",
+     "player": "Enes Ünal"
+    },
+    {
+     "min": "90'+2'",
+     "side": "a",
+     "type": "red",
+     "player": "Nacho Pérez"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "15",
+     "cor": "4",
+     "pos": "47.8",
+     "sot": "2",
+     "sh": "16"
+    },
+    "a": {
+     "foul": "13",
+     "cor": "2",
+     "pos": "52.2",
+     "sot": "2",
+     "sh": "5"
+    }
+   }
+  }
+ ],
+ "fixtures": [
   {
    "id": "401882763",
    "date": "2026-12-20T20:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "44'",
    "home": "Deportivo",
    "away": "Real Madrid",
    "hs": "0",
-   "as": "0",
+   "as": "1",
    "venue": "Riazor",
    "city": "La Coruña",
-   "country": "Spain"
+   "country": "Spain",
+   "events": [
+    {
+     "min": "20'",
+     "side": "a",
+     "type": "pen",
+     "player": "Kylian Mbappé"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "7",
+     "cor": "1",
+     "pos": "49.5",
+     "sot": "5",
+     "sh": "8"
+    },
+    "a": {
+     "foul": "3",
+     "cor": "3",
+     "pos": "50.5",
+     "sot": "2",
+     "sh": "5"
+    }
+   }
   },
   {
    "id": "401882765",
@@ -880,5 +964,5 @@
    "country": "Spain"
   }
  ],
- "updatedAt": "2026-12-20T17:11:16.706Z"
+ "updatedAt": "2026-12-20T20:44:08.853Z"
 }

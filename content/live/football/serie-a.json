@@ -148,18 +148,6 @@
   },
   {
    "rank": 13,
-   "team": "Genoa",
-   "p": 15,
-   "w": 5,
-   "d": 2,
-   "l": 8,
-   "gf": 15,
-   "ga": 25,
-   "gd": -10,
-   "pts": 17
-  },
-  {
-   "rank": 14,
    "team": "Cagliari",
    "p": 16,
    "w": 5,
@@ -168,6 +156,18 @@
    "gf": 11,
    "ga": 22,
    "gd": -11,
+   "pts": 17
+  },
+  {
+   "rank": 14,
+   "team": "Genoa",
+   "p": 16,
+   "w": 5,
+   "d": 2,
+   "l": 9,
+   "gf": 15,
+   "ga": 27,
+   "gd": -12,
    "pts": 17
   },
   {
@@ -208,6 +208,18 @@
   },
   {
    "rank": 18,
+   "team": "Udinese",
+   "p": 16,
+   "w": 3,
+   "d": 3,
+   "l": 10,
+   "gf": 18,
+   "ga": 33,
+   "gd": -15,
+   "pts": 12
+  },
+  {
+   "rank": 19,
    "team": "Venezia",
    "p": 16,
    "w": 3,
@@ -219,7 +231,7 @@
    "pts": 11
   },
   {
-   "rank": 19,
+   "rank": 20,
    "team": "Parma",
    "p": 16,
    "w": 3,
@@ -229,18 +241,6 @@
    "ga": 30,
    "gd": -18,
    "pts": 11
-  },
-  {
-   "rank": 20,
-   "team": "Udinese",
-   "p": 15,
-   "w": 2,
-   "d": 3,
-   "l": 10,
-   "gf": 16,
-   "ga": 33,
-   "gd": -17,
-   "pts": 9
   }
  ],
  "results": [
@@ -995,52 +995,101 @@
      "sh": "17"
     }
    }
+  },
+  {
+   "id": "401875045",
+   "date": "2026-12-20T17:00Z",
+   "status": "post",
+   "detail": "FT",
+   "home": "Genoa",
+   "away": "Udinese",
+   "hs": "0",
+   "as": "2",
+   "venue": "Stadio Luigi Ferraris",
+   "city": "Genova",
+   "country": "Italy",
+   "events": [
+    {
+     "min": "68'",
+     "side": "a",
+     "type": "goal",
+     "player": "Oier Zarraga"
+    },
+    {
+     "min": "77'",
+     "side": "a",
+     "type": "goal",
+     "player": "Idrissa Gueye"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "15",
+     "cor": "3",
+     "pos": "56.8",
+     "sot": "2",
+     "sh": "9"
+    },
+    "a": {
+     "foul": "12",
+     "cor": "4",
+     "pos": "43.2",
+     "sot": "8",
+     "sh": "13"
+    }
+   }
   }
  ],
  "fixtures": [
   {
-   "id": "401875045",
-   "date": "2026-12-20T17:00Z",
-   "status": "in",
-   "detail": "11'",
-   "home": "Genoa",
-   "away": "Udinese",
-   "hs": "0",
-   "as": "0",
-   "venue": "Stadio Luigi Ferraris",
-   "city": "Genova",
-   "country": "Italy",
-   "events": [],
-   "stats": {
-    "h": {
-     "foul": "3",
-     "cor": "0",
-     "pos": "37.2",
-     "sot": "0",
-     "sh": "1"
-    },
-    "a": {
-     "foul": "0",
-     "cor": "0",
-     "pos": "62.8",
-     "sot": "0",
-     "sh": "0"
-    }
-   }
-  },
-  {
    "id": "401874777",
    "date": "2026-12-20T19:45Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "HT",
    "home": "Atalanta",
    "away": "Napoli",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "2",
    "venue": "New Balance Arena",
    "city": "Bergamo",
-   "country": "Italy"
+   "country": "Italy",
+   "events": [
+    {
+     "min": "15'",
+     "side": "a",
+     "type": "goal",
+     "player": "Rasmus Højlund"
+    },
+    {
+     "min": "40'",
+     "side": "h",
+     "type": "pen",
+     "player": "Franck Kessié"
+    },
+    {
+     "min": "45'+1'",
+     "side": "a",
+     "type": "goal",
+     "player": "Scott McTominay"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "4",
+     "cor": "0",
+     "pos": "54.8",
+     "sot": "3",
+     "sh": "7"
+    },
+    "a": {
+     "foul": "4",
+     "cor": "3",
+     "pos": "45.2",
+     "sot": "4",
+     "sh": "8"
+    }
+   }
   }
  ],
- "updatedAt": "2026-12-20T17:11:16.816Z"
+ "updatedAt": "2026-12-20T20:44:09.062Z"
 }
