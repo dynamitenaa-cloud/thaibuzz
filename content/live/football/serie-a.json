@@ -245,122 +245,6 @@
  ],
  "results": [
   {
-   "id": "401874820",
-   "date": "2026-12-12T14:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Cagliari",
-   "away": "Venezia",
-   "hs": "0",
-   "as": "0",
-   "venue": "Unipol Domus",
-   "city": "Cagliari",
-   "country": "Italy",
-   "events": [],
-   "stats": {
-    "h": {
-     "foul": "13",
-     "cor": "6",
-     "pos": "54.1",
-     "sot": "4",
-     "sh": "16"
-    },
-    "a": {
-     "foul": "10",
-     "cor": "6",
-     "pos": "45.9",
-     "sot": "1",
-     "sh": "11"
-    }
-   }
-  },
-  {
-   "id": "401874982",
-   "date": "2026-12-12T17:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Lecce",
-   "away": "Sassuolo",
-   "hs": "0",
-   "as": "1",
-   "venue": "Via Del Mare",
-   "city": "Lecce",
-   "country": "Italy",
-   "events": [
-    {
-     "min": "34'",
-     "side": "a",
-     "type": "goal",
-     "player": "Kristian Thorstvedt"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "17",
-     "cor": "5",
-     "pos": "41.6",
-     "sot": "3",
-     "sh": "15"
-    },
-    "a": {
-     "foul": "12",
-     "cor": "4",
-     "pos": "58.4",
-     "sot": "2",
-     "sh": "11"
-    }
-   }
-  },
-  {
-   "id": "401874821",
-   "date": "2026-12-12T19:45Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Como",
-   "away": "Bologna",
-   "hs": "2",
-   "as": "1",
-   "venue": "Giuseppe Sinigaglia",
-   "city": "Como",
-   "country": "Italy",
-   "events": [
-    {
-     "min": "31'",
-     "side": "a",
-     "type": "goal",
-     "player": "Lewis Ferguson"
-    },
-    {
-     "min": "70'",
-     "side": "h",
-     "type": "goal",
-     "player": "Jacobo Ramón"
-    },
-    {
-     "min": "76'",
-     "side": "h",
-     "type": "goal",
-     "player": "Álex Valle"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "14",
-     "cor": "7",
-     "pos": "67.9",
-     "sot": "5",
-     "sh": "15"
-    },
-    "a": {
-     "foul": "16",
-     "cor": "3",
-     "pos": "32.1",
-     "sot": "3",
-     "sh": "12"
-    }
-   }
-  },
-  {
    "id": "401875007",
    "date": "2026-12-13T11:30Z",
    "status": "post",
@@ -1033,5 +917,5 @@
    "country": "Italy"
   }
  ],
- "updatedAt": "2026-12-19T22:05:57.052Z"
+ "updatedAt": "2026-12-20T00:47:24.191Z"
 }

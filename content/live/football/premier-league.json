@@ -245,195 +245,6 @@
  ],
  "results": [
   {
-   "id": "401879206",
-   "date": "2026-12-12T15:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Fulham",
-   "away": "Brentford",
-   "hs": "0",
-   "as": "2",
-   "venue": "Craven Cottage",
-   "city": "London",
-   "country": "England",
-   "events": [
-    {
-     "min": "5'",
-     "side": "a",
-     "type": "goal",
-     "player": "Jaidon Anthony"
-    },
-    {
-     "min": "12'",
-     "side": "a",
-     "type": "goal",
-     "player": "Keane Lewis-Potter"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "12",
-     "cor": "8",
-     "pos": "52.5",
-     "sot": "7",
-     "sh": "23"
-    },
-    "a": {
-     "foul": "9",
-     "cor": "2",
-     "pos": "47.5",
-     "sot": "4",
-     "sh": "13"
-    }
-   }
-  },
-  {
-   "id": "401878744",
-   "date": "2026-12-12T15:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Ipswich Town",
-   "away": "Newcastle United",
-   "hs": "0",
-   "as": "3",
-   "venue": "Portman Road",
-   "city": "Ipswich",
-   "country": "England",
-   "events": [
-    {
-     "min": "1'",
-     "side": "a",
-     "type": "goal",
-     "player": "Matias Fernandez-Pardo"
-    },
-    {
-     "min": "7'",
-     "side": "a",
-     "type": "goal",
-     "player": "Matias Fernandez-Pardo"
-    },
-    {
-     "min": "9'",
-     "side": "a",
-     "type": "og",
-     "player": "Dara O'Shea"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "12",
-     "cor": "5",
-     "pos": "49",
-     "sot": "2",
-     "sh": "13"
-    },
-    "a": {
-     "foul": "11",
-     "cor": "4",
-     "pos": "51",
-     "sot": "3",
-     "sh": "12"
-    }
-   }
-  },
-  {
-   "id": "401878743",
-   "date": "2026-12-12T15:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Liverpool",
-   "away": "Leeds United",
-   "hs": "0",
-   "as": "0",
-   "venue": "Anfield",
-   "city": "Liverpool",
-   "country": "England",
-   "events": [],
-   "stats": {
-    "h": {
-     "foul": "17",
-     "cor": "9",
-     "pos": "51.4",
-     "sot": "7",
-     "sh": "18"
-    },
-    "a": {
-     "foul": "8",
-     "cor": "3",
-     "pos": "48.6",
-     "sot": "1",
-     "sh": "12"
-    }
-   }
-  },
-  {
-   "id": "401878742",
-   "date": "2026-12-12T17:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Manchester City",
-   "away": "Chelsea",
-   "hs": "3",
-   "as": "3",
-   "venue": "Etihad Stadium",
-   "city": "Manchester",
-   "country": "England",
-   "events": [
-    {
-     "min": "20'",
-     "side": "a",
-     "type": "goal",
-     "player": "Levi Colwill"
-    },
-    {
-     "min": "52'",
-     "side": "h",
-     "type": "goal",
-     "player": "Erling Haaland"
-    },
-    {
-     "min": "62'",
-     "side": "h",
-     "type": "goal",
-     "player": "Iliman Ndiaye"
-    },
-    {
-     "min": "74'",
-     "side": "a",
-     "type": "goal",
-     "player": "Morgan Rogers"
-    },
-    {
-     "min": "78'",
-     "side": "a",
-     "type": "goal",
-     "player": "Cole Palmer"
-    },
-    {
-     "min": "84'",
-     "side": "h",
-     "type": "og",
-     "player": "Levi Colwill"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "14",
-     "cor": "13",
-     "pos": "67.9",
-     "sot": "6",
-     "sh": "15"
-    },
-    "a": {
-     "foul": "9",
-     "cor": "5",
-     "pos": "32.1",
-     "sot": "3",
-     "sh": "7"
-    }
-   }
-  },
-  {
    "id": "401878746",
    "date": "2026-12-13T14:00Z",
    "status": "post",
@@ -1177,7 +988,46 @@
    "venue": "St. James' Park",
    "city": "Newcastle-upon-Tyne",
    "country": "England"
+  },
+  {
+   "id": "401878736",
+   "date": "2026-12-27T14:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Coventry City",
+   "away": "Chelsea",
+   "hs": "0",
+   "as": "0",
+   "venue": "Coventry Building Society Arena",
+   "city": "Coventry",
+   "country": "England"
+  },
+  {
+   "id": "401879195",
+   "date": "2026-12-27T16:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Manchester United",
+   "away": "Nottingham Forest",
+   "hs": "0",
+   "as": "0",
+   "venue": "Old Trafford",
+   "city": "Manchester",
+   "country": "England"
+  },
+  {
+   "id": "401878735",
+   "date": "2026-12-27T19:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Crystal Palace",
+   "away": "Arsenal",
+   "hs": "0",
+   "as": "0",
+   "venue": "Selhurst Park",
+   "city": "London",
+   "country": "England"
   }
  ],
- "updatedAt": "2026-12-19T20:30:20.722Z"
+ "updatedAt": "2026-12-20T00:47:23.418Z"
 }
