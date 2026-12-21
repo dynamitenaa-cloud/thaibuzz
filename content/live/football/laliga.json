@@ -17,14 +17,14 @@
   {
    "rank": 2,
    "team": "Real Madrid",
-   "p": 17,
-   "w": 13,
+   "p": 18,
+   "w": 14,
    "d": 1,
    "l": 3,
-   "gf": 44,
+   "gf": 47,
    "ga": 14,
-   "gd": 30,
-   "pts": 40
+   "gd": 33,
+   "pts": 43
   },
   {
    "rank": 3,
@@ -149,13 +149,13 @@
   {
    "rank": 13,
    "team": "Deportivo",
-   "p": 16,
+   "p": 17,
    "w": 4,
    "d": 7,
-   "l": 5,
+   "l": 6,
    "gf": 20,
-   "ga": 24,
-   "gd": -4,
+   "ga": 27,
+   "gd": -7,
    "pts": 19
   },
   {
@@ -244,220 +244,6 @@
   }
  ],
  "results": [
-  {
-   "id": "401882776",
-   "date": "2026-12-13T13:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Atlético Madrid",
-   "away": "Valencia",
-   "hs": "2",
-   "as": "2",
-   "venue": "Riyadh Air Metropolitano",
-   "city": "Madrid",
-   "country": "Spain",
-   "events": [
-    {
-     "min": "18'",
-     "side": "h",
-     "type": "og",
-     "player": "Copete"
-    },
-    {
-     "min": "29'",
-     "side": "a",
-     "type": "goal",
-     "player": "Umar Sadiq"
-    },
-    {
-     "min": "34'",
-     "side": "h",
-     "type": "goal",
-     "player": "Alejandro Grimaldo"
-    },
-    {
-     "min": "44'",
-     "side": "a",
-     "type": "goal",
-     "player": "Arnaut Danjuma"
-    },
-    {
-     "min": "87'",
-     "side": "a",
-     "type": "red",
-     "player": "Hugo Duro"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "14",
-     "cor": "3",
-     "pos": "63.3",
-     "sot": "2",
-     "sh": "12"
-    },
-    "a": {
-     "foul": "13",
-     "cor": "2",
-     "pos": "36.7",
-     "sot": "3",
-     "sh": "4"
-    }
-   }
-  },
-  {
-   "id": "401882774",
-   "date": "2026-12-13T15:15Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Deportivo",
-   "away": "Athletic Club",
-   "hs": "1",
-   "as": "1",
-   "venue": "Riazor",
-   "city": "La Coruña",
-   "country": "Spain",
-   "events": [
-    {
-     "min": "19'",
-     "side": "h",
-     "type": "goal",
-     "player": "Bil Nsongo"
-    },
-    {
-     "min": "85'",
-     "side": "a",
-     "type": "og",
-     "player": "Diego Villares"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "6",
-     "cor": "2",
-     "pos": "29.4",
-     "sot": "1",
-     "sh": "4"
-    },
-    "a": {
-     "foul": "14",
-     "cor": "8",
-     "pos": "70.6",
-     "sot": "4",
-     "sh": "25"
-    }
-   }
-  },
-  {
-   "id": "401882768",
-   "date": "2026-12-13T17:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Real Sociedad",
-   "away": "Getafe",
-   "hs": "2",
-   "as": "0",
-   "venue": "Reale Arena",
-   "city": "San Sebastian",
-   "country": "Spain",
-   "events": [
-    {
-     "min": "36'",
-     "side": "h",
-     "type": "goal",
-     "player": "Carlos Soler"
-    },
-    {
-     "min": "63'",
-     "side": "h",
-     "type": "pen",
-     "player": "Mikel Oyarzabal"
-    },
-    {
-     "min": "88'",
-     "side": "a",
-     "type": "red",
-     "player": "Davinchi"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "11",
-     "cor": "10",
-     "pos": "71.5",
-     "sot": "5",
-     "sh": "13"
-    },
-    "a": {
-     "foul": "18",
-     "cor": "3",
-     "pos": "28.5",
-     "sot": "3",
-     "sh": "12"
-    }
-   }
-  },
-  {
-   "id": "401882769",
-   "date": "2026-12-13T20:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Real Madrid",
-   "away": "Osasuna",
-   "hs": "5",
-   "as": "0",
-   "venue": "Santiago Bernabéu",
-   "city": "Madrid",
-   "country": "Spain",
-   "events": [
-    {
-     "min": "23'",
-     "side": "h",
-     "type": "pen",
-     "player": "Kylian Mbappé"
-    },
-    {
-     "min": "51'",
-     "side": "h",
-     "type": "goal",
-     "player": "Bernardo Silva"
-    },
-    {
-     "min": "69'",
-     "side": "h",
-     "type": "goal",
-     "player": "Arda Güler"
-    },
-    {
-     "min": "77'",
-     "side": "h",
-     "type": "goal",
-     "player": "Vinícius Júnior"
-    },
-    {
-     "min": "87'",
-     "side": "h",
-     "type": "goal",
-     "player": "Carlos Espí"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "13",
-     "cor": "10",
-     "pos": "63.7",
-     "sot": "10",
-     "sh": "29"
-    },
-    "a": {
-     "foul": "17",
-     "cor": "0",
-     "pos": "36.3",
-     "sot": "0",
-     "sh": "7"
-    }
-   }
-  },
   {
    "id": "401882772",
    "date": "2026-12-14T20:00Z",
@@ -910,18 +696,16 @@
      "sh": "5"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401882763",
    "date": "2026-12-20T20:00Z",
-   "status": "in",
-   "detail": "69'",
+   "status": "post",
+   "detail": "FT",
    "home": "Deportivo",
    "away": "Real Madrid",
    "hs": "0",
-   "as": "2",
+   "as": "3",
    "venue": "Riazor",
    "city": "La Coruña",
    "country": "Spain",
@@ -937,25 +721,33 @@
      "side": "a",
      "type": "goal",
      "player": "Kylian Mbappé"
+    },
+    {
+     "min": "78'",
+     "side": "a",
+     "type": "goal",
+     "player": "Jude Bellingham"
     }
    ],
    "stats": {
     "h": {
-     "foul": "8",
+     "foul": "17",
      "cor": "4",
-     "pos": "46.2",
-     "sot": "6",
-     "sh": "11"
+     "pos": "44.4",
+     "sot": "7",
+     "sh": "14"
     },
     "a": {
-     "foul": "8",
-     "cor": "5",
-     "pos": "53.8",
-     "sot": "4",
-     "sh": "11"
+     "foul": "10",
+     "cor": "6",
+     "pos": "55.6",
+     "sot": "6",
+     "sh": "14"
     }
    }
-  },
+  }
+ ],
+ "fixtures": [
   {
    "id": "401882765",
    "date": "2026-12-21T20:00Z",
@@ -970,5 +762,5 @@
    "country": "Spain"
   }
  ],
- "updatedAt": "2026-12-20T21:27:44.054Z"
+ "updatedAt": "2026-12-21T01:13:52.496Z"
 }

@@ -323,6 +323,62 @@
     },
     "league": "serie-a"
   },
+  "401874777": {
+    "id": "401874777",
+    "date": "2026-12-20T19:45Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Atalanta",
+    "away": "Napoli",
+    "hs": "2",
+    "as": "2",
+    "venue": "New Balance Arena",
+    "city": "Bergamo",
+    "country": "Italy",
+    "events": [
+      {
+        "min": "15'",
+        "side": "a",
+        "type": "goal",
+        "player": "Rasmus Højlund"
+      },
+      {
+        "min": "40'",
+        "side": "h",
+        "type": "pen",
+        "player": "Franck Kessié"
+      },
+      {
+        "min": "45'+1'",
+        "side": "a",
+        "type": "goal",
+        "player": "Scott McTominay"
+      },
+      {
+        "min": "65'",
+        "side": "h",
+        "type": "goal",
+        "player": "Nikola Krstovic"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "7",
+        "cor": "1",
+        "pos": "54.3",
+        "sot": "4",
+        "sh": "11"
+      },
+      "a": {
+        "foul": "9",
+        "cor": "7",
+        "pos": "45.7",
+        "sot": "5",
+        "sh": "18"
+      }
+    },
+    "league": "serie-a"
+  },
   "401874779": {
     "id": "401874779",
     "date": "2026-10-25T19:45Z",
@@ -9506,6 +9562,56 @@
     },
     "league": "laliga"
   },
+  "401882763": {
+    "id": "401882763",
+    "date": "2026-12-20T20:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Deportivo",
+    "away": "Real Madrid",
+    "hs": "0",
+    "as": "3",
+    "venue": "Riazor",
+    "city": "La Coruña",
+    "country": "Spain",
+    "events": [
+      {
+        "min": "20'",
+        "side": "a",
+        "type": "pen",
+        "player": "Kylian Mbappé"
+      },
+      {
+        "min": "65'",
+        "side": "a",
+        "type": "goal",
+        "player": "Kylian Mbappé"
+      },
+      {
+        "min": "78'",
+        "side": "a",
+        "type": "goal",
+        "player": "Jude Bellingham"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "17",
+        "cor": "4",
+        "pos": "44.4",
+        "sot": "7",
+        "sh": "14"
+      },
+      "a": {
+        "foul": "10",
+        "cor": "6",
+        "pos": "55.6",
+        "sot": "6",
+        "sh": "14"
+      }
+    },
+    "league": "laliga"
+  },
   "401882764": {
     "id": "401882764",
     "date": "2026-12-20T15:15Z",
@@ -13338,14 +13444,14 @@
       "h": {
         "foul": "11",
         "cor": "6",
-        "pos": "44.4",
+        "pos": "44.3",
         "sot": "4",
         "sh": "12"
       },
       "a": {
         "foul": "13",
         "cor": "8",
-        "pos": "55.6",
+        "pos": "55.7",
         "sot": "6",
         "sh": "22"
       }

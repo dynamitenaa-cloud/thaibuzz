@@ -221,177 +221,6 @@
  ],
  "results": [
   {
-   "id": "401884706",
-   "date": "2026-12-13T14:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Mainz",
-   "away": "SC Freiburg",
-   "hs": "1",
-   "as": "4",
-   "venue": "MEWA ARENA",
-   "city": "Mainz",
-   "country": "Germany",
-   "events": [
-    {
-     "min": "1'",
-     "side": "h",
-     "type": "goal",
-     "player": "Ransford-Yeboah Königsdörffer"
-    },
-    {
-     "min": "8'",
-     "side": "a",
-     "type": "goal",
-     "player": "Igor Matanovic"
-    },
-    {
-     "min": "35'",
-     "side": "a",
-     "type": "goal",
-     "player": "Igor Matanovic"
-    },
-    {
-     "min": "79'",
-     "side": "a",
-     "type": "goal",
-     "player": "Niklas Beste"
-    },
-    {
-     "min": "86'",
-     "side": "a",
-     "type": "goal",
-     "player": "Yuito Suzuki"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "15",
-     "cor": "6",
-     "pos": "44.8",
-     "sot": "6",
-     "sh": "11"
-    },
-    "a": {
-     "foul": "3",
-     "cor": "3",
-     "pos": "55.2",
-     "sot": "9",
-     "sh": "13"
-    }
-   }
-  },
-  {
-   "id": "401884707",
-   "date": "2026-12-13T16:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "TSG Hoffenheim",
-   "away": "Bayern Munich",
-   "hs": "3",
-   "as": "1",
-   "venue": "PreZero Arena",
-   "city": "Sinsheim",
-   "country": "Germany",
-   "events": [
-    {
-     "min": "19'",
-     "side": "h",
-     "type": "pen",
-     "player": "Adam Hlozek"
-    },
-    {
-     "min": "29'",
-     "side": "a",
-     "type": "goal",
-     "player": "Nathaniel Brown"
-    },
-    {
-     "min": "65'",
-     "side": "h",
-     "type": "goal",
-     "player": "Adam Hlozek"
-    },
-    {
-     "min": "85'",
-     "side": "h",
-     "type": "goal",
-     "player": "Fisnik Asllani"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "9",
-     "cor": "4",
-     "pos": "38.4",
-     "sot": "9",
-     "sh": "19"
-    },
-    "a": {
-     "foul": "7",
-     "cor": "3",
-     "pos": "61.6",
-     "sot": "2",
-     "sh": "8"
-    }
-   }
-  },
-  {
-   "id": "401884702",
-   "date": "2026-12-13T18:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Werder Bremen",
-   "away": "Bayer Leverkusen",
-   "hs": "0",
-   "as": "3",
-   "venue": "Weserstadion",
-   "city": "Bremen",
-   "country": "Germany",
-   "events": [
-    {
-     "min": "26'",
-     "side": "a",
-     "type": "goal",
-     "player": "Christian Kofane"
-    },
-    {
-     "min": "51'",
-     "side": "a",
-     "type": "goal",
-     "player": "Afonso Moreira"
-    },
-    {
-     "min": "74'",
-     "side": "h",
-     "type": "red",
-     "player": "Marco Friedl"
-    },
-    {
-     "min": "88'",
-     "side": "a",
-     "type": "goal",
-     "player": "Malik Tillman"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "9",
-     "cor": "3",
-     "pos": "39.4",
-     "sot": "3",
-     "sh": "10"
-    },
-    "a": {
-     "foul": "8",
-     "cor": "6",
-     "pos": "60.6",
-     "sot": "5",
-     "sh": "18"
-    }
-   }
-  },
-  {
    "id": "401884700",
    "date": "2026-12-18T19:30Z",
    "status": "post",
@@ -879,14 +708,14 @@
     "h": {
      "foul": "11",
      "cor": "6",
-     "pos": "44.4",
+     "pos": "44.3",
      "sot": "4",
      "sh": "12"
     },
     "a": {
      "foul": "13",
      "cor": "8",
-     "pos": "55.6",
+     "pos": "55.7",
      "sot": "6",
      "sh": "22"
     }
@@ -894,5 +723,5 @@
   }
  ],
  "fixtures": [],
- "updatedAt": "2026-12-20T20:44:09.211Z"
+ "updatedAt": "2026-12-21T01:13:52.993Z"
 }
