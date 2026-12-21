@@ -179,9 +179,11 @@ function hookTitle(title, size) {
 
 const thaiDate = (iso) => new Date(iso).toLocaleDateString('th-TH', { timeZone: 'Asia/Bangkok', day: 'numeric', month: 'short', year: '2-digit' });
 
+// 요약 장면 수: 실험(12/21) 3→2 — FB 릴 평균 시청 2~5초/32~42초라 22~28초로 줄임. REELS_POINTS=3 으로 되돌림
+const POINTS = Math.max(1, Math.min(3, Number(process.env.REELS_POINTS) || 2));
 function scenes(post, v, color) {
   YELLOW = pickAccent(post.slug);
-  const sum = post.summary.slice(0, 3);
+  const sum = post.summary.slice(0, POINTS);
   const isK = post.category === 'K-บันเทิง';
   // 셀카 장면: 인사(K-연예는 한국 멘트, 그 외는 인사/오늘 뉴스 번갈아) + 마무리 질문
   // 인사 셀카는 기본 꺼짐 (첫 1~2초에 뉴스가 보여야 안 넘김). REELS_SELFIE_INTRO=true 로 켜서 A/B 가능
@@ -274,7 +276,7 @@ async function renderPng(tree, file) {
 }
 
 // 낭독할 문단: 훅(제목) + 요약 각 장면과 1:1 대응
-export const narrationSegments = (post) => [post.title, ...post.summary.slice(0, 3)];
+export const narrationSegments = (post) => [post.title, ...post.summary.slice(0, POINTS)];
 // 디자인 확인용 (영상 없이 장면 트리만)
 export const __scenes = async (post, color) => scenes(post, await visuals(post), color);
 
