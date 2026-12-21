@@ -6397,6 +6397,56 @@
     },
     "league": "premier-league"
   },
+  "401879202": {
+    "id": "401879202",
+    "date": "2026-12-21T20:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Chelsea",
+    "away": "Aston Villa",
+    "hs": "0",
+    "as": "2",
+    "venue": "Stamford Bridge",
+    "city": "London",
+    "country": "England",
+    "events": [
+      {
+        "min": "9'",
+        "side": "a",
+        "type": "goal",
+        "player": "Alysson"
+      },
+      {
+        "min": "37'",
+        "side": "a",
+        "type": "goal",
+        "player": "Alysson"
+      },
+      {
+        "min": "55'",
+        "side": "a",
+        "type": "red",
+        "player": "João Gomes"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "12",
+        "cor": "8",
+        "pos": "68.1",
+        "sot": "5",
+        "sh": "19"
+      },
+      "a": {
+        "foul": "24",
+        "cor": "0",
+        "pos": "31.9",
+        "sot": "3",
+        "sh": "8"
+      }
+    },
+    "league": "premier-league"
+  },
   "401879203": {
     "id": "401879203",
     "date": "2026-12-19T12:30Z",
@@ -9652,6 +9702,62 @@
         "pos": "58.6",
         "sot": "6",
         "sh": "17"
+      }
+    },
+    "league": "laliga"
+  },
+  "401882765": {
+    "id": "401882765",
+    "date": "2026-12-21T20:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Athletic Club",
+    "away": "Real Betis",
+    "hs": "2",
+    "as": "1",
+    "venue": "San Mamés",
+    "city": "Bilbao",
+    "country": "Spain",
+    "events": [
+      {
+        "min": "10'",
+        "side": "a",
+        "type": "goal",
+        "player": "Nelson Deossa"
+      },
+      {
+        "min": "44'",
+        "side": "h",
+        "type": "red",
+        "player": "Iñaki Williams"
+      },
+      {
+        "min": "49'",
+        "side": "h",
+        "type": "goal",
+        "player": "Robert Navarro"
+      },
+      {
+        "min": "66'",
+        "side": "h",
+        "type": "goal",
+        "player": "Nico Williams"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "7",
+        "cor": "5",
+        "pos": "48.4",
+        "sot": "4",
+        "sh": "18"
+      },
+      "a": {
+        "foul": "7",
+        "cor": "3",
+        "pos": "51.6",
+        "sot": "4",
+        "sh": "11"
       }
     },
     "league": "laliga"

@@ -41,13 +41,13 @@
   {
    "rank": 4,
    "team": "Real Betis",
-   "p": 16,
+   "p": 17,
    "w": 9,
    "d": 4,
-   "l": 3,
-   "gf": 28,
-   "ga": 23,
-   "gd": 5,
+   "l": 4,
+   "gf": 29,
+   "ga": 25,
+   "gd": 4,
    "pts": 31
   },
   {
@@ -64,6 +64,18 @@
   },
   {
    "rank": 6,
+   "team": "Athletic Club",
+   "p": 17,
+   "w": 7,
+   "d": 6,
+   "l": 4,
+   "gf": 28,
+   "ga": 18,
+   "gd": 10,
+   "pts": 27
+  },
+  {
+   "rank": 7,
    "team": "Villarreal",
    "p": 17,
    "w": 8,
@@ -75,7 +87,7 @@
    "pts": 27
   },
   {
-   "rank": 7,
+   "rank": 8,
    "team": "Real Sociedad",
    "p": 18,
    "w": 8,
@@ -85,18 +97,6 @@
    "ga": 37,
    "gd": -9,
    "pts": 25
-  },
-  {
-   "rank": 8,
-   "team": "Athletic Club",
-   "p": 16,
-   "w": 6,
-   "d": 6,
-   "l": 4,
-   "gf": 26,
-   "ga": 17,
-   "gd": 9,
-   "pts": 24
   },
   {
    "rank": 9,
@@ -745,22 +745,63 @@
      "sh": "14"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401882765",
    "date": "2026-12-21T20:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Athletic Club",
    "away": "Real Betis",
-   "hs": "0",
-   "as": "0",
+   "hs": "2",
+   "as": "1",
    "venue": "San Mamés",
    "city": "Bilbao",
-   "country": "Spain"
+   "country": "Spain",
+   "events": [
+    {
+     "min": "10'",
+     "side": "a",
+     "type": "goal",
+     "player": "Nelson Deossa"
+    },
+    {
+     "min": "44'",
+     "side": "h",
+     "type": "red",
+     "player": "Iñaki Williams"
+    },
+    {
+     "min": "49'",
+     "side": "h",
+     "type": "goal",
+     "player": "Robert Navarro"
+    },
+    {
+     "min": "66'",
+     "side": "h",
+     "type": "goal",
+     "player": "Nico Williams"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "7",
+     "cor": "5",
+     "pos": "48.4",
+     "sot": "4",
+     "sh": "18"
+    },
+    "a": {
+     "foul": "7",
+     "cor": "3",
+     "pos": "51.6",
+     "sot": "4",
+     "sh": "11"
+    }
+   }
   }
  ],
- "updatedAt": "2026-12-21T01:13:52.496Z"
+ "fixtures": [],
+ "updatedAt": "2026-12-21T23:52:02.780Z"
 }

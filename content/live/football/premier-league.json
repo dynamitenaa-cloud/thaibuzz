@@ -76,6 +76,18 @@
   },
   {
    "rank": 7,
+   "team": "Aston Villa",
+   "p": 16,
+   "w": 6,
+   "d": 7,
+   "l": 3,
+   "gf": 29,
+   "ga": 23,
+   "gd": 6,
+   "pts": 25
+  },
+  {
+   "rank": 8,
    "team": "Newcastle United",
    "p": 16,
    "w": 7,
@@ -87,7 +99,7 @@
    "pts": 25
   },
   {
-   "rank": 8,
+   "rank": 9,
    "team": "Hull City",
    "p": 16,
    "w": 6,
@@ -99,19 +111,19 @@
    "pts": 24
   },
   {
-   "rank": 9,
+   "rank": 10,
    "team": "Chelsea",
-   "p": 15,
+   "p": 16,
    "w": 7,
    "d": 2,
-   "l": 6,
+   "l": 7,
    "gf": 30,
-   "ga": 27,
-   "gd": 3,
+   "ga": 29,
+   "gd": 1,
    "pts": 23
   },
   {
-   "rank": 10,
+   "rank": 11,
    "team": "AFC Bournemouth",
    "p": 16,
    "w": 6,
@@ -121,18 +133,6 @@
    "ga": 22,
    "gd": 0,
    "pts": 23
-  },
-  {
-   "rank": 11,
-   "team": "Aston Villa",
-   "p": 15,
-   "w": 5,
-   "d": 7,
-   "l": 3,
-   "gf": 27,
-   "ga": 23,
-   "gd": 4,
-   "pts": 22
   },
   {
    "rank": 12,
@@ -769,22 +769,58 @@
      "sh": "16"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401879202",
    "date": "2026-12-21T20:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Chelsea",
    "away": "Aston Villa",
    "hs": "0",
-   "as": "0",
+   "as": "2",
    "venue": "Stamford Bridge",
    "city": "London",
-   "country": "England"
-  },
+   "country": "England",
+   "events": [
+    {
+     "min": "9'",
+     "side": "a",
+     "type": "goal",
+     "player": "Alysson"
+    },
+    {
+     "min": "37'",
+     "side": "a",
+     "type": "goal",
+     "player": "Alysson"
+    },
+    {
+     "min": "55'",
+     "side": "a",
+     "type": "red",
+     "player": "João Gomes"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "12",
+     "cor": "8",
+     "pos": "68.1",
+     "sot": "5",
+     "sh": "19"
+    },
+    "a": {
+     "foul": "24",
+     "cor": "0",
+     "pos": "31.9",
+     "sot": "3",
+     "sh": "8"
+    }
+   }
+  }
+ ],
+ "fixtures": [
   {
    "id": "401878737",
    "date": "2026-12-26T12:30Z",
@@ -916,5 +952,5 @@
    "country": "England"
   }
  ],
- "updatedAt": "2026-12-21T01:13:52.351Z"
+ "updatedAt": "2026-12-21T23:52:02.588Z"
 }
