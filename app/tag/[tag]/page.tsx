@@ -17,6 +17,20 @@ const introOf = (slug: string): Intro | null => {
 // 내용은 전부 "우리 기사에서" 만든다 (소개·타임라인·FAQ) → 실존 인물 정보를 지어내지 않음
 type P = { params: Promise<{ tag: string }> };
 
+// 설명을 155자 근처에서 자르되 단어/절 중간에서 끊지 않는다 (공백=절 끝 우선, 없으면 태국어 단어 경계)
+const cutDesc = (t: string, max = 155) => {
+  const a = [...t];
+  if (a.length <= max) return t;
+  const head = a.slice(0, max).join('');
+  const sp = head.lastIndexOf(' ');
+  if (sp >= 60) return head.slice(0, sp).trim();
+  let out = '';
+  for (const w of new Intl.Segmenter('th', { granularity: 'word' }).segment(t)) {
+    if ([...(out + w.segment)].length > max) break;
+    out += w.segment;
+  }
+  return out.trim() + '…';
+};
 const linkable = () => [...getTags()].filter(([, t]) => t.count >= MIN_TAG_POSTS);
 const day = (iso: string) => new Date(iso).toLocaleDateString('th-TH', { timeZone: 'Asia/Bangkok', day: 'numeric', month: 'short', year: '2-digit' });
 
@@ -53,7 +67,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   const path = `/tag/${tag}/`;
   const ix = introOf(tag);
   const title = ix?.seoTitle || `${d.t.tag} ข่าวล่าสุด: รวมไทม์ไลน์และประเด็นที่ควรรู้`;
-  const description = ix?.intro?.[0] ? [...ix.intro[0]].slice(0, 155).join('') : `รวมข่าว ${d.t.tag} ล่าสุด ${d.posts.length} เรื่อง ${d.last ? `อัปเดต ${day(d.last)}` : ''} สรุปไทม์ไลน์และคำถามที่หลายคนสงสัย พร้อมแหล่งอ้างอิง`;
+  const description = ix?.intro?.[0] ? cutDesc(ix.intro[0]) : `รวมข่าว ${d.t.tag} ล่าสุด ${d.posts.length} เรื่อง ${d.last ? `อัปเดต ${day(d.last)}` : ''} สรุปไทม์ไลน์และคำถามที่หลายคนสงสัย พร้อมแหล่งอ้างอิง`;
   return {
     title,
     description,
