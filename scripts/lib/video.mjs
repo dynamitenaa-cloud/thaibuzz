@@ -197,7 +197,9 @@ function scenes(post, v, color) {
   const out = [];
 
   // 0) 커버 (첫 프레임 = 틱톡/릴스 썸네일): 사진 + 큰 훅 문장 + 카테고리. 낭독 없음, 1초
-  const coverText = (post.hook && post.hook.length <= 48 ? post.hook : post.title.length <= 60 ? post.title : post.title.slice(0, 58) + '…');
+  // 실험(12/22): 첫 화면 = 글 전용 질문(궁금증) — FB 릴 평균 시청 1~6초. REELS_COVER=title 로 되돌림
+  const coverQ = process.env.REELS_COVER !== 'title' && String(post.question || '').trim().replace(/\s*[👇🙋👉]\s*$/u, '');
+  const coverText = coverQ && coverQ.length <= 60 ? coverQ : (post.hook && post.hook.length <= 48 ? post.hook : post.title.length <= 60 ? post.title : post.title.slice(0, 58) + '…');
   out.push({ dur: 1.0, noVoice: true, tree: frame({ ...base(0), watermark: '' }, [
     v.card && img(v.card, { position: 'absolute', top: 300, left: 40, width: 1000, height: 700, borderRadius: 36, boxShadow: '0 24px 70px rgba(0,0,0,0.6)', border: '3px solid rgba(255,255,255,0.3)' }, 1000, 700),
     h('div', { position: 'absolute', left: 60, right: 60, top: v.card ? 1060 : 560, display: 'flex', flexDirection: 'column', gap: 24 }, [
