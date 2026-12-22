@@ -1,0 +1,118 @@
+{
+  "slug": "20261222-7a17d596",
+  "title": "Anthropic เปิดตัว Opus 5.6 และ Sonnet 5.6: 4 เรื่องสำคัญที่ต้องรู้",
+  "excerpt": "Anthropic ประกาศเปิดตัวโมเดลปัญญาประดิษฐ์รุ่นใหม่ Claude Opus 5.6 และ Claude Sonnet 5.6 อย่างเป็นทางการ ชูจุดเด่นด้านการเขียนโค้ดและวิสัยทัศน์ที่ดีขึ้นในราคาเท่าเดิม",
+  "summary": [
+    "Anthropic เปิดตัว Claude Opus 5.6 และ Claude Sonnet 5.6 อย่างเป็นทางการ",
+    "รุ่นใหม่เก่งขึ้นด้านการเขียนโค้ดและงานดีไซน์ 3D ในราคาเดิม"
+  ],
+  "sections": [
+    {
+      "heading": "การเปิดตัวและกำหนดการปล่อยโมเดลใหม่",
+      "paragraphs": [
+        "Anthropic ประกาศเปิดตัว Claude Opus 5.6 และ Claude Sonnet 5.6 สองโมเดลปัญญาประดิษฐ์ที่ฉลาดขึ้นสำหรับการเขียนโค้ด การวิเคราะห์ และการออกแบบ พร้อมระบบป้องกันความปลอดภัยที่เข้มงวดในพื้นที่ความเสี่ยงสูง โดยมีการเผยแพร่อัปเดตเมื่อวันที่ 21 ธันวาคม 2026",
+        "สำหรับรุ่น Opus 5.6 ได้รับการพัฒนาปรับปรุงจากรุ่น 5.5 อย่างมาก และเปิดให้ใช้งานในราคาเดิม พร้อมเพิ่มขีดจำกัดการใช้งานสูงสุดถึง 2 เท่าสำหรับลูกค้าแพ็กเกจแบบชำระเงินในช่วงเทศกาลวันหยุดตั้งแต่ 21 ธันวาคม ถึง 3 มกราคม"
+      ]
+    },
+    {
+      "heading": "ความสามารถใหม่ของ Claude Opus 5.6",
+      "paragraphs": [
+        "โมเดล Claude Opus 5.6 มีความใส่ใจในรายละเอียดมากกว่ารุ่นก่อนหน้า ทั้งการอ่านแหล่งข้อมูลอย่างลึกซึ้งและการตรวจสอบงานของตนเอง โดยเฉพาะความสามารถด้านการมองเห็นและการรับรู้เชิงพื้นที่ที่ดีขึ้นอย่างเห็นได้ชัด",
+        "จุดเด่นเหล่านี้ช่วยให้โมเดลสามารถสร้างการจำลองภาพ งานภาพพิมพ์ งานด้านเว็บฟรอนต์แอนด์ อ่านเอกสารหรือแผนภูมิที่หนาแน่น รวมถึงการสร้างโมเดล 3 มิติ ตลอดจนภาพและวิดีโอของตนเองได้ดียิ่งขึ้น"
+      ]
+    },
+    {
+      "heading": "การอัปเกรด Claude Sonnet 5.6",
+      "paragraphs": [
+        "ในส่วนของ Claude Sonnet 5.6 มีความฉลาดเพิ่มขึ้นอย่างมากและจำหน่ายในราคาต่อโทเค็นเท่าเดิม โดยมีความน่าเชื่อถือสูงขึ้นในงานที่มีปริมาณมาก",
+        "ผู้ทดสอบยุคแรกพบว่าคำตอบในบทสนทนาประจำวันมีความชัดเจนและอ่านง่ายกว่ารุ่น Sonnet 5.5 นอกจากนี้ทางบริษัทได้เลือกให้เป็นโมเดลเริ่มต้นใหม่บนแผนบริการฟรีใน claude.ai อีกด้วย"
+      ]
+    },
+    {
+      "heading": "มาตรการความปลอดภัยและการบล็อกการวิจัย",
+      "paragraphs": [
+        "แซม แมคแคนดลิช ผู้ร่วมก่อตั้ง Anthropic ระบุว่าบริษัทได้นำมาตรการป้องกันที่แข็งแกร่งมาใช้กับ Opus 5.6 และ Sonnet 5.6 เพื่อป้องกันการนำไปใช้ในทางที่ผิดในด้านชีววิทยา ความปลอดภัยทางไซเบอร์ การเข้ารหัสลับ และงานวิจัยด้าน AI บางส่วน",
+        "บริษัทตัดสินใจบล็อกงานวิจัยเกี่ยวกับการฝึกอบรมล่วงหน้า หรือ pretraining ซึ่งเป็นขั้นตอนแรกในการสร้างโมเดลภาษาขนาดใหญ่ เพื่อป้องกันความเสี่ยงที่โมเดลจะพัฒนาเกินกว่าการควบคุม"
+      ]
+    }
+  ],
+  "timeline": [],
+  "faq": [
+    {
+      "q": "Opus 5.6 ราคาเท่ากับรุ่นเดิมไหม",
+      "a": "Claude Opus 5.6 วางจำหน่ายในราคาเดียวกับรุ่น Opus 5.5"
+    }
+  ],
+  "tags": [
+    "Anthropic",
+    "Claude Opus 5.6",
+    "Claude Sonnet 5.6",
+    "AI",
+    "Sam McCandlish"
+  ],
+  "entities": [
+    {
+      "name": "Anthropic",
+      "type": "group"
+    },
+    {
+      "name": "Claude Opus 5.6",
+      "type": "work"
+    },
+    {
+      "name": "Claude Sonnet 5.6",
+      "type": "work"
+    }
+  ],
+  "category": "ข่าวทั่วไป",
+  "thumb": "/thumbs/20261222-7a17d596.jpg",
+  "thumbSm": "/thumbs/20261222-7a17d596-sm.webp",
+  "thumbClean": "/thumbs/20261222-7a17d596-clean.webp",
+  "thumbLg": "/thumbs/20261222-7a17d596-clean.webp",
+  "imageAlt": "หน้าจอแสดงผลการใช้งาน Claude Opus 5.6",
+  "imageCredit": "Anthropic",
+  "createdAt": "2026-12-22T01:18:49.846Z",
+  "traffic": 200,
+  "keyword": "opus 5.6",
+  "format": "list",
+  "hook": "Anthropic ปล่อย Opus และ Sonnet 5.6 แล้ววันนี้",
+  "question": "คิดอย่างไรกับมาตรการความปลอดภัยใหม่ของ Anthropic?",
+  "poll": [
+    "เห็นด้วย",
+    "ไม่เห็นด้วย",
+    "รอดูท่าที"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "sources": [
+    {
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "source": "Anthropic"
+    },
+    {
+      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "source": "Interconnects AI"
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Anthropic เปิดตัว Claude Opus 5.6 และ Sonnet 5.6 คะแนนเขียนโค้ดกว่า 70% ในราคาเท่าเดิม",
+      "url": "https://siamblockchain.com/2026/12/22/anthropic-claude-opus-5-6-sonnet-5-6-launch/",
+      "source": "Siam Blockchain"
+    },
+    {
+      "title": "การทดสอบเส้นทางการโจมตี Claude Opus 5.6 ของ Tenable: สิ่งที่ยังคงอยู่",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTlNHcDdPa0NJMWdLU0UtblZ2a1FJRTBKdzVmMEhDeUcxdjFZc0xqVjRUbEZaMFZCMVMtZmM3anloYjc4OEcyQ3NJREhON1p1ckxjQTRYZ1Z2eDl1Zk9YTmVtQ1FyN0l6UWRVUV9fbFdhLUUtWVFFYXd6RTltOWZwU1UyUWNPZDd5Q2N4Q0JTOEwwN3lHbk11VzB5cUtBWXR3ZHFDbk9tcw?oc=5",
+      "source": "OrcaRouter"
+    },
+    {
+      "title": "Anthropic เปิดตัว Claude Opus 5.6 และ Sonnet 5.6 เก่งขึ้นด้าน Coding และ Vision ในราคาเดิม",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMkd4MU9HVjdER0RJZVpEY21LY2tWdlYtbjBLQ2ZaNjI3cjFtcVpEbzAxLUJ5ZWdZMnV1UUVaSWlPSDRTM1ZVcGV5eC0xVml3czZMOGZJZDA5UDNYckwxMVJCUkRRVTk5bkMtbGZoUHRCQjVXRGJmTS0tNmZnbm0tclRMZVM3c2FxeGthVkRwVWszMzF5ejlYcQ?oc=5",
+      "source": "TechTalkThai"
+    }
+  ]
+}

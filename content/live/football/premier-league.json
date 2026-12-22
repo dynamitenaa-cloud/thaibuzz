@@ -245,49 +245,6 @@
  ],
  "results": [
   {
-   "id": "401879205",
-   "date": "2026-12-14T20:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Hull City",
-   "away": "Tottenham Hotspur",
-   "hs": "2",
-   "as": "0",
-   "venue": "The MKM Stadium",
-   "city": "Hull",
-   "country": "England",
-   "events": [
-    {
-     "min": "10'",
-     "side": "h",
-     "type": "og",
-     "player": "Antonín Kinsky"
-    },
-    {
-     "min": "21'",
-     "side": "h",
-     "type": "pen",
-     "player": "Oliver McBurnie"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "14",
-     "cor": "5",
-     "pos": "20.4",
-     "sot": "5",
-     "sh": "11"
-    },
-    "a": {
-     "foul": "9",
-     "cor": "12",
-     "pos": "79.6",
-     "sot": "6",
-     "sh": "21"
-    }
-   }
-  },
-  {
    "id": "401879203",
    "date": "2026-12-19T12:30Z",
    "status": "post",
@@ -950,7 +907,46 @@
    "venue": "Selhurst Park",
    "city": "London",
    "country": "England"
+  },
+  {
+   "id": "401879190",
+   "date": "2026-12-29T19:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Hull City",
+   "away": "Leeds United",
+   "hs": "0",
+   "as": "0",
+   "venue": "The MKM Stadium",
+   "city": "Hull",
+   "country": "England"
+  },
+  {
+   "id": "401879186",
+   "date": "2026-12-29T19:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Tottenham Hotspur",
+   "away": "Brighton & Hove Albion",
+   "hs": "0",
+   "as": "0",
+   "venue": "Tottenham Hotspur Stadium",
+   "city": "London",
+   "country": "England"
+  },
+  {
+   "id": "401879192",
+   "date": "2026-12-29T20:15Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Everton",
+   "away": "Manchester City",
+   "hs": "0",
+   "as": "0",
+   "venue": "Hill Dickinson Stadium",
+   "city": "Liverpool",
+   "country": "England"
   }
  ],
- "updatedAt": "2026-12-21T23:52:02.588Z"
+ "updatedAt": "2026-12-22T01:19:48.949Z"
 }
