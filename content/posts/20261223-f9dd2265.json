@@ -1,0 +1,90 @@
+{
+  "slug": "20261223-f9dd2265",
+  "title": "กรมอุตุฯ ประกาศเตือน 26-28 ธ.ค. นี้ มวลอากาศเย็นระลอกใหม่จ่อถล่มไทย",
+  "excerpt": "ช่วงวันที่ 26-28 ธ.ค. 69 ประเทศไทยเตรียมรับมืออากาศเย็นลงอีกรอบ อีสานหนาวจัดอุณหภูมิลดฮวบ 3-6 องศาเซลเซียส ส่วนภาคใต้ฝนฟ้าคะนองหนักคลื่นลมแรง",
+  "summary": [
+    "ช่วง 22-25 ธ.ค. 69 อากาศอุ่นขึ้นเล็กน้อยก่อนเจอหนาวระลอกใหม่",
+    "วันที่ 26-28 ธ.ค. 69 มวลอากาศเย็นกำลังแรงจากจีนแผ่เสริมทำอุณหภูมิลดลงต่อเนื่อง"
+  ],
+  "sections": [
+    {
+      "heading": "เช็กสภาพอากาศ",
+      "paragraphs": [
+        "กรมอุตุนิยมวิทยาเผยแพร่รายงานการพยากรณ์อากาศ 7 วันข้างหน้า ระหว่างวันที่ 22 ถึง 28 ธันวาคม พ.ศ. 2569 โดยในช่วงต้นสัปดาห์ประเทศไทยตอนบนจะมีอุณหภูมิสูงขึ้นเล็กน้อยและมีหมอกในตอนเช้า ก่อนที่สภาพอากาศจะเปลี่ยนแปลงอีกครั้ง",
+        "เนื่องจากในช่วงวันที่ 26 ถึง 28 ธันวาคมนี้ จะมีมวลอากาศเย็นกำลังแรงระลอกใหม่จากประเทศจีนแผ่ลงมาปกคลุม ส่งผลให้ภาคตะวันออกเฉียงเหนืออุณหภูมิลดลง 3 ถึง 6 องศาเซลเซียส ขณะที่ภาคอื่นลดลง 2 ถึง 5 องศาเซลเซียสพร้อมกับมีลมแรง"
+      ]
+    },
+    {
+      "heading": "ภาคใต้ฝนตกหนัก",
+      "paragraphs": [
+        "สำหรับพื้นที่ภาคใต้ในช่วงวันที่ 22 ถึง 24 ธ.ค. จะมีฝนฟ้าคะนองบางแห่ง ก่อนที่ปริมาณฝนจะเพิ่มขึ้นอย่างเห็น,ชัดในช่วงวันที่ 25 ถึง 28 ธ.ค. นี้",
+        "มรสุมตะวันออกเฉียงเหนือที่พัดปกคลุมอ่าวไทยและภาคใต้มีกำลังแรงขึ้น ทำให้บริเวณอ่าวไทยมีคลื่นสูง 2 ถึง 3 เมตร และจุดที่มีฝนฟ้าคะนองคลื่นสูงมากกว่า 3 เมตร ชาวเรือควรเพิ่มความระมัดระวังเป็นพิเศษในช่วงนี้"
+      ]
+    }
+  ],
+  "timeline": [],
+  "faq": [],
+  "tags": [
+    "กรมอุตุนิยมวิทยา",
+    "พยากรณ์อากาศ",
+    "สภาพอากาศ",
+    "อากาศหนาว"
+  ],
+  "entities": [
+    {
+      "name": "กรมอุตุนิยมวิทยา",
+      "type": "group"
+    }
+  ],
+  "category": "ข่าวทั่วไป",
+  "thumb": "/thumbs/20261223-f9dd2265.jpg",
+  "thumbSm": "/thumbs/20261223-f9dd2265-sm.webp",
+  "thumbClean": "/thumbs/20261223-f9dd2265-clean.webp",
+  "thumbLg": "/thumbs/20261223-f9dd2265-clean.webp",
+  "imageAlt": "ภาพกราฟิกพยากรณ์อากาศกรมอุตุนิยมวิทยา",
+  "imageCredit": "แนวหน้า",
+  "createdAt": "2026-12-23T02:11:12.069Z",
+  "traffic": 1000,
+  "keyword": "อุตุนิยมวิทยา",
+  "format": "brief",
+  "hook": "เตรียมเสื้อหนาวด่วน อุตุฯ เตือนระลอกใหม่จ่อถล่ม",
+  "question": "พื้นที่ของคุณเริ่มรู้สึกหนาวกันหรือยัง?",
+  "poll": [
+    "หนาวแล้ว 🥶",
+    "ยังปกติอยู่ 🌤️",
+    "ร้อนตับแตก 🥵"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "sources": [
+    {
+      "title": "มาแล้ว! กรมอุตุฯ คาดหมายอากาศ 7 วันข้างหน้า ตั้งแต่ 22-28 ธ.ค.69",
+      "url": "https://www.naewna.com/n/top-stories/290073/",
+      "source": "แนวหน้า"
+    },
+    {
+      "title": "วันใหม่ ไทยพีบีเอส",
+      "url": "https://www.thaipbs.or.th/program/WanmaiThaiPBS/watch/9zt08fhaokpd",
+      "source": "Thai PBS"
+    },
+    {
+      "title": "ประกาศฉบับ 12 เช็กจังหวัดไหนบ้างเข้าเกณฑ์ \"อากาศหนาว\" ช่วงวันที่ 22-24 ธ.ค.นี้",
+      "url": "https://www.thairath.co.th/news/local/2979581",
+      "source": "Thairath.co.th"
+    },
+    {
+      "title": "กรมอุตุนิยมวิทยา. . รายการอุตุนิยมวิทยารับใช้ประชาชน วันที่ 23 ธันวาคม 2569\nเวลา 08.30 - 09.00 น.\nวิทยากร : จันจุดา พรศรี\nผู้ดำเนินรายการ : สุพัตรา โคตรวรรค์\nผู้ควบคุมเสียง/ รับโทรศัพท์ : ปุณณภา เอี่ยมสกุล/พรปวีณ์ เทียนคำ\nควบคุม Facebook Live : กมลลักษณ์ เจริญเอนกกุล\n #กรมอุตุนิยมวิทยา #พยากรณ์อากาศ #ดิจิทัลเพื่อเศรษฐกิจและสังคม",
+      "url": "https://www.facebook.com/tmd.go.th/videos/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AD%E0%B8%B8%E0%B8%95%E0%B8%B8%E0%B8%99%E0%B8%B4%E0%B8%A2%E0%B8%A1%E0%B8%A7%E0%B8%B4%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B2%E0%B8%8A%E0%B8%99-%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88-23-%E0%B8%98%E0%B8%B1%E0%B8%99%E0%B8%A7%E0%B8%B2%E0%B8%84%E0%B8%A1-2569/1177651801333198/",
+      "source": "Facebook"
+    },
+    {
+      "title": "กรมอุตุนิยมวิทยาประชุมคณะกรรมการจัดสรรงบประมาณรายจ่ายประจำปีงบประมาณ พ.ศ. 2570 ครั้งที่ 3",
+      "url": "https://news.google.com/rss/articles/CBMi6wZBVV95cUxNT3lKWWNXQzNEdmhjT1FLRC1wQXBvVXpiQllqY3g1SzNuYzJ6NjdvbDdoaWJ4elJlcUhENHFKeEZVTGp4aEs5NmMxaGFjMHZacDZiRUJoV0ZWUFFzTWQ3MVh3cGZIaWxiUDI3RXJDaEFLaURBTjFJeENMQTk3dnM1Vkt0WVpfdTVpWXREU0F0ZmlYSHFLZ0kyV2Rnb3pKTWh3LUV5dTlTVDMyczV4R0stOWVyYzBmX2Znd2QyNDZ4RWJ5VDBIdHMycTdBMzYtWVQ0VVVTWFg0QXU0YU1SZWlyUXM4RXpJWXFxYXI1cldqV3Fvb1F4amVpM014TjhWa1RfT2ZYM0FZWlQ0dzVGemoxN3B1RmdYOWg3a0hLTV9XQks3VDEzRGJ1LTBFUUMwVUpSZlY1M3pucGhSX1JGWDQwVXNHWm05WFptUDZoRHpTQW9IbzZJZVNMcl9PT1dPNXduc3RYelRvSDJ2djdUc0g5c2ExUm1hZ09uNVZYY2JlSVA3Zno5UjV6Q0ZBMTdYbHRHM25pN3ZBeXROWEM1OWhnamsxRmdfRzR4c0R6YThTNjlBbWh1RGpQYzJGbG16Q0JsdXg0TE55cWxFM1Q4NjV3RUdENzFNOWNoWU1KVVhKa3FYTTRqSUkzaUZzR3hQRUdhV0hjVUo5U1pjZHpGRjByNmFqNEplekpHYkJtbDIwOC1lb3hyLS1jcXRuU2MwX3lqajhKbHJqdDYyR3pLbkp4QWl3QkpsWUZYZkdlTXJWVEJuWEFOYld1dEpNcTZHSnZXWndzT3NSTDVMSDJoZkN5cFg4MXFXVVkyQTlPd2RfMmNnd0w0aG5sU0FodGdHYkFlUVFyVnFZQUZCZUsxS0c1OFhyVkd5dEgweWlLY2dHZFVkaUZIa3UyV0tOVVBzdVEtNzE2Z1dnSEZNdWVOano2QkRDaU9iRUJmaUpMdVBNZUhpcWNmckF0aEtxOWx5TkxvbHVlT1h1SHpNWkhnN1BlUTUtbFcwQWJYZG5hbGNkRDZQdjhhY1ZpWE1fOVV0UTN1UlJwclYzWXFzRFRHMWg5TEJyXzRVSHlaUzJ6bmlNZHBnMTVvZFhnMDhEWVdvc3dPN0VxamNOcEwtUW5EenJ4TjBDdHp0RE5yaWswOEQtbGpGTWUyVzZLNWl4MA?oc=5",
+      "source": "กรมอุตุนิยมวิทยา"
+    },
+    {
+      "title": "กรมอุตุนิยมวิทยา เตือน 26–28 ธ.ค. มวลอากาศเย็นกำลังแรงจ่อถล่มอีกรอบ",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Sa0xLZlNMZGQ4V3BLQ1c3UmloelhRcmxtRW9pTVZnOEhZUWw3NVlmU1ZvUGxtY25NR1NUanI2QkNzTFNvMDc0eWFHX2hLUmh5UERkcE9n?oc=5",
+      "source": "อมรินทร์ทีวี ช่อง 34"
+    }
+  ]
+}
