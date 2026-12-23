@@ -1,0 +1,101 @@
+{
+  "slug": "20261223-fba8c440",
+  "title": "เดือดต่อเนื่อง The Voice Thailand 2026 รอบ Semi Final ลูกทีมโค้ชคิ้ม-โค้ชจ๋ายโชว์ของไม่มีกั๊ก",
+  "excerpt": "การแข่งขันรอบ Semi Final ในรายการ The Voice Thailand 2026 EP.11 สัปดาห์นี้ดุเดือดไม่มีแผ่ว เมื่อผู้เข้าแข่งขัน 12 คนจากทีมโค้ชคิ้มและโค้ชจ๋ายงัดไม้เด็ดสู้กันสุดฤทธิ์เพื่อคว้าตั๋วสู่รอบชิง",
+  "summary": [
+    "การแข่งขันรอบ Semi Final ของรายการ The Voice Thailand 2026 ดุเดือดขนผู้เข้าแข่งขัน 12 คนจากทีมโค้ชคิ้มและโค้ชจ๋ายมาประชันกัน",
+    "โค้ชคิ้มและโค้ชจ๋ายจัดเต็มวางโจทย์ท้าทายแปลงโฉมลูกทีมเพื่อโชว์ความสามารถที่หลากหลายกว่าเดิม"
+  ],
+  "sections": [
+    {
+      "heading": "เปิดศึก Semi Final",
+      "paragraphs": [
+        "ความสนุกเข้มข้นขึ้นเรื่อย ๆ สำหรับเวที The Voice Thailand 2026 EP.11 ที่ผ่านมา ซึ่งเป็นการประชันกันระหว่างทีม Diva ตัวแม่ของโค้ชคิ้ม และทีมสายร็อกอินดี้สุดเท่ของโค้ชจ๋าย",
+        "บรรยากาศในสัปดาห์นี้เต็มไปด้วยความดุเดือด เพราะผู้เข้าแข่งขันทั้ง 12 คนต้องงัดกลยุทธ์และผลักดันศักยภาพออกมาแบบไม่มีใครยอมใคร เพื่อแย่งชิงเพียง 2 ที่นั่งจากแต่ละทีมเข้าสู่รอบ Final"
+      ]
+    },
+    {
+      "heading": "ทีมคิ้มจัดเต็มลุคใหม่",
+      "paragraphs": [
+        "ฝั่งทีมโค้ชคิ้มสร้างเสียงฮือฮาด้วยการเปลี่ยนลุคและเพิ่มโจทย์ความท้าทายให้ลูกทีม เริ่มตั้งแต่ มะปราง-ณภัทร ที่มาในเพลงหวานละมุน ต่อด้วย แปม-จันท์จุฑา ในลุคหรูหรากับเพลงคลาสสิก",
+        "นอกจากนี้ยังมี โอเลี้ยง-สยามพล อดีตผู้เข้าแข่งขัน The Voice Kids ที่สวมเสื้อปุ๋ยขึ้นมาร้องเพลงลูกทุ่งสุดมันส์ รวมถึง บุ๊ค-วัชพล ที่ถูกแปลงโฉมจนจำแทบไม่ได้ในเพลงช้าเข้มข้นอารมณ์"
+      ]
+    }
+  ],
+  "timeline": [],
+  "faq": [],
+  "tags": [
+    "The Voice Thailand 2026",
+    "เจนนิเฟอร์ คิ้ม",
+    "จ๋าย The Yers",
+    "โค้ชคิ้ม",
+    "โค้ชจ๋าย",
+    "เพลงไทย",
+    "รอบ Semi Final"
+  ],
+  "entities": [
+    {
+      "name": "The Voice Thailand 2026",
+      "type": "work"
+    },
+    {
+      "name": "เจนนิเฟอร์ คิ้ม",
+      "type": "person"
+    },
+    {
+      "name": "จ๋าย The Yers",
+      "type": "person"
+    }
+  ],
+  "category": "บันเทิง",
+  "thumb": "/thumbs/20261223-fba8c440.jpg",
+  "thumbSm": "/thumbs/20261223-fba8c440-sm.webp",
+  "thumbClean": "/thumbs/20261223-fba8c440-clean.webp",
+  "thumbLg": "/thumbs/20261223-fba8c440-clean.webp",
+  "imageAlt": "ผู้เข้าแข่งขัน The Voice Thailand 2026 รอบ Semi Final",
+  "imageCredit": "TrueVisions",
+  "createdAt": "2026-12-23T21:53:57.354Z",
+  "traffic": 0,
+  "keyword": "พลิกทุกลุค ปลุกทุกพลังเสียง! \"The Voice Thailand 2026\" รอบ Semi Final โค้ชคิ้ม-โค้ชจ๋ายจัดเต็ม ลูกทีมโชว์ของไม่มีกั๊ก",
+  "format": "brief",
+  "hook": "รอบนี้เดือดมาก ทีมโค้ชคิ้มและโค้ชจ๋ายไม่มีใครยอมใคร",
+  "question": "คุณเชียร์ผู้เข้าแข่งขันคนไหนในรอบนี้?",
+  "poll": [
+    "ทีมโค้ชคิ้ม",
+    "ทีมโค้ชจ๋าย",
+    "ลุ้นทั้งสองทีม"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "sources": [
+    {
+      "title": "พลิกทุกลุค ปลุกทุกพลังเสียง! \"The Voice Thailand 2026\" รอบ Semi Final โค้ชคิ้ม-โค้ชจ๋ายจัดเต็ม ลูกทีมโชว์ของไม่มีกั๊ก",
+      "url": "https://www.ryt9.com/s/prg/12864658",
+      "source": "RYT9"
+    },
+    {
+      "title": "ร่วมส่งเสียงเชียร์ ‘ข้าว สุษิร’ คนภูเก็ตลุ้นแชมป์ The Voice 2026",
+      "url": "https://www.khaophuket.com/%E0%B8%A3%E0%B9%88%E0%B8%A7%E0%B8%A1%E0%B8%AA%E0%B9%88%E0%B8%87%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B9%8C-%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%A7-%E0%B8%AA%E0%B8%B8%E0%B8%A9%E0%B8%B4%E0%B8%A3-%E0%B8%84%E0%B8%99%E0%B8%A0%E0%B8%B9%E0%B9%80%E0%B8%81%E0%B9%87%E0%B8%95%E0%B8%A5%E0%B8%B8%E0%B9%89%E0%B8%99%E0%B9%81%E0%B8%8A%E0%B8%A1%E0%B8%9B%E0%B9%8C-the-voice-2026-15541.php",
+      "source": "ข่าวภูเก็ต"
+    },
+    {
+      "title": "โค้งสุดท้าย! The Voice Thailand 2026 ย้ำช่องทางการติดตามอีกครั้ง",
+      "url": "https://truevisions.co.th/entertainment/32011/",
+      "source": "TrueVisions"
+    },
+    {
+      "title": "The Voice Thailand 2026 รอบชิงแชมป์ 8 คนสุดท้าย竞争 27 ธันวาคมนี้",
+      "url": "https://th.headtopics.com/news/841041013286111126135-90931721",
+      "source": "Head Topics"
+    },
+    {
+      "title": "ส่องฟอร์มทีมโค้ชจ๋าย “แบล็ค-บอม” ก่อนลุยรอบ Final The Voice Thailand 2026",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKNFVQTk44aXFvY1d1VjdhMGRJU3dfekZrX2lGZktMck5nU2lsYzNZN3ZuMlY2ajJhRFliRmllS3E0OVVJbENWSmRJVzAtaG9kWjdtOGRuNW1LQQ?oc=5",
+      "source": "TrueVisions"
+    },
+    {
+      "title": "พลิกทุกลุค ปลุกทุกพลังเสียง! “The Voice Thailand 2026” รอบ Semi Final โค้ชคิ้ม-โค้ชจ๋ายจัดเต็ม ลูกทีมโชว์ของไม่มีกั๊ก",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiYTlsdjNtTDc0WmI2NDZNRWdpMExoQmh5NWpJV2lwS1ViRzlZYTNBLWlrNnBZSEFzeVo2VmJQdmxTYkZIRUEyejJwemxsSGlOY0E?oc=5",
+      "source": "ThaiPR.NET"
+    }
+  ]
+}
