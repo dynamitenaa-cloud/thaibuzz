@@ -152,7 +152,8 @@ export async function durationOf(file) {
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 // 숏폼용: 빠르고 끊김 없이 (TTS 가 띄어쓰기마다 1초 넘게 쉬는 경향 → 프롬프트 + 후처리로 압축)
 const STYLE = 'อ่านแบบผู้ประกาศข่าวบันเทิงบน TikTok น้ำเสียงสดใส พูดเร็ว กระชับ และต่อเนื่อง ไม่เว้นช่วงหยุดยาว:\n\n';
-const SPEED = Number(process.env.REELS_VOICE_SPEED || 1.15);
+// 실험(12/24): 1.15→1.3 더 빠른 말 (사장 방향 "빠르게 22~28초", FB 릴 평균 시청 2~6초). REELS_VOICE_SPEED=1.15 로 되돌림
+const SPEED = Number(process.env.REELS_VOICE_SPEED || 1.3);
 
 // 문단 하나 → 정리된 wav (앞뒤 무음 제거 + 음량 정규화). 분당 한도(429 + 짧은 대기)는 한 번 기다렸다가 재시도
 //  model: 'edge' 또는 Gemini 모델명
