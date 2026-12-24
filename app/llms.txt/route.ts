@@ -7,7 +7,7 @@ export function GET() {
   const u = SITE.url;
   const body = `# ThaiBuzz
 
-> Thai-language news site: Thai and Korean entertainment, K-pop and series, plus daily utility pages (Thai government lottery results, gold prices, weather, football fixtures and results). Articles cite their original sources and show their publish and update dates.
+> Thai-language news site: Thai and Korean entertainment, K-pop and series, plus daily utility pages (Thai government lottery results, gold prices, weather, football fixtures and results). Articles cite their original sources and show their publish date.
 
 ## Sections
 - [Latest articles](${u}/)
@@ -22,7 +22,7 @@ export function GET() {
 - [Contact](${u}/contact/)
 
 ## Notes
-- Pages are in Thai. Every article lists its source links and a "last updated" date.
+- Pages are in Thai. Every article lists its source links.
 - Sitemap: ${u}/sitemap.xml
 `;
   return new Response(body, { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
