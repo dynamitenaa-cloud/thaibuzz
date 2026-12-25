@@ -37,12 +37,13 @@ export default function Page() {
   return (
     <>
       <JsonLd data={{ '@context': 'https://schema.org', '@graph': [
-        { '@type': 'WebPage', name: TITLE, url: `${SITE.url}${URL_PATH}`, dateModified: '2026-12-08', isPartOf: { '@id': `${SITE.url}/#web` } },
+        { '@type': 'WebPage', name: TITLE, url: `${SITE.url}${URL_PATH}`, dateModified: '2026-12-10', isPartOf: { '@id': `${SITE.url}/#web` } },
         { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'หน้าแรก', item: SITE.url }, { '@type': 'ListItem', position: 2, name: 'วันหยุดธนาคาร 2570', item: `${SITE.url}${URL_PATH}` }] },
       ] }} />
       <div className="doc">
         <nav className="crumbs" aria-label="breadcrumb"><ol><li><a href="/">หน้าแรก</a></li><li>วันหยุดธนาคาร 2570</li></ol></nav>
         <h1>วันหยุดธนาคาร 2570 มีวันไหนบ้าง</h1>
+        <p className="disc">อัปเดตล่าสุด 10 ธันวาคม 2569</p>
         <p className="lede">ปี 2570 สถาบันการเงินมีวันหยุดตามประเพณี 18 วัน ตามประกาศธนาคารแห่งประเทศไทย ที่ 37/2569 ช่วงหยุดยาวที่สุดคือ 1–4 พฤษภาคม (เสาร์–อังคาร รวม 4 วัน) ส่วนสงกรานต์หยุด 13–15 เมษายน (อังคาร–พฤหัสบดี)</p>
         <table>
           <thead><tr><th>วันที่ (2570)</th><th>วันหยุด</th></tr></thead>

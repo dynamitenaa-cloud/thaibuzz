@@ -26,6 +26,7 @@ export default function Page() {
       <div className="doc" lang="en">
         <nav className="crumbs" aria-label="breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/lottery/">Thai lottery results</a></li><li>For foreigners</li></ol></nav>
         <h1>Can foreigners play the Thai lottery?</h1>
+        <p className="disc">Last updated: 9 December 2026</p>
         <p className="lede">Yes. Thai law does not ban foreigners from buying Government Lottery tickets, and a foreign winner claims with a passport. Under-20s may not buy or claim.</p>
         <h2>How it works</h2>
         <p>You buy a printed six-digit number. The official price is 80 baht. Draws are normally held on the 1st and 16th of each month, with some dates moved by announcement (<a href="/lottery/schedule-2570/">next draw dates, in Thai</a>).</p>

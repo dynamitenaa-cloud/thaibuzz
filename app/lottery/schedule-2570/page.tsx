@@ -21,6 +21,7 @@ export default function Page() {
       <div className="doc">
         <nav className="crumbs" aria-label="breadcrumb"><ol><li><a href="/">หน้าแรก</a></li><li><a href="/lottery/">ตรวจหวย</a></li><li>วันออกรางวัล</li></ol></nav>
         <h1>หวยออกวันไหน ช่วงธันวาคม 2569 – มกราคม 2570</h1>
+        <p className="disc">อัปเดตล่าสุด 9 ธันวาคม 2569</p>
         <p className="lede">สำนักงานสลากกินแบ่งรัฐบาลประกาศเลื่อนวันออกรางวัล 2 งวด (ประกาศเมื่อ 13 ตุลาคม 2569)</p>
         <table>
           <thead><tr><th>งวด</th><th>ออกรางวัลจริง</th><th>เหตุผล</th></tr></thead>
