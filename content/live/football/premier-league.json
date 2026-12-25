@@ -1037,7 +1037,20 @@
    "venue": "Portman Road",
    "city": "Ipswich",
    "country": "England"
+  },
+  {
+   "id": "401879182",
+   "date": "2027-01-01T20:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Leeds United",
+   "away": "Everton",
+   "hs": "0",
+   "as": "0",
+   "venue": "Elland Road",
+   "city": "Leeds",
+   "country": "England"
   }
  ],
- "updatedAt": "2026-12-23T02:11:44.382Z"
+ "updatedAt": "2026-12-25T03:16:52.552Z"
 }
