@@ -15,7 +15,7 @@ export function GET() {
 - [Gold price](${u}/gold/)
 - [Weather](${u}/weather/)
 - [Football](${u}/football/)
-- [Thai public holidays 2570 (2027)](${u}/holidays/2570/)
+- [Thai bank holidays 2570 (2027)](${u}/holidays/2570/)
 - [PM2.5 guide](${u}/pm25-guide/)
 - [Editorial policy](${u}/editorial-policy/)
 - [About](${u}/about/)
