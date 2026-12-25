@@ -49,6 +49,18 @@ try {
   const rows = reels.data.map((r) => ({ when: (r.created_time || '').slice(5, 16), views: r.views ?? r.post_views ?? 0, text: short(r.description) }));
   console.log(`릴스 ${rows.length}개 | 조회 합계 ${sum(rows.map((r) => Number(r.views) || 0))}`);
   rows.sort((a, b) => b.views - a.views).slice(0, 10).forEach((r) => console.log(`  ${r.when} 조회 ${r.views} | ${r.text}`));
+  // 방콕 시간대별 평균 조회 (시간대 실험 판정용)
+  const byHour = {};
+  for (const r of reels.data) {
+    if (!r.created_time) continue;
+    const h = (new Date(r.created_time).getUTCHours() + 7) % 24;
+    (byHour[h] ||= []).push(Number(r.views ?? r.post_views ?? 0) || 0);
+  }
+  console.log('방콕 시간대별 릴 평균 조회:');
+  Object.keys(byHour).map(Number).sort((a, b) => a - b).forEach((h) => {
+    const v = byHour[h];
+    console.log(`  ${String(h).padStart(2, '0')}시 ${v.length}개 평균 ${Math.round(sum(v) / v.length)}`);
+  });
 } catch (e) { console.log('reels:', e.message); }
 
 console.log(`\n=== Instagram ===`);
