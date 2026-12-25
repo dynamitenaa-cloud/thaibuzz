@@ -102,7 +102,10 @@ if (!slugs.length) { console.log('reels: 게시할 글 없음'); process.exit(0)
 for (const slug of slugs) {
   if (overLimit('reels')) break;
   // 채널별 하루 상한 (영상은 글보다 더 적게: 새 계정이 Reels 를 하루 20개씩 올리면 자동화로 보임)
-  const needFb = DRY || FORCE || (!ledger.reel[slug] && underDailyMax(ledger, 'reel'));
+  // 실험 12/25: 방콕 08시 FB 릴 평균 조회 11(다른 시간 115~259) → 이 시간엔 FB 릴만 미루고 다음 시간에 게시. 되돌리기: 기본값 '8' → ''
+  const fbSkip = String(process.env.REELS_FB_SKIP_HOURS ?? '8').split(',').map((x) => x.trim()).filter(Boolean).map(Number);
+  const bkkHour = (new Date().getUTCHours() + 7) % 24;
+  const needFb = DRY || FORCE || (!ledger.reel[slug] && underDailyMax(ledger, 'reel') && !fbSkip.includes(bkkHour));
   const needIg = !!igId && (FORCE || (!ledger.ig[slug] && underDailyMax(ledger, 'ig')));
   const needTg = !DRY && telegramReady() && (FORCE || !ledger.tg[slug]);
   // YouTube 무료 한도: 최근 24시간 "실제 업로드" 수(ytLog)가 YT_DAILY_MAX 미만일 때만
