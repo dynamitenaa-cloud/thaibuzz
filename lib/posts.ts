@@ -66,7 +66,13 @@ export const postUrl = (p: Pick<Post, 'slug'>) => `/post/${p.slug}/`;
 export const catOf = (p: Post): Category => categoryByName(p.category);
 
 // แท็กภาษาไทย → slug สั้นแบบ ASCII เพื่อให้ path ของ static export ปลอดภัยทุกโฮสต์
-export const tagSlug = (tag: string) => crypto.createHash('md5').update(tag.trim().toLowerCase()).digest('hex').slice(0, 8);
+// 순수 함수 → 결과를 기억해 둔다 (태그 페이지 262개 빌드 때 같은 md5 를 수십만 번 다시 계산하던 것)
+const slugMemo = new Map<string, string>();
+export const tagSlug = (tag: string) => {
+  let s = slugMemo.get(tag);
+  if (s === undefined) { s = crypto.createHash('md5').update(tag.trim().toLowerCase()).digest('hex').slice(0, 8); slugMemo.set(tag, s); }
+  return s;
+};
 export const tagUrl = (tag: string) => `/tag/${tagSlug(tag)}/`;
 
 // 태그 페이지는 글이 2개 이상인 태그만 생성 (1개짜리는 내용이 빈약하고, 페이지 수가 폭증해 Cloudflare 파일 한도를 잠식)
@@ -79,15 +85,15 @@ export const MIN_HUB_INDEX = 3;
 export type HubKind = 'person' | 'work' | 'group' | 'other';
 export const HUB_LABEL: Record<HubKind, string> = { person: 'คนดัง', work: 'ซีรีส์/ผลงาน', group: 'วง/ทีม', other: 'ประเด็น' };
 
-export const hubPosts = (slug: string) => getPosts().filter((p) => p.tags.some((t) => tagSlug(t) === slug));
+export const hubPosts = cache((slug: string) => getPosts().filter((p) => p.tags.some((t) => tagSlug(t) === slug)));
 
 // 글들의 entities 에서 이 이름이 어떤 종류로 가장 많이 분류됐는지 (없으면 other)
-export function hubKind(name: string): HubKind {
+export const hubKind = cache((name: string): HubKind => {
   const n = name.trim().toLowerCase();
   const votes = new Map<HubKind, number>();
   for (const p of getPosts()) for (const e of p.entities ?? []) if (e.name.trim().toLowerCase() === n) votes.set(e.type, (votes.get(e.type) ?? 0) + 1);
   return [...votes].sort((a, b) => b[1] - a[1])[0]?.[0] ?? 'other';
-}
+});
 
 export function hubs() {
   return [...getTags()]
@@ -111,7 +117,7 @@ export const isGenericTag = (t: string) => {
   return GENERIC_TAGS.has(s) || s.startsWith('ข่าว') || [...s].length < 2;
 };
 
-export function getTags() {
+export const getTags = cache(() => {
   const map = new Map<string, { tag: string; count: number }>();
   for (const p of getPosts())
     for (const t of p.tags) {
@@ -121,7 +127,7 @@ export function getTags() {
       map.set(s, { tag: cur?.tag ?? t, count: (cur?.count ?? 0) + 1 });
     }
   return map;
-}
+});
 
 export const wordCount = (p: Post) =>
   [...new Intl.Segmenter('th', { granularity: 'word' }).segment(
