@@ -16,6 +16,18 @@
   },
   {
    "rank": 2,
+   "team": "Brighton & Hove Albion",
+   "p": 17,
+   "w": 10,
+   "d": 3,
+   "l": 4,
+   "gf": 36,
+   "ga": 11,
+   "gd": 25,
+   "pts": 33
+  },
+  {
+   "rank": 3,
    "team": "Manchester City",
    "p": 16,
    "w": 9,
@@ -27,28 +39,16 @@
    "pts": 31
   },
   {
-   "rank": 3,
-   "team": "Brighton & Hove Albion",
-   "p": 16,
-   "w": 9,
-   "d": 3,
-   "l": 4,
-   "gf": 32,
-   "ga": 11,
-   "gd": 21,
-   "pts": 30
-  },
-  {
    "rank": 4,
    "team": "Liverpool",
-   "p": 16,
+   "p": 17,
    "w": 8,
-   "d": 5,
+   "d": 6,
    "l": 3,
-   "gf": 23,
-   "ga": 16,
+   "gf": 24,
+   "ga": 17,
    "gd": 7,
-   "pts": 29
+   "pts": 30
   },
   {
    "rank": 5,
@@ -77,17 +77,29 @@
   {
    "rank": 7,
    "team": "Brentford",
-   "p": 16,
+   "p": 17,
    "w": 6,
-   "d": 7,
+   "d": 8,
    "l": 3,
    "gf": 29,
    "ga": 17,
    "gd": 12,
-   "pts": 25
+   "pts": 26
   },
   {
    "rank": 8,
+   "team": "Hull City",
+   "p": 17,
+   "w": 6,
+   "d": 7,
+   "l": 4,
+   "gf": 23,
+   "ga": 17,
+   "gd": 6,
+   "pts": 25
+  },
+  {
+   "rank": 9,
    "team": "Newcastle United",
    "p": 16,
    "w": 7,
@@ -97,18 +109,6 @@
    "ga": 21,
    "gd": 4,
    "pts": 25
-  },
-  {
-   "rank": 9,
-   "team": "Hull City",
-   "p": 16,
-   "w": 6,
-   "d": 6,
-   "l": 4,
-   "gf": 22,
-   "ga": 16,
-   "gd": 6,
-   "pts": 24
   },
   {
    "rank": 10,
@@ -124,27 +124,27 @@
   },
   {
    "rank": 11,
-   "team": "AFC Bournemouth",
-   "p": 16,
+   "team": "Tottenham Hotspur",
+   "p": 17,
    "w": 6,
    "d": 5,
-   "l": 5,
-   "gf": 22,
-   "ga": 22,
-   "gd": 0,
+   "l": 6,
+   "gf": 18,
+   "ga": 17,
+   "gd": 1,
    "pts": 23
   },
   {
    "rank": 12,
-   "team": "Tottenham Hotspur",
-   "p": 16,
-   "w": 5,
+   "team": "AFC Bournemouth",
+   "p": 17,
+   "w": 6,
    "d": 5,
    "l": 6,
-   "gf": 17,
-   "ga": 17,
-   "gd": 0,
-   "pts": 20
+   "gf": 22,
+   "ga": 23,
+   "gd": -1,
+   "pts": 23
   },
   {
    "rank": 13,
@@ -161,17 +161,29 @@
   {
    "rank": 14,
    "team": "Everton",
-   "p": 16,
+   "p": 17,
    "w": 4,
    "d": 6,
-   "l": 6,
+   "l": 7,
    "gf": 18,
-   "ga": 23,
-   "gd": -5,
+   "ga": 25,
+   "gd": -7,
    "pts": 18
   },
   {
    "rank": 15,
+   "team": "Sunderland",
+   "p": 17,
+   "w": 4,
+   "d": 5,
+   "l": 8,
+   "gf": 16,
+   "ga": 25,
+   "gd": -9,
+   "pts": 17
+  },
+  {
+   "rank": 16,
    "team": "Coventry City",
    "p": 16,
    "w": 5,
@@ -183,31 +195,31 @@
    "pts": 16
   },
   {
-   "rank": 16,
-   "team": "Sunderland",
-   "p": 16,
-   "w": 3,
-   "d": 5,
-   "l": 8,
-   "gf": 14,
-   "ga": 25,
-   "gd": -11,
-   "pts": 14
-  },
-  {
    "rank": 17,
    "team": "Fulham",
-   "p": 16,
+   "p": 17,
    "w": 2,
    "d": 7,
-   "l": 7,
+   "l": 8,
    "gf": 15,
-   "ga": 23,
-   "gd": -8,
+   "ga": 27,
+   "gd": -12,
    "pts": 13
   },
   {
    "rank": 18,
+   "team": "Ipswich Town",
+   "p": 17,
+   "w": 3,
+   "d": 4,
+   "l": 10,
+   "gf": 18,
+   "ga": 35,
+   "gd": -17,
+   "pts": 13
+  },
+  {
+   "rank": 19,
    "team": "Crystal Palace",
    "p": 16,
    "w": 3,
@@ -216,18 +228,6 @@
    "gf": 22,
    "ga": 38,
    "gd": -16,
-   "pts": 12
-  },
-  {
-   "rank": 19,
-   "team": "Ipswich Town",
-   "p": 16,
-   "w": 3,
-   "d": 3,
-   "l": 10,
-   "gf": 18,
-   "ga": 35,
-   "gd": -17,
    "pts": 12
   },
   {
@@ -818,18 +818,16 @@
      "sh": "9"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401879197",
    "date": "2026-12-26T15:00Z",
-   "status": "in",
-   "detail": "71'",
+   "status": "post",
+   "detail": "FT",
    "home": "Everton",
    "away": "Sunderland",
    "hs": "0",
-   "as": "1",
+   "as": "2",
    "venue": "Hill Dickinson Stadium",
    "city": "Liverpool",
    "country": "England",
@@ -849,30 +847,30 @@
    ],
    "stats": {
     "h": {
-     "foul": "8",
+     "foul": "10",
      "cor": "11",
-     "pos": "64.1",
+     "pos": "62.7",
      "sot": "2",
-     "sh": "14"
+     "sh": "18"
     },
     "a": {
      "foul": "8",
-     "cor": "1",
-     "pos": "35.9",
+     "cor": "4",
+     "pos": "37.3",
      "sot": "5",
-     "sh": "9"
+     "sh": "11"
     }
    }
   },
   {
    "id": "401878734",
    "date": "2026-12-26T15:00Z",
-   "status": "in",
-   "detail": "72'",
+   "status": "post",
+   "detail": "FT",
    "home": "Fulham",
    "away": "Brighton & Hove Albion",
    "hs": "0",
-   "as": "3",
+   "as": "4",
    "venue": "Craven Cottage",
    "city": "London",
    "country": "England",
@@ -894,30 +892,36 @@
      "side": "a",
      "type": "goal",
      "player": "Charalambos Kostoulas"
+    },
+    {
+     "min": "90'",
+     "side": "a",
+     "type": "goal",
+     "player": "Yasin Ayari"
     }
    ],
    "stats": {
     "h": {
-     "foul": "4",
-     "cor": "2",
-     "pos": "49.4",
-     "sot": "1",
-     "sh": "2"
+     "foul": "7",
+     "cor": "4",
+     "pos": "49.9",
+     "sot": "3",
+     "sh": "4"
     },
     "a": {
-     "foul": "14",
-     "cor": "10",
-     "pos": "50.6",
-     "sot": "7",
-     "sh": "18"
+     "foul": "18",
+     "cor": "11",
+     "pos": "50.1",
+     "sot": "8",
+     "sh": "21"
     }
    }
   },
   {
    "id": "401879196",
    "date": "2026-12-26T15:00Z",
-   "status": "in",
-   "detail": "72'",
+   "status": "post",
+   "detail": "FT",
    "home": "Ipswich Town",
    "away": "Brentford",
    "hs": "0",
@@ -928,26 +932,26 @@
    "events": [],
    "stats": {
     "h": {
-     "foul": "6",
-     "cor": "2",
-     "pos": "42.3",
-     "sot": "1",
-     "sh": "8"
-    },
-    "a": {
      "foul": "10",
      "cor": "2",
-     "pos": "57.7",
+     "pos": "40.9",
      "sot": "1",
-     "sh": "9"
+     "sh": "11"
+    },
+    "a": {
+     "foul": "14",
+     "cor": "3",
+     "pos": "59.1",
+     "sot": "1",
+     "sh": "13"
     }
    }
   },
   {
    "id": "401878731",
    "date": "2026-12-26T15:00Z",
-   "status": "in",
-   "detail": "73'",
+   "status": "post",
+   "detail": "FT",
    "home": "Tottenham Hotspur",
    "away": "AFC Bournemouth",
    "hs": "1",
@@ -965,46 +969,114 @@
    ],
    "stats": {
     "h": {
-     "foul": "11",
-     "cor": "4",
-     "pos": "53.7",
+     "foul": "18",
+     "cor": "5",
+     "pos": "48.9",
      "sot": "4",
-     "sh": "12"
+     "sh": "14"
     },
     "a": {
-     "foul": "9",
-     "cor": "3",
-     "pos": "46.3",
+     "foul": "12",
+     "cor": "4",
+     "pos": "51.1",
      "sot": "3",
-     "sh": "7"
+     "sh": "11"
     }
    }
   },
   {
    "id": "401878733",
    "date": "2026-12-26T17:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Hull City",
    "away": "Liverpool",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "1",
    "venue": "The MKM Stadium",
    "city": "Hull",
-   "country": "England"
-  },
+   "country": "England",
+   "events": [
+    {
+     "min": "45'+1'",
+     "side": "a",
+     "type": "goal",
+     "player": "Alexis Mac Allister"
+    },
+    {
+     "min": "60'",
+     "side": "h",
+     "type": "goal",
+     "player": "John Egan"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "8",
+     "cor": "2",
+     "pos": "31.5",
+     "sot": "3",
+     "sh": "11"
+    },
+    "a": {
+     "foul": "10",
+     "cor": "8",
+     "pos": "68.5",
+     "sot": "7",
+     "sh": "21"
+    }
+   }
+  }
+ ],
+ "fixtures": [
   {
    "id": "401878732",
    "date": "2026-12-26T20:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "45'+3'",
    "home": "Newcastle United",
    "away": "Manchester City",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "2",
    "venue": "St. James' Park",
    "city": "Newcastle-upon-Tyne",
-   "country": "England"
+   "country": "England",
+   "events": [
+    {
+     "min": "17'",
+     "side": "a",
+     "type": "goal",
+     "player": "Erling Haaland"
+    },
+    {
+     "min": "41'",
+     "side": "h",
+     "type": "goal",
+     "player": "Jacob Murphy"
+    },
+    {
+     "min": "44'",
+     "side": "a",
+     "type": "goal",
+     "player": "Jérémy Doku"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "7",
+     "cor": "3",
+     "pos": "47.4",
+     "sot": "3",
+     "sh": "5"
+    },
+    "a": {
+     "foul": "8",
+     "cor": "1",
+     "pos": "52.6",
+     "sot": "4",
+     "sh": "5"
+    }
+   }
   },
   {
    "id": "401878736",
@@ -1280,5 +1352,5 @@
    "country": "England"
   }
  ],
- "updatedAt": "2026-12-26T16:30:23.693Z"
+ "updatedAt": "2026-12-26T20:48:10.991Z"
 }

@@ -4711,6 +4711,144 @@
     },
     "league": "serie-a"
   },
+  "401878731": {
+    "id": "401878731",
+    "date": "2026-12-26T15:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Tottenham Hotspur",
+    "away": "AFC Bournemouth",
+    "hs": "1",
+    "as": "0",
+    "venue": "Tottenham Hotspur Stadium",
+    "city": "London",
+    "country": "England",
+    "events": [
+      {
+        "min": "12'",
+        "side": "h",
+        "type": "goal",
+        "player": "James Maddison"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "18",
+        "cor": "5",
+        "pos": "48.9",
+        "sot": "4",
+        "sh": "14"
+      },
+      "a": {
+        "foul": "12",
+        "cor": "4",
+        "pos": "51.1",
+        "sot": "3",
+        "sh": "11"
+      }
+    },
+    "league": "premier-league"
+  },
+  "401878733": {
+    "id": "401878733",
+    "date": "2026-12-26T17:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Hull City",
+    "away": "Liverpool",
+    "hs": "1",
+    "as": "1",
+    "venue": "The MKM Stadium",
+    "city": "Hull",
+    "country": "England",
+    "events": [
+      {
+        "min": "45'+1'",
+        "side": "a",
+        "type": "goal",
+        "player": "Alexis Mac Allister"
+      },
+      {
+        "min": "60'",
+        "side": "h",
+        "type": "goal",
+        "player": "John Egan"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "8",
+        "cor": "2",
+        "pos": "31.5",
+        "sot": "3",
+        "sh": "11"
+      },
+      "a": {
+        "foul": "10",
+        "cor": "8",
+        "pos": "68.5",
+        "sot": "7",
+        "sh": "21"
+      }
+    },
+    "league": "premier-league"
+  },
+  "401878734": {
+    "id": "401878734",
+    "date": "2026-12-26T15:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Fulham",
+    "away": "Brighton & Hove Albion",
+    "hs": "0",
+    "as": "4",
+    "venue": "Craven Cottage",
+    "city": "London",
+    "country": "England",
+    "events": [
+      {
+        "min": "6'",
+        "side": "a",
+        "type": "goal",
+        "player": "Jack Hinshelwood"
+      },
+      {
+        "min": "50'",
+        "side": "a",
+        "type": "goal",
+        "player": "Jack Hinshelwood"
+      },
+      {
+        "min": "57'",
+        "side": "a",
+        "type": "goal",
+        "player": "Charalambos Kostoulas"
+      },
+      {
+        "min": "90'",
+        "side": "a",
+        "type": "goal",
+        "player": "Yasin Ayari"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "7",
+        "cor": "4",
+        "pos": "49.9",
+        "sot": "3",
+        "sh": "4"
+      },
+      "a": {
+        "foul": "18",
+        "cor": "11",
+        "pos": "50.1",
+        "sot": "8",
+        "sh": "21"
+      }
+    },
+    "league": "premier-league"
+  },
   "401878737": {
     "id": "401878737",
     "date": "2026-12-26T12:30Z",
@@ -6234,6 +6372,81 @@
         "sh": "8"
       }
     }
+  },
+  "401879196": {
+    "id": "401879196",
+    "date": "2026-12-26T15:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Ipswich Town",
+    "away": "Brentford",
+    "hs": "0",
+    "as": "0",
+    "venue": "Portman Road",
+    "city": "Ipswich",
+    "country": "England",
+    "events": [],
+    "stats": {
+      "h": {
+        "foul": "10",
+        "cor": "2",
+        "pos": "40.9",
+        "sot": "1",
+        "sh": "11"
+      },
+      "a": {
+        "foul": "14",
+        "cor": "3",
+        "pos": "59.1",
+        "sot": "1",
+        "sh": "13"
+      }
+    },
+    "league": "premier-league"
+  },
+  "401879197": {
+    "id": "401879197",
+    "date": "2026-12-26T15:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Everton",
+    "away": "Sunderland",
+    "hs": "0",
+    "as": "2",
+    "venue": "Hill Dickinson Stadium",
+    "city": "Liverpool",
+    "country": "England",
+    "events": [
+      {
+        "min": "41'",
+        "side": "a",
+        "type": "goal",
+        "player": "Nilson Angulo"
+      },
+      {
+        "min": "70'",
+        "side": "a",
+        "type": "goal",
+        "player": "Noah Sadiki"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "10",
+        "cor": "11",
+        "pos": "62.7",
+        "sot": "2",
+        "sh": "18"
+      },
+      "a": {
+        "foul": "8",
+        "cor": "4",
+        "pos": "37.3",
+        "sot": "5",
+        "sh": "11"
+      }
+    },
+    "league": "premier-league"
   },
   "401879198": {
     "id": "401879198",
