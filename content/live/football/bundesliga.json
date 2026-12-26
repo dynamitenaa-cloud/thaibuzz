@@ -221,49 +221,6 @@
  ],
  "results": [
   {
-   "id": "401884700",
-   "date": "2026-12-18T19:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Bayern Munich",
-   "away": "Werder Bremen",
-   "hs": "2",
-   "as": "0",
-   "venue": "Allianz Arena",
-   "city": "München",
-   "country": "Germany",
-   "events": [
-    {
-     "min": "13'",
-     "side": "h",
-     "type": "goal",
-     "player": "Luis Díaz"
-    },
-    {
-     "min": "66'",
-     "side": "h",
-     "type": "goal",
-     "player": "Dayot Upamecano"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "3",
-     "cor": "8",
-     "pos": "63.6",
-     "sot": "9",
-     "sh": "19"
-    },
-    "a": {
-     "foul": "4",
-     "cor": "1",
-     "pos": "36.4",
-     "sot": "4",
-     "sh": "7"
-    }
-   }
-  },
-  {
    "id": "401884698",
    "date": "2026-12-19T14:30Z",
    "status": "post",
@@ -723,5 +680,5 @@
   }
  ],
  "fixtures": [],
- "updatedAt": "2026-12-21T01:13:52.993Z"
+ "updatedAt": "2026-12-26T02:53:55.054Z"
 }
