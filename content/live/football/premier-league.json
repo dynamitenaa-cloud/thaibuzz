@@ -52,18 +52,30 @@
   },
   {
    "rank": 5,
-   "team": "Leeds United",
-   "p": 16,
+   "team": "Aston Villa",
+   "p": 17,
    "w": 7,
-   "d": 6,
+   "d": 7,
    "l": 3,
-   "gf": 22,
-   "ga": 12,
-   "gd": 10,
-   "pts": 27
+   "gf": 31,
+   "ga": 23,
+   "gd": 8,
+   "pts": 28
   },
   {
    "rank": 6,
+   "team": "Leeds United",
+   "p": 17,
+   "w": 7,
+   "d": 6,
+   "l": 4,
+   "gf": 22,
+   "ga": 14,
+   "gd": 8,
+   "pts": 27
+  },
+  {
+   "rank": 7,
    "team": "Brentford",
    "p": 16,
    "w": 6,
@@ -72,18 +84,6 @@
    "gf": 29,
    "ga": 17,
    "gd": 12,
-   "pts": 25
-  },
-  {
-   "rank": 7,
-   "team": "Aston Villa",
-   "p": 16,
-   "w": 6,
-   "d": 7,
-   "l": 3,
-   "gf": 29,
-   "ga": 23,
-   "gd": 6,
    "pts": 25
   },
   {
@@ -775,73 +775,210 @@
      "sh": "8"
     }
    }
+  },
+  {
+   "id": "401878737",
+   "date": "2026-12-26T12:30Z",
+   "status": "post",
+   "detail": "FT",
+   "home": "Aston Villa",
+   "away": "Leeds United",
+   "hs": "2",
+   "as": "0",
+   "venue": "Villa Park",
+   "city": "Birmingham",
+   "country": "England",
+   "events": [
+    {
+     "min": "16'",
+     "side": "h",
+     "type": "goal",
+     "player": "Nicolas Jackson"
+    },
+    {
+     "min": "28'",
+     "side": "h",
+     "type": "og",
+     "player": "Ilia Gruev"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "9",
+     "cor": "5",
+     "pos": "58.9",
+     "sot": "6",
+     "sh": "19"
+    },
+    "a": {
+     "foul": "13",
+     "cor": "5",
+     "pos": "41.1",
+     "sot": "4",
+     "sh": "9"
+    }
+   }
   }
  ],
  "fixtures": [
   {
-   "id": "401878737",
-   "date": "2026-12-26T12:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
-   "home": "Aston Villa",
-   "away": "Leeds United",
-   "hs": "0",
-   "as": "0",
-   "venue": "Villa Park",
-   "city": "Birmingham",
-   "country": "England"
-  },
-  {
    "id": "401879197",
    "date": "2026-12-26T15:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "71'",
    "home": "Everton",
    "away": "Sunderland",
    "hs": "0",
-   "as": "0",
+   "as": "1",
    "venue": "Hill Dickinson Stadium",
    "city": "Liverpool",
-   "country": "England"
+   "country": "England",
+   "events": [
+    {
+     "min": "41'",
+     "side": "a",
+     "type": "goal",
+     "player": "Nilson Angulo"
+    },
+    {
+     "min": "70'",
+     "side": "a",
+     "type": "goal",
+     "player": "Noah Sadiki"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "8",
+     "cor": "11",
+     "pos": "64.1",
+     "sot": "2",
+     "sh": "14"
+    },
+    "a": {
+     "foul": "8",
+     "cor": "1",
+     "pos": "35.9",
+     "sot": "5",
+     "sh": "9"
+    }
+   }
   },
   {
    "id": "401878734",
    "date": "2026-12-26T15:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "72'",
    "home": "Fulham",
    "away": "Brighton & Hove Albion",
    "hs": "0",
-   "as": "0",
+   "as": "3",
    "venue": "Craven Cottage",
    "city": "London",
-   "country": "England"
+   "country": "England",
+   "events": [
+    {
+     "min": "6'",
+     "side": "a",
+     "type": "goal",
+     "player": "Jack Hinshelwood"
+    },
+    {
+     "min": "50'",
+     "side": "a",
+     "type": "goal",
+     "player": "Jack Hinshelwood"
+    },
+    {
+     "min": "57'",
+     "side": "a",
+     "type": "goal",
+     "player": "Charalambos Kostoulas"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "4",
+     "cor": "2",
+     "pos": "49.4",
+     "sot": "1",
+     "sh": "2"
+    },
+    "a": {
+     "foul": "14",
+     "cor": "10",
+     "pos": "50.6",
+     "sot": "7",
+     "sh": "18"
+    }
+   }
   },
   {
    "id": "401879196",
    "date": "2026-12-26T15:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "72'",
    "home": "Ipswich Town",
    "away": "Brentford",
    "hs": "0",
    "as": "0",
    "venue": "Portman Road",
    "city": "Ipswich",
-   "country": "England"
+   "country": "England",
+   "events": [],
+   "stats": {
+    "h": {
+     "foul": "6",
+     "cor": "2",
+     "pos": "42.3",
+     "sot": "1",
+     "sh": "8"
+    },
+    "a": {
+     "foul": "10",
+     "cor": "2",
+     "pos": "57.7",
+     "sot": "1",
+     "sh": "9"
+    }
+   }
   },
   {
    "id": "401878731",
    "date": "2026-12-26T15:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "73'",
    "home": "Tottenham Hotspur",
    "away": "AFC Bournemouth",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
    "venue": "Tottenham Hotspur Stadium",
    "city": "London",
-   "country": "England"
+   "country": "England",
+   "events": [
+    {
+     "min": "12'",
+     "side": "h",
+     "type": "goal",
+     "player": "James Maddison"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "11",
+     "cor": "4",
+     "pos": "53.7",
+     "sot": "4",
+     "sh": "12"
+    },
+    "a": {
+     "foul": "9",
+     "cor": "3",
+     "pos": "46.3",
+     "sot": "3",
+     "sh": "7"
+    }
+   }
   },
   {
    "id": "401878733",
@@ -1143,5 +1280,5 @@
    "country": "England"
   }
  ],
- "updatedAt": "2026-12-26T02:53:54.697Z"
+ "updatedAt": "2026-12-26T16:30:23.693Z"
 }
