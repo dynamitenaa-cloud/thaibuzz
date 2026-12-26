@@ -1033,7 +1033,7 @@
    "id": "401878732",
    "date": "2026-12-26T20:00Z",
    "status": "in",
-   "detail": "45'+3'",
+   "detail": "46'",
    "home": "Newcastle United",
    "away": "Manchester City",
    "hs": "1",
@@ -1063,16 +1063,16 @@
    ],
    "stats": {
     "h": {
-     "foul": "7",
+     "foul": "8",
      "cor": "3",
-     "pos": "47.4",
+     "pos": "47.2",
      "sot": "3",
      "sh": "5"
     },
     "a": {
      "foul": "8",
      "cor": "1",
-     "pos": "52.6",
+     "pos": "52.8",
      "sot": "4",
      "sh": "5"
     }
@@ -1352,5 +1352,5 @@
    "country": "England"
   }
  ],
- "updatedAt": "2026-12-26T20:48:10.991Z"
+ "updatedAt": "2026-12-26T21:05:35.546Z"
 }
