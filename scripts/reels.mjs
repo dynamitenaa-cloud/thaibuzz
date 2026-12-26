@@ -97,7 +97,10 @@ const igId = await findIgUser();
 if (!DRY) console.log(igId ? `reels: 인스타그램 연결됨 (${igId})` : 'reels: 인스타그램 미연결 → 페이스북만');
 // 재시도 대상은 "켜져 있는 채널" 기준으로만 (꺼진 채널 때문에 매시간 영상을 다시 만들지 않게)
 const kinds = ['reel', ...(igId ? ['ig'] : []), ...(telegramReady() ? ['tg'] : []), ...(youtubeReady() ? ['yt'] : [])];
-const slugs = DRY ? fresh : byTraffic(pendingSlugs(ledger, kinds, fresh, 'reel'));
+// 실험 12/26: 7일 FB 릴 상위가 복권·돈(지폐·복권달력·라오복권 252~432) → 이 주제 글을 릴 대기열 맨 앞에. 되돌리기: REELS_BOOST=''
+const BOOST = process.env.REELS_BOOST ?? 'หวย|ธนบัตร|เงิน|ราคา|ทองคำ|ค่าไฟ|ค่าแรง|เงินเดือน';
+const boosted = (s) => { if (!BOOST) return 0; try { return new RegExp(BOOST).test(JSON.parse(fs.readFileSync(path.join('content', 'posts', `${s}.json`), 'utf8')).title) ? 1 : 0; } catch { return 0; } };
+const slugs = DRY ? fresh : byTraffic(pendingSlugs(ledger, kinds, fresh, 'reel')).sort((a, b) => boosted(b) - boosted(a));
 if (!slugs.length) { console.log('reels: 게시할 글 없음'); process.exit(0); }
 for (const slug of slugs) {
   if (overLimit('reels')) break;
