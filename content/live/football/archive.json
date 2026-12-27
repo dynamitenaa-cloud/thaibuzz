@@ -4899,6 +4899,62 @@
     },
     "league": "premier-league"
   },
+  "401878736": {
+    "id": "401878736",
+    "date": "2026-12-27T14:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Coventry City",
+    "away": "Chelsea",
+    "hs": "1",
+    "as": "3",
+    "venue": "Coventry Building Society Arena",
+    "city": "Coventry",
+    "country": "England",
+    "events": [
+      {
+        "min": "7'",
+        "side": "a",
+        "type": "goal",
+        "player": "João Pedro"
+      },
+      {
+        "min": "56'",
+        "side": "a",
+        "type": "goal",
+        "player": "João Pedro"
+      },
+      {
+        "min": "62'",
+        "side": "a",
+        "type": "goal",
+        "player": "João Pedro"
+      },
+      {
+        "min": "76'",
+        "side": "h",
+        "type": "goal",
+        "player": "Ephron Mason-Clark"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "15",
+        "cor": "5",
+        "pos": "28.1",
+        "sot": "4",
+        "sh": "11"
+      },
+      "a": {
+        "foul": "11",
+        "cor": "1",
+        "pos": "71.9",
+        "sot": "4",
+        "sh": "13"
+      }
+    },
+    "league": "premier-league"
+  },
   "401878737": {
     "id": "401878737",
     "date": "2026-12-26T12:30Z",
@@ -6422,6 +6478,50 @@
         "sh": "8"
       }
     }
+  },
+  "401879195": {
+    "id": "401879195",
+    "date": "2026-12-27T16:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Manchester United",
+    "away": "Nottingham Forest",
+    "hs": "2",
+    "as": "0",
+    "venue": "Old Trafford",
+    "city": "Manchester",
+    "country": "England",
+    "events": [
+      {
+        "min": "47'",
+        "side": "h",
+        "type": "goal",
+        "player": "Youri Tielemans"
+      },
+      {
+        "min": "51'",
+        "side": "h",
+        "type": "goal",
+        "player": "Marcus Rashford"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "9",
+        "cor": "7",
+        "pos": "55.1",
+        "sot": "3",
+        "sh": "16"
+      },
+      "a": {
+        "foul": "14",
+        "cor": "2",
+        "pos": "44.9",
+        "sot": "4",
+        "sh": "13"
+      }
+    },
+    "league": "premier-league"
   },
   "401879196": {
     "id": "401879196",

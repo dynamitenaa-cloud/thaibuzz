@@ -88,6 +88,18 @@
   },
   {
    "rank": 8,
+   "team": "Chelsea",
+   "p": 17,
+   "w": 8,
+   "d": 2,
+   "l": 7,
+   "gf": 33,
+   "ga": 30,
+   "gd": 3,
+   "pts": 26
+  },
+  {
+   "rank": 9,
    "team": "Hull City",
    "p": 17,
    "w": 6,
@@ -99,7 +111,7 @@
    "pts": 25
   },
   {
-   "rank": 9,
+   "rank": 10,
    "team": "Newcastle United",
    "p": 17,
    "w": 7,
@@ -109,18 +121,6 @@
    "ga": 23,
    "gd": 3,
    "pts": 25
-  },
-  {
-   "rank": 10,
-   "team": "Chelsea",
-   "p": 16,
-   "w": 7,
-   "d": 2,
-   "l": 7,
-   "gf": 30,
-   "ga": 29,
-   "gd": 1,
-   "pts": 23
   },
   {
    "rank": 11,
@@ -149,13 +149,13 @@
   {
    "rank": 13,
    "team": "Nottingham Forest",
-   "p": 16,
+   "p": 17,
    "w": 4,
    "d": 6,
-   "l": 6,
+   "l": 7,
    "gf": 17,
-   "ga": 21,
-   "gd": -4,
+   "ga": 23,
+   "gd": -6,
    "pts": 18
   },
   {
@@ -185,17 +185,29 @@
   {
    "rank": 16,
    "team": "Coventry City",
-   "p": 16,
+   "p": 17,
    "w": 5,
    "d": 1,
-   "l": 10,
-   "gf": 17,
-   "ga": 34,
-   "gd": -17,
+   "l": 11,
+   "gf": 18,
+   "ga": 37,
+   "gd": -19,
    "pts": 16
   },
   {
    "rank": 17,
+   "team": "Manchester United",
+   "p": 17,
+   "w": 3,
+   "d": 5,
+   "l": 9,
+   "gf": 23,
+   "ga": 35,
+   "gd": -12,
+   "pts": 14
+  },
+  {
+   "rank": 18,
    "team": "Fulham",
    "p": 17,
    "w": 2,
@@ -207,7 +219,7 @@
    "pts": 13
   },
   {
-   "rank": 18,
+   "rank": 19,
    "team": "Ipswich Town",
    "p": 17,
    "w": 3,
@@ -219,7 +231,7 @@
    "pts": 13
   },
   {
-   "rank": 19,
+   "rank": 20,
    "team": "Crystal Palace",
    "p": 16,
    "w": 3,
@@ -229,18 +241,6 @@
    "ga": 38,
    "gd": -16,
    "pts": 12
-  },
-  {
-   "rank": 20,
-   "team": "Manchester United",
-   "p": 16,
-   "w": 2,
-   "d": 5,
-   "l": 9,
-   "gf": 21,
-   "ga": 35,
-   "gd": -14,
-   "pts": 11
   }
  ],
  "results": [
@@ -812,18 +812,16 @@
      "sh": "12"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401878736",
    "date": "2026-12-27T14:00Z",
-   "status": "in",
-   "detail": "26'",
+   "status": "post",
+   "detail": "FT",
    "home": "Coventry City",
    "away": "Chelsea",
-   "hs": "0",
-   "as": "1",
+   "hs": "1",
+   "as": "3",
    "venue": "Coventry Building Society Arena",
    "city": "Coventry",
    "country": "England",
@@ -833,50 +831,117 @@
      "side": "a",
      "type": "goal",
      "player": "João Pedro"
+    },
+    {
+     "min": "56'",
+     "side": "a",
+     "type": "goal",
+     "player": "João Pedro"
+    },
+    {
+     "min": "62'",
+     "side": "a",
+     "type": "goal",
+     "player": "João Pedro"
+    },
+    {
+     "min": "76'",
+     "side": "h",
+     "type": "goal",
+     "player": "Ephron Mason-Clark"
     }
    ],
    "stats": {
     "h": {
-     "foul": "2",
-     "cor": "1",
-     "pos": "24.1",
-     "sot": "1",
-     "sh": "3"
+     "foul": "15",
+     "cor": "5",
+     "pos": "28.1",
+     "sot": "4",
+     "sh": "11"
     },
     "a": {
-     "foul": "2",
-     "cor": "0",
-     "pos": "75.9",
-     "sot": "1",
-     "sh": "5"
+     "foul": "11",
+     "cor": "1",
+     "pos": "71.9",
+     "sot": "4",
+     "sh": "13"
     }
    }
   },
   {
    "id": "401879195",
    "date": "2026-12-27T16:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Manchester United",
    "away": "Nottingham Forest",
-   "hs": "0",
+   "hs": "2",
    "as": "0",
    "venue": "Old Trafford",
    "city": "Manchester",
-   "country": "England"
-  },
+   "country": "England",
+   "events": [
+    {
+     "min": "47'",
+     "side": "h",
+     "type": "goal",
+     "player": "Youri Tielemans"
+    },
+    {
+     "min": "51'",
+     "side": "h",
+     "type": "goal",
+     "player": "Marcus Rashford"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "9",
+     "cor": "7",
+     "pos": "55.1",
+     "sot": "3",
+     "sh": "16"
+    },
+    "a": {
+     "foul": "14",
+     "cor": "2",
+     "pos": "44.9",
+     "sot": "4",
+     "sh": "13"
+    }
+   }
+  }
+ ],
+ "fixtures": [
   {
    "id": "401878735",
    "date": "2026-12-27T19:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "HT",
    "home": "Crystal Palace",
    "away": "Arsenal",
    "hs": "0",
    "as": "0",
    "venue": "Selhurst Park",
    "city": "London",
-   "country": "England"
+   "country": "England",
+   "events": [],
+   "stats": {
+    "h": {
+     "foul": "9",
+     "cor": "0",
+     "pos": "31.2",
+     "sot": "0",
+     "sh": "3"
+    },
+    "a": {
+     "foul": "5",
+     "cor": "4",
+     "pos": "68.8",
+     "sot": "4",
+     "sh": "5"
+    }
+   }
   },
   {
    "id": "401879190",
@@ -1139,5 +1204,5 @@
    "country": "England"
   }
  ],
- "updatedAt": "2026-12-27T14:25:49.387Z"
+ "updatedAt": "2026-12-27T19:48:44.304Z"
 }
