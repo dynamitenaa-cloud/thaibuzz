@@ -4899,6 +4899,50 @@
     },
     "league": "premier-league"
   },
+  "401878735": {
+    "id": "401878735",
+    "date": "2026-12-27T19:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "hs": "1",
+    "as": "1",
+    "venue": "Selhurst Park",
+    "city": "London",
+    "country": "England",
+    "events": [
+      {
+        "min": "71'",
+        "side": "a",
+        "type": "goal",
+        "player": "Kai Havertz"
+      },
+      {
+        "min": "80'",
+        "side": "h",
+        "type": "goal",
+        "player": "Axel Disasi"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "14",
+        "cor": "1",
+        "pos": "33.5",
+        "sot": "1",
+        "sh": "6"
+      },
+      "a": {
+        "foul": "13",
+        "cor": "9",
+        "pos": "66.5",
+        "sot": "7",
+        "sh": "9"
+      }
+    },
+    "league": "premier-league"
+  },
   "401878736": {
     "id": "401878736",
     "date": "2026-12-27T14:00Z",

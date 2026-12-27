@@ -5,14 +5,14 @@
   {
    "rank": 1,
    "team": "Arsenal",
-   "p": 16,
+   "p": 17,
    "w": 11,
-   "d": 4,
+   "d": 5,
    "l": 1,
-   "gf": 28,
-   "ga": 14,
+   "gf": 29,
+   "ga": 15,
    "gd": 14,
-   "pts": 37
+   "pts": 38
   },
   {
    "rank": 2,
@@ -220,6 +220,18 @@
   },
   {
    "rank": 19,
+   "team": "Crystal Palace",
+   "p": 17,
+   "w": 3,
+   "d": 4,
+   "l": 10,
+   "gf": 23,
+   "ga": 39,
+   "gd": -16,
+   "pts": 13
+  },
+  {
+   "rank": 20,
    "team": "Ipswich Town",
    "p": 17,
    "w": 3,
@@ -229,18 +241,6 @@
    "ga": 35,
    "gd": -17,
    "pts": 13
-  },
-  {
-   "rank": 20,
-   "team": "Crystal Palace",
-   "p": 16,
-   "w": 3,
-   "d": 3,
-   "l": 10,
-   "gf": 22,
-   "ga": 38,
-   "gd": -16,
-   "pts": 12
   }
  ],
  "results": [
@@ -910,39 +910,52 @@
      "sh": "13"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401878735",
    "date": "2026-12-27T19:00Z",
-   "status": "in",
-   "detail": "HT",
+   "status": "post",
+   "detail": "FT",
    "home": "Crystal Palace",
    "away": "Arsenal",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "1",
    "venue": "Selhurst Park",
    "city": "London",
    "country": "England",
-   "events": [],
+   "events": [
+    {
+     "min": "71'",
+     "side": "a",
+     "type": "goal",
+     "player": "Kai Havertz"
+    },
+    {
+     "min": "80'",
+     "side": "h",
+     "type": "goal",
+     "player": "Axel Disasi"
+    }
+   ],
    "stats": {
     "h": {
-     "foul": "9",
-     "cor": "0",
-     "pos": "31.2",
-     "sot": "0",
-     "sh": "3"
+     "foul": "14",
+     "cor": "1",
+     "pos": "33.5",
+     "sot": "1",
+     "sh": "6"
     },
     "a": {
-     "foul": "5",
-     "cor": "4",
-     "pos": "68.8",
-     "sot": "4",
-     "sh": "5"
+     "foul": "13",
+     "cor": "9",
+     "pos": "66.5",
+     "sot": "7",
+     "sh": "9"
     }
    }
-  },
+  }
+ ],
+ "fixtures": [
   {
    "id": "401879190",
    "date": "2026-12-29T19:30Z",
@@ -1204,5 +1217,5 @@
    "country": "England"
   }
  ],
- "updatedAt": "2026-12-27T19:48:44.304Z"
+ "updatedAt": "2026-12-27T21:39:35.440Z"
 }
