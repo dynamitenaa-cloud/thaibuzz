@@ -818,15 +818,39 @@
   {
    "id": "401878736",
    "date": "2026-12-27T14:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "26'",
    "home": "Coventry City",
    "away": "Chelsea",
    "hs": "0",
-   "as": "0",
+   "as": "1",
    "venue": "Coventry Building Society Arena",
    "city": "Coventry",
-   "country": "England"
+   "country": "England",
+   "events": [
+    {
+     "min": "7'",
+     "side": "a",
+     "type": "goal",
+     "player": "João Pedro"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "2",
+     "cor": "1",
+     "pos": "24.1",
+     "sot": "1",
+     "sh": "3"
+    },
+    "a": {
+     "foul": "2",
+     "cor": "0",
+     "pos": "75.9",
+     "sot": "1",
+     "sh": "5"
+    }
+   }
   },
   {
    "id": "401879195",
@@ -1115,5 +1139,5 @@
    "country": "England"
   }
  ],
- "updatedAt": "2026-12-27T00:38:01.169Z"
+ "updatedAt": "2026-12-27T14:25:49.387Z"
 }
