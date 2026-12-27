@@ -16,6 +16,18 @@
   },
   {
    "rank": 2,
+   "team": "Manchester City",
+   "p": 17,
+   "w": 10,
+   "d": 4,
+   "l": 3,
+   "gf": 34,
+   "ga": 22,
+   "gd": 12,
+   "pts": 34
+  },
+  {
+   "rank": 3,
    "team": "Brighton & Hove Albion",
    "p": 17,
    "w": 10,
@@ -25,18 +37,6 @@
    "ga": 11,
    "gd": 25,
    "pts": 33
-  },
-  {
-   "rank": 3,
-   "team": "Manchester City",
-   "p": 16,
-   "w": 9,
-   "d": 4,
-   "l": 3,
-   "gf": 32,
-   "ga": 21,
-   "gd": 11,
-   "pts": 31
   },
   {
    "rank": 4,
@@ -101,13 +101,13 @@
   {
    "rank": 9,
    "team": "Newcastle United",
-   "p": 16,
+   "p": 17,
    "w": 7,
    "d": 4,
-   "l": 5,
-   "gf": 25,
-   "ga": 21,
-   "gd": 4,
+   "l": 6,
+   "gf": 26,
+   "ga": 23,
+   "gd": 3,
    "pts": 25
   },
   {
@@ -244,269 +244,6 @@
   }
  ],
  "results": [
-  {
-   "id": "401879203",
-   "date": "2026-12-19T12:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Brentford",
-   "away": "Newcastle United",
-   "hs": "1",
-   "as": "4",
-   "venue": "Gtech Community Stadium",
-   "city": "Brentford",
-   "country": "England",
-   "events": [
-    {
-     "min": "4'",
-     "side": "h",
-     "type": "goal",
-     "player": "Dango Ouattara"
-    },
-    {
-     "min": "31'",
-     "side": "h",
-     "type": "red",
-     "player": "Caoimhín Kelleher"
-    },
-    {
-     "min": "34'",
-     "side": "a",
-     "type": "goal",
-     "player": "Harvey Barnes"
-    },
-    {
-     "min": "47'",
-     "side": "a",
-     "type": "goal",
-     "player": "Joelinton"
-    },
-    {
-     "min": "51'",
-     "side": "a",
-     "type": "goal",
-     "player": "Harvey Barnes"
-    },
-    {
-     "min": "57'",
-     "side": "a",
-     "type": "goal",
-     "player": "Matias Fernandez-Pardo"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "8",
-     "cor": "3",
-     "pos": "42.9",
-     "sot": "3",
-     "sh": "16"
-    },
-    "a": {
-     "foul": "7",
-     "cor": "8",
-     "pos": "57.1",
-     "sot": "10",
-     "sh": "19"
-    }
-   }
-  },
-  {
-   "id": "401878740",
-   "date": "2026-12-19T15:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "AFC Bournemouth",
-   "away": "Coventry City",
-   "hs": "1",
-   "as": "1",
-   "venue": "Vitality Stadium",
-   "city": "Bournemouth",
-   "country": "England",
-   "events": [
-    {
-     "min": "45'+1'",
-     "side": "h",
-     "type": "goal",
-     "player": "António Silva"
-    },
-    {
-     "min": "89'",
-     "side": "a",
-     "type": "goal",
-     "player": "Tatsuhiro Sakamoto"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "8",
-     "cor": "14",
-     "pos": "71.2",
-     "sot": "8",
-     "sh": "22"
-    },
-    "a": {
-     "foul": "7",
-     "cor": "3",
-     "pos": "28.8",
-     "sot": "3",
-     "sh": "7"
-    }
-   }
-  },
-  {
-   "id": "401879201",
-   "date": "2026-12-19T15:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Leeds United",
-   "away": "Fulham",
-   "hs": "3",
-   "as": "0",
-   "venue": "Elland Road",
-   "city": "Leeds",
-   "country": "England",
-   "events": [
-    {
-     "min": "45'+3'",
-     "side": "a",
-     "type": "red",
-     "player": "Antonee Robinson"
-    },
-    {
-     "min": "78'",
-     "side": "h",
-     "type": "goal",
-     "player": "Dominic Calvert-Lewin"
-    },
-    {
-     "min": "86'",
-     "side": "h",
-     "type": "goal",
-     "player": "Daniel James"
-    },
-    {
-     "min": "90'+2'",
-     "side": "h",
-     "type": "goal",
-     "player": "Dominic Calvert-Lewin"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "8",
-     "cor": "5",
-     "pos": "54.2",
-     "sot": "7",
-     "sh": "15"
-    },
-    "a": {
-     "foul": "11",
-     "cor": "1",
-     "pos": "45.8",
-     "sot": "2",
-     "sh": "5"
-    }
-   }
-  },
-  {
-   "id": "401879199",
-   "date": "2026-12-19T15:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Manchester City",
-   "away": "Hull City",
-   "hs": "2",
-   "as": "1",
-   "venue": "Etihad Stadium",
-   "city": "Manchester",
-   "country": "England",
-   "events": [
-    {
-     "min": "42'",
-     "side": "h",
-     "type": "goal",
-     "player": "Erling Haaland"
-    },
-    {
-     "min": "76'",
-     "side": "h",
-     "type": "goal",
-     "player": "Erling Haaland"
-    },
-    {
-     "min": "86'",
-     "side": "a",
-     "type": "goal",
-     "player": "Ilyas Ansah"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "11",
-     "cor": "5",
-     "pos": "78.3",
-     "sot": "5",
-     "sh": "25"
-    },
-    "a": {
-     "foul": "8",
-     "cor": "4",
-     "pos": "21.7",
-     "sot": "4",
-     "sh": "6"
-    }
-   }
-  },
-  {
-   "id": "401879200",
-   "date": "2026-12-19T17:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Liverpool",
-   "away": "Tottenham Hotspur",
-   "hs": "2",
-   "as": "1",
-   "venue": "Anfield",
-   "city": "Liverpool",
-   "country": "England",
-   "events": [
-    {
-     "min": "37'",
-     "side": "h",
-     "type": "goal",
-     "player": "Cody Gakpo"
-    },
-    {
-     "min": "55'",
-     "side": "a",
-     "type": "goal",
-     "player": "James Maddison"
-    },
-    {
-     "min": "83'",
-     "side": "h",
-     "type": "goal",
-     "player": "Cody Gakpo"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "13",
-     "cor": "7",
-     "pos": "47",
-     "sot": "7",
-     "sh": "21"
-    },
-    "a": {
-     "foul": "13",
-     "cor": "5",
-     "pos": "53",
-     "sot": "7",
-     "sh": "18"
-    }
-   }
-  },
   {
    "id": "401878739",
    "date": "2026-12-20T14:00Z",
@@ -1026,14 +763,12 @@
      "sh": "21"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401878732",
    "date": "2026-12-26T20:00Z",
-   "status": "in",
-   "detail": "46'",
+   "status": "post",
+   "detail": "FT",
    "home": "Newcastle United",
    "away": "Manchester City",
    "hs": "1",
@@ -1063,21 +798,23 @@
    ],
    "stats": {
     "h": {
-     "foul": "8",
-     "cor": "3",
-     "pos": "47.2",
-     "sot": "3",
-     "sh": "5"
+     "foul": "14",
+     "cor": "6",
+     "pos": "50.3",
+     "sot": "5",
+     "sh": "12"
     },
     "a": {
-     "foul": "8",
-     "cor": "1",
-     "pos": "52.8",
-     "sot": "4",
-     "sh": "5"
+     "foul": "15",
+     "cor": "4",
+     "pos": "49.7",
+     "sot": "6",
+     "sh": "12"
     }
    }
-  },
+  }
+ ],
+ "fixtures": [
   {
    "id": "401878736",
    "date": "2026-12-27T14:00Z",
@@ -1350,7 +1087,33 @@
    "venue": "Vitality Stadium",
    "city": "Bournemouth",
    "country": "England"
+  },
+  {
+   "id": "401879183",
+   "date": "2027-01-03T14:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Chelsea",
+   "away": "Newcastle United",
+   "hs": "0",
+   "as": "0",
+   "venue": "Stamford Bridge",
+   "city": "London",
+   "country": "England"
+  },
+  {
+   "id": "401879180",
+   "date": "2027-01-03T16:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Manchester City",
+   "away": "Tottenham Hotspur",
+   "hs": "0",
+   "as": "0",
+   "venue": "Etihad Stadium",
+   "city": "Manchester",
+   "country": "England"
   }
  ],
- "updatedAt": "2026-12-26T21:05:35.546Z"
+ "updatedAt": "2026-12-27T00:38:01.169Z"
 }

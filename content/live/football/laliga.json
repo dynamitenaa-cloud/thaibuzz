@@ -245,220 +245,6 @@
  ],
  "results": [
   {
-   "id": "401882758",
-   "date": "2026-12-19T13:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Sevilla",
-   "away": "Racing Santander",
-   "hs": "4",
-   "as": "0",
-   "venue": "Ramón Sánchez Pizjuán Stadium",
-   "city": "Sevilla",
-   "country": "Spain",
-   "events": [
-    {
-     "min": "14'",
-     "side": "h",
-     "type": "goal",
-     "player": "Robbie Ure"
-    },
-    {
-     "min": "34'",
-     "side": "h",
-     "type": "goal",
-     "player": "Rubén Vargas"
-    },
-    {
-     "min": "83'",
-     "side": "h",
-     "type": "goal",
-     "player": "Giorgi Kochorashvili"
-    },
-    {
-     "min": "90'",
-     "side": "h",
-     "type": "goal",
-     "player": "Marc Scuri"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "19",
-     "cor": "6",
-     "pos": "39.9",
-     "sot": "10",
-     "sh": "23"
-    },
-    "a": {
-     "foul": "7",
-     "cor": "2",
-     "pos": "60.1",
-     "sot": "3",
-     "sh": "11"
-    }
-   }
-  },
-  {
-   "id": "401882757",
-   "date": "2026-12-19T15:15Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Valencia",
-   "away": "Espanyol",
-   "hs": "0",
-   "as": "2",
-   "venue": "Mestalla Stadium",
-   "city": "Manises",
-   "country": "Spain",
-   "events": [
-    {
-     "min": "9'",
-     "side": "a",
-     "type": "goal",
-     "player": "Roberto Fernández"
-    },
-    {
-     "min": "45'+1'",
-     "side": "a",
-     "type": "og",
-     "player": "Copete"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "19",
-     "cor": "7",
-     "pos": "50.8",
-     "sot": "4",
-     "sh": "14"
-    },
-    "a": {
-     "foul": "10",
-     "cor": "7",
-     "pos": "49.2",
-     "sot": "6",
-     "sh": "13"
-    }
-   }
-  },
-  {
-   "id": "401882760",
-   "date": "2026-12-19T17:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Osasuna",
-   "away": "Villarreal",
-   "hs": "1",
-   "as": "3",
-   "venue": "El Sadar",
-   "city": "Pamplona",
-   "country": "Spain",
-   "events": [
-    {
-     "min": "5'",
-     "side": "h",
-     "type": "goal",
-     "player": "Aimar Oroz"
-    },
-    {
-     "min": "8'",
-     "side": "a",
-     "type": "goal",
-     "player": "Carlos Romero"
-    },
-    {
-     "min": "31'",
-     "side": "a",
-     "type": "goal",
-     "player": "Georges Mikautadze"
-    },
-    {
-     "min": "35'",
-     "side": "a",
-     "type": "goal",
-     "player": "Georges Mikautadze"
-    },
-    {
-     "min": "45'+5'",
-     "side": "h",
-     "type": "red",
-     "player": "Enzo Boyomo"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "11",
-     "cor": "3",
-     "pos": "35.3",
-     "sot": "6",
-     "sh": "15"
-    },
-    "a": {
-     "foul": "17",
-     "cor": "5",
-     "pos": "64.7",
-     "sot": "6",
-     "sh": "15"
-    }
-   }
-  },
-  {
-   "id": "401882762",
-   "date": "2026-12-19T20:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Barcelona",
-   "away": "Real Sociedad",
-   "hs": "3",
-   "as": "0",
-   "venue": "Spotify Camp Nou",
-   "city": "Barcelona",
-   "country": "Spain",
-   "events": [
-    {
-     "min": "1'",
-     "side": "h",
-     "type": "goal",
-     "player": "Raphinha"
-    },
-    {
-     "min": "5'",
-     "side": "h",
-     "type": "goal",
-     "player": "Raphinha"
-    },
-    {
-     "min": "38'",
-     "side": "h",
-     "type": "red",
-     "player": "Gerard Martín"
-    },
-    {
-     "min": "51'",
-     "side": "h",
-     "type": "goal",
-     "player": "João Cancelo"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "8",
-     "cor": "6",
-     "pos": "61.3",
-     "sot": "7",
-     "sh": "20"
-    },
-    "a": {
-     "foul": "12",
-     "cor": "4",
-     "pos": "38.7",
-     "sot": "4",
-     "sh": "11"
-    }
-   }
-  },
-  {
    "id": "401882759",
    "date": "2026-12-20T13:00Z",
    "status": "post",
@@ -805,7 +591,72 @@
    "venue": "RCDE Stadium",
    "city": "Barcelona",
    "country": "Spain"
+  },
+  {
+   "id": "401882747",
+   "date": "2027-01-03T13:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Villarreal",
+   "away": "Sevilla",
+   "hs": "0",
+   "as": "0",
+   "venue": "Estadio de la Cerámica",
+   "city": "Villarreal",
+   "country": "Spain"
+  },
+  {
+   "id": "401882749",
+   "date": "2027-01-03T15:15Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Real Madrid",
+   "away": "Getafe",
+   "hs": "0",
+   "as": "0",
+   "venue": "Santiago Bernabéu",
+   "city": "Madrid",
+   "country": "Spain"
+  },
+  {
+   "id": "401882752",
+   "date": "2027-01-03T17:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Málaga",
+   "away": "Elche",
+   "hs": "0",
+   "as": "0",
+   "venue": "La Rosaleda",
+   "city": "Malaga",
+   "country": "Spain"
+  },
+  {
+   "id": "401882751",
+   "date": "2027-01-03T17:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Racing Santander",
+   "away": "Athletic Club",
+   "hs": "0",
+   "as": "0",
+   "venue": "El Sardineros",
+   "city": "Santander",
+   "country": "Spain"
+  },
+  {
+   "id": "401882755",
+   "date": "2027-01-03T20:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Celta Vigo",
+   "away": "Deportivo",
+   "hs": "0",
+   "as": "0",
+   "venue": "Balaidos",
+   "city": "Vigo",
+   "country": "Spain"
   }
  ],
- "updatedAt": "2026-12-26T02:53:54.807Z"
+ "updatedAt": "2026-12-27T00:38:01.388Z"
 }

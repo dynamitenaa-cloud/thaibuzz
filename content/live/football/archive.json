@@ -4749,6 +4749,56 @@
     },
     "league": "premier-league"
   },
+  "401878732": {
+    "id": "401878732",
+    "date": "2026-12-26T20:00Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Newcastle United",
+    "away": "Manchester City",
+    "hs": "1",
+    "as": "2",
+    "venue": "St. James' Park",
+    "city": "Newcastle-upon-Tyne",
+    "country": "England",
+    "events": [
+      {
+        "min": "17'",
+        "side": "a",
+        "type": "goal",
+        "player": "Erling Haaland"
+      },
+      {
+        "min": "41'",
+        "side": "h",
+        "type": "goal",
+        "player": "Jacob Murphy"
+      },
+      {
+        "min": "44'",
+        "side": "a",
+        "type": "goal",
+        "player": "Jérémy Doku"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "14",
+        "cor": "6",
+        "pos": "50.3",
+        "sot": "5",
+        "sh": "12"
+      },
+      "a": {
+        "foul": "15",
+        "cor": "4",
+        "pos": "49.7",
+        "sot": "6",
+        "sh": "12"
+      }
+    },
+    "league": "premier-league"
+  },
   "401878733": {
     "id": "401878733",
     "date": "2026-12-26T17:30Z",

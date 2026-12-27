@@ -245,159 +245,6 @@
  ],
  "results": [
   {
-   "id": "401874973",
-   "date": "2026-12-19T14:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Sassuolo",
-   "away": "Parma",
-   "hs": "4",
-   "as": "1",
-   "venue": "Mapei Stadium",
-   "city": "Reggio Emilia",
-   "country": "Italy",
-   "events": [
-    {
-     "min": "40'",
-     "side": "a",
-     "type": "goal",
-     "player": "Emanuele Valeri"
-    },
-    {
-     "min": "68'",
-     "side": "h",
-     "type": "pen",
-     "player": "Sebastiano Esposito"
-    },
-    {
-     "min": "89'",
-     "side": "h",
-     "type": "goal",
-     "player": "Kristian Thorstvedt"
-    },
-    {
-     "min": "90'+1'",
-     "side": "h",
-     "type": "og",
-     "player": "Emanuele Valeri"
-    },
-    {
-     "min": "90'+6'",
-     "side": "h",
-     "type": "goal",
-     "player": "Benjamín Domínguez"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "12",
-     "cor": "10",
-     "pos": "58",
-     "sot": "8",
-     "sh": "24"
-    },
-    "a": {
-     "foul": "14",
-     "cor": "3",
-     "pos": "42",
-     "sot": "2",
-     "sh": "9"
-    }
-   }
-  },
-  {
-   "id": "401875044",
-   "date": "2026-12-19T17:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "AC Milan",
-   "away": "Como",
-   "hs": "1",
-   "as": "1",
-   "venue": "San Siro",
-   "city": "Milano",
-   "country": "Italy",
-   "events": [
-    {
-     "min": "40'",
-     "side": "h",
-     "type": "goal",
-     "player": "Christian Pulisic"
-    },
-    {
-     "min": "62'",
-     "side": "a",
-     "type": "goal",
-     "player": "Nico Paz"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "16",
-     "cor": "7",
-     "pos": "50.8",
-     "sot": "4",
-     "sh": "17"
-    },
-    "a": {
-     "foul": "11",
-     "cor": "5",
-     "pos": "49.2",
-     "sot": "3",
-     "sh": "13"
-    }
-   }
-  },
-  {
-   "id": "401874813",
-   "date": "2026-12-19T19:45Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "AS Roma",
-   "away": "Juventus",
-   "hs": "0",
-   "as": "3",
-   "venue": "Olimpico",
-   "city": "Roma",
-   "country": "Italy",
-   "events": [
-    {
-     "min": "18'",
-     "side": "a",
-     "type": "goal",
-     "player": "Randal Kolo Muani"
-    },
-    {
-     "min": "42'",
-     "side": "a",
-     "type": "pen",
-     "player": "Nick Woltemade"
-    },
-    {
-     "min": "79'",
-     "side": "a",
-     "type": "goal",
-     "player": "Francisco Conceição"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "9",
-     "cor": "8",
-     "pos": "65.3",
-     "sot": "5",
-     "sh": "13"
-    },
-    "a": {
-     "foul": "12",
-     "cor": "3",
-     "pos": "34.7",
-     "sot": "10",
-     "sh": "16"
-    }
-   }
-  },
-  {
    "id": "401874836",
    "date": "2026-12-20T11:30Z",
    "status": "post",
@@ -708,7 +555,72 @@
    "venue": "U-Power Stadium",
    "city": "Monza",
    "country": "Italy"
+  },
+  {
+   "id": "401874793",
+   "date": "2027-01-03T11:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Internazionale",
+   "away": "Sassuolo",
+   "hs": "0",
+   "as": "0",
+   "venue": "San Siro",
+   "city": "Milano",
+   "country": "Italy"
+  },
+  {
+   "id": "401874830",
+   "date": "2027-01-03T14:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Como",
+   "away": "Lecce",
+   "hs": "0",
+   "as": "0",
+   "venue": "Giuseppe Sinigaglia",
+   "city": "Como",
+   "country": "Italy"
+  },
+  {
+   "id": "401874770",
+   "date": "2027-01-03T14:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Udinese",
+   "away": "Atalanta",
+   "hs": "0",
+   "as": "0",
+   "venue": "Stadio Friuli",
+   "city": "Udine",
+   "country": "Italy"
+  },
+  {
+   "id": "401875020",
+   "date": "2027-01-03T17:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Parma",
+   "away": "Napoli",
+   "hs": "0",
+   "as": "0",
+   "venue": "Ennio Tardini",
+   "city": "Parma",
+   "country": "Italy"
+  },
+  {
+   "id": "401875000",
+   "date": "2027-01-03T19:45Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Bologna",
+   "away": "Juventus",
+   "hs": "0",
+   "as": "0",
+   "venue": "Renato Dall'Ara",
+   "city": "Bologna",
+   "country": "Italy"
   }
  ],
- "updatedAt": "2026-12-26T02:53:54.909Z"
+ "updatedAt": "2026-12-27T00:38:01.654Z"
 }
