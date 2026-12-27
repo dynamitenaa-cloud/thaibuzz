@@ -69,6 +69,8 @@ export function caption(p, kind, url = '') {
       return body + tail;
     }
     case 'reel':
+      // 실험(12/27): FB 릴 캡션에서 외부 링크 뺌 (14일 클릭 0, 링크가 릴 노출을 깎는지 확인). 되돌리기: REELS_LINK=true
+      if (process.env.REELS_LINK !== 'true') return `${first}\n\n${q}\n\n📍 อ่านเต็มที่ thaibuzz.net\n\n${tagsOf(p, 4)} ${extraTags}`;
       return `${first}\n\n${q}\n\n${closer} ${url}\n\n${tagsOf(p, 4)} ${extraTags}`;
     case 'instagram':
       // 실험(2026-12-05~): 인스타만 질문을 첫 줄로 (페북은 비교군으로 그대로). 기록: 사무실/공용/홍보/실험기록_media.md
