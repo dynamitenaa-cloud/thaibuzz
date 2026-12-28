@@ -245,245 +245,6 @@
  ],
  "results": [
   {
-   "id": "401882759",
-   "date": "2026-12-20T13:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Rayo Vallecano",
-   "away": "Málaga",
-   "hs": "3",
-   "as": "2",
-   "venue": "Estadio de Vallecas",
-   "city": "Madrid",
-   "country": "Spain",
-   "events": [
-    {
-     "min": "3'",
-     "side": "a",
-     "type": "goal",
-     "player": "Adrián Niño"
-    },
-    {
-     "min": "23'",
-     "side": "h",
-     "type": "og",
-     "player": "Alfonso Herrero"
-    },
-    {
-     "min": "50'",
-     "side": "h",
-     "type": "goal",
-     "player": "Adrià Pedrosa"
-    },
-    {
-     "min": "52'",
-     "side": "h",
-     "type": "goal",
-     "player": "Jorge de Frutos"
-    },
-    {
-     "min": "82'",
-     "side": "a",
-     "type": "goal",
-     "player": "Adrián Niño"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "6",
-     "cor": "12",
-     "pos": "48.5",
-     "sot": "8",
-     "sh": "17"
-    },
-    "a": {
-     "foul": "7",
-     "cor": "7",
-     "pos": "51.5",
-     "sot": "4",
-     "sh": "17"
-    }
-   }
-  },
-  {
-   "id": "401882764",
-   "date": "2026-12-20T15:15Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Celta Vigo",
-   "away": "Atlético Madrid",
-   "hs": "0",
-   "as": "2",
-   "venue": "Balaidos",
-   "city": "Vigo",
-   "country": "Spain",
-   "events": [
-    {
-     "min": "45'+2'",
-     "side": "a",
-     "type": "goal",
-     "player": "Marcos Llorente"
-    },
-    {
-     "min": "84'",
-     "side": "a",
-     "type": "goal",
-     "player": "Dávid Hancko"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "19",
-     "cor": "6",
-     "pos": "41.4",
-     "sot": "3",
-     "sh": "13"
-    },
-    "a": {
-     "foul": "9",
-     "cor": "8",
-     "pos": "58.6",
-     "sot": "6",
-     "sh": "17"
-    }
-   }
-  },
-  {
-   "id": "401882766",
-   "date": "2026-12-20T17:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Alavés",
-   "away": "Elche",
-   "hs": "2",
-   "as": "0",
-   "venue": "Mendizorrotza",
-   "city": "Vitoria-Gasteiz",
-   "country": "Spain",
-   "events": [
-    {
-     "min": "59'",
-     "side": "h",
-     "type": "goal",
-     "player": "Toni Martínez"
-    },
-    {
-     "min": "71'",
-     "side": "h",
-     "type": "goal",
-     "player": "Lucas Boyé"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "17",
-     "cor": "6",
-     "pos": "41.6",
-     "sot": "7",
-     "sh": "18"
-    },
-    "a": {
-     "foul": "13",
-     "cor": "1",
-     "pos": "58.4",
-     "sot": "2",
-     "sh": "7"
-    }
-   }
-  },
-  {
-   "id": "401882761",
-   "date": "2026-12-20T17:30Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Getafe",
-   "away": "Levante",
-   "hs": "1",
-   "as": "0",
-   "venue": "Estadio Coliseum",
-   "city": "Getafe",
-   "country": "Spain",
-   "events": [
-    {
-     "min": "90'+1'",
-     "side": "h",
-     "type": "pen",
-     "player": "Enes Ünal"
-    },
-    {
-     "min": "90'+2'",
-     "side": "a",
-     "type": "red",
-     "player": "Nacho Pérez"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "15",
-     "cor": "4",
-     "pos": "47.8",
-     "sot": "2",
-     "sh": "16"
-    },
-    "a": {
-     "foul": "13",
-     "cor": "2",
-     "pos": "52.2",
-     "sot": "2",
-     "sh": "5"
-    }
-   }
-  },
-  {
-   "id": "401882763",
-   "date": "2026-12-20T20:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Deportivo",
-   "away": "Real Madrid",
-   "hs": "0",
-   "as": "3",
-   "venue": "Riazor",
-   "city": "La Coruña",
-   "country": "Spain",
-   "events": [
-    {
-     "min": "20'",
-     "side": "a",
-     "type": "pen",
-     "player": "Kylian Mbappé"
-    },
-    {
-     "min": "65'",
-     "side": "a",
-     "type": "goal",
-     "player": "Kylian Mbappé"
-    },
-    {
-     "min": "78'",
-     "side": "a",
-     "type": "goal",
-     "player": "Jude Bellingham"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "17",
-     "cor": "4",
-     "pos": "44.4",
-     "sot": "7",
-     "sh": "14"
-    },
-    "a": {
-     "foul": "10",
-     "cor": "6",
-     "pos": "55.6",
-     "sot": "6",
-     "sh": "14"
-    }
-   }
-  },
-  {
    "id": "401882765",
    "date": "2026-12-21T20:00Z",
    "status": "post",
@@ -656,7 +417,20 @@
    "venue": "Balaidos",
    "city": "Vigo",
    "country": "Spain"
+  },
+  {
+   "id": "401882756",
+   "date": "2027-01-04T20:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Real Betis",
+   "away": "Alavés",
+   "hs": "0",
+   "as": "0",
+   "venue": "Estadio La Cartuja",
+   "city": "Sevilla",
+   "country": "Spain"
   }
  ],
- "updatedAt": "2026-12-27T00:38:01.388Z"
+ "updatedAt": "2026-12-28T03:34:06.924Z"
 }
