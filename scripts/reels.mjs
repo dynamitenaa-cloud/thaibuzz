@@ -8,7 +8,7 @@ import { narrate } from './lib/tts.mjs';
 import { trackUsage, overLimit } from './lib/meta-usage.mjs';
 import { telegramReady, sendTelegramVideo, sendTelegramText, xIntent, youtubeReady, uploadShort, YT_DAILY_MAX } from './lib/delivery.mjs';
 import { loadLedger, saveLedger, pendingSlugs, markFail, newSlugs, underDailyMax, postedToday, byTraffic, DAILY_MAX } from './lib/posted.mjs';
-import { caption } from './lib/social.mjs';
+import { caption, questionOf } from './lib/social.mjs';
 
 const PAGE_ID = process.env.FB_PAGE_ID;
 const TOKEN = process.env.FB_PAGE_TOKEN;
@@ -138,6 +138,11 @@ for (const slug of slugs) {
       const r = await publishReel(reel.file, caption(p, 'reel', `${SITE}/post/${slug}/`));
       console.log(`reels: facebook posted ${r.video_id} [${r.status}] ← ${slug}`);
       ledger.reel[slug] = Date.now(); saveLedger(ledger);
+      // 실험(12/28): 페이지가 자기 릴에 질문을 첫 댓글로 단다 (댓글 0 → 대화 시작점이 보이면 답이 오는지). 실패해도 게시는 성공 처리. 되돌리기: REELS_FIRST_COMMENT=false
+      if (process.env.REELS_FIRST_COMMENT !== 'false') {
+        try { await graph(`${r.video_id}/comments`, { message: questionOf(p) }); console.log(`reels: first comment ok ${r.video_id}`); }
+        catch (e) { console.error(`reels: first comment FAILED ${r.video_id}:`, e.message); }
+      }
     } catch (e) { failed++; markFail(ledger, 'reel', slug); console.error(`reels: facebook FAILED ${slug}:`, e.message); }
   }
   if (needIg) {

@@ -49,6 +49,9 @@ try {
   const rows = reels.data.map((r) => ({ when: (r.created_time || '').slice(5, 16), views: r.views ?? r.post_views ?? 0, text: short(r.description) }));
   console.log(`릴스 ${rows.length}개 | 조회 합계 ${sum(rows.map((r) => Number(r.views) || 0))}`);
   rows.sort((a, b) => b.views - a.views).slice(0, 10).forEach((r) => console.log(`  ${r.when} 조회 ${r.views} | ${r.text}`));
+  // 최근 릴 8개 (실험 전후 판정용 — 상위 10개에 안 드는 새 릴도 보이게)
+  console.log('최근 릴 8개:');
+  [...rows].sort((a, b) => String(b.when).localeCompare(String(a.when))).slice(0, 8).forEach((r) => console.log(`  ${r.when} 조회 ${r.views} | ${r.text}`));
   // 방콕 시간대별 평균 조회 (시간대 실험 판정용)
   const byHour = {};
   for (const r of reels.data) {
