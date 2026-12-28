@@ -38,8 +38,9 @@ if (fs.existsSync(OUT)) {
   if (key && /^[a-zA-Z0-9-]{8,128}$/.test(key)) fs.writeFileSync(path.join(OUT, `${key}.txt`), key);
 
   // AdSense 승인/수익 보호에 필요한 ads.txt (ca-pub-XXXX → pub-XXXX)
-  const pub = (process.env.NEXT_PUBLIC_ADSENSE_ID || '').replace(/^ca-/, '');
-  if (/^pub-\d+$/.test(pub)) fs.writeFileSync(path.join(OUT, 'ads.txt'), `google.com, ${pub}, DIRECT, f08c1fd8b5aeb4fa\n`);
+  const pub = (process.env.NEXT_PUBLIC_ADSENSE_ID || 'ca-pub-7308941037330924') // lib/site.ts 기본값과 같게
+   .replace(/^ca-/, '');
+  if (/^pub-\d+$/.test(pub)) fs.writeFileSync(path.join(OUT, 'ads.txt'), `google.com, ${pub}, DIRECT, f08c47fec0942fa0\n`);
 
   // Cloudflare Pages: 정적 자산 장기 캐시, HTML 은 짧게 (새 글이 빨리 보이도록)
   fs.writeFileSync(

@@ -9,7 +9,8 @@ import JsonLd from '@/components/JsonLd';
 
 const title = 'ถามบรรณาธิการชาวเกาหลี — ตอบเรื่องเกาหลีโดยคนเกาหลีจริง ๆ';
 const desc = 'อยากรู้เรื่องดารา ซีรีส์ วัฒนธรรม ภาษา หรือชีวิตในเกาหลี? ส่งคำถามมาให้ ชิน ยุน-มิน บรรณาธิการชาวเกาหลีของ ThaiBuzz ตอบ';
-export const metadata: Metadata = { title, description: desc, alternates: { canonical: '/ask/' }, openGraph: og('/ask/', title) };
+// 답변이 3개 미만이면 질문 폼뿐인 얇은 페이지라 검색 제외 (애드센스 준비 2026-12-29). 답변이 쌓이면 자동으로 다시 색인
+export const metadata: Metadata = { title, description: desc, alternates: { canonical: '/ask/' }, openGraph: og('/ask/', title), ...(getQAs().length < 3 ? { robots: { index: false, follow: true } } : {}) };
 
 export default function Page() {
   const qas = getQAs();

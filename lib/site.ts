@@ -6,7 +6,8 @@ export const SITE = {
   url: (process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000').replace(/\/$/, ''),
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || 'contact@example.com',
   locale: 'th_TH',
-  adsense: process.env.NEXT_PUBLIC_ADSENSE_ID || '',
+  // 애드센스 게시자 번호 (사장 확인 2026-12-29). GitHub 변수 ADSENSE_ID 가 있으면 그 값이 우선
+  adsense: process.env.NEXT_PUBLIC_ADSENSE_ID || 'ca-pub-7308941037330924',
   // 디스플레이 광고 단위의 data-ad-slot 값 (본문/목록용, 사이드바용). 없으면 자동 광고만 사용
   adsenseSlot: process.env.NEXT_PUBLIC_ADSENSE_SLOT || '',
   adsenseSlotSide: process.env.NEXT_PUBLIC_ADSENSE_SLOT_SIDE || '',

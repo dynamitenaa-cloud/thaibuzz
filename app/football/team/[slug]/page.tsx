@@ -41,6 +41,18 @@ export default async function Page({ params }: P) {
   const url = `${SITE.url}/football/team/${t.slug}/`;
   const byNo = (a: { no: string }, b: { no: string }) => (Number(a.no) || 99) - (Number(b.no) || 99);
   const players = t.players.length;
+  // 보관된 경기 기록으로 만든 팀별 요약 (자료에 있는 숫자만, 예측 없음)
+  const cnt = (r: 'W' | 'D' | 'L', home?: boolean) => form.filter((f) => f.r === r && (home == null || (f.m.home === t.name) === home)).length;
+  const gfSum = form.reduce((a, f) => a + f.gf, 0), gaSum = form.reduce((a, f) => a + f.ga, 0);
+  const clean = form.filter((f) => f.ga === 0).length;
+  const homeN = form.filter((f) => f.m.home === t.name).length, awayN = form.length - homeN;
+  const scorerMap = new Map<string, number>();
+  for (const f of form) {
+    const side = f.m.home === t.name ? 'h' : 'a';
+    for (const e of f.m.events || []) if (e.side === side && e.player && e.type !== 'red' && e.type !== 'og') scorerMap.set(e.player, (scorerMap.get(e.player) || 0) + 1);
+  }
+  const scorers = [...scorerMap.entries()].sort((a, b) => b[1] - a[1]).slice(0, 5);
+  const big = form.filter((f) => f.r === 'W').sort((a, b) => (b.gf - b.ga) - (a.gf - a.ga))[0];
   return (
     <>
       <JsonLd data={{ '@context': 'https://schema.org', '@graph': [
@@ -75,6 +87,25 @@ export default async function Page({ params }: P) {
           </section>
         )}
 
+        {form.length >= 3 && (
+          <section>
+            <h2>สถิติ{T} {form.length} นัดล่าสุด</h2>
+            <ul>
+              <li>ชนะ {cnt('W')} เสมอ {cnt('D')} แพ้ {cnt('L')} · ยิงได้ {gfSum} ประตู เสีย {gaSum} ประตู (เฉลี่ยยิง {(gfSum / form.length).toFixed(1)} เสีย {(gaSum / form.length).toFixed(1)} ต่อนัด)</li>
+              {homeN > 0 && <li>เล่นในบ้าน {homeN} นัด: ชนะ {cnt('W', true)} เสมอ {cnt('D', true)} แพ้ {cnt('L', true)}</li>}
+              {awayN > 0 && <li>เล่นนอกบ้าน {awayN} นัด: ชนะ {cnt('W', false)} เสมอ {cnt('D', false)} แพ้ {cnt('L', false)}</li>}
+              <li>คลีนชีต (ไม่เสียประตู) {clean} นัด</li>
+              {big && <li>ชนะขาดที่สุด: {thTeam(big.m.home)} {big.m.hs}-{big.m.as} {thTeam(big.m.away)} ({thDay(big.m.date)})</li>}
+            </ul>
+            {scorers.length > 0 && (
+              <>
+                <h3>ดาวซัลโว{T}ในช่วงนี้</h3>
+                <ol>{scorers.map(([n, g]) => <li key={n}>{n} — {g} ประตู</li>)}</ol>
+                <p className="disc">นับจากนัดที่มีข้อมูลผู้ทำประตูในระบบของเราเท่านั้น ไม่ใช่สถิติทางการของลีก</p>
+              </>
+            )}
+          </section>
+        )}
         <section>
           <h2>รายชื่อนักเตะ{T}</h2>
           {POS.map(([p, label]) => {

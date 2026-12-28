@@ -45,6 +45,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeInit }} />
         {SITE.fbAppId && <meta property="fb:app_id" content={SITE.fbAppId} />}
+        {SITE.adsense && <meta name="google-adsense-account" content={SITE.adsense} />}
         {SITE.adsense && (
           <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${SITE.adsense}`} crossOrigin="anonymous" />
         )}

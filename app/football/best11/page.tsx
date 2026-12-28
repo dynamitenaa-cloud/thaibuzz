@@ -25,6 +25,23 @@ export default function Page() {
         <h1>⚽ สร้าง BEST 11 ของคุณ</h1>
         <p className="lede">เลือกแผน กดที่ตำแหน่งในสนามเพื่อเลือกนักเตะ (สลับลีกเพื่อจัดทีมผสมได้) ครบ 11 คนแล้วกด “แชร์ทีมของฉัน” เพื่อได้รูปไปโพสต์ ทีมของคุณจะถูกจำไว้ในเบราว์เซอร์นี้</p>
         {leagues.length ? <Best11 leagues={leagues} /> : <p>รายชื่อนักเตะกำลังเตรียม กลับมาดูใหม่ภายหลังนะครับ</p>}
+        <section>
+          <h2>วิธีจัดทีม BEST 11</h2>
+          <ol>
+            <li>เลือกแผนการเล่น มีให้เลือก 5 แผน: 4-3-3, 4-4-2, 4-2-3-1, 3-5-2 และ 3-4-3</li>
+            <li>กดที่ตำแหน่งในสนาม (ผู้รักษาประตู กองหลัง กองกลาง กองหน้า) แล้วเลือกนักเตะจากรายชื่อทีมในลีกที่เลือก</li>
+            <li>สลับลีกได้ระหว่างเลือก เพื่อจัดทีมผสมจากหลายลีก</li>
+            <li>ครบ 11 คนแล้วกด “แชร์ทีมของฉัน” เพื่อบันทึกเป็นรูปไปโพสต์ Facebook หรือ LINE</li>
+          </ol>
+          {leagues.length > 0 && (
+            <>
+              <h3>ลีกที่มีรายชื่อนักเตะ</h3>
+              <ul>{leagues.map((l) => <li key={l.slug}>{l.name} — {r!.leagues[l.slug].length} ทีม · นักเตะ {r!.leagues[l.slug].reduce((a, t) => a + t.players.length, 0).toLocaleString('th-TH')} คน</li>)}</ul>
+              {r?.updatedAt && <p className="disc">รายชื่ออัปเดตล่าสุด {new Date(r.updatedAt).toLocaleDateString('th-TH', { timeZone: 'Asia/Bangkok', day: 'numeric', month: 'long', year: 'numeric' })}</p>}
+            </>
+          )}
+          <p>ทีมที่จัดไว้จะถูกจำไว้ในเบราว์เซอร์ของคุณเท่านั้น เราไม่ได้เก็บข้อมูลทีมไว้บนเซิร์ฟเวอร์</p>
+        </section>
         <p className="pm-more">เล่นต่อ: <a href="/football/predict/">🎯 ทายผลก่อนเตะ</a> · <a href="/football/fan-xi/">🏆 โหวต Fan XI ประจำสัปดาห์</a></p>
         <p className="pm-rule">ชื่อนักเตะจากข้อมูลสาธารณะของ ESPN · ThaiBuzz ไม่มีส่วนเกี่ยวข้องกับสโมสรหรือนักเตะ</p>
       </div>

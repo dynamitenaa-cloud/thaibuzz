@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { CATEGORIES, SITE } from '@/lib/site';
 import { editorUrl } from '@/lib/editor';
+import { getQAs } from '@/lib/qa';
 import { getDraws, getGold } from '@/lib/live';
 import { getLeagueData, LEAGUES } from '@/lib/football';
 import { allMatches, allTeams } from '@/lib/football-match';
@@ -46,6 +47,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE.url}/khon-la-khrueng/`, lastModified: '2026-12-10', priority: 0.7 },
     { url: `${SITE.url}/hub/`, changeFrequency: 'daily' as const, priority: 0.6 },
     { url: `${SITE.url}${editorUrl()}`, lastModified: latest, priority: 0.5 },
-    ...['about', 'ask', 'editorial-policy', 'privacy', 'terms', 'contact'].map((s) => ({ url: `${SITE.url}/${s}/`, priority: 0.2 })),
+    ...['about', ...(getQAs().length >= 3 ? ['ask'] : []), 'editorial-policy', 'privacy', 'terms', 'contact'].map((s) => ({ url: `${SITE.url}/${s}/`, priority: 0.2 })),
   ];
 }
