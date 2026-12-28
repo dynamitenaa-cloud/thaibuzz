@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import { CITIES, cityBySlug, dayName, getWeather, pm, r0, sky, todayTh } from '@/lib/weather';
+import { CITIES, cityBySlug, dayName, getWeather, pm, r0, sky, todayTh, type CityData } from '@/lib/weather';
 import { SITE } from '@/lib/site';
 import { og } from '@/lib/og';
 import JsonLd from '@/components/JsonLd';
@@ -29,6 +29,19 @@ export default async function Page({ params }: P) {
   const p = pm(d.current.pm25);
   const t = d.days[0];
   const rainDays = d.days.filter((x) => x.rainProb >= 60).map((x) => dayName(x.date));
+  // 도시별 고유 요약: 이번 7일 데이터와 오늘 다른 도시 대비 순위 (자료에 있는 숫자만)
+  const hot = d.days.reduce((a, x) => (x.max > a.max ? x : a), d.days[0]);
+  const cool = d.days.reduce((a, x) => (x.min < a.min ? x : a), d.days[0]);
+  const uvTop = d.days.reduce((a, x) => (x.uv > a.uv ? x : a), d.days[0]);
+  const avgMax = d.days.reduce((s, x) => s + x.max, 0) / d.days.length;
+  const all = getWeather().cities.filter((x) => x.days[0]);
+  const rank = (f: (x: CityData) => number | null, desc = true) => {
+    const v = f(d); if (v == null) return null;
+    return 1 + all.filter((x) => { const o = f(x); return o != null && (desc ? o > v : o < v); }).length;
+  };
+  const rHot = rank((x) => x.days[0].max), rRain = rank((x) => x.days[0].rainProb), rPm = rank((x) => x.current.pm25);
+  const cityName = (slug: string) => CITIES.find((x) => x.slug === slug)?.name || slug;
+  const hottestCity = all.reduce((a, x) => (x.days[0].max > a.days[0].max ? x : a), all[0]);
   return (
     <>
       <JsonLd data={{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
@@ -68,6 +81,21 @@ export default async function Page({ params }: P) {
             {rainDays.length ? ` · ช่วง 7 วันนี้ วันที่มีโอกาสฝนตกสูง: ${rainDays.join(', ')}` : ' · ช่วง 7 วันนี้ไม่มีวันที่โอกาสฝนตกสูง'}
           </p>
           <p>ค่าฝุ่น PM2.5 โดยประมาณจากแบบจำลองตอนนี้ {d.current.pm25 != null ? `${r0(d.current.pm25)} ไมโครกรัมต่อลูกบาศก์เมตร ใกล้เคียงระดับ "${p.t}"` : 'ยังไม่มีข้อมูล'} (เกณฑ์ประเทศไทยใช้ค่าเฉลี่ย 24 ชั่วโมง: ไม่เกิน 25 = ดี, เกิน 37.5 = เริ่มมีผลกระทบต่อสุขภาพ ค่าจริงจากสถานีดูได้ที่ Air4Thai)</p>
+        </section>
+        <section>
+          <h2>สรุปอากาศ{c.name}ช่วง 7 วันนี้</h2>
+          <ul>
+            <li>วันที่ร้อนที่สุด: {dayName(hot.date)} สูงสุดราว {r0(hot.max)}°C (เฉลี่ยอุณหภูมิสูงสุด 7 วัน {r0(avgMax)}°C)</li>
+            <li>วันที่เย็นที่สุด: {dayName(cool.date)} ต่ำสุดราว {r0(cool.min)}°C</li>
+            <li>ดัชนี UV สูงสุด: {dayName(uvTop.date)} UV {r0(uvTop.uv)}{uvTop.uv >= 8 ? ' (สูงมาก ควรหลีกเลี่ยงแดดช่วงเที่ยง)' : uvTop.uv >= 6 ? ' (สูง ควรทาครีมกันแดด)' : ''}</li>
+          </ul>
+          {all.length > 1 && (
+            <p>
+              เทียบกับ {all.length} เมืองที่เราติดตาม วันนี้{c.name}ร้อนเป็นอันดับ {rHot} · โอกาสฝนตกมากเป็นอันดับ {rRain}
+              {rPm != null ? ` · ค่าฝุ่น PM2.5 สูงเป็นอันดับ ${rPm}` : ''}
+              {hottestCity && hottestCity.slug !== c.slug ? ` (เมืองที่ร้อนที่สุดวันนี้คือ${cityName(hottestCity.slug)} ${r0(hottestCity.days[0].max)}°C)` : ''}
+            </p>
+          )}
         </section>
         <p className="disc">ข้อมูลพยากรณ์อากาศจาก <a href="https://open-meteo.com/" rel="noopener" target="_blank">Open-Meteo.com</a> (CC BY 4.0) · ค่าฝุ่น PM2.5 เป็นค่าประมาณจากแบบจำลอง Copernicus Atmosphere Monitoring Service (CAMS) ไม่ใช่ค่าจากสถานีตรวจวัด อัปเดตอัตโนมัติ ใช้เพื่อการอ้างอิง ประกาศเตือนภัยอย่างเป็นทางการโปรดติดตามกรมอุตุนิยมวิทยา</p>
       </div>
