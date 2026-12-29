@@ -140,8 +140,18 @@ for (const slug of slugs) {
       ledger.reel[slug] = Date.now(); saveLedger(ledger);
       // 실험(12/28): 페이지가 자기 릴에 질문을 첫 댓글로 단다 (댓글 0 → 대화 시작점이 보이면 답이 오는지). 실패해도 게시는 성공 처리. 되돌리기: REELS_FIRST_COMMENT=false
       if (process.env.REELS_FIRST_COMMENT !== 'false') {
+        // 12/29: video_id 로 달면 (#200) Permissions error → 릴의 게시물 ID(post_id, 없으면 PAGE_ID_video_id)로 다시 시도
         try { await graph(`${r.video_id}/comments`, { message: questionOf(p) }); console.log(`reels: first comment ok ${r.video_id}`); }
-        catch (e) { console.error(`reels: first comment FAILED ${r.video_id}:`, e.message); }
+        catch (e) {
+          console.error(`reels: first comment FAILED ${r.video_id}:`, e.message);
+          try {
+            await sleep(5000);
+            const v = await (await fetch(`${API}/${r.video_id}?fields=post_id&access_token=${TOKEN}`)).json().catch(() => ({}));
+            const postId = v.post_id ? (String(v.post_id).includes('_') ? v.post_id : `${PAGE_ID}_${v.post_id}`) : `${PAGE_ID}_${r.video_id}`;
+            await graph(`${postId}/comments`, { message: questionOf(p) });
+            console.log(`reels: first comment ok (post ${postId})`);
+          } catch (e2) { console.error(`reels: first comment FAILED (post route):`, e2.message); }
+        }
       }
     } catch (e) { failed++; markFail(ledger, 'reel', slug); console.error(`reels: facebook FAILED ${slug}:`, e.message); }
   }
