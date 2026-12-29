@@ -6523,6 +6523,143 @@
       }
     }
   },
+  "401879186": {
+    "id": "401879186",
+    "date": "2026-12-29T19:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Tottenham Hotspur",
+    "away": "Brighton & Hove Albion",
+    "hs": "1",
+    "as": "1",
+    "venue": "Tottenham Hotspur Stadium",
+    "city": "London",
+    "country": "England",
+    "events": [
+      {
+        "min": "4'",
+        "side": "h",
+        "type": "goal",
+        "player": "Omar Marmoush"
+      },
+      {
+        "min": "33'",
+        "side": "a",
+        "type": "goal",
+        "player": "Charalambos Kostoulas"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "8",
+        "cor": "3",
+        "pos": "53.5",
+        "sot": "3",
+        "sh": "11"
+      },
+      "a": {
+        "foul": "17",
+        "cor": "4",
+        "pos": "46.5",
+        "sot": "5",
+        "sh": "15"
+      }
+    },
+    "league": "premier-league"
+  },
+  "401879190": {
+    "id": "401879190",
+    "date": "2026-12-29T19:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Hull City",
+    "away": "Leeds United",
+    "hs": "0",
+    "as": "5",
+    "venue": "The MKM Stadium",
+    "city": "Hull",
+    "country": "England",
+    "events": [
+      {
+        "min": "5'",
+        "side": "a",
+        "type": "pen",
+        "player": "Dominic Calvert-Lewin"
+      },
+      {
+        "min": "37'",
+        "side": "a",
+        "type": "goal",
+        "player": "James Justin"
+      },
+      {
+        "min": "40'",
+        "side": "a",
+        "type": "goal",
+        "player": "Nico Elvedi"
+      },
+      {
+        "min": "80'",
+        "side": "a",
+        "type": "goal",
+        "player": "Anton Stach"
+      },
+      {
+        "min": "87'",
+        "side": "a",
+        "type": "goal",
+        "player": "Anton Stach"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "13",
+        "cor": "2",
+        "pos": "28.9",
+        "sot": "2",
+        "sh": "2"
+      },
+      "a": {
+        "foul": "4",
+        "cor": "7",
+        "pos": "71.1",
+        "sot": "6",
+        "sh": "15"
+      }
+    },
+    "league": "premier-league"
+  },
+  "401879192": {
+    "id": "401879192",
+    "date": "2026-12-29T20:15Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Everton",
+    "away": "Manchester City",
+    "hs": "0",
+    "as": "0",
+    "venue": "Hill Dickinson Stadium",
+    "city": "Liverpool",
+    "country": "England",
+    "events": [],
+    "stats": {
+      "h": {
+        "foul": "11",
+        "cor": "4",
+        "pos": "42.3",
+        "sot": "3",
+        "sh": "11"
+      },
+      "a": {
+        "foul": "9",
+        "cor": "4",
+        "pos": "57.7",
+        "sot": "1",
+        "sh": "9"
+      }
+    },
+    "league": "premier-league"
+  },
   "401879195": {
     "id": "401879195",
     "date": "2026-12-27T16:30Z",

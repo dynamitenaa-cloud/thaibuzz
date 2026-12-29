@@ -17,29 +17,41 @@
   {
    "rank": 2,
    "team": "Manchester City",
-   "p": 17,
+   "p": 18,
    "w": 10,
-   "d": 4,
+   "d": 5,
    "l": 3,
    "gf": 34,
    "ga": 22,
    "gd": 12,
-   "pts": 34
+   "pts": 35
   },
   {
    "rank": 3,
    "team": "Brighton & Hove Albion",
-   "p": 17,
+   "p": 18,
    "w": 10,
-   "d": 3,
+   "d": 4,
    "l": 4,
-   "gf": 36,
-   "ga": 11,
+   "gf": 37,
+   "ga": 12,
    "gd": 25,
-   "pts": 33
+   "pts": 34
   },
   {
    "rank": 4,
+   "team": "Leeds United",
+   "p": 18,
+   "w": 8,
+   "d": 6,
+   "l": 4,
+   "gf": 27,
+   "ga": 14,
+   "gd": 13,
+   "pts": 30
+  },
+  {
+   "rank": 5,
    "team": "Liverpool",
    "p": 17,
    "w": 8,
@@ -51,7 +63,7 @@
    "pts": 30
   },
   {
-   "rank": 5,
+   "rank": 6,
    "team": "Aston Villa",
    "p": 17,
    "w": 7,
@@ -61,18 +73,6 @@
    "ga": 23,
    "gd": 8,
    "pts": 28
-  },
-  {
-   "rank": 6,
-   "team": "Leeds United",
-   "p": 17,
-   "w": 7,
-   "d": 6,
-   "l": 4,
-   "gf": 22,
-   "ga": 14,
-   "gd": 8,
-   "pts": 27
   },
   {
    "rank": 7,
@@ -100,18 +100,6 @@
   },
   {
    "rank": 9,
-   "team": "Hull City",
-   "p": 17,
-   "w": 6,
-   "d": 7,
-   "l": 4,
-   "gf": 23,
-   "ga": 17,
-   "gd": 6,
-   "pts": 25
-  },
-  {
-   "rank": 10,
    "team": "Newcastle United",
    "p": 17,
    "w": 7,
@@ -123,16 +111,28 @@
    "pts": 25
   },
   {
+   "rank": 10,
+   "team": "Hull City",
+   "p": 18,
+   "w": 6,
+   "d": 7,
+   "l": 5,
+   "gf": 23,
+   "ga": 22,
+   "gd": 1,
+   "pts": 25
+  },
+  {
    "rank": 11,
    "team": "Tottenham Hotspur",
-   "p": 17,
+   "p": 18,
    "w": 6,
-   "d": 5,
+   "d": 6,
    "l": 6,
-   "gf": 18,
-   "ga": 17,
+   "gf": 19,
+   "ga": 18,
    "gd": 1,
-   "pts": 23
+   "pts": 24
   },
   {
    "rank": 12,
@@ -148,6 +148,18 @@
   },
   {
    "rank": 13,
+   "team": "Everton",
+   "p": 18,
+   "w": 4,
+   "d": 7,
+   "l": 7,
+   "gf": 18,
+   "ga": 25,
+   "gd": -7,
+   "pts": 19
+  },
+  {
+   "rank": 14,
    "team": "Nottingham Forest",
    "p": 17,
    "w": 4,
@@ -156,18 +168,6 @@
    "gf": 17,
    "ga": 23,
    "gd": -6,
-   "pts": 18
-  },
-  {
-   "rank": 14,
-   "team": "Everton",
-   "p": 17,
-   "w": 4,
-   "d": 6,
-   "l": 7,
-   "gf": 18,
-   "ga": 25,
-   "gd": -7,
    "pts": 18
   },
   {
@@ -684,48 +684,143 @@
      "sh": "9"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401879190",
    "date": "2026-12-29T19:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Hull City",
    "away": "Leeds United",
    "hs": "0",
-   "as": "0",
+   "as": "5",
    "venue": "The MKM Stadium",
    "city": "Hull",
-   "country": "England"
+   "country": "England",
+   "events": [
+    {
+     "min": "5'",
+     "side": "a",
+     "type": "pen",
+     "player": "Dominic Calvert-Lewin"
+    },
+    {
+     "min": "37'",
+     "side": "a",
+     "type": "goal",
+     "player": "James Justin"
+    },
+    {
+     "min": "40'",
+     "side": "a",
+     "type": "goal",
+     "player": "Nico Elvedi"
+    },
+    {
+     "min": "80'",
+     "side": "a",
+     "type": "goal",
+     "player": "Anton Stach"
+    },
+    {
+     "min": "87'",
+     "side": "a",
+     "type": "goal",
+     "player": "Anton Stach"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "13",
+     "cor": "2",
+     "pos": "28.9",
+     "sot": "2",
+     "sh": "2"
+    },
+    "a": {
+     "foul": "4",
+     "cor": "7",
+     "pos": "71.1",
+     "sot": "6",
+     "sh": "15"
+    }
+   }
   },
   {
    "id": "401879186",
    "date": "2026-12-29T19:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Tottenham Hotspur",
    "away": "Brighton & Hove Albion",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "1",
    "venue": "Tottenham Hotspur Stadium",
    "city": "London",
-   "country": "England"
+   "country": "England",
+   "events": [
+    {
+     "min": "4'",
+     "side": "h",
+     "type": "goal",
+     "player": "Omar Marmoush"
+    },
+    {
+     "min": "33'",
+     "side": "a",
+     "type": "goal",
+     "player": "Charalambos Kostoulas"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "8",
+     "cor": "3",
+     "pos": "53.5",
+     "sot": "3",
+     "sh": "11"
+    },
+    "a": {
+     "foul": "17",
+     "cor": "4",
+     "pos": "46.5",
+     "sot": "5",
+     "sh": "15"
+    }
+   }
   },
   {
    "id": "401879192",
    "date": "2026-12-29T20:15Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "post",
+   "detail": "FT",
    "home": "Everton",
    "away": "Manchester City",
    "hs": "0",
    "as": "0",
    "venue": "Hill Dickinson Stadium",
    "city": "Liverpool",
-   "country": "England"
-  },
+   "country": "England",
+   "events": [],
+   "stats": {
+    "h": {
+     "foul": "11",
+     "cor": "4",
+     "pos": "42.3",
+     "sot": "3",
+     "sh": "11"
+    },
+    "a": {
+     "foul": "9",
+     "cor": "4",
+     "pos": "57.7",
+     "sot": "1",
+     "sh": "9"
+    }
+   }
+  }
+ ],
+ "fixtures": [
   {
    "id": "401878730",
    "date": "2026-12-30T19:30Z",
@@ -1013,5 +1108,5 @@
    "country": "England"
   }
  ],
- "updatedAt": "2026-12-29T00:58:49.964Z"
+ "updatedAt": "2026-12-29T22:41:53.637Z"
 }
