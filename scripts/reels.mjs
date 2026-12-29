@@ -106,7 +106,8 @@ for (const slug of slugs) {
   if (overLimit('reels')) break;
   // 채널별 하루 상한 (영상은 글보다 더 적게: 새 계정이 Reels 를 하루 20개씩 올리면 자동화로 보임)
   // 실험 12/25: 방콕 08시 FB 릴 평균 조회 11(다른 시간 115~259) → 이 시간엔 FB 릴만 미루고 다음 시간에 게시. 되돌리기: 기본값 '8' → ''
-  const fbSkip = String(process.env.REELS_FB_SKIP_HOURS ?? '8').split(',').map((x) => x.trim()).filter(Boolean).map(Number);
+  // 실험 12/29: 14일 시간대표 10시 7개 평균 180 (05~09시 216~262) → 10시도 미룸. 되돌리기: '8,10' → '8'
+  const fbSkip = String(process.env.REELS_FB_SKIP_HOURS ?? '8,10').split(',').map((x) => x.trim()).filter(Boolean).map(Number);
   const bkkHour = (new Date().getUTCHours() + 7) % 24;
   const needFb = DRY || FORCE || (!ledger.reel[slug] && underDailyMax(ledger, 'reel') && !fbSkip.includes(bkkHour));
   const needIg = !!igId && (FORCE || (!ledger.ig[slug] && underDailyMax(ledger, 'ig')));
@@ -140,6 +141,7 @@ for (const slug of slugs) {
       ledger.reel[slug] = Date.now(); saveLedger(ledger);
       // 실험(12/28): 페이지가 자기 릴에 질문을 첫 댓글로 단다 (댓글 0 → 대화 시작점이 보이면 답이 오는지). 실패해도 게시는 성공 처리. 되돌리기: REELS_FIRST_COMMENT=false
       if (process.env.REELS_FIRST_COMMENT !== 'false') {
+        // 12/29: 토큰 권한에 pages_manage_engagement 없음(stats debug_token 확인) → 권한 받기 전까지 실패가 정상. 새 토큰 받으면 자동으로 작동
         // 12/29: video_id 로 달면 (#200) Permissions error → 릴의 게시물 ID(post_id, 없으면 PAGE_ID_video_id)로 다시 시도
         try { await graph(`${r.video_id}/comments`, { message: questionOf(p) }); console.log(`reels: first comment ok ${r.video_id}`); }
         catch (e) {
