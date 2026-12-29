@@ -243,63 +243,7 @@
    "pts": 5
   }
  ],
- "results": [
-  {
-   "id": "401882765",
-   "date": "2026-12-21T20:00Z",
-   "status": "post",
-   "detail": "FT",
-   "home": "Athletic Club",
-   "away": "Real Betis",
-   "hs": "2",
-   "as": "1",
-   "venue": "San Mamés",
-   "city": "Bilbao",
-   "country": "Spain",
-   "events": [
-    {
-     "min": "10'",
-     "side": "a",
-     "type": "goal",
-     "player": "Nelson Deossa"
-    },
-    {
-     "min": "44'",
-     "side": "h",
-     "type": "red",
-     "player": "Iñaki Williams"
-    },
-    {
-     "min": "49'",
-     "side": "h",
-     "type": "goal",
-     "player": "Robert Navarro"
-    },
-    {
-     "min": "66'",
-     "side": "h",
-     "type": "goal",
-     "player": "Nico Williams"
-    }
-   ],
-   "stats": {
-    "h": {
-     "foul": "7",
-     "cor": "5",
-     "pos": "48.4",
-     "sot": "4",
-     "sh": "18"
-    },
-    "a": {
-     "foul": "7",
-     "cor": "3",
-     "pos": "51.6",
-     "sot": "4",
-     "sh": "11"
-    }
-   }
-  }
- ],
+ "results": [],
  "fixtures": [
   {
    "id": "401882750",
@@ -432,5 +376,5 @@
    "country": "Spain"
   }
  ],
- "updatedAt": "2026-12-28T03:34:06.924Z"
+ "updatedAt": "2026-12-29T00:58:50.163Z"
 }

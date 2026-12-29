@@ -374,7 +374,46 @@
    "venue": "Renato Dall'Ara",
    "city": "Bologna",
    "country": "Italy"
+  },
+  {
+   "id": "401875126",
+   "date": "2027-01-05T17:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Genoa",
+   "away": "Monza",
+   "hs": "0",
+   "as": "0",
+   "venue": "Stadio Luigi Ferraris",
+   "city": "Genova",
+   "country": "Italy"
+  },
+  {
+   "id": "401875099",
+   "date": "2027-01-05T17:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Venezia",
+   "away": "AS Roma",
+   "hs": "0",
+   "as": "0",
+   "venue": "Stadio Pier Luigi Penzo",
+   "city": "Venezia",
+   "country": "Italy"
+  },
+  {
+   "id": "401875034",
+   "date": "2027-01-05T19:45Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "AC Milan",
+   "away": "Fiorentina",
+   "hs": "0",
+   "as": "0",
+   "venue": "San Siro",
+   "city": "Milano",
+   "country": "Italy"
   }
  ],
- "updatedAt": "2026-12-28T03:34:07.014Z"
+ "updatedAt": "2026-12-29T00:58:50.268Z"
 }
