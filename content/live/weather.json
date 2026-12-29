@@ -1,23 +1,23 @@
 {
- "updatedAt": "2026-12-29T07:23:50.601Z",
+ "updatedAt": "2026-12-29T14:15:14.791Z",
  "cities": [
   {
    "slug": "bangkok",
-   "fetchedAt": "2026-12-29T07:23:50.601Z",
+   "fetchedAt": "2026-12-29T14:15:14.791Z",
    "current": {
-    "time": "2026-12-29T14:15",
-    "temp": 30.8,
-    "feels": 31.7,
-    "humidity": 36,
-    "wind": 8.9,
-    "code": 3,
-    "pm25": 27.9
+    "time": "2026-12-29T21:15",
+    "temp": 26.3,
+    "feels": 27.8,
+    "humidity": 57,
+    "wind": 6.4,
+    "code": 2,
+    "pm25": 30.7
    },
    "days": [
     {
      "date": "2026-12-29",
      "code": 3,
-     "max": 30.8,
+     "max": 31.5,
      "min": 19.7,
      "rainProb": 0,
      "rainMm": 0,
@@ -26,8 +26,8 @@
     {
      "date": "2026-12-30",
      "code": 3,
-     "max": 32,
-     "min": 19.6,
+     "max": 32.3,
+     "min": 20.1,
      "rainProb": 0,
      "rainMm": 0,
      "uv": 7.05
@@ -35,44 +35,44 @@
     {
      "date": "2026-12-31",
      "code": 3,
-     "max": 32.8,
-     "min": 22,
-     "rainProb": 0,
-     "rainMm": 0,
-     "uv": 7.1
-    },
-    {
-     "date": "2027-01-01",
-     "code": 3,
-     "max": 34.2,
-     "min": 23.2,
-     "rainProb": 0,
-     "rainMm": 0,
-     "uv": 7.1
-    },
-    {
-     "date": "2027-01-02",
-     "code": 3,
-     "max": 34,
-     "min": 23.9,
+     "max": 33.6,
+     "min": 22.7,
      "rainProb": 0,
      "rainMm": 0,
      "uv": 7.05
     },
     {
+     "date": "2027-01-01",
+     "code": 3,
+     "max": 34.6,
+     "min": 23.9,
+     "rainProb": 0,
+     "rainMm": 0,
+     "uv": 6.9
+    },
+    {
+     "date": "2027-01-02",
+     "code": 3,
+     "max": 34.3,
+     "min": 24.9,
+     "rainProb": 0,
+     "rainMm": 0,
+     "uv": 6.6
+    },
+    {
      "date": "2027-01-03",
      "code": 1,
-     "max": 34.3,
-     "min": 24.8,
-     "rainProb": 12,
+     "max": 34.2,
+     "min": 25,
+     "rainProb": 4,
      "rainMm": 0,
-     "uv": 6.75
+     "uv": 6.3
     },
     {
      "date": "2027-01-04",
      "code": 2,
      "max": 34.4,
-     "min": 24.1,
+     "min": 24,
      "rainProb": 2,
      "rainMm": 0,
      "uv": 6.95
@@ -81,21 +81,21 @@
   },
   {
    "slug": "chiang-mai",
-   "fetchedAt": "2026-12-29T07:23:50.601Z",
+   "fetchedAt": "2026-12-29T14:15:14.791Z",
    "current": {
-    "time": "2026-12-29T14:15",
-    "temp": 26.6,
-    "feels": 29.8,
-    "humidity": 59,
-    "wind": 3.1,
-    "code": 1,
-    "pm25": 14.3
+    "time": "2026-12-29T21:15",
+    "temp": 21.3,
+    "feels": 24.3,
+    "humidity": 83,
+    "wind": 0.3,
+    "code": 0,
+    "pm25": 42
    },
    "days": [
     {
      "date": "2026-12-29",
      "code": 3,
-     "max": 26.8,
+     "max": 27.6,
      "min": 16.3,
      "rainProb": 0,
      "rainMm": 0,
@@ -104,8 +104,8 @@
     {
      "date": "2026-12-30",
      "code": 3,
-     "max": 27.6,
-     "min": 17.6,
+     "max": 27.7,
+     "min": 18,
      "rainProb": 0,
      "rainMm": 0,
      "uv": 6.35
@@ -113,44 +113,44 @@
     {
      "date": "2026-12-31",
      "code": 3,
-     "max": 28.8,
-     "min": 19,
+     "max": 28.6,
+     "min": 18.7,
+     "rainProb": 0,
+     "rainMm": 0,
+     "uv": 6.15
+    },
+    {
+     "date": "2027-01-01",
+     "code": 3,
+     "max": 28.5,
+     "min": 19.1,
      "rainProb": 0,
      "rainMm": 0,
      "uv": 6.1
     },
     {
-     "date": "2027-01-01",
-     "code": 2,
-     "max": 29,
-     "min": 19.6,
-     "rainProb": 0,
+     "date": "2027-01-02",
+     "code": 3,
+     "max": 27.5,
+     "min": 19,
+     "rainProb": 2,
      "rainMm": 0,
      "uv": 6.35
     },
     {
-     "date": "2027-01-02",
-     "code": 2,
-     "max": 27.7,
-     "min": 19,
+     "date": "2027-01-03",
+     "code": 1,
+     "max": 27.6,
+     "min": 19.4,
      "rainProb": 2,
      "rainMm": 0,
      "uv": 6.4
     },
     {
-     "date": "2027-01-03",
-     "code": 0,
-     "max": 28,
-     "min": 19.1,
-     "rainProb": 2,
-     "rainMm": 0,
-     "uv": 6.2
-    },
-    {
      "date": "2027-01-04",
-     "code": 0,
+     "code": 2,
      "max": 28.1,
-     "min": 19,
+     "min": 18.9,
      "rainProb": 0,
      "rainMm": 0,
      "uv": 6.25
@@ -159,99 +159,99 @@
   },
   {
    "slug": "phuket",
-   "fetchedAt": "2026-12-29T07:23:50.601Z",
+   "fetchedAt": "2026-12-29T14:15:14.791Z",
    "current": {
-    "time": "2026-12-29T14:15",
-    "temp": 31.6,
-    "feels": 34.3,
-    "humidity": 58,
-    "wind": 19.3,
-    "code": 1,
-    "pm25": 13.8
+    "time": "2026-12-29T21:15",
+    "temp": 28.2,
+    "feels": 32.4,
+    "humidity": 77,
+    "wind": 12.1,
+    "code": 51,
+    "pm25": 9.2
    },
    "days": [
     {
      "date": "2026-12-29",
      "code": 51,
-     "max": 31.6,
+     "max": 32,
      "min": 25.7,
-     "rainProb": 20,
-     "rainMm": 0.3,
+     "rainProb": 51,
+     "rainMm": 0.4,
      "uv": 7.75
     },
     {
      "date": "2026-12-30",
      "code": 3,
-     "max": 31.3,
-     "min": 25.9,
-     "rainProb": 39,
+     "max": 31.5,
+     "min": 26,
+     "rainProb": 41,
      "rainMm": 0,
-     "uv": 7.8
-    },
-    {
-     "date": "2026-12-31",
-     "code": 53,
-     "max": 31.1,
-     "min": 25.3,
-     "rainProb": 86,
-     "rainMm": 2.7,
      "uv": 7.55
     },
     {
+     "date": "2026-12-31",
+     "code": 51,
+     "max": 31,
+     "min": 26.1,
+     "rainProb": 86,
+     "rainMm": 0.6,
+     "uv": 7.15
+    },
+    {
      "date": "2027-01-01",
-     "code": 80,
-     "max": 31.1,
-     "min": 25.6,
-     "rainProb": 67,
-     "rainMm": 2.7,
+     "code": 51,
+     "max": 30.9,
+     "min": 25.7,
+     "rainProb": 71,
+     "rainMm": 1.1,
      "uv": 7.8
     },
     {
      "date": "2027-01-02",
-     "code": 51,
+     "code": 53,
      "max": 31.5,
-     "min": 25.7,
+     "min": 25.9,
      "rainProb": 25,
-     "rainMm": 0.6,
-     "uv": 7.7
+     "rainMm": 2.2,
+     "uv": 7.75
     },
     {
      "date": "2027-01-03",
      "code": 51,
-     "max": 31,
-     "min": 26.1,
-     "rainProb": 65,
-     "rainMm": 1.8,
-     "uv": 6.6
+     "max": 31.2,
+     "min": 26.4,
+     "rainProb": 74,
+     "rainMm": 2.4,
+     "uv": 7.8
     },
     {
      "date": "2027-01-04",
      "code": 3,
      "max": 32,
-     "min": 26,
-     "rainProb": 59,
+     "min": 26.2,
+     "rainProb": 39,
      "rainMm": 0,
-     "uv": 7.6
+     "uv": 7.5
     }
    ]
   },
   {
    "slug": "pattaya",
-   "fetchedAt": "2026-12-29T07:23:50.601Z",
+   "fetchedAt": "2026-12-29T14:15:14.791Z",
    "current": {
-    "time": "2026-12-29T14:15",
-    "temp": 29.9,
-    "feels": 30.8,
-    "humidity": 43,
-    "wind": 12.4,
+    "time": "2026-12-29T21:15",
+    "temp": 24.4,
+    "feels": 25.4,
+    "humidity": 60,
+    "wind": 7.4,
     "code": 3,
-    "pm25": 7.3
+    "pm25": 11.8
    },
    "days": [
     {
      "date": "2026-12-29",
      "code": 3,
-     "max": 29.9,
+     "max": 30.7,
      "min": 20.4,
      "rainProb": 0,
      "rainMm": 0,
@@ -260,8 +260,8 @@
     {
      "date": "2026-12-30",
      "code": 3,
-     "max": 29.3,
-     "min": 21.5,
+     "max": 30.2,
+     "min": 21.7,
      "rainProb": 0,
      "rainMm": 0,
      "uv": 7.2
@@ -269,8 +269,8 @@
     {
      "date": "2026-12-31",
      "code": 3,
-     "max": 29.9,
-     "min": 21.9,
+     "max": 30.4,
+     "min": 22,
      "rainProb": 0,
      "rainMm": 0,
      "uv": 7.2
@@ -278,8 +278,8 @@
     {
      "date": "2027-01-01",
      "code": 3,
-     "max": 31.5,
-     "min": 22.2,
+     "max": 31.4,
+     "min": 22.8,
      "rainProb": 0,
      "rainMm": 0,
      "uv": 7.2
@@ -287,49 +287,49 @@
     {
      "date": "2027-01-02",
      "code": 3,
-     "max": 32.5,
-     "min": 22.9,
+     "max": 32.4,
+     "min": 23.7,
      "rainProb": 0,
      "rainMm": 0,
-     "uv": 6.9
+     "uv": 7.2
     },
     {
      "date": "2027-01-03",
-     "code": 1,
+     "code": 0,
      "max": 32.4,
-     "min": 24.3,
-     "rainProb": 22,
+     "min": 24.4,
+     "rainProb": 8,
      "rainMm": 0,
-     "uv": 7
+     "uv": 7.05
     },
     {
      "date": "2027-01-04",
      "code": 0,
      "max": 32.2,
-     "min": 23.8,
-     "rainProb": 6,
+     "min": 23.9,
+     "rainProb": 0,
      "rainMm": 0,
-     "uv": 7
+     "uv": 7.05
     }
    ]
   },
   {
    "slug": "khon-kaen",
-   "fetchedAt": "2026-12-29T07:23:50.601Z",
+   "fetchedAt": "2026-12-29T14:15:14.791Z",
    "current": {
-    "time": "2026-12-29T14:15",
-    "temp": 26.2,
-    "feels": 26.9,
-    "humidity": 44,
-    "wind": 5.9,
+    "time": "2026-12-29T21:15",
+    "temp": 19.7,
+    "feels": 21.1,
+    "humidity": 76,
+    "wind": 3,
     "code": 3,
-    "pm25": 11
+    "pm25": 30.5
    },
    "days": [
     {
      "date": "2026-12-29",
      "code": 3,
-     "max": 26.3,
+     "max": 27.5,
      "min": 13.5,
      "rainProb": 0,
      "rainMm": 0,
@@ -338,26 +338,26 @@
     {
      "date": "2026-12-30",
      "code": 3,
-     "max": 26.9,
-     "min": 15,
+     "max": 27.4,
+     "min": 15.6,
      "rainProb": 0,
      "rainMm": 0,
      "uv": 6.45
     },
     {
      "date": "2026-12-31",
-     "code": 3,
-     "max": 29.1,
-     "min": 16.5,
+     "code": 2,
+     "max": 29.5,
+     "min": 17,
      "rainProb": 0,
      "rainMm": 0,
-     "uv": 6.4
+     "uv": 6.3
     },
     {
      "date": "2027-01-01",
      "code": 3,
-     "max": 29.7,
-     "min": 18.7,
+     "max": 29.8,
+     "min": 19,
      "rainProb": 0,
      "rainMm": 0,
      "uv": 6.5
@@ -365,26 +365,26 @@
     {
      "date": "2027-01-02",
      "code": 3,
-     "max": 29.5,
+     "max": 29.3,
+     "min": 19.2,
+     "rainProb": 0,
+     "rainMm": 0,
+     "uv": 6.3
+    },
+    {
+     "date": "2027-01-03",
+     "code": 0,
+     "max": 28.1,
      "min": 19,
      "rainProb": 0,
      "rainMm": 0,
      "uv": 6.5
     },
     {
-     "date": "2027-01-03",
-     "code": 0,
-     "max": 28.1,
-     "min": 19.1,
-     "rainProb": 0,
-     "rainMm": 0,
-     "uv": 6.3
-    },
-    {
      "date": "2027-01-04",
      "code": 0,
      "max": 28.3,
-     "min": 17.9,
+     "min": 17.7,
      "rainProb": 0,
      "rainMm": 0,
      "uv": 6.3
@@ -393,21 +393,21 @@
   },
   {
    "slug": "korat",
-   "fetchedAt": "2026-12-29T07:23:50.601Z",
+   "fetchedAt": "2026-12-29T14:15:14.791Z",
    "current": {
-    "time": "2026-12-29T14:15",
-    "temp": 27.2,
-    "feels": 27.2,
-    "humidity": 38,
-    "wind": 9.8,
+    "time": "2026-12-29T21:15",
+    "temp": 20.6,
+    "feels": 21.3,
+    "humidity": 68,
+    "wind": 5.4,
     "code": 3,
-    "pm25": 6.5
+    "pm25": 18
    },
    "days": [
     {
      "date": "2026-12-29",
      "code": 3,
-     "max": 27.3,
+     "max": 28.7,
      "min": 14.7,
      "rainProb": 0,
      "rainMm": 0,
@@ -416,8 +416,8 @@
     {
      "date": "2026-12-30",
      "code": 3,
-     "max": 27.5,
-     "min": 15.5,
+     "max": 27.9,
+     "min": 16.4,
      "rainProb": 0,
      "rainMm": 0,
      "uv": 6.95
@@ -425,8 +425,8 @@
     {
      "date": "2026-12-31",
      "code": 3,
-     "max": 29.4,
-     "min": 16.3,
+     "max": 30.1,
+     "min": 17.1,
      "rainProb": 0,
      "rainMm": 0,
      "uv": 6.95
@@ -434,8 +434,8 @@
     {
      "date": "2027-01-01",
      "code": 3,
-     "max": 29.8,
-     "min": 17,
+     "max": 30.1,
+     "min": 18.1,
      "rainProb": 0,
      "rainMm": 0,
      "uv": 6.95
@@ -443,26 +443,26 @@
     {
      "date": "2027-01-02",
      "code": 3,
-     "max": 30.1,
-     "min": 19.5,
+     "max": 30.4,
+     "min": 20.1,
      "rainProb": 0,
      "rainMm": 0,
-     "uv": 6.65
+     "uv": 6.8
     },
     {
      "date": "2027-01-03",
      "code": 1,
      "max": 29.4,
-     "min": 20.2,
+     "min": 20.3,
      "rainProb": 0,
      "rainMm": 0,
-     "uv": 6.1
+     "uv": 6.3
     },
     {
      "date": "2027-01-04",
      "code": 0,
      "max": 29.1,
-     "min": 18.3,
+     "min": 18.7,
      "rainProb": 0,
      "rainMm": 0,
      "uv": 6.8
@@ -471,21 +471,21 @@
   },
   {
    "slug": "udon-thani",
-   "fetchedAt": "2026-12-29T07:23:50.601Z",
+   "fetchedAt": "2026-12-29T14:15:14.791Z",
    "current": {
-    "time": "2026-12-29T14:15",
-    "temp": 25.7,
-    "feels": 26.8,
-    "humidity": 45,
-    "wind": 3.3,
-    "code": 3,
-    "pm25": 13.7
+    "time": "2026-12-29T21:15",
+    "temp": 19.3,
+    "feels": 20.6,
+    "humidity": 74,
+    "wind": 1.9,
+    "code": 0,
+    "pm25": 25.5
    },
    "days": [
     {
      "date": "2026-12-29",
      "code": 3,
-     "max": 25.8,
+     "max": 26.8,
      "min": 12.8,
      "rainProb": 0,
      "rainMm": 0,
@@ -493,36 +493,36 @@
     },
     {
      "date": "2026-12-30",
-     "code": 2,
-     "max": 26.5,
-     "min": 13.9,
+     "code": 3,
+     "max": 26.8,
+     "min": 14.9,
      "rainProb": 0,
      "rainMm": 0,
-     "uv": 6.3
+     "uv": 6.25
     },
     {
      "date": "2026-12-31",
      "code": 3,
-     "max": 28.3,
+     "max": 28.7,
      "min": 16.1,
      "rainProb": 0,
      "rainMm": 0,
-     "uv": 6.3
+     "uv": 6.25
     },
     {
      "date": "2027-01-01",
-     "code": 2,
-     "max": 28.8,
-     "min": 18.7,
+     "code": 3,
+     "max": 29,
+     "min": 19,
      "rainProb": 0,
      "rainMm": 0,
      "uv": 6.35
     },
     {
      "date": "2027-01-02",
-     "code": 1,
-     "max": 28.4,
-     "min": 17.7,
+     "code": 3,
+     "max": 28.3,
+     "min": 17.8,
      "rainProb": 0,
      "rainMm": 0,
      "uv": 6.35
@@ -530,17 +530,17 @@
     {
      "date": "2027-01-03",
      "code": 0,
-     "max": 27.5,
-     "min": 17.9,
+     "max": 27.4,
+     "min": 17.8,
      "rainProb": 0,
      "rainMm": 0,
-     "uv": 6.1
+     "uv": 6.3
     },
     {
      "date": "2027-01-04",
      "code": 0,
      "max": 27.9,
-     "min": 17,
+     "min": 17.3,
      "rainProb": 0,
      "rainMm": 0,
      "uv": 6.15
@@ -549,21 +549,21 @@
   },
   {
    "slug": "chiang-rai",
-   "fetchedAt": "2026-12-29T07:23:50.601Z",
+   "fetchedAt": "2026-12-29T14:15:14.791Z",
    "current": {
-    "time": "2026-12-29T14:15",
-    "temp": 24.9,
-    "feels": 27.3,
-    "humidity": 65,
-    "wind": 6.5,
-    "code": 1,
-    "pm25": 16.6
+    "time": "2026-12-29T21:15",
+    "temp": 19.3,
+    "feels": 21.7,
+    "humidity": 88,
+    "wind": 2,
+    "code": 0,
+    "pm25": 30.4
    },
    "days": [
     {
      "date": "2026-12-29",
      "code": 45,
-     "max": 25.1,
+     "max": 25.8,
      "min": 14.1,
      "rainProb": 0,
      "rainMm": 0,
@@ -571,9 +571,9 @@
     },
     {
      "date": "2026-12-30",
-     "code": 45,
-     "max": 26.7,
-     "min": 15.1,
+     "code": 2,
+     "max": 27,
+     "min": 15,
      "rainProb": 0,
      "rainMm": 0,
      "uv": 6.2
@@ -581,45 +581,45 @@
     {
      "date": "2026-12-31",
      "code": 45,
-     "max": 27.2,
-     "min": 15.5,
+     "max": 27.4,
+     "min": 15.7,
      "rainProb": 0,
      "rainMm": 0,
-     "uv": 6.25
+     "uv": 5.95
     },
     {
      "date": "2027-01-01",
      "code": 3,
      "max": 28.1,
-     "min": 17.7,
-     "rainProb": 12,
+     "min": 17.6,
+     "rainProb": 0,
      "rainMm": 0,
-     "uv": 6
+     "uv": 5.95
     },
     {
      "date": "2027-01-02",
      "code": 2,
-     "max": 26.7,
-     "min": 17.5,
-     "rainProb": 22,
+     "max": 27,
+     "min": 17.7,
+     "rainProb": 10,
      "rainMm": 0,
-     "uv": 6.25
+     "uv": 6.1
     },
     {
      "date": "2027-01-03",
      "code": 1,
-     "max": 27.2,
-     "min": 17.5,
-     "rainProb": 10,
+     "max": 27.1,
+     "min": 17.7,
+     "rainProb": 8,
      "rainMm": 0,
-     "uv": 6
+     "uv": 6.2
     },
     {
      "date": "2027-01-04",
      "code": 1,
      "max": 26.6,
-     "min": 16.9,
-     "rainProb": 0,
+     "min": 16.6,
+     "rainProb": 6,
      "rainMm": 0,
      "uv": 6.1
     }
@@ -627,99 +627,99 @@
   },
   {
    "slug": "hat-yai",
-   "fetchedAt": "2026-12-29T07:23:50.601Z",
+   "fetchedAt": "2026-12-29T14:15:14.791Z",
    "current": {
-    "time": "2026-12-29T14:15",
-    "temp": 30.5,
-    "feels": 32.8,
-    "humidity": 62,
-    "wind": 20,
-    "code": 3,
-    "pm25": 18
+    "time": "2026-12-29T21:15",
+    "temp": 26.6,
+    "feels": 31.6,
+    "humidity": 85,
+    "wind": 7.6,
+    "code": 2,
+    "pm25": 15.9
    },
    "days": [
     {
      "date": "2026-12-29",
      "code": 3,
-     "max": 31.2,
+     "max": 31.4,
      "min": 24.8,
-     "rainProb": 17,
+     "rainProb": 49,
      "rainMm": 0,
      "uv": 6.1
     },
     {
      "date": "2026-12-30",
      "code": 51,
-     "max": 30.4,
-     "min": 24.7,
-     "rainProb": 92,
-     "rainMm": 1.8,
-     "uv": 7.35
+     "max": 30.1,
+     "min": 24.8,
+     "rainProb": 93,
+     "rainMm": 2.1,
+     "uv": 6.25
     },
     {
      "date": "2026-12-31",
-     "code": 80,
-     "max": 30.9,
-     "min": 23.8,
-     "rainProb": 58,
-     "rainMm": 5,
-     "uv": 7.85
+     "code": 51,
+     "max": 31,
+     "min": 24.5,
+     "rainProb": 74,
+     "rainMm": 1.9,
+     "uv": 6.95
     },
     {
      "date": "2027-01-01",
      "code": 51,
-     "max": 30.7,
+     "max": 30.8,
      "min": 24,
-     "rainProb": 50,
-     "rainMm": 0.4,
-     "uv": 7.9
+     "rainProb": 35,
+     "rainMm": 0.2,
+     "uv": 7.35
     },
     {
      "date": "2027-01-02",
      "code": 51,
-     "max": 30.9,
-     "min": 24.2,
-     "rainProb": 18,
-     "rainMm": 0.7,
-     "uv": 7.4
+     "max": 30.6,
+     "min": 24.7,
+     "rainProb": 31,
+     "rainMm": 0.6,
+     "uv": 7.65
     },
     {
      "date": "2027-01-03",
-     "code": 80,
-     "max": 29,
-     "min": 24.2,
-     "rainProb": 81,
-     "rainMm": 11.4,
-     "uv": 7.85
+     "code": 53,
+     "max": 30,
+     "min": 24.8,
+     "rainProb": 87,
+     "rainMm": 5.5,
+     "uv": 7.9
     },
     {
      "date": "2027-01-04",
      "code": 51,
-     "max": 29.9,
-     "min": 24.1,
-     "rainProb": 86,
-     "rainMm": 3.3,
-     "uv": 7.7
+     "max": 30.4,
+     "min": 24.3,
+     "rainProb": 85,
+     "rainMm": 3.6,
+     "uv": 7.75
     }
    ]
   },
   {
    "slug": "hua-hin",
-   "fetchedAt": "2026-12-29T07:23:50.601Z",
+   "fetchedAt": "2026-12-29T14:15:14.791Z",
    "current": {
-    "time": "2026-12-29T14:15",
-    "temp": 28.6,
-    "feels": 29.4,
-    "humidity": 49,
-    "wind": 17,
-    "code": 2,
-    "pm25": 16.2
+    "time": "2026-12-29T21:15",
+    "temp": 24.6,
+    "feels": 26.8,
+    "humidity": 68,
+    "wind": 6,
+    "code": 1,
+    "pm25": 22.6
    },
    "days": [
     {
      "date": "2026-12-29",
      "code": 3,
-     "max": 28.7,
+     "max": 29.7,
      "min": 20.9,
      "rainProb": 0,
      "rainMm": 0,
@@ -728,25 +728,25 @@
     {
      "date": "2026-12-30",
      "code": 3,
-     "max": 29.8,
-     "min": 21.4,
+     "max": 30.3,
+     "min": 21.9,
      "rainProb": 0,
      "rainMm": 0,
-     "uv": 7.2
+     "uv": 7.15
     },
     {
      "date": "2026-12-31",
      "code": 3,
-     "max": 30.3,
-     "min": 21.6,
+     "max": 30.4,
+     "min": 21.7,
      "rainProb": 0,
      "rainMm": 0,
-     "uv": 7.2
+     "uv": 6.6
     },
     {
      "date": "2027-01-01",
      "code": 3,
-     "max": 29.9,
+     "max": 30.3,
      "min": 21.3,
      "rainProb": 0,
      "rainMm": 0,
@@ -756,48 +756,48 @@
      "date": "2027-01-02",
      "code": 3,
      "max": 30.4,
-     "min": 22.9,
+     "min": 23.1,
      "rainProb": 0,
      "rainMm": 0,
      "uv": 7.2
     },
     {
      "date": "2027-01-03",
-     "code": 1,
-     "max": 30.4,
-     "min": 24.1,
+     "code": 0,
+     "max": 30.5,
+     "min": 24.3,
      "rainProb": 4,
      "rainMm": 0,
-     "uv": 7
+     "uv": 7.2
     },
     {
      "date": "2027-01-04",
      "code": 1,
-     "max": 30.6,
-     "min": 24,
-     "rainProb": 0,
+     "max": 30.8,
+     "min": 23.9,
+     "rainProb": 2,
      "rainMm": 0,
-     "uv": 7.05
+     "uv": 7
     }
    ]
   },
   {
    "slug": "nonthaburi",
-   "fetchedAt": "2026-12-29T07:23:50.601Z",
+   "fetchedAt": "2026-12-29T14:15:14.791Z",
    "current": {
-    "time": "2026-12-29T14:15",
-    "temp": 29.2,
-    "feels": 30.9,
-    "humidity": 44,
-    "wind": 7.4,
-    "code": 3,
-    "pm25": 18.4
+    "time": "2026-12-29T21:15",
+    "temp": 24.5,
+    "feels": 25.9,
+    "humidity": 62,
+    "wind": 6.8,
+    "code": 1,
+    "pm25": 29.9
    },
    "days": [
     {
      "date": "2026-12-29",
      "code": 3,
-     "max": 29.2,
+     "max": 30.2,
      "min": 18.8,
      "rainProb": 0,
      "rainMm": 0,
@@ -806,8 +806,8 @@
     {
      "date": "2026-12-30",
      "code": 3,
-     "max": 30.1,
-     "min": 18.6,
+     "max": 30.8,
+     "min": 19.1,
      "rainProb": 0,
      "rainMm": 0,
      "uv": 7
@@ -815,8 +815,8 @@
     {
      "date": "2026-12-31",
      "code": 3,
-     "max": 31.1,
-     "min": 20.3,
+     "max": 31.8,
+     "min": 20.9,
      "rainProb": 0,
      "rainMm": 0,
      "uv": 7.05
@@ -824,35 +824,35 @@
     {
      "date": "2027-01-01",
      "code": 3,
-     "max": 32.8,
-     "min": 21.7,
+     "max": 32.9,
+     "min": 22.3,
      "rainProb": 0,
      "rainMm": 0,
-     "uv": 7.05
+     "uv": 6.9
     },
     {
      "date": "2027-01-02",
      "code": 3,
-     "max": 33,
-     "min": 21.9,
+     "max": 33.3,
+     "min": 22.9,
      "rainProb": 0,
      "rainMm": 0,
-     "uv": 7
+     "uv": 6.6
     },
     {
      "date": "2027-01-03",
-     "code": 0,
-     "max": 33.1,
+     "code": 2,
+     "max": 32.9,
      "min": 23.6,
-     "rainProb": 12,
+     "rainProb": 4,
      "rainMm": 0,
-     "uv": 6.8
+     "uv": 5.1
     },
     {
      "date": "2027-01-04",
-     "code": 0,
+     "code": 1,
      "max": 32.8,
-     "min": 22.9,
+     "min": 22.7,
      "rainProb": 2,
      "rainMm": 0,
      "uv": 6.9
