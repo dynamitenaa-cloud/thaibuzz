@@ -1,0 +1,94 @@
+{
+  "slug": "20261229-8a4aecaf",
+  "title": "เบนฟิกา พบ สปอร์ติงลิสบอน: เดือดเต็มข้อเหินฟ้าซัดรวม 4 เม็ด",
+  "excerpt": "เบนฟิกาเปิดบ้านเชือดสปอร์ติงลิสบอน 3-1 ส่งท้ายปี 2026 รั้งรองฝ่าพรีเมียนลีกโปรตุเกส ด้านแฟนบอลแห่ต้อนรับรถบัสสุดเดือดจุดพลุตระการตา",
+  "summary": [
+    "เบนฟิกาเปิดรังไล่อัดสปอร์ติงลิสบอน 3-1 เก็บสามแต้มสำคัญส่งท้ายปี",
+    "เกมนี้ได้ประตูจากพาวลิดิส, เปรสเตียนนี่ และลูกีบากิโอ ช่วยทีมรั้งรองจ่าฝูง"
+  ],
+  "sections": [
+    {
+      "heading": "เปิดศึกเดือดลิสบอน",
+      "paragraphs": [
+        "เกมพรีเมียนลีกโปรตุเกส นัดส่งท้ายปี 2026 ที่สนามเอสตาดิโอ ดา ลูซ์ เบนฟิกาเปิดบ้านรับการมาเยือนของคู่อริร่วมเมืองอย่างสปอร์ติงลิสบอน โดยก่อนเกมแฟนบอลเจ้าถิ่นรวมตัวจุดพลุต้อนรับรถบัสทีมรักอย่างคึกคัก",
+        "เริ่มเกมมาได้เพียง 5 นาที ทีมเยือนช็อกแฟนเจ้าบ้านก่อนจากโรดริโก ซาลาซาร์ แต่เบนฟิกาไม่ยอมแพ้ง่าย ๆ ไล่ตีเสมอ 1-1 จากวานเกลิส พาวลิดิส นาทีที่ 25 ก่อนที่จานลูกา เปรสเตียนนี่ จะบวกสกอร์เพิ่มให้เจ้าถิ่นพลิกนำ 2-1 ในครึ่งแรก"
+      ]
+    },
+    {
+      "heading": "ย้ำชัยท้ายเกม",
+      "paragraphs": [
+        "ครึ่งหลังทั้งสองทีมเปิดเกมแลกกันอย่างดุเดือดท่ามกลางเสียงเชียร์กระหึ่มสนาม",
+        "ช่วงทดเจ็บนาทีที่ 90+1 โอดิ ลูกีบากิโอ ซัดประตูปิดกล่องช่วยให้เบนฟิกาเปิดบ้านเอาชนะสปอร์ติงลิสบอนไปอย่างสนุก 3-1 คว้าสามแต้มเต็มรั้งรองจ่าฝูงลีกโปรตุเกสได้อย่างเหนียวแน่น"
+      ]
+    }
+  ],
+  "timeline": [],
+  "faq": [],
+  "tags": [
+    "เบนฟิกา",
+    "สปอร์ติงลิสบอน",
+    "พรีเมียนลีกโปรตุเกส",
+    "ฟุตบอลโปรตุเกส"
+  ],
+  "entities": [
+    {
+      "name": "เบนฟิกา",
+      "type": "group"
+    },
+    {
+      "name": "สปอร์ติงลิสบอน",
+      "type": "group"
+    }
+  ],
+  "category": "กีฬา",
+  "thumb": "/thumbs/20261229-8a4aecaf.jpg",
+  "thumbSm": "/thumbs/20261229-8a4aecaf-sm.webp",
+  "thumbClean": "/thumbs/20261229-8a4aecaf-clean.webp",
+  "thumbLg": "/thumbs/20261229-8a4aecaf-clean.webp",
+  "imageAlt": "นักเตะเบนฟิกาฉลองชัยชนะ",
+  "imageCredit": "BBC",
+  "createdAt": "2026-12-29T22:49:53.031Z",
+  "traffic": 1000,
+  "keyword": "เบนฟิกา พบ สปอร์ติงลิสบอน",
+  "format": "brief",
+  "hook": "เบนฟิกาเปิดบ้านเชือดสปอร์ติง 3-1 ส่งท้ายปี",
+  "question": "คืนนี้คุณเชียร์ทีมไหนในศึกลิสบอนดาร์บี้?",
+  "poll": [
+    "เบนฟิกา",
+    "สปอร์ติงลิสบอน",
+    "เสมอ"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "sources": [
+    {
+      "title": "Benfica vs Sporting CP: Portuguese Primeira Liga stats & head-to-head",
+      "url": "https://www.bbc.com/sport/football/live/cq9vvn4nreldt",
+      "source": "BBC"
+    },
+    {
+      "title": "Preview: Benfica vs Sporting Lisbon - prediction, team news, lineups",
+      "url": "https://www.sportsmole.co.uk/football/benfica/preview/benfica-vs-sporting-lisbon-prediction-team-news-lineups_611907.html",
+      "source": "Sports Mole"
+    },
+    {
+      "title": "'Game's back' - Viewers in awe as fans light flares to welcome bus for derby",
+      "url": "https://www.thesun.co.uk/sport/41548624/sporting-benfica-bus-derby-fans-flares-liga-portugal/",
+      "source": "The Sun"
+    },
+    {
+      "title": "ครึ่งแรก: เบนฟิก้า 2-1 สปอร์ติง ลิสบอน เพรสเทียนนี่ทำประตู ปาฟลิดิสและซาลาซาร์ยิง",
+      "url": "https://m.dongqiudi.com/th/article/100111177",
+      "source": "懂球帝"
+    },
+    {
+      "title": "Idrissa Doumbia บรรลุข้อตกลงย้ายร่วม Marítimo แบบฟรีค่าตัว สัญญาถึงสิ้นซีซั่น",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5GMFI5eUgwb2g1RVNsWjAwVU1WTlBQZnFtV2lpNUhWZk0wMnJfTm0tdURjZ1p2UjhrMU5TWHNIMUduWHpHc0d6TUlfNTFoTFk?oc=5",
+      "source": "懂球帝"
+    },
+    {
+      "title": "กูรูโปรตุเกสเชื่อ บรูโน แฟร์นันด์ส เกี่ยวข้องกับช่วงตกต่ำของ สปอร์ติง แมนฯ ยูไนเต็ด และทีมชาติโปรตุเกส",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1CZkM1LTFDRlZzMWxTN0d3ejlET1ZQX2ZrTlktQVIwMGZ3clRBLUFIS3dVT3hxTXpWSzlSSnJxendWZFdDdVVmbjRXRTZiWkw0ZzBtN0Q4bw?oc=5",
+      "source": "懂球帝"
+    }
+  ]
+}
