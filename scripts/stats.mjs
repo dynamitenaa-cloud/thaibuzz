@@ -25,8 +25,8 @@ try {
 } catch (e) { console.log('page:', e.message); }
 // 12/29: 첫 댓글 (#200) 원인 확인용 — 토큰에 허락된 권한 이름만 출력 (토큰 값은 출력 안 함)
 try {
-  const perms = await get('me/permissions');
-  console.log(`토큰 권한: ${perms.data.filter((x) => x.status === 'granted').map((x) => x.permission).join(', ') || '(없음)'}`);
+  const d = (await get('debug_token', { input_token: TOKEN })).data || {};
+  console.log(`토큰 권한: ${(d.scopes || []).join(', ') || '(없음)'} | 유효 ${d.is_valid}`);
 } catch (e) { console.log('토큰 권한:', e.message); }
 try {
   for (const metric of ['page_post_engagements', 'page_impressions', 'page_impressions_unique', 'page_views_total', 'page_daily_follows', 'page_fan_adds', 'page_video_views']) {
