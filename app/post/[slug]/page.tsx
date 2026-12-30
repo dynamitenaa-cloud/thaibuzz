@@ -76,7 +76,10 @@ export default async function PostPage({ params }: P) {
   const more = all.filter((x) => x.slug !== p.slug && !rel.includes(x)).slice(0, 4);
   const L = layoutOf(p);
   const rm = rel[0] ?? more[0]; // กล่อง "อ่านเพิ่มเติม" กลางบทความ
-  const relGrid = rel.filter((x) => x !== rm).slice(0, 4);
+  const relRest = rel.filter((x) => x !== rm);
+  // 글 끝 바로 아래 관련 글 2개(모바일에선 하단 그리드가 사이드바 뒤라 3,800px 아래, 2026-12-31 체류 개선)
+  const endRm = relRest.slice(0, 2);
+  const relGrid = relRest.slice(2, 6);
   const moreGrid = more.filter((x) => x !== rm);
 
   return (
@@ -247,6 +250,8 @@ export default async function PostPage({ params }: P) {
               <span><b>ดูสินค้าที่เกี่ยวข้องกับ “{p.keyword}”</b> บน Shopee<small>ลิงก์พันธมิตร — เราอาจได้รับค่าคอมมิชชันจากการซื้อ</small></span>
             </a>
           )}
+
+          {endRm.map((x) => <ReadMore key={x.slug} p={x} />)}
 
           {/* 글이 2개 이상인 태그만 페이지가 있으므로 링크, 나머지는 텍스트 */}
           <div className="tags">{p.tags.map((t) => (tagHasPage(t) ? <a key={t} href={tagUrl(t)} className="chip">#{t}</a> : <span key={t} className="chip">#{t}</span>))}</div>
