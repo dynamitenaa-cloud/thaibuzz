@@ -825,7 +825,7 @@
    "id": "401878730",
    "date": "2026-12-30T19:30Z",
    "status": "in",
-   "detail": "HT",
+   "detail": "58'",
    "home": "Coventry City",
    "away": "Brentford",
    "hs": "1",
@@ -855,16 +855,16 @@
    ],
    "stats": {
     "h": {
-     "foul": "6",
+     "foul": "7",
      "cor": "0",
-     "pos": "29.8",
-     "sot": "5",
-     "sh": "7"
+     "pos": "30",
+     "sot": "6",
+     "sh": "11"
     },
     "a": {
-     "foul": "5",
-     "cor": "7",
-     "pos": "70.2",
+     "foul": "6",
+     "cor": "8",
+     "pos": "70",
      "sot": "4",
      "sh": "9"
     }
@@ -874,7 +874,7 @@
    "id": "401879193",
    "date": "2026-12-30T19:30Z",
    "status": "in",
-   "detail": "HT",
+   "detail": "54'",
    "home": "Crystal Palace",
    "away": "AFC Bournemouth",
    "hs": "0",
@@ -885,18 +885,18 @@
    "events": [],
    "stats": {
     "h": {
-     "foul": "4",
+     "foul": "6",
      "cor": "1",
-     "pos": "47.5",
+     "pos": "42.5",
      "sot": "0",
      "sh": "4"
     },
     "a": {
      "foul": "7",
-     "cor": "3",
-     "pos": "52.5",
+     "cor": "6",
+     "pos": "57.5",
      "sot": "3",
-     "sh": "11"
+     "sh": "13"
     }
    }
   },
@@ -904,7 +904,7 @@
    "id": "401879191",
    "date": "2026-12-30T19:30Z",
    "status": "in",
-   "detail": "HT",
+   "detail": "60'",
    "home": "Fulham",
    "away": "Arsenal",
    "hs": "1",
@@ -934,18 +934,18 @@
    ],
    "stats": {
     "h": {
-     "foul": "4",
+     "foul": "6",
      "cor": "1",
-     "pos": "36.2",
+     "pos": "39.4",
      "sot": "1",
-     "sh": "5"
+     "sh": "6"
     },
     "a": {
      "foul": "6",
-     "cor": "4",
-     "pos": "63.8",
+     "cor": "5",
+     "pos": "60.6",
      "sot": "6",
-     "sh": "8"
+     "sh": "9"
     }
    }
   },
@@ -953,7 +953,7 @@
    "id": "401879188",
    "date": "2026-12-30T19:30Z",
    "status": "in",
-   "detail": "HT",
+   "detail": "59'",
    "home": "Manchester United",
    "away": "Sunderland",
    "hs": "1",
@@ -971,16 +971,16 @@
    ],
    "stats": {
     "h": {
-     "foul": "9",
+     "foul": "11",
      "cor": "0",
-     "pos": "63.7",
+     "pos": "63.6",
      "sot": "2",
-     "sh": "2"
+     "sh": "5"
     },
     "a": {
-     "foul": "9",
+     "foul": "12",
      "cor": "2",
-     "pos": "36.3",
+     "pos": "36.4",
      "sot": "0",
      "sh": "2"
     }
@@ -990,11 +990,11 @@
    "id": "401879187",
    "date": "2026-12-30T19:30Z",
    "status": "in",
-   "detail": "HT",
+   "detail": "59'",
    "home": "Newcastle United",
    "away": "Nottingham Forest",
    "hs": "2",
-   "as": "0",
+   "as": "1",
    "venue": "St. James' Park",
    "city": "Newcastle-upon-Tyne",
    "country": "England",
@@ -1010,22 +1010,28 @@
      "side": "h",
      "type": "goal",
      "player": "Harvey Barnes"
+    },
+    {
+     "min": "49'",
+     "side": "a",
+     "type": "goal",
+     "player": "Liam Delap"
     }
    ],
    "stats": {
     "h": {
-     "foul": "5",
+     "foul": "7",
      "cor": "6",
-     "pos": "50.5",
+     "pos": "45.8",
      "sot": "7",
      "sh": "9"
     },
     "a": {
-     "foul": "4",
-     "cor": "4",
-     "pos": "49.5",
-     "sot": "3",
-     "sh": "7"
+     "foul": "5",
+     "cor": "6",
+     "pos": "54.2",
+     "sot": "6",
+     "sh": "13"
     }
    }
   },
@@ -1033,29 +1039,42 @@
    "id": "401879194",
    "date": "2026-12-30T20:15Z",
    "status": "in",
-   "detail": "12'",
+   "detail": "32'",
    "home": "Aston Villa",
    "away": "Liverpool",
-   "hs": "0",
+   "hs": "2",
    "as": "0",
    "venue": "Villa Park",
    "city": "Birmingham",
    "country": "England",
-   "events": [],
+   "events": [
+    {
+     "min": "21'",
+     "side": "h",
+     "type": "goal",
+     "player": "Pau Torres"
+    },
+    {
+     "min": "26'",
+     "side": "h",
+     "type": "pen",
+     "player": "John McGinn"
+    }
+   ],
    "stats": {
     "h": {
      "foul": "0",
-     "cor": "0",
-     "pos": "58.7",
-     "sot": "0",
-     "sh": "1"
+     "cor": "5",
+     "pos": "53.3",
+     "sot": "6",
+     "sh": "10"
     },
     "a": {
-     "foul": "2",
+     "foul": "3",
      "cor": "0",
-     "pos": "41.3",
+     "pos": "46.7",
      "sot": "0",
-     "sh": "0"
+     "sh": "3"
     }
    }
   },
@@ -1063,7 +1082,7 @@
    "id": "401879189",
    "date": "2026-12-30T20:15Z",
    "status": "in",
-   "detail": "13'",
+   "detail": "33'",
    "home": "Ipswich Town",
    "away": "Chelsea",
    "hs": "0",
@@ -1074,18 +1093,18 @@
    "events": [],
    "stats": {
     "h": {
-     "foul": "0",
+     "foul": "2",
      "cor": "1",
-     "pos": "48.2",
+     "pos": "39.3",
      "sot": "1",
-     "sh": "1"
+     "sh": "2"
     },
     "a": {
-     "foul": "1",
+     "foul": "6",
      "cor": "0",
-     "pos": "51.8",
-     "sot": "0",
-     "sh": "0"
+     "pos": "60.7",
+     "sot": "2",
+     "sh": "4"
     }
    }
   },
@@ -1337,5 +1356,5 @@
    "country": "England"
   }
  ],
- "updatedAt": "2026-12-30T20:27:54.612Z"
+ "updatedAt": "2026-12-30T20:48:23.716Z"
 }
