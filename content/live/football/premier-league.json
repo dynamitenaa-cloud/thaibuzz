@@ -5,14 +5,14 @@
   {
    "rank": 1,
    "team": "Arsenal",
-   "p": 17,
-   "w": 11,
+   "p": 18,
+   "w": 12,
    "d": 5,
    "l": 1,
-   "gf": 29,
-   "ga": 15,
-   "gd": 14,
-   "pts": 38
+   "gf": 31,
+   "ga": 16,
+   "gd": 15,
+   "pts": 41
   },
   {
    "rank": 2,
@@ -40,6 +40,18 @@
   },
   {
    "rank": 4,
+   "team": "Liverpool",
+   "p": 18,
+   "w": 9,
+   "d": 6,
+   "l": 3,
+   "gf": 29,
+   "ga": 19,
+   "gd": 10,
+   "pts": 33
+  },
+  {
+   "rank": 5,
    "team": "Leeds United",
    "p": 18,
    "w": 8,
@@ -51,67 +63,67 @@
    "pts": 30
   },
   {
-   "rank": 5,
-   "team": "Liverpool",
-   "p": 17,
-   "w": 8,
-   "d": 6,
-   "l": 3,
-   "gf": 24,
-   "ga": 17,
-   "gd": 7,
-   "pts": 30
-  },
-  {
    "rank": 6,
-   "team": "Aston Villa",
-   "p": 17,
+   "team": "Brentford",
+   "p": 18,
    "w": 7,
-   "d": 7,
+   "d": 8,
    "l": 3,
-   "gf": 31,
-   "ga": 23,
-   "gd": 8,
-   "pts": 28
+   "gf": 32,
+   "ga": 18,
+   "gd": 14,
+   "pts": 29
   },
   {
    "rank": 7,
-   "team": "Brentford",
-   "p": 17,
-   "w": 6,
-   "d": 8,
-   "l": 3,
-   "gf": 29,
-   "ga": 17,
-   "gd": 12,
-   "pts": 26
+   "team": "Chelsea",
+   "p": 18,
+   "w": 9,
+   "d": 2,
+   "l": 7,
+   "gf": 37,
+   "ga": 30,
+   "gd": 7,
+   "pts": 29
   },
   {
    "rank": 8,
-   "team": "Chelsea",
-   "p": 17,
-   "w": 8,
-   "d": 2,
-   "l": 7,
+   "team": "Aston Villa",
+   "p": 18,
+   "w": 7,
+   "d": 7,
+   "l": 4,
    "gf": 33,
-   "ga": 30,
-   "gd": 3,
-   "pts": 26
+   "ga": 28,
+   "gd": 5,
+   "pts": 28
   },
   {
    "rank": 9,
    "team": "Newcastle United",
-   "p": 17,
+   "p": 18,
    "w": 7,
-   "d": 4,
+   "d": 5,
    "l": 6,
-   "gf": 26,
-   "ga": 23,
+   "gf": 28,
+   "ga": 25,
    "gd": 3,
-   "pts": 25
+   "pts": 26
   },
   {
    "rank": 10,
+   "team": "AFC Bournemouth",
+   "p": 18,
+   "w": 7,
+   "d": 5,
+   "l": 6,
+   "gf": 24,
+   "ga": 23,
+   "gd": 1,
+   "pts": 26
+  },
+  {
+   "rank": 11,
    "team": "Hull City",
    "p": 18,
    "w": 6,
@@ -123,7 +135,7 @@
    "pts": 25
   },
   {
-   "rank": 11,
+   "rank": 12,
    "team": "Tottenham Hotspur",
    "p": 18,
    "w": 6,
@@ -135,19 +147,19 @@
    "pts": 24
   },
   {
-   "rank": 12,
-   "team": "AFC Bournemouth",
-   "p": 17,
-   "w": 6,
-   "d": 5,
-   "l": 6,
-   "gf": 22,
-   "ga": 23,
-   "gd": -1,
-   "pts": 23
+   "rank": 13,
+   "team": "Nottingham Forest",
+   "p": 18,
+   "w": 4,
+   "d": 7,
+   "l": 7,
+   "gf": 19,
+   "ga": 25,
+   "gd": -6,
+   "pts": 19
   },
   {
-   "rank": 13,
+   "rank": 14,
    "team": "Everton",
    "p": 18,
    "w": 4,
@@ -159,87 +171,75 @@
    "pts": 19
   },
   {
-   "rank": 14,
-   "team": "Nottingham Forest",
-   "p": 17,
-   "w": 4,
-   "d": 6,
-   "l": 7,
-   "gf": 17,
-   "ga": 23,
-   "gd": -6,
-   "pts": 18
-  },
-  {
    "rank": 15,
-   "team": "Sunderland",
-   "p": 17,
+   "team": "Manchester United",
+   "p": 18,
    "w": 4,
    "d": 5,
-   "l": 8,
-   "gf": 16,
-   "ga": 25,
-   "gd": -9,
+   "l": 9,
+   "gf": 25,
+   "ga": 35,
+   "gd": -10,
    "pts": 17
   },
   {
    "rank": 16,
-   "team": "Coventry City",
-   "p": 17,
-   "w": 5,
-   "d": 1,
-   "l": 11,
-   "gf": 18,
-   "ga": 37,
-   "gd": -19,
-   "pts": 16
+   "team": "Sunderland",
+   "p": 18,
+   "w": 4,
+   "d": 5,
+   "l": 9,
+   "gf": 16,
+   "ga": 27,
+   "gd": -11,
+   "pts": 17
   },
   {
    "rank": 17,
-   "team": "Manchester United",
-   "p": 17,
-   "w": 3,
-   "d": 5,
-   "l": 9,
-   "gf": 23,
-   "ga": 35,
-   "gd": -12,
-   "pts": 14
+   "team": "Coventry City",
+   "p": 18,
+   "w": 5,
+   "d": 1,
+   "l": 12,
+   "gf": 19,
+   "ga": 40,
+   "gd": -21,
+   "pts": 16
   },
   {
    "rank": 18,
    "team": "Fulham",
-   "p": 17,
+   "p": 18,
    "w": 2,
    "d": 7,
-   "l": 8,
-   "gf": 15,
-   "ga": 27,
-   "gd": -12,
+   "l": 9,
+   "gf": 16,
+   "ga": 29,
+   "gd": -13,
    "pts": 13
   },
   {
    "rank": 19,
    "team": "Crystal Palace",
-   "p": 17,
+   "p": 18,
    "w": 3,
    "d": 4,
-   "l": 10,
+   "l": 11,
    "gf": 23,
-   "ga": 39,
-   "gd": -16,
+   "ga": 41,
+   "gd": -18,
    "pts": 13
   },
   {
    "rank": 20,
    "team": "Ipswich Town",
-   "p": 17,
+   "p": 18,
    "w": 3,
    "d": 4,
-   "l": 10,
+   "l": 11,
    "gf": 18,
-   "ga": 35,
-   "gd": -17,
+   "ga": 39,
+   "gd": -21,
    "pts": 13
   }
  ],
@@ -818,18 +818,16 @@
      "sh": "9"
     }
    }
-  }
- ],
- "fixtures": [
+  },
   {
    "id": "401878730",
    "date": "2026-12-30T19:30Z",
-   "status": "in",
-   "detail": "58'",
+   "status": "post",
+   "detail": "FT",
    "home": "Coventry City",
    "away": "Brentford",
    "hs": "1",
-   "as": "2",
+   "as": "3",
    "venue": "Coventry Building Society Arena",
    "city": "Coventry",
    "country": "England",
@@ -851,60 +849,85 @@
      "side": "a",
      "type": "pen",
      "player": "Igor Thiago"
+    },
+    {
+     "min": "66'",
+     "side": "h",
+     "type": "red",
+     "player": "Frank Onyeka"
+    },
+    {
+     "min": "87'",
+     "side": "a",
+     "type": "goal",
+     "player": "Fábio Carvalho"
     }
    ],
    "stats": {
     "h": {
-     "foul": "7",
-     "cor": "0",
-     "pos": "30",
-     "sot": "6",
-     "sh": "11"
+     "foul": "11",
+     "cor": "2",
+     "pos": "29.2",
+     "sot": "5",
+     "sh": "14"
     },
     "a": {
-     "foul": "6",
-     "cor": "8",
-     "pos": "70",
-     "sot": "4",
-     "sh": "9"
+     "foul": "9",
+     "cor": "9",
+     "pos": "70.8",
+     "sot": "8",
+     "sh": "17"
     }
    }
   },
   {
    "id": "401879193",
    "date": "2026-12-30T19:30Z",
-   "status": "in",
-   "detail": "54'",
+   "status": "post",
+   "detail": "FT",
    "home": "Crystal Palace",
    "away": "AFC Bournemouth",
    "hs": "0",
-   "as": "0",
+   "as": "2",
    "venue": "Selhurst Park",
    "city": "London",
    "country": "England",
-   "events": [],
+   "events": [
+    {
+     "min": "72'",
+     "side": "a",
+     "type": "goal",
+     "player": "David Brooks"
+    },
+    {
+     "min": "90'+2'",
+     "side": "a",
+     "type": "pen",
+     "player": "Justin Kluivert"
+    }
+   ],
    "stats": {
     "h": {
-     "foul": "6",
-     "cor": "1",
-     "pos": "42.5",
-     "sot": "0",
-     "sh": "4"
+     "foul": "14",
+     "cor": "3",
+     "pos": "43.7",
+     "sot": "1",
+     "sh": "8"
     },
     "a": {
-     "foul": "7",
-     "cor": "6",
-     "pos": "57.5",
-     "sot": "3",
-     "sh": "13"
+     "foul": "11",
+     "cor": "7",
+     "pos": "56.3",
+     "sot": "6",
+     "sh": "20"
     }
    }
   },
   {
    "id": "401879191",
    "date": "2026-12-30T19:30Z",
-   "status": "in",
-   "detail": "60'",
+   "status": "post",
+   "detail": "FT",
    "home": "Fulham",
    "away": "Arsenal",
    "hs": "1",
@@ -934,29 +957,29 @@
    ],
    "stats": {
     "h": {
-     "foul": "6",
+     "foul": "10",
      "cor": "1",
-     "pos": "39.4",
+     "pos": "44.7",
      "sot": "1",
-     "sh": "6"
+     "sh": "8"
     },
     "a": {
-     "foul": "6",
+     "foul": "11",
      "cor": "5",
-     "pos": "60.6",
-     "sot": "6",
-     "sh": "9"
+     "pos": "55.3",
+     "sot": "8",
+     "sh": "15"
     }
    }
   },
   {
    "id": "401879188",
    "date": "2026-12-30T19:30Z",
-   "status": "in",
-   "detail": "59'",
+   "status": "post",
+   "detail": "FT",
    "home": "Manchester United",
    "away": "Sunderland",
-   "hs": "1",
+   "hs": "2",
    "as": "0",
    "venue": "Old Trafford",
    "city": "Manchester",
@@ -967,34 +990,40 @@
      "side": "h",
      "type": "goal",
      "player": "Marcus Rashford"
+    },
+    {
+     "min": "67'",
+     "side": "h",
+     "type": "goal",
+     "player": "Bruno Fernandes"
     }
    ],
    "stats": {
     "h": {
-     "foul": "11",
-     "cor": "0",
-     "pos": "63.6",
-     "sot": "2",
-     "sh": "5"
+     "foul": "16",
+     "cor": "1",
+     "pos": "58.9",
+     "sot": "4",
+     "sh": "9"
     },
     "a": {
-     "foul": "12",
-     "cor": "2",
-     "pos": "36.4",
+     "foul": "14",
+     "cor": "5",
+     "pos": "41.1",
      "sot": "0",
-     "sh": "2"
+     "sh": "6"
     }
    }
   },
   {
    "id": "401879187",
    "date": "2026-12-30T19:30Z",
-   "status": "in",
-   "detail": "59'",
+   "status": "post",
+   "detail": "FT",
    "home": "Newcastle United",
    "away": "Nottingham Forest",
    "hs": "2",
-   "as": "1",
+   "as": "2",
    "venue": "St. James' Park",
    "city": "Newcastle-upon-Tyne",
    "country": "England",
@@ -1016,34 +1045,46 @@
      "side": "a",
      "type": "goal",
      "player": "Liam Delap"
+    },
+    {
+     "min": "62'",
+     "side": "a",
+     "type": "goal",
+     "player": "Morgan Gibbs-White"
+    },
+    {
+     "min": "90'+3'",
+     "side": "h",
+     "type": "red",
+     "player": "Dan Burn"
     }
    ],
    "stats": {
     "h": {
-     "foul": "7",
-     "cor": "6",
-     "pos": "45.8",
+     "foul": "9",
+     "cor": "10",
+     "pos": "50.3",
      "sot": "7",
-     "sh": "9"
+     "sh": "12"
     },
     "a": {
-     "foul": "5",
-     "cor": "6",
-     "pos": "54.2",
-     "sot": "6",
-     "sh": "13"
+     "foul": "8",
+     "cor": "9",
+     "pos": "49.7",
+     "sot": "10",
+     "sh": "22"
     }
    }
   },
   {
    "id": "401879194",
    "date": "2026-12-30T20:15Z",
-   "status": "in",
-   "detail": "32'",
+   "status": "post",
+   "detail": "FT",
    "home": "Aston Villa",
    "away": "Liverpool",
    "hs": "2",
-   "as": "0",
+   "as": "5",
    "venue": "Villa Park",
    "city": "Birmingham",
    "country": "England",
@@ -1059,55 +1100,118 @@
      "side": "h",
      "type": "pen",
      "player": "John McGinn"
+    },
+    {
+     "min": "40'",
+     "side": "h",
+     "type": "red",
+     "player": "Tyrone Mings"
+    },
+    {
+     "min": "45'+8'",
+     "side": "a",
+     "type": "goal",
+     "player": "Trey Nyoni"
+    },
+    {
+     "min": "62'",
+     "side": "a",
+     "type": "goal",
+     "player": "Alexis Mac Allister"
+    },
+    {
+     "min": "71'",
+     "side": "a",
+     "type": "goal",
+     "player": "Federico Chiesa"
+    },
+    {
+     "min": "87'",
+     "side": "a",
+     "type": "goal",
+     "player": "Lewis Koumas"
+    },
+    {
+     "min": "89'",
+     "side": "a",
+     "type": "goal",
+     "player": "Florian Wirtz"
     }
    ],
    "stats": {
     "h": {
-     "foul": "0",
-     "cor": "5",
-     "pos": "53.3",
-     "sot": "6",
-     "sh": "10"
+     "foul": "9",
+     "cor": "9",
+     "pos": "39.7",
+     "sot": "7",
+     "sh": "18"
     },
     "a": {
-     "foul": "3",
-     "cor": "0",
-     "pos": "46.7",
-     "sot": "0",
-     "sh": "3"
+     "foul": "12",
+     "cor": "5",
+     "pos": "60.3",
+     "sot": "10",
+     "sh": "22"
     }
    }
   },
   {
    "id": "401879189",
    "date": "2026-12-30T20:15Z",
-   "status": "in",
-   "detail": "33'",
+   "status": "post",
+   "detail": "FT",
    "home": "Ipswich Town",
    "away": "Chelsea",
    "hs": "0",
-   "as": "0",
+   "as": "4",
    "venue": "Portman Road",
    "city": "Ipswich",
    "country": "England",
-   "events": [],
+   "events": [
+    {
+     "min": "37'",
+     "side": "a",
+     "type": "goal",
+     "player": "Moisés Caicedo"
+    },
+    {
+     "min": "50'",
+     "side": "a",
+     "type": "goal",
+     "player": "Moisés Caicedo"
+    },
+    {
+     "min": "78'",
+     "side": "a",
+     "type": "goal",
+     "player": "Morgan Rogers"
+    },
+    {
+     "min": "83'",
+     "side": "a",
+     "type": "goal",
+     "player": "João Pedro"
+    }
+   ],
    "stats": {
     "h": {
-     "foul": "2",
+     "foul": "10",
      "cor": "1",
-     "pos": "39.3",
+     "pos": "34.3",
      "sot": "1",
-     "sh": "2"
+     "sh": "4"
     },
     "a": {
-     "foul": "6",
-     "cor": "0",
-     "pos": "60.7",
-     "sot": "2",
-     "sh": "4"
+     "foul": "8",
+     "cor": "8",
+     "pos": "65.7",
+     "sot": "13",
+     "sh": "22"
     }
    }
-  },
+  }
+ ],
+ "fixtures": [
   {
    "id": "401879182",
    "date": "2027-01-01T20:00Z",
@@ -1356,5 +1460,5 @@
    "country": "England"
   }
  ],
- "updatedAt": "2026-12-30T20:48:23.716Z"
+ "updatedAt": "2026-12-30T22:57:56.613Z"
 }

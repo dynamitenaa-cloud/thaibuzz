@@ -4711,6 +4711,68 @@
     },
     "league": "serie-a"
   },
+  "401878730": {
+    "id": "401878730",
+    "date": "2026-12-30T19:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Coventry City",
+    "away": "Brentford",
+    "hs": "1",
+    "as": "3",
+    "venue": "Coventry Building Society Arena",
+    "city": "Coventry",
+    "country": "England",
+    "events": [
+      {
+        "min": "5'",
+        "side": "a",
+        "type": "goal",
+        "player": "Jaidon Anthony"
+      },
+      {
+        "min": "27'",
+        "side": "h",
+        "type": "goal",
+        "player": "Jack Rudoni"
+      },
+      {
+        "min": "45'",
+        "side": "a",
+        "type": "pen",
+        "player": "Igor Thiago"
+      },
+      {
+        "min": "66'",
+        "side": "h",
+        "type": "red",
+        "player": "Frank Onyeka"
+      },
+      {
+        "min": "87'",
+        "side": "a",
+        "type": "goal",
+        "player": "Fábio Carvalho"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "11",
+        "cor": "2",
+        "pos": "29.2",
+        "sot": "5",
+        "sh": "14"
+      },
+      "a": {
+        "foul": "9",
+        "cor": "9",
+        "pos": "70.8",
+        "sot": "8",
+        "sh": "17"
+      }
+    },
+    "league": "premier-league"
+  },
   "401878731": {
     "id": "401878731",
     "date": "2026-12-26T15:00Z",
@@ -6567,6 +6629,168 @@
     },
     "league": "premier-league"
   },
+  "401879187": {
+    "id": "401879187",
+    "date": "2026-12-30T19:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Newcastle United",
+    "away": "Nottingham Forest",
+    "hs": "2",
+    "as": "2",
+    "venue": "St. James' Park",
+    "city": "Newcastle-upon-Tyne",
+    "country": "England",
+    "events": [
+      {
+        "min": "10'",
+        "side": "h",
+        "type": "goal",
+        "player": "Harvey Barnes"
+      },
+      {
+        "min": "20'",
+        "side": "h",
+        "type": "goal",
+        "player": "Harvey Barnes"
+      },
+      {
+        "min": "49'",
+        "side": "a",
+        "type": "goal",
+        "player": "Liam Delap"
+      },
+      {
+        "min": "62'",
+        "side": "a",
+        "type": "goal",
+        "player": "Morgan Gibbs-White"
+      },
+      {
+        "min": "90'+3'",
+        "side": "h",
+        "type": "red",
+        "player": "Dan Burn"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "9",
+        "cor": "10",
+        "pos": "50.3",
+        "sot": "7",
+        "sh": "12"
+      },
+      "a": {
+        "foul": "8",
+        "cor": "9",
+        "pos": "49.7",
+        "sot": "10",
+        "sh": "22"
+      }
+    },
+    "league": "premier-league"
+  },
+  "401879188": {
+    "id": "401879188",
+    "date": "2026-12-30T19:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Manchester United",
+    "away": "Sunderland",
+    "hs": "2",
+    "as": "0",
+    "venue": "Old Trafford",
+    "city": "Manchester",
+    "country": "England",
+    "events": [
+      {
+        "min": "2'",
+        "side": "h",
+        "type": "goal",
+        "player": "Marcus Rashford"
+      },
+      {
+        "min": "67'",
+        "side": "h",
+        "type": "goal",
+        "player": "Bruno Fernandes"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "16",
+        "cor": "1",
+        "pos": "58.9",
+        "sot": "4",
+        "sh": "9"
+      },
+      "a": {
+        "foul": "14",
+        "cor": "5",
+        "pos": "41.1",
+        "sot": "0",
+        "sh": "6"
+      }
+    },
+    "league": "premier-league"
+  },
+  "401879189": {
+    "id": "401879189",
+    "date": "2026-12-30T20:15Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Ipswich Town",
+    "away": "Chelsea",
+    "hs": "0",
+    "as": "4",
+    "venue": "Portman Road",
+    "city": "Ipswich",
+    "country": "England",
+    "events": [
+      {
+        "min": "37'",
+        "side": "a",
+        "type": "goal",
+        "player": "Moisés Caicedo"
+      },
+      {
+        "min": "50'",
+        "side": "a",
+        "type": "goal",
+        "player": "Moisés Caicedo"
+      },
+      {
+        "min": "78'",
+        "side": "a",
+        "type": "goal",
+        "player": "Morgan Rogers"
+      },
+      {
+        "min": "83'",
+        "side": "a",
+        "type": "goal",
+        "player": "João Pedro"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "10",
+        "cor": "1",
+        "pos": "34.3",
+        "sot": "1",
+        "sh": "4"
+      },
+      "a": {
+        "foul": "8",
+        "cor": "8",
+        "pos": "65.7",
+        "sot": "13",
+        "sh": "22"
+      }
+    },
+    "league": "premier-league"
+  },
   "401879190": {
     "id": "401879190",
     "date": "2026-12-29T19:30Z",
@@ -6629,6 +6853,56 @@
     },
     "league": "premier-league"
   },
+  "401879191": {
+    "id": "401879191",
+    "date": "2026-12-30T19:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Fulham",
+    "away": "Arsenal",
+    "hs": "1",
+    "as": "2",
+    "venue": "Craven Cottage",
+    "city": "London",
+    "country": "England",
+    "events": [
+      {
+        "min": "12'",
+        "side": "h",
+        "type": "goal",
+        "player": "Calvin Bassey"
+      },
+      {
+        "min": "20'",
+        "side": "a",
+        "type": "goal",
+        "player": "Piero Hincapié"
+      },
+      {
+        "min": "41'",
+        "side": "a",
+        "type": "goal",
+        "player": "Christos Tzolis"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "10",
+        "cor": "1",
+        "pos": "44.7",
+        "sot": "1",
+        "sh": "8"
+      },
+      "a": {
+        "foul": "11",
+        "cor": "5",
+        "pos": "55.3",
+        "sot": "8",
+        "sh": "15"
+      }
+    },
+    "league": "premier-league"
+  },
   "401879192": {
     "id": "401879192",
     "date": "2026-12-29T20:15Z",
@@ -6656,6 +6930,130 @@
         "pos": "57.7",
         "sot": "1",
         "sh": "9"
+      }
+    },
+    "league": "premier-league"
+  },
+  "401879193": {
+    "id": "401879193",
+    "date": "2026-12-30T19:30Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Crystal Palace",
+    "away": "AFC Bournemouth",
+    "hs": "0",
+    "as": "2",
+    "venue": "Selhurst Park",
+    "city": "London",
+    "country": "England",
+    "events": [
+      {
+        "min": "72'",
+        "side": "a",
+        "type": "goal",
+        "player": "David Brooks"
+      },
+      {
+        "min": "90'+2'",
+        "side": "a",
+        "type": "pen",
+        "player": "Justin Kluivert"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "14",
+        "cor": "3",
+        "pos": "43.7",
+        "sot": "1",
+        "sh": "8"
+      },
+      "a": {
+        "foul": "11",
+        "cor": "7",
+        "pos": "56.3",
+        "sot": "6",
+        "sh": "20"
+      }
+    },
+    "league": "premier-league"
+  },
+  "401879194": {
+    "id": "401879194",
+    "date": "2026-12-30T20:15Z",
+    "status": "post",
+    "detail": "FT",
+    "home": "Aston Villa",
+    "away": "Liverpool",
+    "hs": "2",
+    "as": "5",
+    "venue": "Villa Park",
+    "city": "Birmingham",
+    "country": "England",
+    "events": [
+      {
+        "min": "21'",
+        "side": "h",
+        "type": "goal",
+        "player": "Pau Torres"
+      },
+      {
+        "min": "26'",
+        "side": "h",
+        "type": "pen",
+        "player": "John McGinn"
+      },
+      {
+        "min": "40'",
+        "side": "h",
+        "type": "red",
+        "player": "Tyrone Mings"
+      },
+      {
+        "min": "45'+8'",
+        "side": "a",
+        "type": "goal",
+        "player": "Trey Nyoni"
+      },
+      {
+        "min": "62'",
+        "side": "a",
+        "type": "goal",
+        "player": "Alexis Mac Allister"
+      },
+      {
+        "min": "71'",
+        "side": "a",
+        "type": "goal",
+        "player": "Federico Chiesa"
+      },
+      {
+        "min": "87'",
+        "side": "a",
+        "type": "goal",
+        "player": "Lewis Koumas"
+      },
+      {
+        "min": "89'",
+        "side": "a",
+        "type": "goal",
+        "player": "Florian Wirtz"
+      }
+    ],
+    "stats": {
+      "h": {
+        "foul": "9",
+        "cor": "9",
+        "pos": "39.7",
+        "sot": "7",
+        "sh": "18"
+      },
+      "a": {
+        "foul": "12",
+        "cor": "5",
+        "pos": "60.3",
+        "sot": "10",
+        "sh": "22"
       }
     },
     "league": "premier-league"
