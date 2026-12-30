@@ -28,6 +28,8 @@ async function lottery() {
   const j = await r.json();
   const d = j?.response;
   if (!d?.date || !d?.data?.first?.number?.[0]?.value) throw new Error('GLO: unexpected shape');
+  // 2026-12-25: GLO 가 시험값(1등 123456·pdf/youtube 없음)을 내보내 사이트에 가짜 결과가 올라갔음 → 시험값·증빙 없는 응답은 버림
+  if (String(d.data.first.number[0].value) === '123456' || (!d.pdf_url && !d.youtube_url)) { console.log(`lottery: ignored placeholder draw ${d.date}`); return; }
   const tiers = ['first', 'near1', 'second', 'third', 'fourth', 'fifth', 'last3f', 'last3b', 'last2'];
   const out = {
     date: d.date,
