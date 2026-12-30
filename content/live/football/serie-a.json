@@ -413,7 +413,72 @@
    "venue": "San Siro",
    "city": "Milano",
    "country": "Italy"
+  },
+  {
+   "id": "401875070",
+   "date": "2027-01-06T11:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Juventus",
+   "away": "Torino",
+   "hs": "0",
+   "as": "0",
+   "venue": "Allianz Stadium",
+   "city": "Torino",
+   "country": "Italy"
+  },
+  {
+   "id": "401875087",
+   "date": "2027-01-06T14:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Frosinone",
+   "away": "Bologna",
+   "hs": "0",
+   "as": "0",
+   "venue": "Stadio Benito Stirpe",
+   "city": "Frosinone",
+   "country": "Italy"
+  },
+  {
+   "id": "401875033",
+   "date": "2027-01-06T14:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Lecce",
+   "away": "Parma",
+   "hs": "0",
+   "as": "0",
+   "venue": "Via Del Mare",
+   "city": "Lecce",
+   "country": "Italy"
+  },
+  {
+   "id": "401874843",
+   "date": "2027-01-06T17:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Atalanta",
+   "away": "Como",
+   "hs": "0",
+   "as": "0",
+   "venue": "New Balance Arena",
+   "city": "Bergamo",
+   "country": "Italy"
+  },
+  {
+   "id": "401874778",
+   "date": "2027-01-06T19:45Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Lazio",
+   "away": "Internazionale",
+   "hs": "0",
+   "as": "0",
+   "venue": "Olimpico",
+   "city": "Roma",
+   "country": "Italy"
   }
  ],
- "updatedAt": "2026-12-29T00:58:50.268Z"
+ "updatedAt": "2026-12-30T03:29:20.656Z"
 }
