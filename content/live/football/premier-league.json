@@ -824,93 +824,270 @@
   {
    "id": "401878730",
    "date": "2026-12-30T19:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "HT",
    "home": "Coventry City",
    "away": "Brentford",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "2",
    "venue": "Coventry Building Society Arena",
    "city": "Coventry",
-   "country": "England"
+   "country": "England",
+   "events": [
+    {
+     "min": "5'",
+     "side": "a",
+     "type": "goal",
+     "player": "Jaidon Anthony"
+    },
+    {
+     "min": "27'",
+     "side": "h",
+     "type": "goal",
+     "player": "Jack Rudoni"
+    },
+    {
+     "min": "45'",
+     "side": "a",
+     "type": "pen",
+     "player": "Igor Thiago"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "6",
+     "cor": "0",
+     "pos": "29.8",
+     "sot": "5",
+     "sh": "7"
+    },
+    "a": {
+     "foul": "5",
+     "cor": "7",
+     "pos": "70.2",
+     "sot": "4",
+     "sh": "9"
+    }
+   }
   },
   {
    "id": "401879193",
    "date": "2026-12-30T19:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "HT",
    "home": "Crystal Palace",
    "away": "AFC Bournemouth",
    "hs": "0",
    "as": "0",
    "venue": "Selhurst Park",
    "city": "London",
-   "country": "England"
+   "country": "England",
+   "events": [],
+   "stats": {
+    "h": {
+     "foul": "4",
+     "cor": "1",
+     "pos": "47.5",
+     "sot": "0",
+     "sh": "4"
+    },
+    "a": {
+     "foul": "7",
+     "cor": "3",
+     "pos": "52.5",
+     "sot": "3",
+     "sh": "11"
+    }
+   }
   },
   {
    "id": "401879191",
    "date": "2026-12-30T19:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "HT",
    "home": "Fulham",
    "away": "Arsenal",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "2",
    "venue": "Craven Cottage",
    "city": "London",
-   "country": "England"
+   "country": "England",
+   "events": [
+    {
+     "min": "12'",
+     "side": "h",
+     "type": "goal",
+     "player": "Calvin Bassey"
+    },
+    {
+     "min": "20'",
+     "side": "a",
+     "type": "goal",
+     "player": "Piero Hincapié"
+    },
+    {
+     "min": "41'",
+     "side": "a",
+     "type": "goal",
+     "player": "Christos Tzolis"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "4",
+     "cor": "1",
+     "pos": "36.2",
+     "sot": "1",
+     "sh": "5"
+    },
+    "a": {
+     "foul": "6",
+     "cor": "4",
+     "pos": "63.8",
+     "sot": "6",
+     "sh": "8"
+    }
+   }
   },
   {
    "id": "401879188",
    "date": "2026-12-30T19:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "HT",
    "home": "Manchester United",
    "away": "Sunderland",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
    "venue": "Old Trafford",
    "city": "Manchester",
-   "country": "England"
+   "country": "England",
+   "events": [
+    {
+     "min": "2'",
+     "side": "h",
+     "type": "goal",
+     "player": "Marcus Rashford"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "9",
+     "cor": "0",
+     "pos": "63.7",
+     "sot": "2",
+     "sh": "2"
+    },
+    "a": {
+     "foul": "9",
+     "cor": "2",
+     "pos": "36.3",
+     "sot": "0",
+     "sh": "2"
+    }
+   }
   },
   {
    "id": "401879187",
    "date": "2026-12-30T19:30Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "HT",
    "home": "Newcastle United",
    "away": "Nottingham Forest",
-   "hs": "0",
+   "hs": "2",
    "as": "0",
    "venue": "St. James' Park",
    "city": "Newcastle-upon-Tyne",
-   "country": "England"
+   "country": "England",
+   "events": [
+    {
+     "min": "10'",
+     "side": "h",
+     "type": "goal",
+     "player": "Harvey Barnes"
+    },
+    {
+     "min": "20'",
+     "side": "h",
+     "type": "goal",
+     "player": "Harvey Barnes"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "5",
+     "cor": "6",
+     "pos": "50.5",
+     "sot": "7",
+     "sh": "9"
+    },
+    "a": {
+     "foul": "4",
+     "cor": "4",
+     "pos": "49.5",
+     "sot": "3",
+     "sh": "7"
+    }
+   }
   },
   {
    "id": "401879194",
    "date": "2026-12-30T20:15Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "12'",
    "home": "Aston Villa",
    "away": "Liverpool",
    "hs": "0",
    "as": "0",
    "venue": "Villa Park",
    "city": "Birmingham",
-   "country": "England"
+   "country": "England",
+   "events": [],
+   "stats": {
+    "h": {
+     "foul": "0",
+     "cor": "0",
+     "pos": "58.7",
+     "sot": "0",
+     "sh": "1"
+    },
+    "a": {
+     "foul": "2",
+     "cor": "0",
+     "pos": "41.3",
+     "sot": "0",
+     "sh": "0"
+    }
+   }
   },
   {
    "id": "401879189",
    "date": "2026-12-30T20:15Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "13'",
    "home": "Ipswich Town",
    "away": "Chelsea",
    "hs": "0",
    "as": "0",
    "venue": "Portman Road",
    "city": "Ipswich",
-   "country": "England"
+   "country": "England",
+   "events": [],
+   "stats": {
+    "h": {
+     "foul": "0",
+     "cor": "1",
+     "pos": "48.2",
+     "sot": "1",
+     "sh": "1"
+    },
+    "a": {
+     "foul": "1",
+     "cor": "0",
+     "pos": "51.8",
+     "sot": "0",
+     "sh": "0"
+    }
+   }
   },
   {
    "id": "401879182",
@@ -1160,5 +1337,5 @@
    "country": "England"
   }
  ],
- "updatedAt": "2026-12-30T03:29:20.160Z"
+ "updatedAt": "2026-12-30T20:27:54.612Z"
 }
