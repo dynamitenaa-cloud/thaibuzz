@@ -109,7 +109,11 @@ for (const slug of slugs) {
   // 실험 12/29: 14일 시간대표 10시 7개 평균 180 (05~09시 216~262) → 10시도 미룸. 되돌리기: '8,10' → '8'
   const fbSkip = String(process.env.REELS_FB_SKIP_HOURS ?? '8,10').split(',').map((x) => x.trim()).filter(Boolean).map(Number);
   const bkkHour = (new Date().getUTCHours() + 7) % 24;
-  const needFb = DRY || FORCE || (!ledger.reel[slug] && underDailyMax(ledger, 'reel') && !fbSkip.includes(bkkHour));
+  // 실험 12/31: 하루 상한 5개가 오전에 다 차서 저녁(18시 351·19시 248, 퇴근 뒤 시청 시간)엔 릴이 거의 없음
+  // → FB 릴은 방콕 05~07시 + 18~22시에만 (오전 3·저녁 2). 되돌리기: REELS_FB_HOURS=''
+  const fbHours = String(process.env.REELS_FB_HOURS ?? '5,6,7,18,19,20,21,22').split(',').map((x) => x.trim()).filter(Boolean).map(Number);
+  const fbHourOk = !fbSkip.includes(bkkHour) && (!fbHours.length || fbHours.includes(bkkHour));
+  const needFb = DRY || FORCE || (!ledger.reel[slug] && underDailyMax(ledger, 'reel') && fbHourOk);
   const needIg = !!igId && (FORCE || (!ledger.ig[slug] && underDailyMax(ledger, 'ig')));
   const needTg = !DRY && telegramReady() && (FORCE || !ledger.tg[slug]);
   // YouTube 무료 한도: 최근 24시간 "실제 업로드" 수(ytLog)가 YT_DAILY_MAX 미만일 때만

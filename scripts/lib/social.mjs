@@ -70,8 +70,8 @@ export function caption(p, kind, url = '') {
     }
     case 'reel':
       // 실험(12/27): FB 릴 캡션에서 외부 링크 뺌 (14일 클릭 0, 링크가 릴 노출을 깎는지 확인). 되돌리기: REELS_LINK=true
-      // 실험(12/30): 댓글 0 계속 → 질문 아래 번호 선택지(1️⃣2️⃣3️⃣)를 붙여 '숫자 하나'로 답하게 함. 되돌리기: REELS_POLL=false
-      if (process.env.REELS_LINK !== 'true' && process.env.REELS_POLL !== 'false' && Array.isArray(p.poll) && p.poll.length >= 2) {
+      // 실험(12/30): 댓글 0 계속 → 질문 아래 번호 선택지(1️⃣2️⃣3️⃣)를 붙여 '숫자 하나'로 답하게 함. 12/31 판정: 릴 5개 외부 댓글 0 → 끔(다시 켜기: REELS_POLL=true)
+      if (process.env.REELS_LINK !== 'true' && process.env.REELS_POLL === 'true' && Array.isArray(p.poll) && p.poll.length >= 2) {
         const opts = p.poll.slice(0, 3).map((o, i) => `${['1️⃣', '2️⃣', '3️⃣'][i]} ${o}`).join('\n');
         return `${first}\n\n${q}\n${opts}\n👇 ตอบเป็นตัวเลขในคอมเมนต์ได้เลย\n\n📍 อ่านเต็มที่ thaibuzz.net\n\n${tagsOf(p, 4)} ${extraTags}`;
       }
