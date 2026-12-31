@@ -478,7 +478,33 @@
    "venue": "Olimpico",
    "city": "Roma",
    "country": "Italy"
+  },
+  {
+   "id": "401874999",
+   "date": "2027-01-07T17:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Sassuolo",
+   "away": "Udinese",
+   "hs": "0",
+   "as": "0",
+   "venue": "Mapei Stadium",
+   "city": "Reggio Emilia",
+   "country": "Italy"
+  },
+  {
+   "id": "401874787",
+   "date": "2027-01-07T19:45Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Napoli",
+   "away": "Cagliari",
+   "hs": "0",
+   "as": "0",
+   "venue": "Stadio Diego Armando Maradona",
+   "city": "Napoli",
+   "country": "Italy"
   }
  ],
- "updatedAt": "2026-12-30T03:29:20.656Z"
+ "updatedAt": "2026-12-31T01:01:38.978Z"
 }

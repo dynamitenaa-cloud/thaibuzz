@@ -1458,7 +1458,20 @@
    "venue": "Elland Road",
    "city": "Leeds",
    "country": "England"
+  },
+  {
+   "id": "401879170",
+   "date": "2027-01-07T20:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Manchester United",
+   "away": "Newcastle United",
+   "hs": "0",
+   "as": "0",
+   "venue": "Old Trafford",
+   "city": "Manchester",
+   "country": "England"
   }
  ],
- "updatedAt": "2026-12-30T22:57:56.613Z"
+ "updatedAt": "2026-12-31T01:01:38.744Z"
 }
