@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { thDay, thTeam, thTime, type Match, type MatchStats } from '@/lib/football';
 type MatchEvent = NonNullable<Match['events']>[number];
-import { allMatches, formOf, getMatch, previewText, resultText, tableRow, teamByName } from '@/lib/football-match';
+import { allMatches, formOf, getMatch, previewText, resultText, tableRow, teamByName, matchIndexable } from '@/lib/football-match';
 import { getPosts, postUrl } from '@/lib/posts';
 import { SITE } from '@/lib/site';
 import { og } from '@/lib/og';
@@ -38,7 +38,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
     ? `ผลบอล ${H} vs ${A}${en} จบที่ ${m.hs}-${m.as} ศึก${m.leagueName} ${dateStr(m.date)}${sc ? ` ยิงโดย ${sc}` : ''} พร้อมสถิติการแข่งขันและตารางคะแนน`
     : `${H} vs ${A}${en} ศึก${m.leagueName} เตะ ${dateStr(m.date)} เวลา ${thTime(m.date)} น. (เวลาไทย) ดูตารางคะแนน ฟอร์มล่าสุด และโหวตทายผลกับแฟนบอลไทย เล่นสนุก ไม่มีเงินเดิมพัน`;
   const path = `/football/match/${m.id}/`;
-  return { title, description, alternates: { canonical: path }, openGraph: og(path, title, { description }) };
+  return { title, description, alternates: { canonical: path }, openGraph: og(path, title, { description }), ...(matchIndexable(m) ? {} : { robots: { index: false, follow: true } }) };
 }
 
 export default async function Page({ params }: P) {

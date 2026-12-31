@@ -34,6 +34,11 @@ export const allMatches = cache((): MatchEx[] => {
 });
 export const getMatch = (id: string) => allMatches().find((m) => m.id === id);
 
+// 끝난 경기 페이지는 숫자만 바뀌는 같은 틀이라 얇다 → 끝난 지 3일이 지나면 색인 제외(noindex + 사이트맵 제외).
+// 예정 경기와 막 끝난 경기(결과를 찾는 기간)만 색인. 페이지 자체는 그대로 남는다.
+const RESULT_INDEX_DAYS = 3;
+export const matchIndexable = (m: { status: string; date: string }) => m.status !== 'post' || Date.now() - +new Date(m.date) < RESULT_INDEX_DAYS * 86400000;
+
 export const tableRow = (league: string, team: string): Row | undefined => getLeagueData(league)?.table.find((r) => r.team === team);
 
 // 영문 팀명 → URL slug (Málaga → malaga, Brighton & Hove Albion → brighton-hove-albion)

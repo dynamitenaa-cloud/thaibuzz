@@ -82,6 +82,8 @@ export const tagHasPage = (tag: string) => (getTags().get(tagSlug(tag))?.count ?
 // ── 인물·작품 허브 (= 태그 페이지를 확장) ──
 // 글 3개 이상 쌓인 대상만 검색 색인 (그 미만은 페이지는 있되 noindex — 빈약한 페이지로 사이트 평가가 깎이지 않게)
 export const MIN_HUB_INDEX = 3;
+// 12/31: 글 3개짜리 허브는 같은 글의 재요약이라 얇음 → 검색 색인·사이트맵은 4개부터 (페이지·요약은 그대로)
+export const HUB_SEARCH_MIN = 4;
 export type HubKind = 'person' | 'work' | 'group' | 'other';
 export const HUB_LABEL: Record<HubKind, string> = { person: 'คนดัง', work: 'ซีรีส์/ผลงาน', group: 'วง/ทีม', other: 'ประเด็น' };
 
