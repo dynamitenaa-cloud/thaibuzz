@@ -10,6 +10,12 @@ const TITLE = 'วันหยุดธนาคาร 2570 ครบ 18 วั�
 const DESC = 'ปฏิทินวันหยุดธนาคาร ปี 2570 ครบ 18 วันตามประกาศธนาคารแห่งประเทศไทย พร้อมวันหยุดชดเชย และตาราง Thailand bank holidays 2027';
 
 // ประกาศ ธปท. ที่ 37/2569 (ลงราชกิจจานุเบกษา 25 ส.ค. 2569)
+const FAQ: [string, string][] = [
+  ['How many bank holidays does Thailand have in 2027?', 'Thai banks have 18 traditional holidays in 2027 (B.E. 2570) under Bank of Thailand Notification 37/2569, including substitute days.'],
+  ['When is the longest bank holiday break in 2027?', 'Saturday 1 May to Tuesday 4 May (4 days). Songkran closes banks Tuesday 13 to Thursday 15 April.'],
+  ['Are banks open on 31 December 2027?', 'No. Friday 31 December 2027 is a bank holiday (New Year’s Eve).'],
+];
+
 const DAYS: [string, string, string][] = [
   ['ศุกร์ 1 ม.ค.', 'วันขึ้นปีใหม่', 'Fri 1 Jan — New Year’s Day'],
   ['จันทร์ 22 ก.พ.', 'ชดเชยวันมาฆบูชา', 'Mon 22 Feb — Substitute for Makha Bucha Day'],
@@ -38,6 +44,7 @@ export default function Page() {
     <>
       <JsonLd data={{ '@context': 'https://schema.org', '@graph': [
         { '@type': 'WebPage', name: TITLE, url: `${SITE.url}${URL_PATH}`, dateModified: '2026-12-10', isPartOf: { '@id': `${SITE.url}/#web` } },
+        { '@type': 'FAQPage', mainEntity: FAQ.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
         { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'หน้าแรก', item: SITE.url }, { '@type': 'ListItem', position: 2, name: 'วันหยุดธนาคาร 2570', item: `${SITE.url}${URL_PATH}` }] },
       ] }} />
       <div className="doc">
@@ -58,8 +65,10 @@ export default function Page() {
           <li>รายการนี้เป็นวันหยุดของสถาบันการเงิน วันหยุดราชการหรือบริษัทเอกชนอาจต่างกัน</li>
         </ul>
         <h2 lang="en">Thailand bank holidays 2027</h2>
+        <p lang="en">Thai banks close on 18 traditional holidays in 2027 (Bank of Thailand Notification 37/2569). The longest break is 1–4 May; Songkran is 13–15 April.</p>
         <ol lang="en">{DAYS.map(([d, , en]) => <li key={d}>{en}</li>)}</ol>
         <p lang="en">Banks also close on Wednesday 16 December 2026 as a special holiday.</p>
+        <div lang="en"><h2>FAQ</h2>{FAQ.map(([q, a]) => <div key={q}><h3>{q}</h3><p>{a}</p></div>)}</div>
         <p>ที่มา: <a href="https://www.bot.or.th/th/financial-institutions-holiday.html" rel="noopener" target="_blank">ธนาคารแห่งประเทศไทย</a> · <a href="https://www.thairath.co.th/news/society/2955441" rel="noopener" target="_blank">ไทยรัฐ</a> · <a href="https://www.posttoday.com/business/747675" rel="noopener" target="_blank">โพสต์ทูเดย์</a> (ตรวจสอบเมื่อ 8 ธ.ค. 2569)</p>
       </div>
     </>

@@ -14,6 +14,13 @@ const EN: Record<string, string> = {
   last3f: 'First 3 digits', last3b: 'Last 3 digits', last2: 'Last 2 digits',
 };
 
+const FAQ: [string, string][] = [
+  ['Can a foreigner buy a Thai lottery ticket?', 'Yes. Thai law does not ban foreigners from buying Government Lottery tickets. Buyers must be 20 or older.'],
+  ['How long do I have to claim a prize?', 'Two years from the draw date. Keep the original ticket and bring your passport.'],
+  ['When are the draws?', 'Normally on the 1st and 16th of each month, with some dates moved by announcement.'],
+  ['Is there tax on winnings?', 'A 0.5% stamp duty is deducted from Government Lottery prizes, and the prize is exempt from Thai income tax. Your home country may treat it differently.'],
+];
+
 export const metadata: Metadata = { title: TITLE, description: DESC, alternates: { canonical: URL_PATH }, openGraph: og(URL_PATH, TITLE, { description: DESC, locale: 'en_US' }) };
 
 export default function Page() {
@@ -22,6 +29,7 @@ export default function Page() {
     <>
       <JsonLd data={{ '@context': 'https://schema.org', '@graph': [
         { '@type': 'WebPage', name: TITLE, url: `${SITE.url}${URL_PATH}`, inLanguage: 'en', dateModified: '2026-12-09', isPartOf: { '@id': `${SITE.url}/#web` } },
+        { '@type': 'FAQPage', mainEntity: FAQ.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
       ] }} />
       <div className="doc" lang="en">
         <nav className="crumbs" aria-label="breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/lottery/">Thai lottery results</a></li><li>For foreigners</li></ol></nav>
@@ -51,6 +59,8 @@ export default function Page() {
           <li>Prizes can be claimed at the Government Lottery Office, 359 Nonthaburi Road, Nonthaburi. Some banks (Krungthai, Government Savings Bank, BAAC) also pay out, each with its own conditions. Ask before you go.</li>
           <li>A 0.5% stamp duty is deducted from Government Lottery prizes. The prize is exempt from Thai income tax. Your home country may treat it differently.</li>
         </ul>
+        <h2>FAQ</h2>
+        {FAQ.map(([q, a]) => <div key={q}><h3>{q}</h3><p>{a}</p></div>)}
         <p>This page is general information, not an official notice. Rules can change, so confirm with the <a href="https://www.glo.or.th" rel="noopener" target="_blank">Government Lottery Office</a> before claiming. ThaiBuzz does not sell tickets.</p>
         <p>Sources: <a href="https://www.glo.or.th" rel="noopener" target="_blank">GLO</a> · <a href="https://www.bangkokbiznews.com/lifestyle/927578" rel="noopener" target="_blank">Bangkok Biz News (foreigners, age, deadline, banks, tax)</a> · <a href="https://www.thairath.co.th/news/business/1007102" rel="noopener" target="_blank">Thairath, 2017 (stamp duty)</a> · <a href="https://thethaiger.com/thai-lottery/02-01-2025" rel="noopener" target="_blank">The Thaiger (passport)</a>. Checked 9 December 2026.</p>
       </div>

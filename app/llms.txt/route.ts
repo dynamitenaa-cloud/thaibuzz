@@ -16,6 +16,8 @@ export function GET() {
 - [Weather](${u}/weather/)
 - [Football](${u}/football/)
 - [Thai bank holidays 2570 (2027)](${u}/holidays/2570/)
+- [Can foreigners buy Thai lottery tickets? (English)](${u}/lottery/foreigners/)
+- [Thai lottery draw dates 2027 (Thai)](${u}/lottery/schedule-2570/)
 - [PM2.5 guide](${u}/pm25-guide/)
 - [Editorial policy](${u}/editorial-policy/)
 - [About](${u}/about/)
