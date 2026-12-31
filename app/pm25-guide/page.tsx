@@ -30,18 +30,26 @@ const LEVELS = [
     risk: 'เช่นเดียวกับคำแนะนำสำหรับทุกคน' },
 ];
 
+// FAQ: only facts already on this page; Thai reviewed 2026-12-31. Visible text and FAQPage text must stay identical.
+const FAQ: [string, string][] = [
+  ['PM2.5 เท่าไหร่ถึงเริ่มอันตรายต่อสุขภาพ?', 'ตามค่าเฝ้าระวังของกรมอนามัย ค่าเฉลี่ย 24 ชั่วโมงตั้งแต่ 37.6 มคก./ลบ.ม. ขึ้นไป คือระดับเริ่มมีผลกระทบต่อสุขภาพ ส่วนกลุ่มเสี่ยงควรเริ่มระวังตั้งแต่ 15.1 มคก./ลบ.ม. ขึ้นไป'],
+  ['ค่ามาตรฐาน PM2.5 ของไทยคือเท่าไหร่?', 'ค่ามาตรฐาน PM2.5 ของไทยกำหนดให้ค่าเฉลี่ย 24 ชั่วโมงไม่เกิน 37.5 มคก./ลบ.ม. และค่าเฉลี่ยรายปีไม่เกิน 15 มคก./ลบ.ม.'],
+  ['เช็กค่าฝุ่น PM2.5 วันนี้ได้ที่ไหน?', 'ดูค่าจากสถานีตรวจวัดได้ที่ Air4Thai ของกรมควบคุมมลพิษ'],
+];
+
 export const metadata: Metadata = { title: TITLE, description: DESC, alternates: { canonical: URL_PATH }, openGraph: og(URL_PATH, TITLE, { description: DESC }) };
 
 export default function Page() {
   return (
     <>
       <JsonLd data={{ '@context': 'https://schema.org', '@graph': [
-        { '@type': 'WebPage', name: TITLE, url: `${SITE.url}${URL_PATH}`, inLanguage: 'th', dateModified: '2026-12-10', isPartOf: { '@id': `${SITE.url}/#web` } },
+        { '@type': 'WebPage', name: TITLE, url: `${SITE.url}${URL_PATH}`, inLanguage: 'th', dateModified: '2026-12-31', isPartOf: { '@id': `${SITE.url}/#web` } },
+        { '@type': 'FAQPage', mainEntity: FAQ.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
       ] }} />
       <div className="doc">
         <nav className="crumbs" aria-label="breadcrumb"><ol><li><a href="/">หน้าแรก</a></li><li><a href="/weather/">พยากรณ์อากาศ</a></li><li>ฝุ่น PM2.5</li></ol></nav>
         <h1>ฝุ่น PM2.5 อันตรายไหม?</h1>
-        <p className="disc">อัปเดตล่าสุด 10 ธันวาคม 2569</p>
+        <p className="disc">อัปเดตล่าสุด 31 ธันวาคม 2569</p>
         <p className="lede">ตามค่าเฝ้าระวังของกรมอนามัย ค่าเฉลี่ย 24 ชั่วโมงตั้งแต่ 37.6 มคก./ลบ.ม. คือระดับ “เริ่มมีผลกระทบต่อสุขภาพ” ส่วนเด็กเล็ก หญิงตั้งครรภ์ ผู้สูงอายุ และผู้มีโรคประจำตัว ควรเริ่มระวังตั้งแต่ 15.1</p>
         <h2>ตารางระดับฝุ่นและวิธีปฏิบัติตัว</h2>
         <table>
@@ -61,6 +69,8 @@ export default function Page() {
         <p>ค่ามาตรฐาน PM2.5 เฉลี่ย 24 ชั่วโมง ต้องไม่เกิน 37.5 มคก./ลบ.ม. (ใช้ตั้งแต่ 1 มิถุนายน 2566) และค่าเฉลี่ยรายปีไม่เกิน 15 มคก./ลบ.ม. (ใช้ตั้งแต่ 9 กรกฎาคม 2565)</p>
         <h2>เช็กค่าฝุ่นวันนี้</h2>
         <p>ดูค่าจากสถานีตรวจวัดได้ที่ <a href="https://air4thai.pcd.go.th/webV3/" rel="noopener" target="_blank">Air4Thai ของกรมควบคุมมลพิษ</a> หรือดูภาพรวมรายเมืองที่ <a href="/weather/">หน้าพยากรณ์อากาศของ ThaiBuzz</a></p>
+        <h2>FAQ</h2>
+        {FAQ.map(([q, a]) => <div key={q}><h3>{q}</h3><p>{a}</p></div>)}
         <p>หน้านี้เป็นข้อมูลทั่วไป ไม่ใช่คำวินิจฉัยทางการแพทย์ หากมีอาการผิดปกติควรปรึกษาแพทย์</p>
         <p>แหล่งข้อมูล: <a href={ANAMAI} rel="noopener" target="_blank">คู่มือการดำเนินงานด้านการแพทย์และสาธารณสุข กรณี หมอกควันและฝุ่นละอองขนาดเล็ก ปี 2568 (กระทรวงสาธารณสุข) ตารางที่ 3 และ 6</a> · <a href={ONEP} rel="noopener" target="_blank">สผ. เรื่องค่ามาตรฐาน PM2.5</a> ตรวจสอบเมื่อ 10 ธันวาคม 2569</p>
       </div>
