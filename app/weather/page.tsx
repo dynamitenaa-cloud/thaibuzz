@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { CITIES, getWeather, pm, r0, sky, todayTh } from '@/lib/weather';
 import { getPosts, postUrl } from '@/lib/posts';
 import { SITE } from '@/lib/site';
-import { og } from '@/lib/og';
+import { INDEX_ROBOTS, og } from '@/lib/og';
 import JsonLd from '@/components/JsonLd';
 
 export const dynamic = 'force-static';
@@ -14,7 +14,7 @@ export function generateMetadata(): Metadata {
   const description = bkk
     ? `สภาพอากาศวันนี้ กรุงเทพฯ ${sky(bkk.days[0]?.code ?? bkk.current.code).t} อุณหภูมิ ${r0(bkk.days[0]?.min ?? 0)}-${r0(bkk.days[0]?.max ?? 0)}°C โอกาสฝนตก ${bkk.days[0]?.rainProb ?? 0}% พร้อมพยากรณ์อากาศ 7 วันและค่าฝุ่น PM2.5 ${CITIES.length} เมืองทั่วไทย อัปเดตทุกชั่วโมง`
     : 'สภาพอากาศวันนี้ พยากรณ์อากาศ 7 วัน และค่าฝุ่น PM2.5 เมืองหลักทั่วไทย อัปเดตทุกชั่วโมง';
-  return { title, description, alternates: { canonical: '/weather/' }, openGraph: og('/weather/', title, { description }), robots: w.cities.length ? undefined : { index: false } };
+  return { title, description, alternates: { canonical: '/weather/' }, openGraph: og('/weather/', title, { description }), robots: w.cities.length ? INDEX_ROBOTS : { index: false } };
 }
 
 export default function Page() {

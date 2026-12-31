@@ -15,3 +15,6 @@ export function og(path: string, title: string, extra: Partial<OG> & Record<stri
     ...extra,
   } as OG;
 }
+
+// 페이지가 robots 를 undefined 로 넘기면 layout 기본값(max-image-preview 등)이 사라진다 → 색인 페이지는 이 값을 명시
+export const INDEX_ROBOTS = { index: true, follow: true, 'max-image-preview': 'large' as const, 'max-snippet': -1 };

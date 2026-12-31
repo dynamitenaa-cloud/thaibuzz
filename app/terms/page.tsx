@@ -4,7 +4,7 @@ import { SITE } from '@/lib/site';
 
 // 이용약관 — 태국어 + 영어 (TikTok / YouTube 등 플랫폼 앱 검수 담당자가 영어로 검토)
 const title = 'ข้อกำหนดการใช้งาน (Terms of Service)';
-export const metadata: Metadata = { title, alternates: { canonical: '/terms/' }, openGraph: og('/terms/', title) };
+export const metadata: Metadata = { title, description: `${SITE.name} เป็นเว็บไซต์สรุปข่าวและเทรนด์ในประเทศไทย บทความเรียบเรียงด้วยความช่วยเหลือของ AI จากแหล่งข่าวสาธารณะ และแสดงลิงก์แหล่งอ้างอิงในทุกบทความ`, alternates: { canonical: '/terms/' }, openGraph: og('/terms/', title, { description: `${SITE.name} เป็นเว็บไซต์สรุปข่าวและเทรนด์ในประเทศไทย บทความเรียบเรียงด้วยความช่วยเหลือของ AI จากแหล่งข่าวสาธารณะ และแสดงลิงก์แหล่งอ้างอิงในทุกบทความ` }) };
 
 const UPDATED = '5 ตุลาคม 2569 / October 5, 2026';
 

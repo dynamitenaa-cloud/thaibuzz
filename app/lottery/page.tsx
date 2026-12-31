@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { getDraws, thaiLong, thaiShort } from '@/lib/live';
 import { SITE } from '@/lib/site';
-import { og } from '@/lib/og';
+import { INDEX_ROBOTS, og } from '@/lib/og';
 import JsonLd from '@/components/JsonLd';
 import { DrawView } from '@/components/Lottery';
 
@@ -13,7 +13,7 @@ export function generateMetadata(): Metadata {
   const description = d
     ? `ผลสลากกินแบ่งรัฐบาลงวดวันที่ ${thaiLong(d.date)} รางวัลที่ 1 ${d.prizes.first.numbers[0]} เลขท้าย 2 ตัว ${d.prizes.last2?.numbers[0] ?? '-'} เลขหน้า 3 ตัว ${d.prizes.last3f?.numbers.join(' ') ?? '-'} เลขท้าย 3 ตัว ${d.prizes.last3b?.numbers.join(' ') ?? '-'} พร้อมตรวจหวยด้วยเลข 6 หลัก`
     : 'ผลสลากกินแบ่งรัฐบาลงวดล่าสุด ครบทุกรางวัล พร้อมเครื่องมือตรวจหวย';
-  return { title, description, alternates: { canonical: '/lottery/' }, openGraph: og('/lottery/', title, { description }), robots: d ? undefined : { index: false } };
+  return { title, description, alternates: { canonical: '/lottery/' }, openGraph: og('/lottery/', title, { description }), robots: d ? INDEX_ROBOTS : { index: false } };
 }
 
 export default function Page() {

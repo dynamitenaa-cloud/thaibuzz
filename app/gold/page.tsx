@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { baht, getGold, thaiLong, thaiShort, type GoldRow } from '@/lib/live';
 import { SITE } from '@/lib/site';
-import { og } from '@/lib/og';
+import { INDEX_ROBOTS, og } from '@/lib/og';
 import JsonLd from '@/components/JsonLd';
 
 export const dynamic = 'force-static';
@@ -13,7 +13,7 @@ export function generateMetadata(): Metadata {
   const description = t
     ? `ราคาทองคำวันนี้ ${thaiLong(t.date)} ตามประกาศสมาคมค้าทองคำ ทองคำแท่ง 96.5% รับซื้อ ${baht(t.bar.buy)} ขายออก ${baht(t.bar.sell)} บาท ทองรูปพรรณ รับซื้อ ${baht(t.orn.buy)} ขายออก ${baht(t.orn.sell)} บาท อัปเดตล่าสุด ${t.time} น.`
     : 'ราคาทองคำแท่งและทองรูปพรรณวันนี้ ตามประกาศสมาคมค้าทองคำ อัปเดตทุกชั่วโมง';
-  return { title, description, alternates: { canonical: '/gold/' }, openGraph: og('/gold/', title, { description }), robots: t ? undefined : { index: false } };
+  return { title, description, alternates: { canonical: '/gold/' }, openGraph: og('/gold/', title, { description }), robots: t ? INDEX_ROBOTS : { index: false } };
 }
 
 // 30일 추이 (정적 SVG). 데이터가 2개 미만이면 표시 안 함

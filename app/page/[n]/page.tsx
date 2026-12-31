@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { homeFeed } from '@/lib/posts';
 import { Listing, pageCount, pageParams } from '@/components/Listing';
-import { og } from '@/lib/og';
+import { INDEX_ROBOTS, og } from '@/lib/og';
 
 // 홈(/)과 같은 목록(rest)을 페이지 단위로 이어서 보여줌 → 겹치거나 빠지는 글 없음
 export const dynamicParams = false;
@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ n: string
     title: `ข่าวล่าสุด หน้า ${n}`,
     alternates: { canonical: path },
     openGraph: og(path, `ข่าวล่าสุด หน้า ${n}`),
-    robots: empty ? { index: false, follow: true } : undefined,
+    robots: empty ? { index: false, follow: true } : INDEX_ROBOTS,
   };
 }
 

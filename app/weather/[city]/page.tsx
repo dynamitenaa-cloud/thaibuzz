@@ -42,8 +42,12 @@ export default async function Page({ params }: P) {
   const rHot = rank((x) => x.days[0].max), rRain = rank((x) => x.days[0].rainProb), rPm = rank((x) => x.current.pm25);
   const cityName = (slug: string) => CITIES.find((x) => x.slug === slug)?.name || slug;
   const hottestCity = all.reduce((a, x) => (x.days[0].max > a.days[0].max ? x : a), all[0]);
+  // 화면 문단과 FAQPage 답이 같은 글자가 되도록 한 번만 만든다
+  const rainQ = `${c.name}วันนี้ฝนตกไหม`;
+  const rainAns = `วันนี้${c.name}มีโอกาสฝนตก ${t.rainProb}%${t.rainMm > 0 ? ` ปริมาณฝนคาดการณ์ราว ${t.rainMm.toFixed(1)} มม.` : ''} ${t.rainProb >= 60 ? 'ควรพกร่มติดตัว' : t.rainProb >= 30 ? 'อาจมีฝนบางช่วง' : 'ส่วนใหญ่ไม่มีฝน'}${rainDays.length ? ` · ช่วง 7 วันนี้ วันที่มีโอกาสฝนตกสูง: ${rainDays.join(', ')}` : ' · ช่วง 7 วันนี้ไม่มีวันที่โอกาสฝนตกสูง'}`;
   return (
     <>
+      <JsonLd data={{ '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: 'th', mainEntity: [{ '@type': 'Question', name: rainQ, acceptedAnswer: { '@type': 'Answer', text: rainAns } }] }} />
       <JsonLd data={{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'หน้าแรก', item: SITE.url },
         { '@type': 'ListItem', position: 2, name: 'สภาพอากาศ', item: `${SITE.url}/weather/` },
@@ -75,11 +79,8 @@ export default async function Page({ params }: P) {
         </section>
 
         <section>
-          <h2>{c.name}วันนี้ฝนตกไหม</h2>
-          <p>
-            วันนี้{c.name}มีโอกาสฝนตก {t.rainProb}%{t.rainMm > 0 ? ` ปริมาณฝนคาดการณ์ราว ${t.rainMm.toFixed(1)} มม.` : ''} {t.rainProb >= 60 ? 'ควรพกร่มติดตัว' : t.rainProb >= 30 ? 'อาจมีฝนบางช่วง' : 'ส่วนใหญ่ไม่มีฝน'}
-            {rainDays.length ? ` · ช่วง 7 วันนี้ วันที่มีโอกาสฝนตกสูง: ${rainDays.join(', ')}` : ' · ช่วง 7 วันนี้ไม่มีวันที่โอกาสฝนตกสูง'}
-          </p>
+          <h2>{rainQ}</h2>
+          <p>{rainAns}</p>
           <p>ค่าฝุ่น PM2.5 โดยประมาณจากแบบจำลองตอนนี้ {d.current.pm25 != null ? `${r0(d.current.pm25)} ไมโครกรัมต่อลูกบาศก์เมตร ใกล้เคียงระดับ "${p.t}"` : 'ยังไม่มีข้อมูล'} (เกณฑ์ประเทศไทยใช้ค่าเฉลี่ย 24 ชั่วโมง: ไม่เกิน 25 = ดี, เกิน 37.5 = เริ่มมีผลกระทบต่อสุขภาพ ค่าจริงจากสถานีดูได้ที่ Air4Thai)</p>
         </section>
         <section>

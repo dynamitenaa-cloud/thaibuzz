@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { og } from '@/lib/og';
 import { SITE } from '@/lib/site';
 
-export const metadata: Metadata = { title: 'นโยบายความเป็นส่วนตัว', alternates: { canonical: '/privacy/' }, openGraph: og('/privacy/', 'นโยบายความเป็นส่วนตัว') };
+export const metadata: Metadata = { title: 'นโยบายความเป็นส่วนตัว', description: `${SITE.name} ให้ความสำคัญกับความเป็นส่วนตัวของผู้ใช้งานตามพระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562 (PDPA) เราไม่มีระบบสมัครสมาชิกและไม่เก็บข้อมูลส่วนบุคคลโดยตรง`, alternates: { canonical: '/privacy/' }, openGraph: og('/privacy/', 'นโยบายความเป็นส่วนตัว', { description: `${SITE.name} ให้ความสำคัญกับความเป็นส่วนตัวของผู้ใช้งานตามพระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562 (PDPA) เราไม่มีระบบสมัครสมาชิกและไม่เก็บข้อมูลส่วนบุคคลโดยตรง` }) };
 
 export default function Page() {
   return (

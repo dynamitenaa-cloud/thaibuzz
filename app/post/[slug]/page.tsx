@@ -112,6 +112,10 @@ export default async function PostPage({ params }: P) {
                 { '@type': 'ListItem', position: 3, name: p.title, item: url },
               ],
             },
+            // FAQPage: 화면에 보이는 FAQ 와 같은 글자만 (보이지 않는 레이아웃이면 넣지 않음)
+            ...(L.faq !== 'none' && p.faq.length
+              ? [{ '@type': 'FAQPage', '@id': `${url}#faq`, inLanguage: 'th', mainEntity: p.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }]
+              : []),
           ],
         }}
       />

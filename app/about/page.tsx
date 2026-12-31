@@ -3,7 +3,7 @@ import { og } from '@/lib/og';
 import { SITE } from '@/lib/site';
 import { EDITOR, editorUrl } from '@/lib/editor';
 
-export const metadata: Metadata = { title: `เกี่ยวกับ ${SITE.name}`, alternates: { canonical: '/about/' }, openGraph: og('/about/', `เกี่ยวกับ ${SITE.name}`) };
+export const metadata: Metadata = { title: `เกี่ยวกับ ${SITE.name}`, description: `${SITE.name} คือเว็บไซต์สรุปประเด็นร้อนและเทรนด์ที่คนไทยกำลังพูดถึงบนโลกออนไลน์ ทั้งข่าวบันเทิง ซีรีส์ ไวรัลบนโซเชียล กีฬา และไลฟ์สไตล์`, alternates: { canonical: '/about/' }, openGraph: og('/about/', `เกี่ยวกับ ${SITE.name}`, { description: `${SITE.name} คือเว็บไซต์สรุปประเด็นร้อนและเทรนด์ที่คนไทยกำลังพูดถึงบนโลกออนไลน์ ทั้งข่าวบันเทิง ซีรีส์ ไวรัลบนโซเชียล กีฬา และไลฟ์สไตล์` }) };
 
 export default function Page() {
   return (

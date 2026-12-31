@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { og } from '@/lib/og';
 import { SITE } from '@/lib/site';
 
-export const metadata: Metadata = { title: 'นโยบายกองบรรณาธิการ', alternates: { canonical: '/editorial-policy/' }, openGraph: og('/editorial-policy/', 'นโยบายกองบรรณาธิการ') };
+export const metadata: Metadata = { title: 'นโยบายกองบรรณาธิการ', description: `บทความบน ${SITE.name} เรียบเรียงด้วยความช่วยเหลือของ AI จากข้อมูลของสำนักข่าวที่เผยแพร่ต่อสาธารณะ ระบบถูกกำหนดให้ใช้เฉพาะข้อเท็จจริงที่ปรากฏในแหล่งข่าว`, alternates: { canonical: '/editorial-policy/' }, openGraph: og('/editorial-policy/', 'นโยบายกองบรรณาธิการ', { description: `บทความบน ${SITE.name} เรียบเรียงด้วยความช่วยเหลือของ AI จากข้อมูลของสำนักข่าวที่เผยแพร่ต่อสาธารณะ ระบบถูกกำหนดให้ใช้เฉพาะข้อเท็จจริงที่ปรากฏในแหล่งข่าว` }) };
 
 export default function Page() {
   return (
