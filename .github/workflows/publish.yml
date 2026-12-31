@@ -233,6 +233,10 @@ jobs:
         if: ${{ !cancelled() && steps.deploy.outcome == 'success' && steps.pipe.outputs.published > 0 && env.INDEXNOW_KEY != '' }}
         run: node scripts/indexnow.mjs
 
+      - name: Ping IndexNow for static guide pages (code push only)
+        if: ${{ !cancelled() && steps.deploy.outcome == 'success' && github.event_name == 'push' && env.INDEXNOW_KEY != '' }}
+        run: node scripts/indexnow.mjs --static
+
       # 테스트 실행(fb_test): 가장 최근 글 1개를 게시 대상으로 지정
       - name: Pick latest post for Facebook test
         if: ${{ inputs.fb_test }}
