@@ -1215,15 +1215,51 @@
   {
    "id": "401879182",
    "date": "2027-01-01T20:00Z",
-   "status": "pre",
-   "detail": "Scheduled",
+   "status": "in",
+   "detail": "45'+3'",
    "home": "Leeds United",
    "away": "Everton",
-   "hs": "0",
+   "hs": "3",
    "as": "0",
    "venue": "Elland Road",
    "city": "Leeds",
-   "country": "England"
+   "country": "England",
+   "events": [
+    {
+     "min": "9'",
+     "side": "h",
+     "type": "goal",
+     "player": "Noah Okafor"
+    },
+    {
+     "min": "24'",
+     "side": "h",
+     "type": "goal",
+     "player": "Sean Longstaff"
+    },
+    {
+     "min": "45'",
+     "side": "h",
+     "type": "goal",
+     "player": "Dominic Calvert-Lewin"
+    }
+   ],
+   "stats": {
+    "h": {
+     "foul": "1",
+     "cor": "5",
+     "pos": "52.6",
+     "sot": "5",
+     "sh": "7"
+    },
+    "a": {
+     "foul": "1",
+     "cor": "1",
+     "pos": "47.4",
+     "sot": "0",
+     "sh": "2"
+    }
+   }
   },
   {
    "id": "401878728",
@@ -1473,5 +1509,5 @@
    "country": "England"
   }
  ],
- "updatedAt": "2026-12-31T01:01:38.744Z"
+ "updatedAt": "2027-01-01T20:48:50.141Z"
 }
