@@ -220,6 +220,20 @@
   }
  ],
  "results": [],
- "fixtures": [],
- "updatedAt": "2026-12-28T03:34:07.091Z"
+ "fixtures": [
+  {
+   "id": "401884691",
+   "date": "2027-01-08T19:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Borussia Dortmund",
+   "away": "Mainz",
+   "hs": "0",
+   "as": "0",
+   "venue": "Signal Iduna Park",
+   "city": "Aue",
+   "country": "Germany"
+  }
+ ],
+ "updatedAt": "2027-01-01T03:48:26.119Z"
 }

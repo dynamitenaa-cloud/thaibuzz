@@ -374,7 +374,20 @@
    "venue": "Estadio La Cartuja",
    "city": "Sevilla",
    "country": "Spain"
+  },
+  {
+   "id": "401882742",
+   "date": "2027-01-08T20:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Elche",
+   "away": "Getafe",
+   "hs": "0",
+   "as": "0",
+   "venue": "Estadio Martínez Valero",
+   "city": "Elche",
+   "country": "Spain"
   }
  ],
- "updatedAt": "2026-12-29T00:58:50.163Z"
+ "updatedAt": "2027-01-01T03:48:25.619Z"
 }
