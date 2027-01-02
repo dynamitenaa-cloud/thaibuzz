@@ -233,7 +233,85 @@
    "venue": "Signal Iduna Park",
    "city": "Aue",
    "country": "Germany"
+  },
+  {
+   "id": "401884688",
+   "date": "2027-01-09T14:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Eintracht Frankfurt",
+   "away": "Schalke 04",
+   "hs": "0",
+   "as": "0",
+   "venue": "Deutsche Bank Park",
+   "city": "Frankfurt",
+   "country": "Germany"
+  },
+  {
+   "id": "401884685",
+   "date": "2027-01-09T14:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "FC Cologne",
+   "away": "SC Freiburg",
+   "hs": "0",
+   "as": "0",
+   "venue": "RheinEnergieStadion",
+   "city": "Cologne",
+   "country": "Germany"
+  },
+  {
+   "id": "401884683",
+   "date": "2027-01-09T14:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "SC Paderborn 07",
+   "away": "RB Leipzig",
+   "hs": "0",
+   "as": "0",
+   "venue": "Home Deluxe Arena",
+   "city": "Paderborn",
+   "country": "Germany"
+  },
+  {
+   "id": "401884689",
+   "date": "2027-01-09T14:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "TSG Hoffenheim",
+   "away": "SV Elversberg",
+   "hs": "0",
+   "as": "0",
+   "venue": "PreZero Arena",
+   "city": "Sinsheim",
+   "country": "Germany"
+  },
+  {
+   "id": "401884690",
+   "date": "2027-01-09T14:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "VfB Stuttgart",
+   "away": "FC Augsburg",
+   "hs": "0",
+   "as": "0",
+   "venue": "MHPArena",
+   "city": "Stuttgart",
+   "country": "Germany"
+  },
+  {
+   "id": "401884687",
+   "date": "2027-01-09T17:30Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Borussia Mönchengladbach",
+   "away": "Bayern Munich",
+   "hs": "0",
+   "as": "0",
+   "venue": "BORUSSIA-PARK",
+   "city": "Mönchengladbach",
+   "country": "Germany"
   }
  ],
- "updatedAt": "2027-01-01T03:48:26.119Z"
+ "updatedAt": "2027-01-02T01:59:01.652Z"
 }

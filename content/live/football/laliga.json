@@ -387,7 +387,46 @@
    "venue": "Estadio Martínez Valero",
    "city": "Elche",
    "country": "Spain"
+  },
+  {
+   "id": "401882744",
+   "date": "2027-01-09T13:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Atlético Madrid",
+   "away": "Racing Santander",
+   "hs": "0",
+   "as": "0",
+   "venue": "Riyadh Air Metropolitano",
+   "city": "Madrid",
+   "country": "Spain"
+  },
+  {
+   "id": "401882743",
+   "date": "2027-01-09T15:15Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Deportivo",
+   "away": "Rayo Vallecano",
+   "hs": "0",
+   "as": "0",
+   "venue": "Riazor",
+   "city": "La Coruña",
+   "country": "Spain"
+  },
+  {
+   "id": "401882739",
+   "date": "2027-01-09T20:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Real Madrid",
+   "away": "Levante",
+   "hs": "0",
+   "as": "0",
+   "venue": "Santiago Bernabéu",
+   "city": "Madrid",
+   "country": "Spain"
   }
  ],
- "updatedAt": "2027-01-01T03:48:25.619Z"
+ "updatedAt": "2027-01-02T01:59:01.294Z"
 }

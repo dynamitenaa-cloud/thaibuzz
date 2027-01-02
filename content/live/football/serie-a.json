@@ -504,7 +504,46 @@
    "venue": "Stadio Diego Armando Maradona",
    "city": "Napoli",
    "country": "Italy"
+  },
+  {
+   "id": "401874794",
+   "date": "2027-01-09T14:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Monza",
+   "away": "Frosinone",
+   "hs": "0",
+   "as": "0",
+   "venue": "U-Power Stadium",
+   "city": "Monza",
+   "country": "Italy"
+  },
+  {
+   "id": "401875089",
+   "date": "2027-01-09T17:00Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "AS Roma",
+   "away": "AC Milan",
+   "hs": "0",
+   "as": "0",
+   "venue": "Olimpico",
+   "city": "Roma",
+   "country": "Italy"
+  },
+  {
+   "id": "401874997",
+   "date": "2027-01-09T19:45Z",
+   "status": "pre",
+   "detail": "Scheduled",
+   "home": "Bologna",
+   "away": "Genoa",
+   "hs": "0",
+   "as": "0",
+   "venue": "Renato Dall'Ara",
+   "city": "Bologna",
+   "country": "Italy"
   }
  ],
- "updatedAt": "2026-12-31T01:01:38.978Z"
+ "updatedAt": "2027-01-02T01:59:01.478Z"
 }
