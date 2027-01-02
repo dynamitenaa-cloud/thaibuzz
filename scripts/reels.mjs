@@ -98,7 +98,8 @@ if (!DRY) console.log(igId ? `reels: 인스타그램 연결됨 (${igId})` : 'ree
 // 재시도 대상은 "켜져 있는 채널" 기준으로만 (꺼진 채널 때문에 매시간 영상을 다시 만들지 않게)
 const kinds = ['reel', ...(igId ? ['ig'] : []), ...(telegramReady() ? ['tg'] : []), ...(youtubeReady() ? ['yt'] : [])];
 // 실험 12/26: 7일 FB 릴 상위가 복권·돈(지폐·복권달력·라오복권 252~432) → 이 주제 글을 릴 대기열 맨 앞에. 되돌리기: REELS_BOOST=''
-const BOOST = process.env.REELS_BOOST ?? 'หวย|ธนบัตร|เงิน|ราคา|ทองคำ|ค่าไฟ|ค่าแรง|เงินเดือน';
+// 실험 1/2: 1/1 21시 'เลขเด็ดงวดแรก' 릴 조회 12,722(나머지 9~632)인데 제목에 'หวย'가 없어 BOOST 밖이었음 → 복권 낱말 추가. 되돌리기: 아래 줄 끝 '|เลขเด็ด...' 삭제
+const BOOST = process.env.REELS_BOOST ?? 'หวย|ธนบัตร|เงิน|ราคา|ทองคำ|ค่าไฟ|ค่าแรง|เงินเดือน|เลขเด็ด|สลาก|ลอตเตอรี่|ถูกรางวัล|รางวัลที่';
 const boosted = (s) => { if (!BOOST) return 0; try { return new RegExp(BOOST).test(JSON.parse(fs.readFileSync(path.join('content', 'posts', `${s}.json`), 'utf8')).title) ? 1 : 0; } catch { return 0; } };
 const slugs = DRY ? fresh : byTraffic(pendingSlugs(ledger, kinds, fresh, 'reel')).sort((a, b) => boosted(b) - boosted(a));
 if (!slugs.length) { console.log('reels: 게시할 글 없음'); process.exit(0); }
